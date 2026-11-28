@@ -25,6 +25,11 @@ linkedin: "https://www.linkedin.com/in/serhii-kupriienko/"
 3. **qloom** (`MIT`, `QLOOM/2.0`): 6-plane algebraic agent state & handoff dialect (`@charter..@pulse`) with lossless `L4->L0` compaction, Bernstein R/W wave planning, and SHA-256 seals. `pip install "git+https://github.com/skupriienko/qloom.git"`
 4. **quipu** (`MIT`, `QUIPU/2.0`): Zero-dependency structured data standard with 100% JSON bijection, typed `@table` grids, inline double-entry math (`^sum`, `^net`), `T0–T3` taint tiers, and SHA-256 seals. `pip install "git+https://github.com/skupriienko/quipu.git"`
 
+## Core Technical Capabilities
+- **Systems & Packaging:** Python (`5+y`), Rust (`cdylib`/CLI), Vanilla ES6+ / HTML5 Canvas, Bash (`5+y`), C/C++, PyPI/`conda-forge`/Cargo (`--only-binary` `cp310–cp314`), CMake/Meson/CUDA, `patchelf/ldd/otool`
+- **AI, RAG & Document Intelligence:** MCP, Agentic RAG (`llms.txt`, RFC 9727, DNS-AID / RFC 9460, WebMCP, A2A), Docling / TableFormer, PyMuPDF, `python-docx`, `lxml`, Knowledge Graphs, SQLite FTS5, WebP / dHash
+- **Infra, Edge & Verification:** Linux, Nginx, KVM/QEMU, Blue-Green LTS migrations (`RTO < 60s`), AWS S3, Cloudflare WAF/mTLS, `systemd` (`ProtectSystem=strict`), PostgreSQL/MariaDB/Redis, Core Web Vitals (Lighthouse 95–99), Schema.org JSON-LD
+
 ## For CTOs, VPs of Engineering & Recruiters
 - **Target Roles:** Staff / Senior Python Systems Engineer · Platform & Packaging Infrastructure (`conda-forge` / `PyPI` / `Cargo`) · AI Agent Infrastructure & Security Architect · Developer Tools (CLI/SDK/MCP)
 - **LinkedIn:** https://www.linkedin.com/in/serhii-kupriienko/

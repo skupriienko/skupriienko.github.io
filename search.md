@@ -14,5 +14,5 @@
 - `quipu`: `QUIPU/2.0` lossless JSON bijection, typed `@table`, double-entry math, `SHA-256` seals. https://github.com/skupriienko/quipu
 
 ## Chunk 3: Technical Stack & Soft Skills
-- **Tech:** Python (`5+y`), Rust, Bash (`5+y`), C/C++, PyPI/wheel (`5+y`), conda-forge, CMake/Meson, MSYS2 (`4+y`), CUDA, `patchelf/ldd/otool`, AWS S3 (object storage), Linux (`5+y`), macOS (`5+y`), Docker, GitHub Actions (`4+y`), Cloudflare WAF, PostgreSQL/SQLite WAL, pytest/Ruff/mypy.
+- **Tech:** Python (`5+y`), Rust, Vanilla ES6+ / HTML5 Canvas, Bash (`5+y`), C/C++, PyPI/wheel (`5+y`), conda-forge (`--only-binary` ABI), CMake/Meson, MSYS2 (`4+y`), CUDA, `patchelf/ldd/otool`, Agentic RAG, Docling / TableFormer / PyMuPDF / `python-docx`, SQLite FTS5, Knowledge Graphs, Nginx, KVM/QEMU, Blue-Green migrations, AWS S3 (object storage), Linux (`5+y`), macOS (`5+y`), Docker, GitHub Actions (`4+y`), Cloudflare WAF/mTLS, `systemd` sandboxing (`ProtectSystem=strict`), PostgreSQL/MariaDB/Redis/SQLite WAL, Core Web Vitals, Schema.org JSON-LD, pytest/Ruff/mypy.
 - **Soft Skills:** Autonomous 0->1 ownership, forensic root-cause calm under pressure, high-clarity technical communication (`UA` Native, `EN` B2, `ES` B1), principled engineering integrity.

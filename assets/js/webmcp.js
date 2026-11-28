@@ -78,6 +78,14 @@ export function registerWebMcpTools() {
           "AI Agent Infrastructure & Security Architect",
           "Developer Tools (CLI/SDK/MCP) Engineer",
         ],
+        stack_highlights: [
+          "Python/Rust/Vanilla ES6+/HTML5 Canvas",
+          "PyPI/conda-forge/CMake/CUDA/--only-binary ABI",
+          "MCP/Agentic RAG/Docling/SQLite FTS5/Knowledge Graphs",
+          "Cloudflare WAF/mTLS/CSP/Trusted Types/Systemd Sandboxing",
+          "Linux/Nginx/KVM-QEMU/Blue-Green/AWS S3/PostgreSQL/Redis",
+          "pytest/Ruff/mypy/AST Fuzzing/Core Web Vitals/Schema.org JSON-LD",
+        ],
       }),
     },
     {
