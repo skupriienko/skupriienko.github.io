@@ -1,0 +1,20 @@
+# Serhii Kupriienko (@skupriienko)
+
+> Software & Systems Engineer specializing in zero-dependency AI agent protocols, sub-millisecond MCP security gateways, and reproducible Python + Rust systems.
+
+## Canonical Links
+- Showcase & Interactive Browser Lab: https://skupriienko.github.io/
+- GitHub Profile: https://github.com/skupriienko
+- LinkedIn: https://www.linkedin.com/in/serhii-kupriienko/
+- Full Technical Index: https://skupriienko.github.io/llms-full.txt
+
+## Flagship Breakthroughs
+- [pause-effect](https://github.com/skupriienko/pause-effect): Zero-dependency Python + Rust `cdylib` (`3.74x` speedup, `533.70 ops/sec`) prosodic pause-boundary sparse topic extractor (`2%–8%` tokens scanned), zero-GPU 8k context skeletonizer, and Stdio MCP server (MIT).
+- [mcp-trust-spend-guard](https://github.com/skupriienko/mcp-trust-spend-guard): Deterministic L7 MCP Proxy (`~0.08 ms/call`), SHA-256 `mcp-lock.json` schema pinning, OWASP MCP03:2025 anti-poisoning scanner, STDIO sanitizer, and 3-strike no-progress token-loop circuit breaker (Open-Core Apache-2.0, free under 200 employees).
+- [qloom](https://github.com/skupriienko/qloom): `QLOOM/2.0` (`.qloom`) 6-plane algebraic agent state and handoff dialect with lossless `L4->L0` compaction, Bernstein race-free parallel wave planning, and SHA-256 knot seals (MIT).
+- [quipu](https://github.com/skupriienko/quipu): `QUIPU/2.0` (`.quipu`) structured data standard with 100% JSON bijection, typed `@table` grids, inline double-entry math (`^sum`, `^net`), `T0–T3` taint tiers, and SHA-256 seals (MIT).
+
+## Core Specializations
+- Python (`asyncio`, `FastAPI`, `Pandas`, strict typing, `ruff`, `mypy`, `pytest`) & Rust (`cdylib`, `std`-only CLI data planes)
+- Cross-platform packaging (`PyPI`, `conda-forge` / `conda-build`, `Cargo`, `CMake`, `Meson`, ABI diagnostics)
+- Edge & Linux resilience (`Cloudflare WAF` & Bot Management, `Nginx`, `PostgreSQL`, `MariaDB`, `KVM/QEMU`)

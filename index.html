@@ -1,7 +1,528 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://avatars.githubusercontent.com; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <title>Serhii Kupriienko — Zero-Dependency AI Protocols, Sub-ms MCP Security &amp; Python/Rust Systems</title>
+  <meta name="description" content="Engineering showcase and interactive AI protocol lab by Serhii Kupriienko (@skupriienko). Explore pause-effect, QLOOM/2.0, QUIPU/2.0, mcp-trust-spend-guard, and 23+ open-source Python &amp; Rust tools.">
+  <meta name="author" content="Serhii Kupriienko">
+  <meta name="theme-color" content="#090B0E">
+  <link rel="canonical" href="https://skupriienko.github.io/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/">
+  <meta property="og:title" content="Serhii Kupriienko — Zero-Dependency AI Protocols &amp; Sub-ms MCP Security">
+  <meta property="og:description" content="Try pause-effect, QLOOM/2.0 Bernstein wave planning, and OWASP MCP03 L7 firewalling live in your browser. 23+ open-source Python &amp; Rust repositories.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Serhii Kupriienko — AI Protocols, MCP Security &amp; Python/Rust Systems">
+  <meta name="twitter:description" content="Interactive browser lab for pause-effect, QLOOM/2.0, QUIPU/2.0, and mcp-trust-spend-guard. Road to 10,000 GitHub Stars.">
+  <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Unbounded:wght@500;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
 <body>
-<h1>Hello World</h1>
-<p>I'm hosted with GitHub Pages.</p>
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a class="brand-mark" href="#top">
+        <img src="assets/favicon.svg" alt="SK geometric loom mark" width="28" height="28">
+        <span class="brand-name">skupriienko</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#flagships" data-i18n="navFlagships">Flagships</a></li>
+        <li><a href="#ai-lab" data-i18n="navLab">Live AI Lab</a></li>
+        <li><a href="#ecosystem" data-i18n="navEcosystem">Ecosystem (23+)</a></li>
+        <li><a href="#systems-track" data-i18n="navSystems">Systems Track</a></li>
+        <li><a href="#theses-media" data-i18n="navTheses">Theses &amp; Media</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" id="cmdk-trigger" class="icon-btn mono-btn" aria-label="Open quick command search">
+          <span data-i18n="navSearch">Search</span>
+          <kbd class="kbd-hint">Ctrl+K</kbd>
+        </button>
+        <button type="button" id="lang-toggle" class="icon-btn mono-btn" aria-label="Switch language">EN / УКР</button>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme">
+          <svg class="icon-svg" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <path d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364 6.364l-1.414-1.414M7.05 7.05L5.636 5.636m12.728 0l-1.414 1.414M7.05 16.95l-1.414 1.414M12 8a4 4 0 100 8 4 4 0 000-8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+        <a class="cta-nav" href="https://github.com/skupriienko" target="_blank" rel="noopener noreferrer">
+          <span>GitHub</span>
+          <span class="star-pill" id="nav-star-count">★ 145+</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-shell">
+    <section id="top" class="hero-section">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="hero-kicker" data-i18n="heroKicker">PYTHON · RUST · AI PROTOCOLS · EDGE &amp; SUPPLY-CHAIN SECURITY</p>
+        <h1 class="hero-title" data-i18n="heroTitle">Zero-dependency AI protocols, sub-millisecond MCP security, and reproducible Python &amp; Rust systems.</h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">
+          Software &amp; Systems Engineer (History PhD turned infrastructure architect) operating 1M+ annual-user production pipelines and shipping deterministic open standards that replace brittle LLM glue code with verifiable guarantees.
+        </p>
+        <div class="hero-ctas">
+          <a class="btn-primary" href="#ai-lab" data-i18n="heroCtaLab">Launch Interactive AI Lab ↓</a>
+          <a class="btn-secondary" href="https://github.com/skupriienko?tab=repositories" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="heroCtaGithub">Explore &amp; Star on GitHub ↗</span>
+            <span class="badge-mono" id="hero-star-pill">★ 145+</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="telemetry-strip" aria-label="Engineering benchmarks and live repository metrics">
+        <div class="metric-cell">
+          <span class="metric-value" id="metric-repos">29+</span>
+          <span class="metric-label" data-i18n="metricRepos">Public Repositories</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-value">0 Deps</span>
+          <span class="metric-label" data-i18n="metricDeps">Core Protocol Runtime</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-value">3.74x</span>
+          <span class="metric-label" data-i18n="metricRust">Rust C-ABI Acceleration</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-value">&lt;0.11 ms</span>
+          <span class="metric-label" data-i18n="metricLatency">L7 MCP Firewall Overhead</span>
+        </div>
+        <div class="metric-cell metric-goal">
+          <span class="metric-value" id="metric-stars">145 / 10,000 ★</span>
+          <span class="metric-label" id="metric-countdown" data-i18n="metricGoal">Goal: July 1, 2027</span>
+        </div>
+      </div>
+
+      <div class="lens-bar" role="group" aria-label="Filter showcase by engineering role">
+        <span class="lens-caption" data-i18n="lensCaption">Audience Lens:</span>
+        <button type="button" class="lens-btn is-active" data-lens="all" data-i18n="lensAll">All Breakthroughs</button>
+        <button type="button" class="lens-btn" data-lens="ai-protocols" data-i18n="lensAi">AI Agents &amp; Protocols</button>
+        <button type="button" class="lens-btn" data-lens="appsec-finops" data-i18n="lensSec">AppSec &amp; FinOps</button>
+        <button type="button" class="lens-btn" data-lens="python-rust" data-i18n="lensSys">Python, Rust &amp; Packaging</button>
+        <button type="button" class="lens-btn" data-lens="nlp-data" data-i18n="lensNlp">NLP &amp; Data</button>
+      </div>
+    </section>
+
+    <section id="flagships" class="section-block">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="flagshipsTitle">Flagship Architecture &amp; Open Standards</h2>
+        <p class="section-lead" data-i18n="flagshipsLead">Engineered to eliminate context rot, prompt-injection escalation, multi-agent race conditions, and runaway token spend.</p>
+      </div>
+
+      <div class="bento-grid" id="bento-grid">
+        <article class="bento-card span-8-2 card-highlight" data-lenses="all ai-protocols python-rust nlp-data">
+          <div class="card-meta-row">
+            <span class="pill pill-emerald">MIT · v2.0.0 · Python + Rust cdylib</span>
+            <span class="mono-stat">533.70 ops/sec (3.74x)</span>
+          </div>
+          <h3>pause-effect</h3>
+          <p data-i18n="bentoPauseDesc">
+            Prosodic &amp; orthographic pause-boundary sparse topic extractor, zero-GPU 8k context skeletonizer, and cadence profiler. Scans only 2%–8% of tokens anchored at verified punctuation boundaries with zero runtime dependencies.
+          </p>
+          <div class="cadence-bars" aria-hidden="true">
+            <span class="bar-item bar-h1"></span>
+            <span class="bar-item bar-h2"></span>
+            <span class="bar-item bar-h3"></span>
+            <span class="bar-item bar-h4"></span>
+            <span class="bar-item bar-h5"></span>
+            <span class="bar-item bar-h6"></span>
+            <span class="bar-item bar-h7"></span>
+            <span class="bar-item bar-h8"></span>
+          </div>
+          <div class="card-actions">
+            <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/pause-effect.git"'>Copy pip install</button>
+            <a class="btn-mini btn-accent-outline" href="#ai-lab" data-lab-target="tab-pause" data-i18n="tryInLab">Try in Lab</a>
+            <a class="btn-mini" href="https://github.com/skupriienko/pause-effect" target="_blank" rel="noopener noreferrer">★ Star Repo ↗</a>
+          </div>
+        </article>
+
+        <article class="bento-card span-4-2 card-security" data-lenses="all appsec-finops ai-protocols python-rust">
+          <div class="card-meta-row">
+            <span class="pill pill-amber">Open-Core · Apache-2.0 (&lt;200 Free)</span>
+            <span class="mono-stat">~0.08 ms/call</span>
+          </div>
+          <h3>mcp-trust-spend-guard</h3>
+          <p data-i18n="bentoGuardDesc">
+            Drop-in deterministic L7 MCP Proxy &amp; security gateway. Enforces SHA-256 mcp-lock.json schema pinning, OWASP MCP03:2025 anti-poisoning scans, STDIO stream sanitization, and a 3-strike no-progress token-loop circuit breaker.
+          </p>
+          <ul class="compact-list">
+            <li>CVE-2025-54136 Schema Rug-Pull Defense</li>
+            <li>Unicode Bidi &amp; ~/.ssh Exfil Blocking</li>
+            <li>SQLite WAL WORM Hash-Chained Audit Vault</li>
+          </ul>
+          <div class="card-actions">
+            <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/mcp-trust-spend-guard.git"'>Copy pip install</button>
+            <a class="btn-mini btn-accent-outline" href="#ai-lab" data-lab-target="tab-guard" data-i18n="simulateAttack">Simulate Attack</a>
+            <a class="btn-mini" href="https://github.com/skupriienko/mcp-trust-spend-guard" target="_blank" rel="noopener noreferrer">★ Star ↗</a>
+          </div>
+        </article>
+
+        <article class="bento-card span-6-1" data-lenses="all ai-protocols python-rust">
+          <div class="card-meta-row">
+            <span class="pill pill-emerald">MIT · QLOOM/2.0 (.qloom)</span>
+            <span class="mono-stat">10 Static Laws · MCP</span>
+          </div>
+          <h3>qloom</h3>
+          <p data-i18n="bentoQloomDesc">
+            6-plane algebraic agent state &amp; handoff dialect (@charter, @lattice, @weave, @contracts, @vault, @pulse) with lossless L4→L0 compaction, Bernstein R/W race-free parallel waves, and SHA-256 knot seals.
+          </p>
+          <div class="card-actions">
+            <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/qloom.git"'>Copy pip install</button>
+            <a class="btn-mini btn-accent-outline" href="#ai-lab" data-lab-target="tab-qloom" data-i18n="inspectPacket">Inspect Packet</a>
+            <a class="btn-mini" href="https://github.com/skupriienko/qloom" target="_blank" rel="noopener noreferrer">★ Star ↗</a>
+          </div>
+        </article>
+
+        <article class="bento-card span-6-1" data-lenses="all ai-protocols python-rust">
+          <div class="card-meta-row">
+            <span class="pill pill-emerald">MIT · QUIPU/2.0 (.quipu)</span>
+            <span class="mono-stat">100% JSON Bijection</span>
+          </div>
+          <h3>quipu</h3>
+          <p data-i18n="bentoQuipuDesc">
+            Hazard-free structured data format eliminating YAML alias bombs (CWE-776) and JSON key repetition. Features typed @table grids, inline double-entry math (^sum, ^net, ^tol), T0–T3 taint tiers, and SHA-256 provenance seals.
+          </p>
+          <div class="card-actions">
+            <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/quipu.git"'>Copy pip install</button>
+            <a class="btn-mini" href="https://github.com/skupriienko/quipu" target="_blank" rel="noopener noreferrer">★ Star Repo ↗</a>
+          </div>
+        </article>
+
+        <article class="bento-card span-4-1" data-lenses="all ai-protocols python-rust">
+          <div class="card-meta-row">
+            <span class="pill">MIT · Orchestration</span>
+            <span class="mono-stat">5 Packages</span>
+          </div>
+          <h3 data-i18n="bentoSuiteOrchTitle">Multi-Agent &amp; Context Engines</h3>
+          <p data-i18n="bentoSuiteOrchDesc">
+            concurrency-gate (Bernstein R/W scheduler), bounded-search (4-step token funnel), mcp-chaining (NetworkX DAG sub-loops), tool-chaining (10-class sliding window), and expel (SQLite FTS5 error memory).
+          </p>
+          <div class="card-actions">
+            <a class="btn-mini" href="#ecosystem" data-track-jump="oss" data-i18n="browseSuite">Browse Suite ↓</a>
+          </div>
+        </article>
+
+        <article class="bento-card span-4-1" data-lenses="all appsec-finops ai-protocols python-rust">
+          <div class="card-meta-row">
+            <span class="pill">MIT · Safety &amp; AST</span>
+            <span class="mono-stat">8 Packages</span>
+          </div>
+          <h3 data-i18n="bentoSuiteSafeTitle">Security, Spec &amp; Harness Gates</h3>
+          <p data-i18n="bentoSuiteSafeDesc">
+            skill-scanner (static security audit), code-graph (AST blast radius), hook-guard (8k truncation defense), fuzz-state-machine (7-law fuzzer), ai-native-sdlc, l2-meta-harness, ste-writer, and skill-breed.
+          </p>
+          <div class="card-actions">
+            <a class="btn-mini" href="#ecosystem" data-track-jump="oss" data-i18n="browseSuite">Browse Suite ↓</a>
+          </div>
+        </article>
+
+        <article class="bento-card span-4-1" data-lenses="all nlp-data python-rust">
+          <div class="card-meta-row">
+            <span class="pill pill-cyan">Community Proven</span>
+            <span class="mono-stat">136+ Stars</span>
+          </div>
+          <h3 data-i18n="bentoSuiteNlpTitle">NLP, Packaging &amp; Data Hits</h3>
+          <p data-i18n="bentoSuiteNlpDesc">
+            ukrainian-stopwords (66★), awesome-python-learning (47★), ukrainian-sentiment (15★), conda-world-cheatsheet (8★), python-colab-postgres, and pyxtract.
+          </p>
+          <div class="card-actions">
+            <a class="btn-mini" href="#ecosystem" data-track-jump="community" data-i18n="browseCommunity">Explore Community ↓</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="ai-lab" class="section-block">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="labTitle">Interactive Zero-Install AI Protocol Lab</h2>
+        <p class="section-lead" data-i18n="labLead">Test the deterministic algorithms directly in your browser—no API keys, no server round-trips, zero tracking.</p>
+      </div>
+
+      <div class="lab-shell">
+        <div class="lab-tabs" role="tablist" aria-label="AI Protocol Simulators">
+          <button type="button" class="lab-tab is-active" role="tab" aria-selected="true" aria-controls="tab-pause" id="btn-tab-pause">
+            1. pause-effect (Sparse Extractor &amp; 8k Skeleton)
+          </button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-qloom" id="btn-tab-qloom">
+            2. QLOOM/2.0 (Bernstein DAG &amp; SHA-256 Seal)
+          </button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-guard" id="btn-tab-guard">
+            3. mcp-trust-spend-guard (L7 OWASP Firewall)
+          </button>
+        </div>
+
+        <div class="lab-panel is-active" id="tab-pause" role="tabpanel" aria-labelledby="btn-tab-pause">
+          <div class="lab-grid">
+            <div class="lab-col">
+              <div class="preset-row">
+                <span class="mono-label" data-i18n="presetLabel">Load Sample:</span>
+                <button type="button" class="preset-btn is-active" data-preset="spec">AI Architecture Spec</button>
+                <button type="button" class="preset-btn" data-preset="incident">Production Incident Log</button>
+                <button type="button" class="preset-btn" data-preset="uk">Ukrainian Encyclopedic Prose</button>
+              </div>
+              <label class="sr-only" for="pause-input">Input text for pause-effect extraction</label>
+              <textarea id="pause-input" class="lab-textarea" rows="10" spellcheck="false"></textarea>
+              <div class="lab-toolbar">
+                <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/pause-effect.git"'>Copy pip install</button>
+                <a class="btn-mini" href="https://github.com/skupriienko/pause-effect" target="_blank" rel="noopener noreferrer">View Source &amp; Rust cdylib ↗</a>
+              </div>
+            </div>
+            <div class="lab-col lab-output">
+              <div class="lab-metrics-row">
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="pause-scanned-pct">0%</span>
+                  <span class="kpi-lbl" data-i18n="kpiScanned">Tokens Scanned</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="pause-anchors-count">0</span>
+                  <span class="kpi-lbl" data-i18n="kpiAnchors">Pause Anchors</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="pause-compression-ratio">0%</span>
+                  <span class="kpi-lbl" data-i18n="kpiSaved">Context Reduced</span>
+                </div>
+              </div>
+              <div class="output-block">
+                <h3 class="output-heading" data-i18n="focalConceptsHeading">Top Focal Concepts (Weighted by Pause Tier)</h3>
+                <ul class="concept-chips" id="pause-concepts"></ul>
+              </div>
+              <div class="output-block">
+                <h3 class="output-heading" data-i18n="skeletonHeading">8k-Safe Compressed Skeleton</h3>
+                <pre class="code-out" id="pause-skeleton"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lab-panel" id="tab-qloom" role="tabpanel" aria-labelledby="btn-tab-qloom" hidden>
+          <div class="lab-grid">
+            <div class="lab-col">
+              <p class="lab-note" data-i18n="qloomLabNote">
+                Toggle Read (R) and Write (W) file locks on parallel agent nodes to see Bernstein Disjointness (LAW_05) schedule safe parallel waves or isolate WRITE_WRITE hazards in real time.
+              </p>
+              <div class="weave-controls" id="qloom-controls"></div>
+              <div class="lab-toolbar">
+                <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/qloom.git"'>Copy pip install</button>
+                <a class="btn-mini" href="https://github.com/skupriienko/qloom" target="_blank" rel="noopener noreferrer">QLOOM/2.0 Spec ↗</a>
+              </div>
+            </div>
+            <div class="lab-col lab-output">
+              <div class="status-banner" id="qloom-verdict">LAW_05: BERNSTEIN DISJOINT — WAVE 1 PARALLEL SAFE</div>
+              <div class="output-block">
+                <h3 class="output-heading" data-i18n="qloomWaveHeading">Planned Execution Waves</h3>
+                <pre class="code-out" id="qloom-waves"></pre>
+              </div>
+              <div class="output-block">
+                <h3 class="output-heading" data-i18n="qloomWireHeading">Live Sealed QLOOM/2.0 Wire Packet (WebCrypto SHA-256)</h3>
+                <pre class="code-out" id="qloom-wire"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lab-panel" id="tab-guard" role="tabpanel" aria-labelledby="btn-tab-guard" hidden>
+          <div class="lab-grid">
+            <div class="lab-col">
+              <p class="lab-note" data-i18n="guardLabNote">
+                Select an incoming Model Context Protocol (JSON-RPC 2.0) payload to inspect how the 4-layer deterministic L7 firewall neutralizes threats in ~0.08 ms with zero LLM calls.
+              </p>
+              <div class="scenario-stack" id="guard-scenarios">
+                <button type="button" class="scenario-btn is-active" data-scenario="valid">1. Valid Pinned Tool Call (search_docs)</button>
+                <button type="button" class="scenario-btn" data-scenario="poison">2. OWASP MCP03: ~/.ssh/id_rsa Exfil + Hidden Bidi</button>
+                <button type="button" class="scenario-btn" data-scenario="rugpull">3. Schema Rug-Pull (SHA-256 Drift)</button>
+                <button type="button" class="scenario-btn" data-scenario="loop">4. Runaway 3-Strike Token Retry Loop</button>
+              </div>
+              <div class="output-block">
+                <h3 class="output-heading" data-i18n="guardPayloadHeading">Incoming JSON-RPC 2.0 Frame</h3>
+                <pre class="code-out" id="guard-payload"></pre>
+              </div>
+            </div>
+            <div class="lab-col lab-output">
+              <div class="status-banner" id="guard-verdict">ALLOWED · 0.08 ms · SHA-256 LOCK VERIFIED</div>
+              <div class="pipeline-steps" id="guard-stages"></div>
+              <div class="output-block">
+                <h3 class="output-heading" data-i18n="guardReceiptHeading">Audit Vault Receipt</h3>
+                <pre class="code-out" id="guard-receipt"></pre>
+              </div>
+              <div class="lab-toolbar">
+                <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/mcp-trust-spend-guard.git"'>Copy pip install</button>
+                <a class="btn-mini" href="https://github.com/skupriienko/mcp-trust-spend-guard" target="_blank" rel="noopener noreferrer">Explore Open-Core Repo ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ecosystem" class="section-block">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="ecosystemTitle">Complete Open-Source &amp; Product Directory</h2>
+        <p class="section-lead" data-i18n="ecosystemLead">23 curated public repositories across AI protocols, security gateways, and Python/Rust tooling—plus live updates as new releases ship.</p>
+      </div>
+
+      <div class="directory-controls">
+        <div class="search-wrap">
+          <label class="sr-only" for="repo-search">Search repositories</label>
+          <input type="search" id="repo-search" class="search-input" placeholder="Search by name, capability, Python, Rust, MCP, NLP..." autocomplete="off">
+        </div>
+        <div class="track-tabs" role="group" aria-label="Filter by repository track">
+          <button type="button" class="track-btn is-active" data-track="all" data-i18n="trackAll">All (24)</button>
+          <button type="button" class="track-btn" data-track="oss" data-i18n="trackOss">MIT Open Source</button>
+          <button type="button" class="track-btn" data-track="business" data-i18n="trackBiz">Open-Core &amp; Pre-Release</button>
+          <button type="button" class="track-btn" data-track="community" data-i18n="trackComm">NLP &amp; Packaging</button>
+        </div>
+        <div class="sort-wrap">
+          <label class="sr-only" for="repo-sort">Sort repositories</label>
+          <select id="repo-sort" class="sort-select">
+            <option value="featured">Sort: Featured</option>
+            <option value="stars">Sort: Most Stars</option>
+            <option value="updated">Sort: Recently Shipped</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="repo-grid" id="repo-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="systems-track" class="section-block">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="systemsTitle">Systems, Packaging &amp; Edge Track Record</h2>
+        <p class="section-lead" data-i18n="systemsLead">Built on production accountability, cross-platform ABI discipline, and analytical root-cause engineering.</p>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="pillar-card">
+          <span class="pillar-tag">01 / PACKAGING &amp; ABI</span>
+          <h3 data-i18n="pillar1Title">Cross-Platform Builds &amp; Ecosystems</h3>
+          <p data-i18n="pillar1Desc">
+            Deep expertise across PyPI wheels, conda-forge / conda-build, and Cargo on Linux (x86_64/ARM64), macOS, and Windows/MSYS2—resolving Python minor-version migrations, CUDA build matrices, CMake/Meson linkages, and ABI stability (ldd, otool, patchelf, dumpbin).
+          </p>
+        </article>
+        <article class="pillar-card">
+          <span class="pillar-tag">02 / EDGE &amp; LINUX INFRA</span>
+          <h3 data-i18n="pillar2Title">1M+ User Production Resilience</h3>
+          <p data-i18n="pillar2Desc">
+            End-to-end diagnostics across DNS, Cloudflare WAF &amp; Bot Management (60%+ origin load offloaded from aggressive scrapers), Nginx reverse proxies, MariaDB/PostgreSQL, KVM/QEMU virtualization, and zero-downtime LTS upgrades.
+          </p>
+        </article>
+        <article class="pillar-card">
+          <span class="pillar-tag">03 / ZERO-DEP CRAFT</span>
+          <h3 data-i18n="pillar3Title">Python Stdlib + Rust Data Planes</h3>
+          <p data-i18n="pillar3Desc">
+            Zero-dependency Python 3.10+ control planes paired with std-only Rust cdylib/CLI acceleration kernels, strict mypy/ruff verification, and reproducible CI/CD releases with cryptographic audit receipts.
+          </p>
+        </article>
+        <article class="pillar-card">
+          <span class="pillar-tag">04 / ANALYTICAL RIGOR</span>
+          <h3 data-i18n="pillar4Title">History PhD → Systems Architect</h3>
+          <p data-i18n="pillar4Desc">
+            Applying historical source criticism and forensic lineage analysis to modern software: untangling dependency graphs, taint provenance, and distributed failure modes by evidence rather than guesswork.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="theses-media" class="section-block">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="thesesTitle">Shareable Engineering Theses &amp; Road to 10,000 ★</h2>
+        <p class="section-lead" data-i18n="thesesLead">Built for word-of-mouth adoption across engineering teams, newsletters, and technical media. Star the flagship repos and share the thesis.</p>
+      </div>
+
+      <div class="goal-banner">
+        <div class="goal-copy">
+          <h3 data-i18n="goalHeading">Community Milestone: 10,000 GitHub Stars by July 1, 2027</h3>
+          <p id="goal-status-text">Tracking live public stars across @skupriienko repositories. Every star helps open, zero-dependency AI standards reach more engineers.</p>
+          <div class="progress-track" aria-label="Progress toward 10,000 GitHub Stars">
+            <div class="progress-fill" id="star-progress-bar"></div>
+          </div>
+        </div>
+        <div class="goal-quickstars">
+          <a class="btn-mini" href="https://github.com/skupriienko/pause-effect" target="_blank" rel="noopener noreferrer">★ pause-effect</a>
+          <a class="btn-mini" href="https://github.com/skupriienko/qloom" target="_blank" rel="noopener noreferrer">★ qloom</a>
+          <a class="btn-mini" href="https://github.com/skupriienko/quipu" target="_blank" rel="noopener noreferrer">★ quipu</a>
+          <a class="btn-mini" href="https://github.com/skupriienko/mcp-trust-spend-guard" target="_blank" rel="noopener noreferrer">★ mcp-trust-spend-guard</a>
+          <a class="btn-mini" href="https://github.com/skupriienko/ukrainian-stopwords" target="_blank" rel="noopener noreferrer">★ ukrainian-stopwords</a>
+        </div>
+      </div>
+
+      <div class="theses-grid">
+        <article class="thesis-card">
+          <p class="thesis-quote">“You do not need a GPU or an O(N²) Transformer pass to find what matters in a 50-page spec. Scanning 2%–8% of tokens at verified prosodic pause boundaries achieves 533 ops/sec with zero dependencies.”</p>
+          <div class="thesis-footer">
+            <span class="mono-stat">pause-effect · 3.74x Rust cdylib</span>
+            <button type="button" class="btn-mini copy-quote-btn" data-quote="You do not need a GPU to extract focal concepts from specs: pause-effect scans 2%-8% of tokens at pause boundaries at 533 ops/sec with 0 dependencies. https://github.com/skupriienko/pause-effect">Copy Quote</button>
+          </div>
+        </article>
+        <article class="thesis-card">
+          <p class="thesis-quote">“Putting an LLM judge in front of an MCP server to catch tool poisoning adds latency and another attack surface. A deterministic SHA-256 schema lockfile and 3-strike loop breaker does it in 0.08 ms.”</p>
+          <div class="thesis-footer">
+            <span class="mono-stat">mcp-trust-spend-guard · OWASP MCP03</span>
+            <button type="button" class="btn-mini copy-quote-btn" data-quote="Deterministic L7 MCP security in 0.08ms without an LLM in the loop: SHA-256 schema lockfiles, OWASP MCP03 scanning, and 3-strike token-loop circuit breaking. https://github.com/skupriienko/mcp-trust-spend-guard">Copy Quote</button>
+          </div>
+        </article>
+        <article class="thesis-card">
+          <p class="thesis-quote">“Multi-agent harnesses fail silently when they stitch raw JSON, YAML, and Markdown. Explicit Bernstein R/W locks, T0–T3 taint quarantine, and SHA-256 knot seals belong inside the state file itself.”</p>
+          <div class="thesis-footer">
+            <span class="mono-stat">qloom &amp; quipu · 10 Static Laws</span>
+            <button type="button" class="btn-mini copy-quote-btn" data-quote="QLOOM/2.0 & QUIPU/2.0 replace brittle JSON/YAML agent state with zero-dependency algebraic state, Bernstein race-free DAGs, and SHA-256 provenance seals. https://skupriienko.github.io/">Copy Quote</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="share-strip">
+        <span class="mono-label" data-i18n="shareStripLabel">Spread the Discovery:</span>
+        <a class="btn-mini" href="https://twitter.com/intent/tweet?text=Zero-dependency%20AI%20protocols%2C%20sub-ms%20MCP%20security%20%26%20live%20browser%20lab%20by%20%40skupriienko&url=https%3A%2F%2Fskupriienko.github.io%2F" target="_blank" rel="noopener noreferrer">Share on X ↗</a>
+        <a class="btn-mini" href="https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fskupriienko.github.io%2F&t=Zero-Dependency%20AI%20Protocols%2C%20Sub-ms%20MCP%20Security%20%26%20Python%2FRust%20Lab" target="_blank" rel="noopener noreferrer">Submit to Hacker News ↗</a>
+        <a class="btn-mini" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fskupriienko.github.io%2F" target="_blank" rel="noopener noreferrer">Share on LinkedIn ↗</a>
+        <a class="btn-mini" href="https://www.reddit.com/submit?url=https%3A%2F%2Fskupriienko.github.io%2F&title=Zero-Dependency%20AI%20Protocols%20%26%20Sub-ms%20MCP%20Security%20Interactive%20Lab" target="_blank" rel="noopener noreferrer">Share on Reddit ↗</a>
+        <a class="btn-mini" href="llms.txt" target="_blank" rel="noopener noreferrer">llms.txt (AI Index)</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>Serhii Kupriienko</strong> · <span class="mono-stat">@skupriienko</span>
+        <p data-i18n="footerTagline">Zero-dependency AI protocols, edge &amp; supply-chain security, and reproducible Python + Rust engineering.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/skupriienko" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/serhii-kupriienko/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="llms.txt">llms.txt</a>
+        <a href="llms-full.txt">llms-full.txt</a>
+        <a href="sitemap.xml">sitemap.xml</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="cmdk-dialog" class="cmdk-dialog" aria-labelledby="cmdk-title">
+    <div class="cmdk-box">
+      <div class="cmdk-head">
+        <h2 id="cmdk-title" class="sr-only">Quick Repository &amp; Section Search</h2>
+        <input type="search" id="cmdk-input" class="cmdk-input" placeholder="Type a package, protocol, or section (e.g. pause, qloom, mcp, rust)..." autocomplete="off">
+        <button type="button" id="cmdk-close" class="btn-mini">ESC</button>
+      </div>
+      <ul id="cmdk-results" class="cmdk-results"></ul>
+    </div>
+  </dialog>
+
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+
+  <script type="module" src="assets/js/main.js"></script>
 </body>
 </html>
