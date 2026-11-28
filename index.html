@@ -446,6 +446,12 @@
                 <button type="button" class="preset-btn is-active" data-preset="spec">AI Architecture Spec</button>
                 <button type="button" class="preset-btn" data-preset="incident">Production Incident Log</button>
                 <button type="button" class="preset-btn" data-preset="uk">Ukrainian Encyclopedic Prose</button>
+                <label class="sr-only" for="pause-ratio">Target compression budget</label>
+                <select id="pause-ratio" name="pause-ratio" class="sort-select lab-select">
+                  <option value="0.4" selected>Budget: 40% (~60% saved)</option>
+                  <option value="0.25">Budget: 25% (~75% saved)</option>
+                  <option value="0.6">Budget: 60% (~40% saved)</option>
+                </select>
               </div>
               <label class="sr-only" for="pause-input">Input text for pause-effect extraction</label>
               <textarea id="pause-input" name="pause-input" class="lab-textarea" rows="10" maxlength="25000" spellcheck="false"></textarea>
@@ -953,6 +959,6 @@
 
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
 
-  <script type="module" src="assets/js/app.min.js?v=3c3479486d" integrity="sha384-5rYb785OpKpMYl2sZQ5uMXA2jLGgupw38PIMDFzT3FXmfhTuf/AywzkkfYNlgubN" crossorigin="anonymous"></script>
+  <script type="module" src="assets/js/app.min.js?v=455a665f62" integrity="sha384-zSPkkLUpBftACinInbveSlJBe+LYO4bnJlZI8eKpYcbtdMOAXkzuvkjiIVZHVrwI" crossorigin="anonymous"></script>
 </body>
 </html>
