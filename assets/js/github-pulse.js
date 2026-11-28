@@ -69,6 +69,8 @@ export async function fetchGitHubPulse(curatedRepos) {
       "https://api.github.com/users/skupriienko/repos?per_page=100&sort=updated",
       {
         headers: { Accept: "application/vnd.github+json" },
+        credentials: "omit",
+        referrerPolicy: "no-referrer",
         signal: controller.signal,
       },
     );
@@ -122,13 +124,13 @@ export async function fetchGitHubPulse(curatedRepos) {
             lenses: ["all", "python-rust", "appsec-finops"],
             version: "New Release",
             license: live.license?.spdx_id || "Open Source",
-            stars: Number(live.stargazers_count || 0),
-            forks: Number(live.forks_count || 0),
-            updatedAt: live.pushed_at,
+            stars: Math.max(0, Math.min(1000000, Number(live.stargazers_count || 0))),
+            forks: Math.max(0, Math.min(1000000, Number(live.forks_count || 0))),
+            updatedAt: String(live.pushed_at || "").slice(0, 32),
             featuredRank: 99,
-            stack: [live.language || "Python", ...(Array.isArray(live.topics) ? live.topics.slice(0, 2) : [])],
-            summary: live.description || "Newly published repository on GitHub.",
-            summaryUk: live.description || "Нещодавно опублікований репозиторій на GitHub.",
+            stack: [String(live.language || "Python").slice(0, 32), ...(Array.isArray(live.topics) ? live.topics.slice(0, 2).map((t) => String(t).slice(0, 24)) : [])],
+            summary: String(live.description || "Newly published repository on GitHub.").slice(0, 280),
+            summaryUk: String(live.description || "Нещодавно опублікований репозиторій на GitHub.").slice(0, 280),
             installCmd: `pip install "git+https://github.com/skupriienko/${live.name}.git"`,
             url: live.html_url,
           });

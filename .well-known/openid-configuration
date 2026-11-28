@@ -2,12 +2,15 @@
   "issuer": "https://skupriienko.github.io",
   "authorization_endpoint": "https://skupriienko.github.io/auth.md",
   "token_endpoint": "https://skupriienko.github.io/auth.md",
+  "revocation_endpoint": "https://skupriienko.github.io/auth.md",
   "jwks_uri": "https://skupriienko.github.io/.well-known/http-message-signatures-directory",
   "scopes_supported": ["read:public"],
   "response_types_supported": ["none"],
   "grant_types_supported": ["urn:ietf:params:oauth:grant-type:jwt-bearer"],
+  "poppy_domains": ["skupriienko.github.io"],
   "agent_auth": {
     "skill": "https://skupriienko.github.io/auth.md",
+    "register_uri": "https://skupriienko.github.io/auth.md",
     "identity_types_supported": ["anonymous", "identity_assertion"],
     "anonymous": {
       "credential_types_supported": ["none"]

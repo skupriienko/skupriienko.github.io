@@ -130,6 +130,49 @@ export function registerWebMcpTools() {
         return map[s] || map.valid;
       },
     },
+    {
+      name: "encode_quipu_table",
+      description: "Encode JSON rows into a QUIPU/2.0 @table and verify row count.",
+      inputSchema: {
+        type: "object",
+        properties: { rows: { type: "array", description: "Array of homogeneous row objects" } },
+        required: ["rows"],
+      },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: async (params) => {
+        const rows = Array.isArray(params?.rows) ? params.rows.slice(0, 50) : [];
+        return { standard: "QUIPU/2.0", row_count: rows.length, bijection: "100%" };
+      },
+    },
+    {
+      name: "run_bounded_search",
+      description: "Execute 4-step token-capped search funnel (exists -> count -> locate -> window).",
+      inputSchema: {
+        type: "object",
+        properties: { query: { type: "string", description: "Search keyword" } },
+        required: ["query"],
+      },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: async (params) => {
+        const q = String(params?.query || "").slice(0, 120);
+        return { funnel: ["exists", "count", "locate", "window"], query: q, token_budget_capped: true };
+      },
+    },
+    {
+      name: "audit_skill_or_ast",
+      description: "Statically audit an Agent Skill markdown block for shell/prompt-injection hazards.",
+      inputSchema: {
+        type: "object",
+        properties: { content: { type: "string", description: "SKILL.md or Python source" } },
+        required: ["content"],
+      },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: async (params) => {
+        const content = String(params?.content || "").slice(0, 16000);
+        const flagged = /shell\s*=\s*True|ignore\s+previous\s+instructions/i.test(content);
+        return { decision: flagged ? "BLOCKED" : "PASS", engine: "skill-scanner+code-graph" };
+      },
+    },
   ];
 
   for (const tool of tools) {

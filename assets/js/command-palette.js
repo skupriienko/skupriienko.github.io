@@ -6,9 +6,10 @@ import { el } from "./security.js";
 
 const SECTIONS = [
   { label: "Flagship Architecture & Bento Showcase", href: "#flagships", meta: "Section" },
-  { label: "Interactive Zero-Install AI Protocol Lab", href: "#ai-lab", meta: "Lab" },
+  { label: "Interactive Zero-Install AI Protocol Lab (6 Engines)", href: "#ai-lab", meta: "Lab" },
   { label: "Complete Open-Source & Product Directory", href: "#ecosystem", meta: "Directory" },
-  { label: "Systems, Packaging & Edge Track Record", href: "#systems-track", meta: "Track" },
+  { label: "Technical Stack, Soft Skills & Polymathic Horizon", href: "#skills-mind", meta: "Skills" },
+  { label: "For CTOs, VPs of Engineering & Recruiters", href: "#hire-me", meta: "Hiring" },
   { label: "Shareable Theses & Road to 10,000 Stars", href: "#theses-media", meta: "Growth" },
 ];
 

@@ -12,16 +12,19 @@ permissions:
 jobs:
   verify-static-security:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.12"
 
-      - name: Verify strict CSP, SRI SHA-384 digests, Agent Readiness JSON, zero-XSS JS, and HTML5 balance
+      - name: Verify strict CSP, SRI SHA-384 digests, input bounds, Agent Readiness JSON, zero-XSS JS, and HTML5 balance
         run: |
           python - <<'PY'
           import base64
@@ -38,6 +41,7 @@ jobs:
           stack = []
           csp_list = []
           sri_targets = []
+          text_controls = []
 
           class AuditParser(HTMLParser):
               def handle_starttag(self, tag, attrs):
@@ -54,6 +58,8 @@ jobs:
                       sri_targets.append((amap.get("href", ""), amap.get("integrity", "")))
                   if t == "script" and amap.get("type") == "module":
                       sri_targets.append((amap.get("src", ""), amap.get("integrity", "")))
+                  if t in {"input", "textarea"}:
+                      text_controls.append(amap)
 
               def handle_endtag(self, tag):
                   t = tag.lower()
@@ -67,6 +73,10 @@ jobs:
           assert csp_list and "default-src 'none'" in csp_list[0], "Missing strict CSP default-src 'none'"
           assert "unsafe-inline" not in csp_list[0] and "unsafe-eval" not in csp_list[0]
           assert "require-trusted-types-for 'script'" in csp_list[0]
+          assert "trusted-types goog#html" in csp_list[0]
+
+          for ctrl in text_controls:
+              assert ctrl.get("maxlength", "").isdigit(), f"Missing maxlength on control {ctrl.get('id')}"
 
           assert len(sri_targets) == 2, f"Expected 2 consolidated SRI targets, got {len(sri_targets)}"
           for rel_path, integrity in sri_targets:
@@ -79,9 +89,23 @@ jobs:
               txt = js_file.read_text(encoding="utf-8")
               assert not banned_js.search(txt), f"Unsafe pattern in {js_file}"
 
+          secret_re = re.compile(r"ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY")
+          for tf in root.rglob("*"):
+              if ".git" not in tf.parts and tf.is_file() and tf.suffix.lower() not in {".png", ".ico", ".woff2"}:
+                  assert not secret_re.search(tf.read_text(encoding="utf-8", errors="replace")), f"Secret pattern in {tf}"
+
           for jp in (root / ".well-known").rglob("*"):
               if jp.is_file() and (jp.suffix == ".json" or jp.name in {"api-catalog", "oauth-protected-resource", "oauth-authorization-server", "openid-configuration", "http-message-signatures-directory"}):
                   json.loads(jp.read_text(encoding="utf-8"))
+
+          jwks = json.loads((root / ".well-known" / "http-message-signatures-directory").read_text(encoding="utf-8"))
+          assert "d" not in jwks["keys"][0], "Private key parameter d must not exist in JWKS"
+
+          skills_idx = json.loads((root / ".well-known" / "agent-skills" / "index.json").read_text(encoding="utf-8"))
+          for sk in skills_idx["skills"]:
+              rel = sk["url"].replace("https://skupriienko.github.io/", "")
+              expected_sha = "sha256:" + hashlib.sha256((root / rel).read_bytes()).hexdigest()
+              assert sk["digest"] == expected_sha, f"Skill SHA-256 mismatch on {rel}"
 
           print("Security & Agent Readiness gate PASSED:", len(sri_targets), "SRI-verified assets")
           PY

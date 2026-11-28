@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://api.github.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://api.github.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types goog#html;">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="color-scheme" content="dark light">
   <title>Serhii Kupriienko — Zero-Dependency AI Protocols, Sub-ms MCP Security &amp; Python/Rust Systems</title>
@@ -53,7 +53,7 @@
 
   <link rel="preload" href="assets/fonts/font-c4064400db37.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/font-6d5e7fb80500.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css" integrity="sha384-XlEWFi6EfPVOhPJy3btJ/1dtCrfd6RcN/NkM3L19RgnVjHqRCp/HN1tsCGvB/x/O" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/styles.css" integrity="sha384-YnGEGFMaJj0fpKcmMEUdKHIJ1+MiIQ9kqCPFaR3dtM35kFBzggAPYXixQbeWnRaF" crossorigin="anonymous">
 
   <script type="application/ld+json">
   {
@@ -356,6 +356,7 @@
           </p>
           <div class="card-actions">
             <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/quipu.git"'>Copy pip install</button>
+            <a class="btn-mini btn-accent-outline" href="#ai-lab" data-lab-target="tab-quipu" data-i18n="encodeQuipu">Encode in Lab</a>
             <a class="btn-mini" href="https://github.com/skupriienko/quipu" target="_blank" rel="noopener noreferrer">★ Star Repo ↗</a>
           </div>
         </article>
@@ -370,6 +371,7 @@
             concurrency-gate (Bernstein R/W scheduler), bounded-search (4-step token funnel), mcp-chaining (NetworkX DAG sub-loops), tool-chaining (10-class sliding window), and expel (SQLite FTS5 error memory).
           </p>
           <div class="card-actions">
+            <a class="btn-mini btn-accent-outline" href="#ai-lab" data-lab-target="tab-search" data-i18n="tryFunnel">Try Search Lab</a>
             <a class="btn-mini" href="#ecosystem" data-track-jump="oss" data-i18n="browseSuite">Browse Suite ↓</a>
           </div>
         </article>
@@ -384,6 +386,7 @@
             skill-scanner (static security audit), code-graph (AST blast radius), hook-guard (8k truncation defense), fuzz-state-machine (7-law fuzzer), ai-native-sdlc, l2-meta-harness, ste-writer, and skill-breed.
           </p>
           <div class="card-actions">
+            <a class="btn-mini btn-accent-outline" href="#ai-lab" data-lab-target="tab-astsec" data-i18n="tryAstAudit">Try AST &amp; Skill Lab</a>
             <a class="btn-mini" href="#ecosystem" data-track-jump="oss" data-i18n="browseSuite">Browse Suite ↓</a>
           </div>
         </article>
@@ -406,20 +409,29 @@
 
     <section id="ai-lab" class="section-block">
       <div class="section-head">
-        <h2 class="section-title" data-i18n="labTitle">Interactive Zero-Install AI Protocol Lab</h2>
-        <p class="section-lead" data-i18n="labLead">Test the deterministic algorithms directly in your browser—no API keys, no server round-trips, zero tracking.</p>
+        <h2 class="section-title" data-i18n="labTitle">Interactive Zero-Install AI Protocol Lab (6 Engines)</h2>
+        <p class="section-lead" data-i18n="labLead">Test all 6 deterministic engines directly in your browser—no API keys, no server round-trips, zero tracking.</p>
       </div>
 
       <div class="lab-shell">
         <div class="lab-tabs" role="tablist" aria-label="AI Protocol Simulators">
           <button type="button" class="lab-tab is-active" role="tab" aria-selected="true" aria-controls="tab-pause" id="btn-tab-pause">
-            1. pause-effect (Sparse Extractor &amp; 8k Skeleton)
+            1. pause-effect (Sparse Extractor)
           </button>
           <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-qloom" id="btn-tab-qloom">
-            2. QLOOM/2.0 (Bernstein DAG &amp; SHA-256 Seal)
+            2. QLOOM/2.0 (Bernstein DAG)
           </button>
           <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-guard" id="btn-tab-guard">
-            3. mcp-trust-spend-guard (L7 OWASP Firewall)
+            3. mcp-trust-spend-guard (L7 WAF)
+          </button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-quipu" id="btn-tab-quipu">
+            4. QUIPU/2.0 (@table &amp; Ledger)
+          </button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-search" id="btn-tab-search">
+            5. bounded-search (4-Step Funnel)
+          </button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-astsec" id="btn-tab-astsec">
+            6. code-graph &amp; skill-scanner
           </button>
         </div>
 
@@ -433,7 +445,7 @@
                 <button type="button" class="preset-btn" data-preset="uk">Ukrainian Encyclopedic Prose</button>
               </div>
               <label class="sr-only" for="pause-input">Input text for pause-effect extraction</label>
-              <textarea id="pause-input" name="pause-input" class="lab-textarea" rows="10" spellcheck="false"></textarea>
+              <textarea id="pause-input" name="pause-input" class="lab-textarea" rows="10" maxlength="25000" spellcheck="false"></textarea>
               <div class="lab-toolbar">
                 <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/pause-effect.git"'>Copy pip install</button>
                 <a class="btn-mini" href="https://github.com/skupriienko/pause-effect" target="_blank" rel="noopener noreferrer">View Source &amp; Rust cdylib ↗</a>
@@ -523,6 +535,129 @@
             </div>
           </div>
         </div>
+
+        <div class="lab-panel" id="tab-quipu" role="tabpanel" aria-labelledby="btn-tab-quipu" hidden>
+          <div class="lab-grid">
+            <div class="lab-col">
+              <p class="lab-note" data-i18n="quipuLabNote">
+                Edit JSON records or load a FinOps/CI preset to encode a typed QUIPU/2.0 @table grid, verify double-entry ^count/^sum/^net invariants, and mint a WebCrypto SHA-256 knot seal.
+              </p>
+              <div class="preset-row">
+                <span class="mono-label" data-i18n="presetLabel">Load Sample:</span>
+                <button type="button" class="preset-btn is-active" data-quipu-preset="ledger">FinOps Double-Entry Ledger</button>
+                <button type="button" class="preset-btn" data-quipu-preset="ci_audit">Multi-OS CI Matrix</button>
+                <button type="button" class="preset-btn" data-quipu-preset="tamper">Tampered Row Test</button>
+              </div>
+              <label class="sr-only" for="quipu-input">JSON input for QUIPU/2.0 table encoder</label>
+              <textarea id="quipu-input" name="quipu-input" class="lab-textarea" rows="10" maxlength="16000" spellcheck="false"></textarea>
+              <div class="lab-toolbar">
+                <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/quipu.git"'>Copy pip install</button>
+                <a class="btn-mini" href="https://github.com/skupriienko/quipu" target="_blank" rel="noopener noreferrer">QUIPU/2.0 Spec ↗</a>
+              </div>
+            </div>
+            <div class="lab-col lab-output">
+              <div class="status-banner" id="quipu-verdict">VERIFIED · 100% JSON BIJECTION · SHA-256 SEALED</div>
+              <div class="lab-metrics-row">
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="quipu-saved-pct">0%</span>
+                  <span class="kpi-lbl">Key Overhead Saved</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="quipu-count-val">0 / 0</span>
+                  <span class="kpi-lbl">^count Check</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="quipu-net-val">0</span>
+                  <span class="kpi-lbl">^net Balance</span>
+                </div>
+              </div>
+              <div class="output-block">
+                <h3 class="output-heading" data-i18n="quipuWireHeading">Sealed QUIPU/2.0 Columnar Wire Output</h3>
+                <pre class="code-out" id="quipu-wire"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lab-panel" id="tab-search" role="tabpanel" aria-labelledby="btn-tab-search" hidden>
+          <div class="lab-grid">
+            <div class="lab-col">
+              <p class="lab-note" data-i18n="bsearchLabNote">
+                Compare naive full-file grep dumps against bounded-search's 4-step token-capped funnel (exists -> count -> locate -> window) across a multi-file Python &amp; Rust codebase.
+              </p>
+              <div class="preset-row">
+                <span class="mono-label" data-i18n="presetLabel">Load Sample:</span>
+                <button type="button" class="preset-btn is-active" data-bsearch-preset="sha256">sha256</button>
+                <button type="button" class="preset-btn" data-bsearch-preset="bernstein">bernstein</button>
+                <button type="button" class="preset-btn" data-bsearch-preset="circuit_breaker">circuit_breaker</button>
+                <button type="button" class="preset-btn" data-bsearch-preset="cdylib">cdylib</button>
+              </div>
+              <div class="lab-input-row">
+                <label class="sr-only" for="bsearch-query">Search query for bounded-search funnel</label>
+                <input type="search" id="bsearch-query" name="bsearch-query" class="search-input" maxlength="120" placeholder="Query symbol or keyword..." autocomplete="off">
+                <label class="sr-only" for="bsearch-window">Context window line radius</label>
+                <select id="bsearch-window" name="bsearch-window" class="sort-select lab-select">
+                  <option value="1">Window: ±1 line</option>
+                  <option value="2">Window: ±2 lines</option>
+                  <option value="4">Window: ±4 lines</option>
+                </select>
+              </div>
+              <div class="lab-toolbar">
+                <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/bounded-search.git"'>Copy pip install</button>
+                <a class="btn-mini" href="https://github.com/skupriienko/bounded-search" target="_blank" rel="noopener noreferrer">bounded-search Repo ↗</a>
+              </div>
+            </div>
+            <div class="lab-col lab-output">
+              <div class="lab-metrics-row">
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="bsearch-naive-tok">4800 tok</span>
+                  <span class="kpi-lbl">Naive Full-File Grep</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="bsearch-bounded-tok">0 tok</span>
+                  <span class="kpi-lbl">Bounded Window</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="bsearch-saved-pct">0%</span>
+                  <span class="kpi-lbl">Context Tokens Saved</span>
+                </div>
+              </div>
+              <div class="output-block">
+                <h3 class="output-heading" data-i18n="bsearchFunnelHeading">4-Step Funnel Trace &amp; Windowed Snippets</h3>
+                <pre class="code-out" id="bsearch-output"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lab-panel" id="tab-astsec" role="tabpanel" aria-labelledby="btn-tab-astsec" hidden>
+          <div class="lab-grid">
+            <div class="lab-col">
+              <p class="lab-note" data-i18n="astLabNote">
+                Analyze Python AST call-graph refactor blast radius (code-graph) or audit untrusted Agent Skills (skill-scanner) for prompt injection, shell execution, and secret exfiltration in &lt;1 ms.
+              </p>
+              <div class="preset-row">
+                <span class="mono-label" data-i18n="presetLabel">Load Sample:</span>
+                <button type="button" class="preset-btn is-active" data-ast-preset="python_ast">Python AST Blast-Radius</button>
+                <button type="button" class="preset-btn" data-ast-preset="clean_skill">Clean SKILL.md</button>
+                <button type="button" class="preset-btn" data-ast-preset="poisoned_skill">Poisoned SKILL.md</button>
+              </div>
+              <label class="sr-only" for="ast-input">Python or SKILL.md content for static AST and security analysis</label>
+              <textarea id="ast-input" name="ast-input" class="lab-textarea" rows="10" maxlength="16000" spellcheck="false"></textarea>
+              <div class="lab-toolbar">
+                <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/code-graph.git"'>Copy code-graph</button>
+                <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/skill-scanner.git"'>Copy skill-scanner</button>
+              </div>
+            </div>
+            <div class="lab-col lab-output">
+              <div class="status-banner" id="ast-verdict">CODE-GRAPH AST · READY</div>
+              <div class="output-block">
+                <h3 class="output-heading" data-i18n="astOutHeading">Static Graph &amp; Security Findings</h3>
+                <pre class="code-out" id="ast-output"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -535,7 +670,7 @@
       <div class="directory-controls">
         <div class="search-wrap">
           <label class="sr-only" for="repo-search">Search repositories</label>
-          <input type="search" id="repo-search" name="repo-search" class="search-input" placeholder="Search by name, capability, Python, Rust, MCP, NLP..." autocomplete="off">
+          <input type="search" id="repo-search" name="repo-search" class="search-input" maxlength="120" placeholder="Search by name, capability, Python, Rust, MCP, NLP..." autocomplete="off">
         </div>
         <div class="track-tabs" role="group" aria-label="Filter by repository track">
           <button type="button" class="track-btn is-active" data-track="all" data-i18n="trackAll">All (24)</button>
@@ -587,7 +722,7 @@
         <article class="pillar-card">
           <span class="pillar-tag">CLUSTER 05</span>
           <h4 data-i18n="techCluster5Title">5. Cloud, OS &amp; Hermetic CI/CD</h4>
-          <p data-i18n="techCluster5Body">AWS (6+ yrs) · Linux (5+ yrs) · macOS (5+ yrs) · Docker Multi-Arch · GitHub Actions (4+ yrs) · PostgreSQL · MariaDB · SQLite WAL</p>
+          <p data-i18n="techCluster5Body">AWS S3 (Object Storage) · Linux (5+ yrs) · macOS (5+ yrs) · Docker Multi-Arch · GitHub Actions (4+ yrs) · PostgreSQL · MariaDB · SQLite WAL</p>
         </article>
         <article class="pillar-card">
           <span class="pillar-tag">CLUSTER 06</span>
@@ -768,12 +903,13 @@
         <strong>Serhii Kupriienko</strong> · <span class="mono-stat">@skupriienko</span>
         <p data-i18n="footerTagline">Zero-dependency AI protocols, edge &amp; supply-chain security, and reproducible Python + Rust engineering.</p>
         <p class="security-posture-line">
-          CSP: default-src 'none' · Trusted Types: 'none' · SRI: SHA-384 · WebMCP + A2A + MCP · Self-Hosted Fonts
+          CSP: default-src 'none' · Trusted Types: Enforced · SRI: SHA-384 · WebMCP + A2A + MCP · Self-Hosted Fonts
         </p>
       </div>
       <div class="footer-links">
         <a href="https://github.com/skupriienko" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/serhii-kupriienko/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/skupriienko/skupriienko.github.io/blob/master/SECURITY.md" target="_blank" rel="noopener noreferrer">SECURITY.md</a>
         <a href=".well-known/security.txt">security.txt</a>
         <a href="auth.md">auth.md</a>
         <a href="llms.txt">llms.txt</a>
@@ -788,7 +924,7 @@
       <div class="cmdk-head">
         <h2 id="cmdk-title" class="sr-only">Quick Repository &amp; Section Search</h2>
         <label class="sr-only" for="cmdk-input">Quick search input</label>
-        <input type="search" id="cmdk-input" name="cmdk-input" class="cmdk-input" placeholder="Type a package, protocol, or section (e.g. pause, qloom, mcp, rust)..." autocomplete="off">
+        <input type="search" id="cmdk-input" name="cmdk-input" class="cmdk-input" maxlength="120" placeholder="Type a package, protocol, or section (e.g. pause, qloom, mcp, rust)..." autocomplete="off">
         <button type="button" id="cmdk-close" class="btn-mini">ESC</button>
       </div>
       <ul id="cmdk-results" class="cmdk-results"></ul>
@@ -797,6 +933,6 @@
 
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
 
-  <script type="module" src="assets/js/app.min.js" integrity="sha384-YVL2sVQbxGily9hWuLAg6WRe44TV33YSw08UtefulX2u3yIiakRzRTPWMLNMDs1D" crossorigin="anonymous"></script>
+  <script type="module" src="assets/js/app.min.js" integrity="sha384-5uCCG+x7y2svGb9wJ99sDkjT5UqaH2Bq7/9jJsuRx8It9FGt6ArNcF25xBwTe3Uw" crossorigin="anonymous"></script>
 </body>
 </html>

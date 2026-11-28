@@ -68,6 +68,36 @@
         "required": ["scenario"]
       },
       "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
+    },
+    {
+      "name": "encode_quipu_table",
+      "description": "Encode JSON rows into a QUIPU/2.0 @table and verify row count.",
+      "inputSchema": {
+        "type": "object",
+        "properties": { "rows": { "type": "array", "description": "Array of row objects" } },
+        "required": ["rows"]
+      },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
+    },
+    {
+      "name": "run_bounded_search",
+      "description": "Execute 4-step token-capped search funnel (exists -> count -> locate -> window).",
+      "inputSchema": {
+        "type": "object",
+        "properties": { "query": { "type": "string", "description": "Search keyword" } },
+        "required": ["query"]
+      },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
+    },
+    {
+      "name": "audit_skill_or_ast",
+      "description": "Statically audit an Agent Skill markdown block or Python AST call graph.",
+      "inputSchema": {
+        "type": "object",
+        "properties": { "content": { "type": "string", "description": "SKILL.md or Python source" } },
+        "required": ["content"]
+      },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
     }
   ]
 }

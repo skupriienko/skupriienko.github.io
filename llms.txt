@@ -28,4 +28,4 @@
 - **LinkedIn (For CTOs & Recruiters):** https://www.linkedin.com/in/serhii-kupriienko/
 - **GitHub:** https://github.com/skupriienko
 - **Scale:** `1,000,000+` monthly PyPI SDK downloads, `1,000,000+` yearly active platform users, `60%+` WAF offload
-- **Stack:** Python (`5+y`), Rust, Bash (`5+y`), C/C++, PyPI/`conda-forge`/Cargo, CMake/Meson/CUDA, AWS (`6+y`), Linux/macOS/MSYS2, Docker, GitHub Actions, Cloudflare WAF, PostgreSQL/SQLite WAL
+- **Stack:** Python (`5+y`), Rust, Bash (`5+y`), C/C++, PyPI/`conda-forge`/Cargo, CMake/Meson/CUDA, AWS S3 (object storage), Linux/macOS/MSYS2, Docker, GitHub Actions, Cloudflare WAF, PostgreSQL/SQLite WAL

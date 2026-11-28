@@ -75,11 +75,14 @@ export const TRANSLATIONS = {
     tryInLab: "Try in Lab",
     simulateAttack: "Simulate Attack",
     inspectPacket: "Inspect Packet",
+    encodeQuipu: "Encode in Lab",
+    tryFunnel: "Try Search Lab",
+    tryAstAudit: "Try AST & Skill Lab",
     browseSuite: "Browse Suite ↓",
     browseCommunity: "Explore Community ↓",
-    labTitle: "Interactive Zero-Install AI Protocol Lab",
+    labTitle: "Interactive Zero-Install AI Protocol Lab (6 Engines)",
     labLead:
-      "Test the deterministic algorithms directly in your browser—no API keys, no server round-trips, zero tracking.",
+      "Test all 6 deterministic engines directly in your browser—no API keys, no server round-trips, zero tracking.",
     presetLabel: "Load Sample:",
     kpiScanned: "Tokens Scanned",
     kpiAnchors: "Pause Anchors",
@@ -94,6 +97,15 @@ export const TRANSLATIONS = {
       "Select an incoming Model Context Protocol (JSON-RPC 2.0) payload to inspect how the 4-layer deterministic L7 firewall neutralizes threats in ~0.08 ms with zero LLM calls.",
     guardPayloadHeading: "Incoming JSON-RPC 2.0 Frame",
     guardReceiptHeading: "Audit Vault Receipt",
+    quipuLabNote:
+      "Edit JSON records or load a FinOps/CI preset to encode a typed QUIPU/2.0 @table grid, verify double-entry ^count/^sum/^net invariants, and mint a WebCrypto SHA-256 knot seal.",
+    quipuWireHeading: "Sealed QUIPU/2.0 Columnar Wire Output",
+    bsearchLabNote:
+      "Compare naive full-file grep dumps against bounded-search's 4-step token-capped funnel (exists -> count -> locate -> window) across a multi-file Python & Rust codebase.",
+    bsearchFunnelHeading: "4-Step Funnel Trace & Windowed Snippets",
+    astLabNote:
+      "Analyze Python AST call-graph refactor blast radius (code-graph) or audit untrusted Agent Skills (skill-scanner) for prompt injection, shell=True, and secret exfiltration in <1 ms.",
+    astOutHeading: "Static Graph & Security Findings",
     ecosystemTitle: "Complete Open-Source & Product Directory",
     ecosystemLead:
       "23 curated public repositories across AI protocols, security gateways, and Python/Rust tooling—plus live updates as new releases ship.",
@@ -119,7 +131,7 @@ export const TRANSLATIONS = {
       "Vulnerability & CVE Analysis (4+ yrs) · OWASP MCP03 · SHA-256/384 Lockfiles & SRI · Endpoint & API Security · Cloudflare WAF & Bot Mitigation",
     techCluster5Title: "5. Cloud, OS & Hermetic CI/CD",
     techCluster5Body:
-      "AWS (6+ yrs) · Linux (5+ yrs) · macOS (5+ yrs) · Docker Multi-Arch · GitHub Actions (4+ yrs) · PostgreSQL · MariaDB · SQLite WAL",
+      "AWS S3 (Object Storage) · Linux (5+ yrs) · macOS (5+ yrs) · Docker Multi-Arch · GitHub Actions (4+ yrs) · PostgreSQL · MariaDB · SQLite WAL",
     techCluster6Title: "6. Verification & Static Rigor",
     techCluster6Body:
       "pytest (4+ yrs) · Ruff · mypy / Pyright · pre-commit · AST Blast-Radius & Invariant Fuzzing · Classic TDD",
@@ -227,11 +239,14 @@ export const TRANSLATIONS = {
     tryInLab: "Спробувати в Lab",
     simulateAttack: "Симуляція атаки",
     inspectPacket: "Інспектор пакета",
+    encodeQuipu: "Кодувати в Lab",
+    tryFunnel: "Воронка пошуку",
+    tryAstAudit: "AST і аудит скілів",
     browseSuite: "До каталогу ↓",
     browseCommunity: "Дивитися ком'юніті ↓",
-    labTitle: "Інтерактивна AI-лабораторія прямо у браузері",
+    labTitle: "Інтерактивна AI-лабораторія (6 рушіїв у браузері)",
     labLead:
-      "Протестуйте детерміновані алгоритми без встановлення, без API-ключів, без серверних запитів і без трекінгу.",
+      "Протестуйте всі 6 детермінованих рушіїв без встановлення, без API-ключів, без серверних запитів і без трекінгу.",
     presetLabel: "Приклад тексту:",
     kpiScanned: "Скановано токенів",
     kpiAnchors: "Якорів пауз",
@@ -246,6 +261,15 @@ export const TRANSLATIONS = {
       "Оберіть вхідний JSON-RPC 2.0 запит, щоб побачити, як 4-рівневий детермінований L7-фаєрвол блокує загрози за ~0.08 мс без виклику LLM.",
     guardPayloadHeading: "Вхідний кадр JSON-RPC 2.0",
     guardReceiptHeading: "Квитанція аудиту (WORM Vault)",
+    quipuLabNote:
+      "Редагуйте JSON-рядки або оберіть FinOps/CI-пресет, щоб перетворити їх на типізовану таблицю QUIPU/2.0 @table, перевірити інваріанти ^count/^sum/^net і поставити SHA-256 печатку.",
+    quipuWireHeading: "Підписаний табличний формат QUIPU/2.0",
+    bsearchLabNote:
+      "Порівняйте наївний grep-дамп файлів із 4-кроковою воронкою bounded-search (exists -> count -> locate -> window) у багатофайловому проєкті Python + Rust.",
+    bsearchFunnelHeading: "Трасування 4-крокової воронки та віконні фрагменти",
+    astLabNote:
+      "Аналізуйте радіус ураження викликів Python AST (code-graph) або перевіряйте недовірені Agent Skills (skill-scanner) на ін'єкції, shell=True та витік секретів за <1 мс.",
+    astOutHeading: "Статичний граф викликів і вердикт безпеки",
     ecosystemTitle: "Повний каталог Open-Source та продуктів",
     ecosystemLead:
       "23 куровані публічні репозиторії у сферах ШІ-протоколів, безпеки та інструментів Python/Rust — плюс автоматичне оновлення при нових релізах.",
@@ -271,7 +295,7 @@ export const TRANSLATIONS = {
       "Аудит вразливостей і CVE (4+ р.) · OWASP MCP03 · SHA-256/384 Lockfiles & SRI · Endpoint & API Security · Cloudflare WAF і захист від ботів",
     techCluster5Title: "5. Хмара, ОС та відтворюваний CI/CD",
     techCluster5Body:
-      "AWS (6+ р.) · Linux (5+ р.) · macOS (5+ р.) · Docker Multi-Arch · GitHub Actions (4+ р.) · PostgreSQL · MariaDB · SQLite WAL",
+      "AWS S3 (об'єктне сховище) · Linux (5+ р.) · macOS (5+ р.) · Docker Multi-Arch · GitHub Actions (4+ р.) · PostgreSQL · MariaDB · SQLite WAL",
     techCluster6Title: "6. Верифікація та статичний контроль",
     techCluster6Body:
       "pytest (4+ р.) · Ruff · mypy / Pyright · pre-commit · AST Blast-Radius та інваріантний фазинг · Classic TDD",
