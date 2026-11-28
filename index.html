@@ -53,7 +53,7 @@
 
   <link rel="preload" href="assets/fonts/font-c4064400db37.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/font-6d5e7fb80500.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css" integrity="sha384-YnGEGFMaJj0fpKcmMEUdKHIJ1+MiIQ9kqCPFaR3dtM35kFBzggAPYXixQbeWnRaF" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/styles.css?v=79ef5fd13c" integrity="sha384-YnGEGFMaJj0fpKcmMEUdKHIJ1+MiIQ9kqCPFaR3dtM35kFBzggAPYXixQbeWnRaF" crossorigin="anonymous">
 
   <script type="application/ld+json">
   {
@@ -434,7 +434,7 @@
             5. bounded-search (4-Step Funnel)
           </button>
           <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-astsec" id="btn-tab-astsec">
-            6. code-graph &amp; skill-scanner
+            6. Safety, AST &amp; Harness (8 Pkgs)
           </button>
         </div>
 
@@ -637,25 +637,42 @@
           <div class="lab-grid">
             <div class="lab-col">
               <p class="lab-note" data-i18n="astLabNote">
-                Analyze Python AST call-graph refactor blast radius (code-graph) or audit untrusted Agent Skills (skill-scanner) for prompt injection, shell execution, and secret exfiltration in &lt;1 ms.
+                Run all 8 Safety, Spec &amp; Harness packages live: code-graph (AST blast radius), skill-scanner (static security), hook-guard (8k ceiling), fuzz-state-machine + ai-native-sdlc (FSM/SDLC invariants), ste-writer + l2-meta-harness (ASD-STE100 + token budget), and skill-breed (4-allele synthesis).
               </p>
               <div class="preset-row">
                 <span class="mono-label" data-i18n="presetLabel">Load Sample:</span>
-                <button type="button" class="preset-btn is-active" data-ast-preset="python_ast">Python AST Blast-Radius</button>
-                <button type="button" class="preset-btn" data-ast-preset="clean_skill">Clean SKILL.md</button>
-                <button type="button" class="preset-btn" data-ast-preset="poisoned_skill">Poisoned SKILL.md</button>
+                <button type="button" class="preset-btn is-active" data-ast-preset="python_ast">1. code-graph</button>
+                <button type="button" class="preset-btn" data-ast-preset="poisoned_skill">2. skill-scanner</button>
+                <button type="button" class="preset-btn" data-ast-preset="hook_guard">3. hook-guard (8k)</button>
+                <button type="button" class="preset-btn" data-ast-preset="fsm_sdlc">4. fuzz-fsm + sdlc</button>
+                <button type="button" class="preset-btn" data-ast-preset="ste_meta">5. ste-writer + l2-meta</button>
+                <button type="button" class="preset-btn" data-ast-preset="skill_breed">6. skill-breed</button>
               </div>
-              <label class="sr-only" for="ast-input">Python or SKILL.md content for static AST and security analysis</label>
+              <label class="sr-only" for="ast-input">Source, spec, or skill content for 8-package Safety and Harness Gate Lab</label>
               <textarea id="ast-input" name="ast-input" class="lab-textarea" rows="10" maxlength="16000" spellcheck="false"></textarea>
               <div class="lab-toolbar">
-                <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/code-graph.git"'>Copy code-graph</button>
-                <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/skill-scanner.git"'>Copy skill-scanner</button>
+                <button type="button" class="btn-mini copy-install-btn" id="ast-copy-pkg" data-cmd='pip install "git+https://github.com/skupriienko/code-graph.git"'>Copy code-graph</button>
+                <a class="btn-mini" id="ast-repo-link" href="https://github.com/skupriienko/code-graph" target="_blank" rel="noopener noreferrer">Open code-graph ↗</a>
               </div>
             </div>
             <div class="lab-col lab-output">
               <div class="status-banner" id="ast-verdict">CODE-GRAPH AST · READY</div>
+              <div class="lab-metrics-row">
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="ast-kpi-engine">code-graph</span>
+                  <span class="kpi-lbl">Active Gate</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="ast-kpi-score">0</span>
+                  <span class="kpi-lbl">Metric / Budget</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="ast-kpi-status">PASS</span>
+                  <span class="kpi-lbl">Gate Verdict</span>
+                </div>
+              </div>
               <div class="output-block">
-                <h3 class="output-heading" data-i18n="astOutHeading">Static Graph &amp; Security Findings</h3>
+                <h3 class="output-heading" data-i18n="astOutHeading">Static Graph, Harness &amp; Security Findings</h3>
                 <pre class="code-out" id="ast-output"></pre>
               </div>
             </div>
@@ -936,6 +953,6 @@
 
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
 
-  <script type="module" src="assets/js/app.min.js" integrity="sha384-bk9g73Ri8UzeQEVqiO1XYlXUSng9BEGVvXL4gw0wD07IAQAXncNO3EUtfjUSD87d" crossorigin="anonymous"></script>
+  <script type="module" src="assets/js/app.min.js?v=3c3479486d" integrity="sha384-5rYb785OpKpMYl2sZQ5uMXA2jLGgupw38PIMDFzT3FXmfhTuf/AywzkkfYNlgubN" crossorigin="anonymous"></script>
 </body>
 </html>

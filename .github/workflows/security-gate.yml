@@ -79,8 +79,11 @@ jobs:
               assert ctrl.get("maxlength", "").isdigit(), f"Missing maxlength on control {ctrl.get('id')}"
 
           assert len(sri_targets) == 2, f"Expected 2 consolidated SRI targets, got {len(sri_targets)}"
-          for rel_path, integrity in sri_targets:
+          for raw_ref, integrity in sri_targets:
+              rel_path, sep, query = raw_ref.partition("?")
               data = (root / rel_path).read_bytes()
+              expected_ver = "v=" + hashlib.sha256(data).hexdigest()[:10]
+              assert sep == "?" and query == expected_ver, f"Cache-bust query mismatch on {raw_ref}: expected ?{expected_ver}"
               expected = "sha384-" + base64.b64encode(hashlib.sha384(data).digest()).decode("ascii")
               assert integrity == expected, f"SRI mismatch on {rel_path}: {integrity} != {expected}"
 

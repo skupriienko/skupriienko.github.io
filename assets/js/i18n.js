@@ -77,7 +77,7 @@ export const TRANSLATIONS = {
     inspectPacket: "Inspect Packet",
     encodeQuipu: "Encode in Lab",
     tryFunnel: "Try Search Lab",
-    tryAstAudit: "Try AST & Skill Lab",
+    tryAstAudit: "Try 8-Pkg Gate Lab",
     browseSuite: "Browse Suite ↓",
     browseCommunity: "Explore Community ↓",
     labTitle: "Interactive Zero-Install AI Protocol Lab (6 Engines)",
@@ -104,8 +104,8 @@ export const TRANSLATIONS = {
       "Compare naive full-file grep dumps against bounded-search's 4-step token-capped funnel (exists -> count -> locate -> window) across a multi-file Python & Rust codebase.",
     bsearchFunnelHeading: "4-Step Funnel Trace & Windowed Snippets",
     astLabNote:
-      "Analyze Python AST call-graph refactor blast radius (code-graph) or audit untrusted Agent Skills (skill-scanner) for prompt injection, shell=True, and secret exfiltration in <1 ms.",
-    astOutHeading: "Static Graph & Security Findings",
+      "Run all 8 Safety, Spec & Harness packages live: code-graph (AST blast radius), skill-scanner (static security), hook-guard (8k ceiling), fuzz-state-machine + ai-native-sdlc (FSM/SDLC invariants), ste-writer + l2-meta-harness (ASD-STE100 + token budget), and skill-breed (4-allele synthesis).",
+    astOutHeading: "Static Graph, Harness & Security Findings",
     ecosystemTitle: "Complete Open-Source & Product Directory",
     ecosystemLead:
       "23 curated public repositories across AI protocols, security gateways, and Python/Rust tooling—plus live updates as new releases ship.",
@@ -241,7 +241,7 @@ export const TRANSLATIONS = {
     inspectPacket: "Інспектор пакета",
     encodeQuipu: "Кодувати в Lab",
     tryFunnel: "Воронка пошуку",
-    tryAstAudit: "AST і аудит скілів",
+    tryAstAudit: "Спробувати 8 гейтів",
     browseSuite: "До каталогу ↓",
     browseCommunity: "Дивитися ком'юніті ↓",
     labTitle: "Інтерактивна AI-лабораторія (6 рушіїв у браузері)",
@@ -268,8 +268,8 @@ export const TRANSLATIONS = {
       "Порівняйте наївний grep-дамп файлів із 4-кроковою воронкою bounded-search (exists -> count -> locate -> window) у багатофайловому проєкті Python + Rust.",
     bsearchFunnelHeading: "Трасування 4-крокової воронки та віконні фрагменти",
     astLabNote:
-      "Аналізуйте радіус ураження викликів Python AST (code-graph) або перевіряйте недовірені Agent Skills (skill-scanner) на ін'єкції, shell=True та витік секретів за <1 мс.",
-    astOutHeading: "Статичний граф викликів і вердикт безпеки",
+      "Тестуйте всі 8 пакетів безпеки та верифікації: code-graph (AST-радіус ураження), skill-scanner (статичний аудит), hook-guard (ліміт 8k символів), fuzz-state-machine + ai-native-sdlc (інваріанти SDLC/FSM), ste-writer + l2-meta-harness (ASD-STE100 + бюджет токенів) та skill-breed (генетичний синтез).",
+    astOutHeading: "Статичний граф, гарнес і вердикт безпеки",
     ecosystemTitle: "Повний каталог Open-Source та продуктів",
     ecosystemLead:
       "23 куровані публічні репозиторії у сферах ШІ-протоколів, безпеки та інструментів Python/Rust — плюс автоматичне оновлення при нових релізах.",
