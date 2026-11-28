@@ -5,7 +5,7 @@
 
 import { CURATED_REPOS, PRERELEASE_CARD } from "./catalog.js";
 import { applyLanguage } from "./i18n.js";
-import { initPlayground } from "./playground.js";
+import { initPlayground, openRepoInLab } from "./playground.js";
 import { applyStarTelemetry, fetchGitHubPulse } from "./github-pulse.js";
 import { initCommandPalette } from "./command-palette.js";
 import { registerWebMcpTools } from "./webmcp.js";
@@ -13,7 +13,7 @@ import { copyToClipboard, el } from "./security.js";
 
 const state = {
   lang: "en",
-  theme: "dark",
+  theme: "light",
   lens: "all",
   track: "all",
   sort: "featured",
@@ -56,6 +56,16 @@ function buildRepoCard(repo) {
   actions[0].addEventListener("click", () => {
     copyToClipboard(repo.installCmd, `${repo.name} install command copied`);
   });
+
+  const labBtn = el("button", {
+    type: "button",
+    className: "btn-mini btn-accent-outline",
+    textContent: isUk ? "В Lab ↑" : "Try in Lab ↑",
+  });
+  if (openRepoInLab(repo.name, true)) {
+    labBtn.addEventListener("click", () => openRepoInLab(repo.name, false));
+    actions.splice(1, 0, labBtn);
+  }
 
   return el("article", { className: "repo-card" }, [
     el("div", { className: "repo-title-row" }, [
@@ -149,8 +159,12 @@ function applyBentoLens() {
 function bindGlobalInteractions() {
   const themeBtn = document.getElementById("theme-toggle");
   themeBtn?.addEventListener("click", () => {
-    state.theme = state.theme === "dark" ? "light" : "dark";
+    state.theme = state.theme === "light" ? "dark" : "light";
     document.documentElement.setAttribute("data-theme", state.theme);
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) {
+      metaTheme.setAttribute("content", state.theme === "light" ? "#FAF9F6" : "#090B0E");
+    }
   });
 
   const langBtn = document.getElementById("lang-toggle");

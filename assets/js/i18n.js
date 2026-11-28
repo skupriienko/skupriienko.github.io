@@ -76,13 +76,14 @@ export const TRANSLATIONS = {
     simulateAttack: "Simulate Attack",
     inspectPacket: "Inspect Packet",
     encodeQuipu: "Encode in Lab",
-    tryFunnel: "Try Search Lab",
+    tryFunnel: "Try 5-Pkg Orch Lab",
     tryAstAudit: "Try 8-Pkg Gate Lab",
+    tryUkNlp: "Try Ukrainian NLP Lab",
     browseSuite: "Browse Suite ↓",
     browseCommunity: "Explore Community ↓",
-    labTitle: "Interactive Zero-Install AI Protocol Lab (6 Engines)",
+    labTitle: "Interactive Zero-Install AI & NLP Lab (19 Packages Live)",
     labLead:
-      "Test all 6 deterministic engines directly in your browser—no API keys, no server round-trips, zero tracking.",
+      "Test all 19 flagship, orchestration, safety/harness, and Ukrainian NLP engines directly in your browser—no API keys, zero tracking.",
     presetLabel: "Load Sample:",
     kpiScanned: "Tokens Scanned",
     kpiAnchors: "Pause Anchors",
@@ -100,12 +101,15 @@ export const TRANSLATIONS = {
     quipuLabNote:
       "Edit JSON records or load a FinOps/CI preset to encode a typed QUIPU/2.0 @table grid, verify double-entry ^count/^sum/^net invariants, and mint a WebCrypto SHA-256 knot seal.",
     quipuWireHeading: "Sealed QUIPU/2.0 Columnar Wire Output",
-    bsearchLabNote:
-      "Compare naive full-file grep dumps against bounded-search's 4-step token-capped funnel (exists -> count -> locate -> window) across a multi-file Python & Rust codebase.",
-    bsearchFunnelHeading: "4-Step Funnel Trace & Windowed Snippets",
+    orchLabNote:
+      "Switch between all 5 orchestration & memory engines: bounded-search (4-step funnel), tool-chaining (10-class meta-orchestrator & filament thread), mcp-chaining (NetworkX DAG + FSM sub-loops), expel (SQLite FTS5 error memory), and concurrency-gate (Bernstein R/W waves).",
+    orchOutHeading: "Orchestration, Funnel & Memory Trace",
     astLabNote:
-      "Run all 8 Safety, Spec & Harness packages live: code-graph (AST blast radius), skill-scanner (static security), hook-guard (8k ceiling), fuzz-state-machine + ai-native-sdlc (FSM/SDLC invariants), ste-writer + l2-meta-harness (ASD-STE100 + token budget), and skill-breed (4-allele synthesis).",
+      "Run all 8 Safety, Spec & Harness packages live: code-graph, skill-scanner, hook-guard, fuzz-state-machine, ai-native-sdlc, ste-writer, l2-meta-harness, and skill-breed.",
     astOutHeading: "Static Graph, Harness & Security Findings",
+    uknlpLabNote:
+      "Test zero-dependency Ukrainian NLP directly on live Ukrainian prose: categorized stopword cleaning (ukrainian-stopwords, 66★) and lexicon polarity scoring with negation handling (ukrainian-sentiment, 15★).",
+    uknlpOutHeading: "Cleaned Tokens & Polarity Breakdown",
     ecosystemTitle: "Complete Open-Source & Product Directory",
     ecosystemLead:
       "23 curated public repositories across AI protocols, security gateways, and Python/Rust tooling—plus live updates as new releases ship.",
@@ -240,13 +244,14 @@ export const TRANSLATIONS = {
     simulateAttack: "Симуляція атаки",
     inspectPacket: "Інспектор пакета",
     encodeQuipu: "Кодувати в Lab",
-    tryFunnel: "Воронка пошуку",
-    tryAstAudit: "Спробувати 8 гейтів",
+    tryFunnel: "5 рушіїв оркестрації",
+    tryAstAudit: "8 гейтів безпеки",
+    tryUkNlp: "Український NLP Lab",
     browseSuite: "До каталогу ↓",
     browseCommunity: "Дивитися ком'юніті ↓",
-    labTitle: "Інтерактивна AI-лабораторія (6 рушіїв у браузері)",
+    labTitle: "Інтерактивна AI та NLP-лабораторія (19 пакетів у браузері)",
     labLead:
-      "Протестуйте всі 6 детермінованих рушіїв без встановлення, без API-ключів, без серверних запитів і без трекінгу.",
+      "Протестуйте всі 19 флагманських, оркестраційних, безпекових та українських NLP-пакетів без встановлення, без API-ключів і без трекінгу.",
     presetLabel: "Приклад тексту:",
     kpiScanned: "Скановано токенів",
     kpiAnchors: "Якорів пауз",
@@ -264,12 +269,15 @@ export const TRANSLATIONS = {
     quipuLabNote:
       "Редагуйте JSON-рядки або оберіть FinOps/CI-пресет, щоб перетворити їх на типізовану таблицю QUIPU/2.0 @table, перевірити інваріанти ^count/^sum/^net і поставити SHA-256 печатку.",
     quipuWireHeading: "Підписаний табличний формат QUIPU/2.0",
-    bsearchLabNote:
-      "Порівняйте наївний grep-дамп файлів із 4-кроковою воронкою bounded-search (exists -> count -> locate -> window) у багатофайловому проєкті Python + Rust.",
-    bsearchFunnelHeading: "Трасування 4-крокової воронки та віконні фрагменти",
+    orchLabNote:
+      "Перемикайтеся між 5 рушіями оркестрації та пам'яті: bounded-search (4-крокова воронка), tool-chaining (10-класовий мета-оркестратор і filament-нитка), mcp-chaining (NetworkX DAG + FSM-підцикли), expel (пам'ять помилок SQLite FTS5) та concurrency-gate (хвилі Бернштейна).",
+    orchOutHeading: "Трасування оркестрації, воронки та пам'яті",
     astLabNote:
-      "Тестуйте всі 8 пакетів безпеки та верифікації: code-graph (AST-радіус ураження), skill-scanner (статичний аудит), hook-guard (ліміт 8k символів), fuzz-state-machine + ai-native-sdlc (інваріанти SDLC/FSM), ste-writer + l2-meta-harness (ASD-STE100 + бюджет токенів) та skill-breed (генетичний синтез).",
+      "Тестуйте всі 8 пакетів безпеки та верифікації окремо: code-graph, skill-scanner, hook-guard, fuzz-state-machine, ai-native-sdlc, ste-writer, l2-meta-harness і skill-breed.",
     astOutHeading: "Статичний граф, гарнес і вердикт безпеки",
+    uknlpLabNote:
+      "Тестуйте українські NLP-пакети без залежностей на живому тексті: очищення стоп-слів (ukrainian-stopwords, 66★) та аналіз тональності з інверсією заперечень (ukrainian-sentiment, 15★).",
+    uknlpOutHeading: "Очищені токени та розбір тональності",
     ecosystemTitle: "Повний каталог Open-Source та продуктів",
     ecosystemLead:
       "23 куровані публічні репозиторії у сферах ШІ-протоколів, безпеки та інструментів Python/Rust — плюс автоматичне оновлення при нових релізах.",

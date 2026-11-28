@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://api.github.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types goog#html;">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="color-scheme" content="dark light">
+  <meta name="color-scheme" content="light dark">
   <title>Serhii Kupriienko — Zero-Dependency AI Protocols, Sub-ms MCP Security &amp; Python/Rust Systems</title>
   <meta name="description" content="Engineering showcase and interactive AI protocol lab by Serhii Kupriienko (@skupriienko). 1M+/mo PyPI SDK downloads, 1M+/yr active platform users, pause-effect, QLOOM/2.0, QUIPU/2.0, mcp-trust-spend-guard.">
   <meta name="author" content="Serhii Kupriienko">
-  <meta name="theme-color" content="#090B0E">
+  <meta name="theme-color" content="#FAF9F6">
 
   <!-- Content Signals & Agentic Web Discovery -->
   <meta name="content-signal" content="ai-train=no, search=yes, ai-input=yes">
@@ -53,7 +53,7 @@
 
   <link rel="preload" href="assets/fonts/font-c4064400db37.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/font-6d5e7fb80500.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css?v=79ef5fd13c" integrity="sha384-YnGEGFMaJj0fpKcmMEUdKHIJ1+MiIQ9kqCPFaR3dtM35kFBzggAPYXixQbeWnRaF" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/styles.css?v=750e6a6634" integrity="sha384-wy6ez9FDclJzWO8z8WowtFUqhjsZlRJuSyH114xHBsgAWXMLjwYgaeZcg3zqF/Nn" crossorigin="anonymous">
 
   <script type="application/ld+json">
   {
@@ -374,7 +374,7 @@
             concurrency-gate (Bernstein R/W scheduler), bounded-search (4-step token funnel), mcp-chaining (NetworkX DAG sub-loops), tool-chaining (10-class sliding window), and expel (SQLite FTS5 error memory).
           </p>
           <div class="card-actions">
-            <a class="btn-mini btn-accent-outline" href="#ai-lab" data-lab-target="tab-search" data-i18n="tryFunnel">Try Search Lab</a>
+            <a class="btn-mini btn-accent-outline" href="#ai-lab" data-lab-target="tab-orch" data-i18n="tryFunnel">Try 5-Pkg Orch Lab</a>
             <a class="btn-mini" href="#ecosystem" data-track-jump="oss" data-i18n="browseSuite">Browse Suite ↓</a>
           </div>
         </article>
@@ -389,7 +389,7 @@
             skill-scanner (static security audit), code-graph (AST blast radius), hook-guard (8k truncation defense), fuzz-state-machine (7-law fuzzer), ai-native-sdlc, l2-meta-harness, ste-writer, and skill-breed.
           </p>
           <div class="card-actions">
-            <a class="btn-mini btn-accent-outline" href="#ai-lab" data-lab-target="tab-astsec" data-i18n="tryAstAudit">Try AST &amp; Skill Lab</a>
+            <a class="btn-mini btn-accent-outline" href="#ai-lab" data-lab-target="tab-astsec" data-i18n="tryAstAudit">Try 8-Pkg Gate Lab</a>
             <a class="btn-mini" href="#ecosystem" data-track-jump="oss" data-i18n="browseSuite">Browse Suite ↓</a>
           </div>
         </article>
@@ -404,6 +404,7 @@
             ukrainian-stopwords (66★), awesome-python-learning (47★), ukrainian-sentiment (15★), conda-world-cheatsheet (8★), python-colab-postgres, and pyxtract.
           </p>
           <div class="card-actions">
+            <a class="btn-mini btn-accent-outline" href="#ai-lab" data-lab-target="tab-uknlp" data-i18n="tryUkNlp">Try Ukrainian NLP Lab</a>
             <a class="btn-mini" href="#ecosystem" data-track-jump="community" data-i18n="browseCommunity">Explore Community ↓</a>
           </div>
         </article>
@@ -412,8 +413,8 @@
 
     <section id="ai-lab" class="section-block">
       <div class="section-head">
-        <h2 class="section-title" data-i18n="labTitle">Interactive Zero-Install AI Protocol Lab (6 Engines)</h2>
-        <p class="section-lead" data-i18n="labLead">Test all 6 deterministic engines directly in your browser—no API keys, no server round-trips, zero tracking.</p>
+        <h2 class="section-title" data-i18n="labTitle">Interactive Zero-Install AI &amp; NLP Lab (19 Packages Live)</h2>
+        <p class="section-lead" data-i18n="labLead">Test all 19 flagship, orchestration, safety/harness, and Ukrainian NLP engines directly in your browser—no API keys, zero tracking.</p>
       </div>
 
       <div class="lab-shell">
@@ -430,11 +431,14 @@
           <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-quipu" id="btn-tab-quipu">
             4. QUIPU/2.0 (@table &amp; Ledger)
           </button>
-          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-search" id="btn-tab-search">
-            5. bounded-search (4-Step Funnel)
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-orch" id="btn-tab-orch">
+            5. Orchestration &amp; Memory (5 Pkgs)
           </button>
           <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-astsec" id="btn-tab-astsec">
-            6. Safety, AST &amp; Harness (8 Pkgs)
+            6. Safety, Spec &amp; Harness (8 Pkgs)
+          </button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-uknlp" id="btn-tab-uknlp">
+            7. Ukrainian NLP (81★ · 2 Pkgs)
           </button>
         </div>
 
@@ -588,52 +592,46 @@
           </div>
         </div>
 
-        <div class="lab-panel" id="tab-search" role="tabpanel" aria-labelledby="btn-tab-search" hidden>
+        <div class="lab-panel" id="tab-orch" role="tabpanel" aria-labelledby="btn-tab-orch" hidden>
           <div class="lab-grid">
             <div class="lab-col">
-              <p class="lab-note" data-i18n="bsearchLabNote">
-                Compare naive full-file grep dumps against bounded-search's 4-step token-capped funnel (exists -> count -> locate -> window) across a multi-file Python &amp; Rust codebase.
+              <p class="lab-note" data-i18n="orchLabNote">
+                Switch between all 5 orchestration &amp; memory engines: bounded-search (4-step funnel), tool-chaining (10-class meta-orchestrator &amp; filament thread), mcp-chaining (NetworkX DAG + FSM sub-loops), expel (SQLite FTS5 error memory), and concurrency-gate (Bernstein R/W waves).
               </p>
               <div class="preset-row">
                 <span class="mono-label" data-i18n="presetLabel">Load Sample:</span>
-                <button type="button" class="preset-btn is-active" data-bsearch-preset="sha256">sha256</button>
-                <button type="button" class="preset-btn" data-bsearch-preset="bernstein">bernstein</button>
-                <button type="button" class="preset-btn" data-bsearch-preset="circuit_breaker">circuit_breaker</button>
-                <button type="button" class="preset-btn" data-bsearch-preset="cdylib">cdylib</button>
+                <button type="button" class="preset-btn is-active" data-orch-preset="bounded_search">1. bounded-search</button>
+                <button type="button" class="preset-btn" data-orch-preset="tool_chaining">2. tool-chaining</button>
+                <button type="button" class="preset-btn" data-orch-preset="mcp_chaining">3. mcp-chaining</button>
+                <button type="button" class="preset-btn" data-orch-preset="expel_mem">4. expel (FTS5)</button>
+                <button type="button" class="preset-btn" data-orch-preset="concurrency_gate">5. concurrency-gate</button>
               </div>
-              <div class="lab-input-row">
-                <label class="sr-only" for="bsearch-query">Search query for bounded-search funnel</label>
-                <input type="search" id="bsearch-query" name="bsearch-query" class="search-input" maxlength="120" placeholder="Query symbol or keyword..." autocomplete="off">
-                <label class="sr-only" for="bsearch-window">Context window line radius</label>
-                <select id="bsearch-window" name="bsearch-window" class="sort-select lab-select">
-                  <option value="1">Window: ±1 line</option>
-                  <option value="2">Window: ±2 lines</option>
-                  <option value="4">Window: ±4 lines</option>
-                </select>
-              </div>
+              <label class="sr-only" for="orch-input">Input query, DAG, traceback, or R/W locks for Orchestration and Memory Lab</label>
+              <textarea id="orch-input" name="orch-input" class="lab-textarea" rows="10" maxlength="16000" spellcheck="false"></textarea>
               <div class="lab-toolbar">
-                <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/bounded-search.git"'>Copy pip install</button>
-                <a class="btn-mini" href="https://github.com/skupriienko/bounded-search" target="_blank" rel="noopener noreferrer">bounded-search Repo ↗</a>
+                <button type="button" class="btn-mini copy-install-btn" id="orch-copy-pkg" data-cmd='pip install "git+https://github.com/skupriienko/bounded-search.git"'>Copy bounded-search</button>
+                <a class="btn-mini" id="orch-repo-link" href="https://github.com/skupriienko/bounded-search" target="_blank" rel="noopener noreferrer">Open bounded-search ↗</a>
               </div>
             </div>
             <div class="lab-col lab-output">
+              <div class="status-banner" id="orch-verdict">BOUNDED-SEARCH · 4-STEP FUNNEL READY</div>
               <div class="lab-metrics-row">
                 <div class="mini-kpi">
-                  <span class="kpi-val" id="bsearch-naive-tok">4800 tok</span>
-                  <span class="kpi-lbl">Naive Full-File Grep</span>
+                  <span class="kpi-val" id="orch-kpi-pkg">bounded-search</span>
+                  <span class="kpi-lbl">Active Engine</span>
                 </div>
                 <div class="mini-kpi">
-                  <span class="kpi-val" id="bsearch-bounded-tok">0 tok</span>
-                  <span class="kpi-lbl">Bounded Window</span>
+                  <span class="kpi-val" id="orch-kpi-metric">94%</span>
+                  <span class="kpi-lbl">Efficiency / Savings</span>
                 </div>
                 <div class="mini-kpi">
-                  <span class="kpi-val" id="bsearch-saved-pct">0%</span>
-                  <span class="kpi-lbl">Context Tokens Saved</span>
+                  <span class="kpi-val" id="orch-kpi-status">CAPPED</span>
+                  <span class="kpi-lbl">Execution Verdict</span>
                 </div>
               </div>
               <div class="output-block">
-                <h3 class="output-heading" data-i18n="bsearchFunnelHeading">4-Step Funnel Trace &amp; Windowed Snippets</h3>
-                <pre class="code-out" id="bsearch-output"></pre>
+                <h3 class="output-heading" data-i18n="orchOutHeading">Orchestration, Funnel &amp; Memory Trace</h3>
+                <pre class="code-out" id="orch-output"></pre>
               </div>
             </div>
           </div>
@@ -643,16 +641,18 @@
           <div class="lab-grid">
             <div class="lab-col">
               <p class="lab-note" data-i18n="astLabNote">
-                Run all 8 Safety, Spec &amp; Harness packages live: code-graph (AST blast radius), skill-scanner (static security), hook-guard (8k ceiling), fuzz-state-machine + ai-native-sdlc (FSM/SDLC invariants), ste-writer + l2-meta-harness (ASD-STE100 + token budget), and skill-breed (4-allele synthesis).
+                Run all 8 Safety, Spec &amp; Harness packages live: code-graph, skill-scanner, hook-guard, fuzz-state-machine, ai-native-sdlc, ste-writer, l2-meta-harness, and skill-breed.
               </p>
               <div class="preset-row">
                 <span class="mono-label" data-i18n="presetLabel">Load Sample:</span>
-                <button type="button" class="preset-btn is-active" data-ast-preset="python_ast">1. code-graph</button>
-                <button type="button" class="preset-btn" data-ast-preset="poisoned_skill">2. skill-scanner</button>
-                <button type="button" class="preset-btn" data-ast-preset="hook_guard">3. hook-guard (8k)</button>
-                <button type="button" class="preset-btn" data-ast-preset="fsm_sdlc">4. fuzz-fsm + sdlc</button>
-                <button type="button" class="preset-btn" data-ast-preset="ste_meta">5. ste-writer + l2-meta</button>
-                <button type="button" class="preset-btn" data-ast-preset="skill_breed">6. skill-breed</button>
+                <button type="button" class="preset-btn is-active" data-ast-preset="code_graph">1. code-graph</button>
+                <button type="button" class="preset-btn" data-ast-preset="skill_scanner">2. skill-scanner</button>
+                <button type="button" class="preset-btn" data-ast-preset="hook_guard">3. hook-guard</button>
+                <button type="button" class="preset-btn" data-ast-preset="fuzz_fsm">4. fuzz-state-machine</button>
+                <button type="button" class="preset-btn" data-ast-preset="ai_sdlc">5. ai-native-sdlc</button>
+                <button type="button" class="preset-btn" data-ast-preset="ste_writer">6. ste-writer</button>
+                <button type="button" class="preset-btn" data-ast-preset="l2_meta">7. l2-meta-harness</button>
+                <button type="button" class="preset-btn" data-ast-preset="skill_breed">8. skill-breed</button>
               </div>
               <label class="sr-only" for="ast-input">Source, spec, or skill content for 8-package Safety and Harness Gate Lab</label>
               <textarea id="ast-input" name="ast-input" class="lab-textarea" rows="10" maxlength="16000" spellcheck="false"></textarea>
@@ -680,6 +680,49 @@
               <div class="output-block">
                 <h3 class="output-heading" data-i18n="astOutHeading">Static Graph, Harness &amp; Security Findings</h3>
                 <pre class="code-out" id="ast-output"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lab-panel" id="tab-uknlp" role="tabpanel" aria-labelledby="btn-tab-uknlp" hidden>
+          <div class="lab-grid">
+            <div class="lab-col">
+              <p class="lab-note" data-i18n="uknlpLabNote">
+                Test zero-dependency Ukrainian NLP directly on live Ukrainian prose: categorized stopword cleaning (ukrainian-stopwords, 66★) and lexicon polarity scoring with negation handling (ukrainian-sentiment, 15★).
+              </p>
+              <div class="preset-row">
+                <span class="mono-label" data-i18n="presetLabel">Load Sample:</span>
+                <button type="button" class="preset-btn is-active" data-uknlp-preset="uk_pipeline">1. Full NLP Pipeline</button>
+                <button type="button" class="preset-btn" data-uknlp-preset="uk_stopwords">2. ukrainian-stopwords (66★)</button>
+                <button type="button" class="preset-btn" data-uknlp-preset="uk_sentiment">3. ukrainian-sentiment (15★)</button>
+              </div>
+              <label class="sr-only" for="uknlp-input">Ukrainian text for stopwords cleaning and sentiment polarity analysis</label>
+              <textarea id="uknlp-input" name="uknlp-input" class="lab-textarea" rows="10" maxlength="16000" spellcheck="false"></textarea>
+              <div class="lab-toolbar">
+                <button type="button" class="btn-mini copy-install-btn" data-cmd="pip install ukrainian-stopwords">pip install ukrainian-stopwords</button>
+                <button type="button" class="btn-mini copy-install-btn" data-cmd="pip install ukrainian-sentiment">pip install ukrainian-sentiment</button>
+              </div>
+            </div>
+            <div class="lab-col lab-output">
+              <div class="status-banner" id="uknlp-verdict">UKRAINIAN NLP · READY</div>
+              <div class="lab-metrics-row">
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="uknlp-kpi-noise">0%</span>
+                  <span class="kpi-lbl">Stopwords Stripped</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="uknlp-kpi-polarity">0.00</span>
+                  <span class="kpi-lbl">Polarity Score</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="uknlp-kpi-label">NEUTRAL</span>
+                  <span class="kpi-lbl">Sentiment Class</span>
+                </div>
+              </div>
+              <div class="output-block">
+                <h3 class="output-heading" data-i18n="uknlpOutHeading">Cleaned Tokens &amp; Polarity Breakdown</h3>
+                <pre class="code-out" id="uknlp-output"></pre>
               </div>
             </div>
           </div>
@@ -959,6 +1002,6 @@
 
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
 
-  <script type="module" src="assets/js/app.min.js?v=455a665f62" integrity="sha384-zSPkkLUpBftACinInbveSlJBe+LYO4bnJlZI8eKpYcbtdMOAXkzuvkjiIVZHVrwI" crossorigin="anonymous"></script>
+  <script type="module" src="assets/js/app.min.js?v=b8f39e6d12" integrity="sha384-DVa9cin5bQXXNBPXiVjJJaPE0FpmGhwitN5JA41ETnxNKGMEZHIvS6gu+040zhCc" crossorigin="anonymous"></script>
 </body>
 </html>

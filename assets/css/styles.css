@@ -457,6 +457,7 @@
   --bg-canvas: #090b0e;
   --bg-surface: #11161d;
   --bg-elevated: #171e28;
+  --bg-code: #090b0e;
   --bg-glass: rgba(17, 22, 29, 0.88);
   --border-hairline: #232d3b;
   --border-strong: #36455a;
@@ -466,8 +467,10 @@
   --accent-amber: #f59e0b;
   --accent-amber-ink: #090b0e;
   --accent-emerald: #10b981;
+  --accent-emerald-ink: #052e16;
   --accent-cyan: #38bdf8;
   --accent-rose: #fb7185;
+  --star-pill-bg: rgba(0, 0, 0, 0.24);
   --font-display: "Unbounded", "Unbounded Fallback", system-ui, -apple-system, sans-serif;
   --font-sans: "IBM Plex Sans", "IBM Plex Fallback", system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
@@ -478,21 +481,24 @@
 }
 
 [data-theme="light"] {
-  --bg-canvas: #f7f6f2;
+  --bg-canvas: #faf9f6;
   --bg-surface: #ffffff;
-  --bg-elevated: #efede6;
-  --bg-glass: rgba(255, 255, 255, 0.92);
-  --border-hairline: #dcd8cd;
-  --border-strong: #9ca3af;
-  --text-primary: #111827;
+  --bg-elevated: #f2f0ea;
+  --bg-code: #f4f6f9;
+  --bg-glass: rgba(250, 249, 246, 0.92);
+  --border-hairline: #e2dfd7;
+  --border-strong: #cbd5e1;
+  --text-primary: #0f172a;
   --text-secondary: #334155;
-  --text-muted: #475569;
+  --text-muted: #526075;
   --accent-amber: #b45309;
   --accent-amber-ink: #ffffff;
   --accent-emerald: #047857;
+  --accent-emerald-ink: #ffffff;
   --accent-cyan: #0369a1;
   --accent-rose: #be123c;
-  --shadow-card: 0 14px 32px -20px rgba(17, 24, 39, 0.16);
+  --star-pill-bg: rgba(255, 255, 255, 0.22);
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 14px 32px -16px rgba(15, 23, 42, 0.09);
 }
 
 *,
@@ -641,7 +647,7 @@ body {
   font-size: 0.76rem;
   padding: 0.1rem 0.42rem;
   border-radius: 999px;
-  background: rgba(0, 0, 0, 0.22);
+  background: var(--star-pill-bg);
 }
 
 .kbd-hint {
@@ -1070,7 +1076,7 @@ body {
 
 .lab-tab.is-active {
   background: var(--accent-emerald);
-  color: #052e16;
+  color: var(--accent-emerald-ink);
   border-color: var(--accent-emerald);
 }
 
@@ -1108,7 +1114,7 @@ body {
   width: 100%;
   min-height: 240px;
   resize: vertical;
-  background: var(--bg-canvas);
+  background: var(--bg-code);
   color: var(--text-primary);
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-md);
@@ -1146,7 +1152,7 @@ body {
 }
 
 .output-block {
-  background: var(--bg-canvas);
+  background: var(--bg-code);
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius-md);
   padding: 0.9rem;
@@ -1452,7 +1458,7 @@ body {
 .polymath-panel {
   margin-top: 2rem;
   background: var(--bg-surface);
-  border: 1px solid rgba(56, 189, 248, 0.4);
+  border: 1px solid rgba(4, 120, 87, 0.35);
   border-radius: var(--radius-lg);
   padding: 1.65rem;
   box-shadow: var(--shadow-card);
