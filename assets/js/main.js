@@ -1,6 +1,6 @@
 /**
  * Main entry point: coordinates theme, i18n, audience lenses, directory filtering,
- * interactive AI lab, live GitHub telemetry, and command palette.
+ * interactive AI lab, idle-deferred GitHub telemetry, WebMCP, and command palette.
  */
 
 import { CURATED_REPOS, PRERELEASE_CARD } from "./catalog.js";
@@ -8,6 +8,7 @@ import { applyLanguage } from "./i18n.js";
 import { initPlayground } from "./playground.js";
 import { applyStarTelemetry, fetchGitHubPulse } from "./github-pulse.js";
 import { initCommandPalette } from "./command-palette.js";
+import { registerWebMcpTools } from "./webmcp.js";
 import { copyToClipboard, el } from "./security.js";
 
 const state = {
@@ -215,22 +216,49 @@ function bindGlobalInteractions() {
       copyToClipboard(quote, "Shareable quote copied");
     });
   }
+
+  // Close mobile menu when a link is clicked
+  const mobileNav = document.getElementById("mobile-nav-details");
+  if (mobileNav) {
+    for (const link of mobileNav.querySelectorAll("a")) {
+      link.addEventListener("click", () => {
+        mobileNav.open = false;
+      });
+    }
+  }
 }
 
-async function bootstrap() {
+function scheduleIdlePulse() {
+  const runPulse = async () => {
+    const pulse = await fetchGitHubPulse(CURATED_REPOS);
+    state.repos = pulse.repos;
+    state.totalStars = pulse.totalStars;
+    state.publicCount = pulse.publicCount;
+    applyStarTelemetry(state.totalStars, state.publicCount, state.lang);
+    renderDirectory();
+  };
+  if (typeof window.requestIdleCallback === "function") {
+    window.requestIdleCallback(() => {
+      runPulse();
+    }, { timeout: 1500 });
+  } else {
+    window.setTimeout(runPulse, 120);
+  }
+}
+
+function bootstrap() {
+  registerWebMcpTools();
   applyLanguage(state.lang);
   bindGlobalInteractions();
   initPlayground();
   renderDirectory();
   initCommandPalette(() => state.repos);
   applyStarTelemetry(state.totalStars, state.publicCount, state.lang);
-
-  const pulse = await fetchGitHubPulse(CURATED_REPOS);
-  state.repos = pulse.repos;
-  state.totalStars = pulse.totalStars;
-  state.publicCount = pulse.publicCount;
-  applyStarTelemetry(state.totalStars, state.publicCount, state.lang);
-  renderDirectory();
+  scheduleIdlePulse();
 }
 
-bootstrap();
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", bootstrap);
+} else {
+  bootstrap();
+}

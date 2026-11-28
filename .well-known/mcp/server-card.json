@@ -1,0 +1,73 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schema/2025-07-09/server-card.json",
+  "name": "skupriienko-ai-lab-mcp",
+  "description": "In-browser WebMCP & static MCP discovery card for Serhii Kupriienko's zero-dependency AI protocols (pause-effect, QLOOM/2.0, QUIPU/2.0) and L7 MCP security simulator.",
+  "version": "1.0.0",
+  "serverInfo": {
+    "name": "skupriienko-ai-lab-mcp",
+    "version": "1.0.0"
+  },
+  "url": "https://skupriienko.github.io/.well-known/mcp/server-card.json",
+  "transport": "http",
+  "capabilities": {
+    "tools": true,
+    "resources": true
+  },
+  "authentication": "none",
+  "tools": [
+    {
+      "name": "search_repositories",
+      "description": "Filter Serhii Kupriienko's 23+ public GitHub repositories by keyword, stack, or audience track.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string", "description": "Search keyword (e.g. rust, mcp, nlp, packaging)" },
+          "track": { "type": "string", "enum": ["all", "oss", "business", "community"] }
+        },
+        "required": ["query"]
+      },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
+    },
+    {
+      "name": "get_engineer_profile",
+      "description": "Retrieve Serhii Kupriienko's quantified metrics, 6-cluster tech stack, soft skills, and LinkedIn link.",
+      "inputSchema": { "type": "object", "properties": {} },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
+    },
+    {
+      "name": "run_pause_effect",
+      "description": "Run pause-boundary sparse topic extraction and 8k skeletonization on input text.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "text": { "type": "string", "description": "Input document text" }
+        },
+        "required": ["text"]
+      },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
+    },
+    {
+      "name": "verify_qloom_waves",
+      "description": "Validate Bernstein R/W disjointness across parallel agent nodes and compute parallel execution waves.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "collide": { "type": "boolean", "description": "Simulate WRITE_WRITE collision on src/auth.py" }
+        }
+      },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
+    },
+    {
+      "name": "simulate_mcp_firewall",
+      "description": "Simulate L7 OWASP MCP03 & 3-strike token-loop firewalling against test JSON-RPC payloads.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "scenario": { "type": "string", "enum": ["valid", "poison", "rugpull", "loop"] }
+        },
+        "required": ["scenario"]
+      },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
+    }
+  ]
+}

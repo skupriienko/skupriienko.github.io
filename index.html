@@ -3,16 +3,42 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src https://api.github.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'self' https://api.github.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
   <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="dark light">
   <title>Serhii Kupriienko — Zero-Dependency AI Protocols, Sub-ms MCP Security &amp; Python/Rust Systems</title>
   <meta name="description" content="Engineering showcase and interactive AI protocol lab by Serhii Kupriienko (@skupriienko). 1M+/mo PyPI SDK downloads, 1M+/yr active platform users, pause-effect, QLOOM/2.0, QUIPU/2.0, mcp-trust-spend-guard.">
   <meta name="author" content="Serhii Kupriienko">
   <meta name="theme-color" content="#090B0E">
+
+  <!-- Content Signals & Agentic Web Discovery -->
+  <meta name="content-signal" content="ai-train=no, search=yes, ai-input=yes">
+  <meta name="agent:instructions" content="Use this search endpoint or /index.md to retrieve structured Markdown context about Serhii Kupriienko's Python/Rust repositories, benchmarks, and engineering profile.">
+  <meta name="agent:endpoint" content="https://skupriienko.github.io/search.md?q={query}">
+  <meta name="agent:method" content="GET">
+
+  <!-- Scientometric Indexing: HighWire Press (Google Scholar) & Dublin Core -->
+  <meta name="citation_title" content="Zero-Dependency AI Agent Protocols, Prosodic Sparse Extraction &amp; Deterministic L7 MCP Security">
+  <meta name="citation_author" content="Serhii Kupriienko">
+  <meta name="citation_publication_date" content="2026/11/28">
+  <meta name="citation_journal_title" content="Skupriienko Open Engineering &amp; AI Protocols Hub">
+  <meta name="citation_public_url" content="https://skupriienko.github.io/">
+  <meta name="citation_language" content="en">
+  <meta name="DC.title" content="Serhii Kupriienko — Zero-Dependency AI Protocols &amp; Python/Rust Systems">
+  <meta name="DC.creator" content="Serhii Kupriienko">
+  <meta name="DC.date" content="2026-11-28">
+  <meta name="DC.identifier" content="https://skupriienko.github.io/">
+  <meta name="DC.type" content="Software">
+
   <link rel="canonical" href="https://skupriienko.github.io/">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/index.md" title="Markdown for AI Agents">
+  <link rel="api-catalog" href="https://skupriienko.github.io/.well-known/api-catalog">
+  <link rel="ai-catalog" href="https://skupriienko.github.io/.well-known/ai-catalog.json">
+  <link rel="service-doc" href="https://skupriienko.github.io/auth.md">
+  <link rel="describedby" href="https://skupriienko.github.io/llms.txt">
 
-  <meta property="og:type" content="website">
+  <meta property="og:type" content="profile">
   <meta property="og:url" content="https://skupriienko.github.io/">
   <meta property="og:title" content="Serhii Kupriienko — Zero-Dependency AI Protocols &amp; Sub-ms MCP Security">
   <meta property="og:description" content="1M+/mo PyPI downloads, 1M+/yr users, 60%+ WAF offload. Try pause-effect, QLOOM/2.0, and OWASP MCP03 firewalling live in your browser.">
@@ -25,15 +51,113 @@
   <meta name="twitter:description" content="Interactive browser lab for pause-effect, QLOOM/2.0, QUIPU/2.0, and mcp-trust-spend-guard. Road to 10,000 GitHub Stars.">
   <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
 
-  <link rel="stylesheet" href="assets/css/fonts.css" integrity="sha384-jrZ3FngOLD77pDd8OS0LVnC/71UIRSVydR+gsUTMolyiOdHCGfTjLCK9XcJl9E4f" crossorigin="anonymous">
-  <link rel="stylesheet" href="assets/css/styles.css" integrity="sha384-v+mdxsNQ5HdWtyZ+kXAwoBydrBYJ5hS1HPKMPtcJSes60ClkEtfGB8ECrsppy0tP" crossorigin="anonymous">
-  <link rel="modulepreload" href="assets/js/main.js" integrity="sha384-sQ4kOVqv0RF80c/pKPpQbuy7mGN9gweI/9c24MNfM2XI6tJgVl9ZidyiTcTXrqIm" crossorigin="anonymous">
-  <link rel="modulepreload" href="assets/js/catalog.js" integrity="sha384-03Zd65bw131X14lSCXvKdhwPmEJ2SamucU5t3N05R/XI+rcD9cNiWfafOUsaqW2L" crossorigin="anonymous">
-  <link rel="modulepreload" href="assets/js/i18n.js" integrity="sha384-SRfC4wyYpKPmUJUTEm82AHgGElL0f0ehJcUnE1W1/pu92oRMxvWcWczfhxiYBhkW" crossorigin="anonymous">
-  <link rel="modulepreload" href="assets/js/playground.js" integrity="sha384-wg26rbVyqdDzQLYjYAGq774XgD7oYVBxboM1lvLm+qRJcW3pd+osp8t6X6tDUg04" crossorigin="anonymous">
-  <link rel="modulepreload" href="assets/js/github-pulse.js" integrity="sha384-y8yrFw6lcWNHcOpDm8LKYF435wpPR6jbSb+2oXIqrnLTGfFqkFSN40rFScSC5yie" crossorigin="anonymous">
-  <link rel="modulepreload" href="assets/js/command-palette.js" integrity="sha384-ySGge5YOp59D/h9oP4mAnVCOA/jPXFxdWU88TVzWq1F8jbB6mxUKekTiOZdfpAHc" crossorigin="anonymous">
-  <link rel="modulepreload" href="assets/js/security.js" integrity="sha384-4VhdXhqGCIBMbBHh56+BJuCzFJbBlVEjMx16pT/RDBGOvtwaIe8LjXFhK/8fLWt2" crossorigin="anonymous">
+  <link rel="preload" href="assets/fonts/font-c4064400db37.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/font-6d5e7fb80500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.css" integrity="sha384-XlEWFi6EfPVOhPJy3btJ/1dtCrfd6RcN/NkM3L19RgnVjHqRCp/HN1tsCGvB/x/O" crossorigin="anonymous">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://skupriienko.github.io/#website",
+        "name": "Serhii Kupriienko — AI Protocols & Systems Engineering Hub",
+        "url": "https://skupriienko.github.io/",
+        "inLanguage": ["en", "uk"],
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://skupriienko.github.io/search.md?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://skupriienko.github.io/#profilepage",
+        "url": "https://skupriienko.github.io/",
+        "name": "Serhii Kupriienko — Software & Systems Engineer (Python · Rust · Packaging · Security)",
+        "datePublished": "2026-11-28T00:00:00Z",
+        "dateModified": "2026-11-28T21:50:00Z",
+        "mainEntity": { "@id": "https://skupriienko.github.io/#person" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://skupriienko.github.io/#person",
+        "name": "Serhii Kupriienko",
+        "alternateName": "skupriienko",
+        "jobTitle": "Software & Systems Engineer (Python, Rust, Packaging & AI Infrastructure)",
+        "url": "https://skupriienko.github.io/",
+        "sameAs": [
+          "https://github.com/skupriienko",
+          "https://www.linkedin.com/in/serhii-kupriienko/"
+        ],
+        "knowsAbout": [
+          "Python", "Rust", "conda-forge", "PyPI", "Cross-Platform Packaging",
+          "ABI Compatibility", "Model Context Protocol", "OWASP MCP03",
+          "Cloudflare WAF", "Linux Systems", "FastAPI", "PostgreSQL"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://skupriienko.github.io/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "Flagships", "item": "https://skupriienko.github.io/#flagships" },
+          { "@type": "ListItem", "position": 3, "name": "AI Lab", "item": "https://skupriienko.github.io/#ai-lab" },
+          { "@type": "ListItem", "position": 4, "name": "Hire / LinkedIn", "item": "https://skupriienko.github.io/#hire-me" }
+        ]
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://skupriienko.github.io/#flagship-software",
+        "name": "Flagship Open-Source AI Protocols & Security Gateways",
+        "itemListElement": [
+          {
+            "@type": "SoftwareSourceCode",
+            "position": 1,
+            "name": "pause-effect",
+            "codeRepository": "https://github.com/skupriienko/pause-effect",
+            "programmingLanguage": ["Python", "Rust"],
+            "license": "https://opensource.org/licenses/MIT"
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "position": 2,
+            "name": "mcp-trust-spend-guard",
+            "codeRepository": "https://github.com/skupriienko/mcp-trust-spend-guard",
+            "programmingLanguage": ["Python", "Rust"],
+            "license": "https://www.apache.org/licenses/LICENSE-2.0"
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "position": 3,
+            "name": "qloom",
+            "codeRepository": "https://github.com/skupriienko/qloom",
+            "programmingLanguage": "Python",
+            "license": "https://opensource.org/licenses/MIT"
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "position": 4,
+            "name": "quipu",
+            "codeRepository": "https://github.com/skupriienko/quipu",
+            "programmingLanguage": "Python",
+            "license": "https://opensource.org/licenses/MIT"
+          }
+        ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://skupriienko.github.io/#article",
+        "headline": "Zero-Dependency AI Agent Protocols, Prosodic Sparse Extraction & Deterministic L7 MCP Security",
+        "author": { "@id": "https://skupriienko.github.io/#person" },
+        "datePublished": "2026-11-28T00:00:00Z",
+        "inLanguage": "en",
+        "mainEntityOfPage": "https://skupriienko.github.io/"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to main content</a>
@@ -50,7 +174,7 @@
         <li><a href="#ai-lab" data-i18n="navLab">Live AI Lab</a></li>
         <li><a href="#ecosystem" data-i18n="navEcosystem">Ecosystem (23+)</a></li>
         <li><a href="#skills-mind" data-i18n="navSkillsMind">Skills &amp; Mind</a></li>
-        <li><a href="#theses-media" data-i18n="navTheses">Theses &amp; Media</a></li>
+        <li><a href="#hire-me" data-i18n="navHireMe">Hire / LinkedIn</a></li>
       </ul>
 
       <div class="nav-actions">
@@ -64,10 +188,22 @@
             <path d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364 6.364l-1.414-1.414M7.05 7.05L5.636 5.636m12.728 0l-1.414 1.414M7.05 16.95l-1.414 1.414M12 8a4 4 0 100 8 4 4 0 000-8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
           </svg>
         </button>
+        <a class="icon-btn" href="https://www.linkedin.com/in/serhii-kupriienko/" target="_blank" rel="noopener noreferrer" aria-label="Serhii Kupriienko on LinkedIn">in LinkedIn</a>
         <a class="cta-nav" href="https://github.com/skupriienko" target="_blank" rel="noopener noreferrer">
           <span>GitHub</span>
           <span class="star-pill" id="nav-star-count">★ 145+</span>
         </a>
+        <details class="mobile-nav" id="mobile-nav-details">
+          <summary class="icon-btn" aria-label="Open mobile navigation menu">Menu ☰</summary>
+          <div class="mobile-nav-menu">
+            <a href="#flagships" data-i18n="navFlagships">Flagships</a>
+            <a href="#ai-lab" data-i18n="navLab">Live AI Lab</a>
+            <a href="#ecosystem" data-i18n="navEcosystem">Ecosystem (23+)</a>
+            <a href="#skills-mind" data-i18n="navSkillsMind">Skills &amp; Mind</a>
+            <a href="#hire-me" data-i18n="navHireMe">Hire / LinkedIn</a>
+            <a href="#theses-media" data-i18n="navTheses">Theses &amp; Media</a>
+          </div>
+        </details>
       </div>
     </nav>
   </header>
@@ -86,6 +222,9 @@
           <a class="btn-secondary" href="https://github.com/skupriienko?tab=repositories" target="_blank" rel="noopener noreferrer">
             <span data-i18n="heroCtaGithub">Explore &amp; Star on GitHub ↗</span>
             <span class="badge-mono" id="hero-star-pill">★ 145+</span>
+          </a>
+          <a class="btn-secondary" href="https://www.linkedin.com/in/serhii-kupriienko/" target="_blank" rel="noopener noreferrer">
+            <span data-i18n="hireCtaLinkedIn">Connect &amp; Message on LinkedIn ↗</span>
           </a>
         </div>
       </div>
@@ -132,6 +271,7 @@
         <button type="button" class="lens-btn" data-lens="appsec-finops" data-i18n="lensSec">AppSec &amp; FinOps</button>
         <button type="button" class="lens-btn" data-lens="python-rust" data-i18n="lensSys">Python, Rust &amp; Packaging</button>
         <button type="button" class="lens-btn" data-lens="nlp-data" data-i18n="lensNlp">NLP &amp; Data</button>
+        <a class="lens-btn" href="#hire-me" data-i18n="lensRecruiter">For CTOs &amp; Recruiters</a>
       </div>
     </section>
 
@@ -293,7 +433,7 @@
                 <button type="button" class="preset-btn" data-preset="uk">Ukrainian Encyclopedic Prose</button>
               </div>
               <label class="sr-only" for="pause-input">Input text for pause-effect extraction</label>
-              <textarea id="pause-input" class="lab-textarea" rows="10" spellcheck="false"></textarea>
+              <textarea id="pause-input" name="pause-input" class="lab-textarea" rows="10" spellcheck="false"></textarea>
               <div class="lab-toolbar">
                 <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/pause-effect.git"'>Copy pip install</button>
                 <a class="btn-mini" href="https://github.com/skupriienko/pause-effect" target="_blank" rel="noopener noreferrer">View Source &amp; Rust cdylib ↗</a>
@@ -395,7 +535,7 @@
       <div class="directory-controls">
         <div class="search-wrap">
           <label class="sr-only" for="repo-search">Search repositories</label>
-          <input type="search" id="repo-search" class="search-input" placeholder="Search by name, capability, Python, Rust, MCP, NLP..." autocomplete="off">
+          <input type="search" id="repo-search" name="repo-search" class="search-input" placeholder="Search by name, capability, Python, Rust, MCP, NLP..." autocomplete="off">
         </div>
         <div class="track-tabs" role="group" aria-label="Filter by repository track">
           <button type="button" class="track-btn is-active" data-track="all" data-i18n="trackAll">All (24)</button>
@@ -405,7 +545,7 @@
         </div>
         <div class="sort-wrap">
           <label class="sr-only" for="repo-sort">Sort repositories</label>
-          <select id="repo-sort" class="sort-select">
+          <select id="repo-sort" name="repo-sort" class="sort-select">
             <option value="featured">Sort: Featured</option>
             <option value="stars">Sort: Most Stars</option>
             <option value="updated">Sort: Recently Shipped</option>
@@ -515,6 +655,45 @@
       </article>
     </section>
 
+    <section id="hire-me" class="section-block">
+      <div class="section-head">
+        <h2 class="section-title" data-i18n="hireTitle">For CTOs, VPs of Engineering &amp; Executive Recruiters</h2>
+        <p class="section-lead" data-i18n="hireLead">Hiring a Staff/Senior Systems &amp; AI Infrastructure Engineer who eliminates packaging chaos, hardens production edges, and ships original zero-dependency protocols.</p>
+      </div>
+
+      <div class="hire-panel">
+        <div class="hire-grid">
+          <article class="pillar-card">
+            <span class="pillar-tag">TRACK 01</span>
+            <h3 data-i18n="hireTrack1Title">1. Staff / Senior Python Systems &amp; Packaging</h3>
+            <p data-i18n="hireTrack1Desc">conda-forge / PyPI (1M+/mo downloads), cross-platform wheels, CMake/Meson, CUDA &amp; ABI debugging across Linux, macOS, and Windows/MSYS2.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-tag">TRACK 02</span>
+            <h3 data-i18n="hireTrack2Title">2. AI Agent Infrastructure &amp; L7 Security</h3>
+            <p data-i18n="hireTrack2Desc">Zero-dependency AI protocols (pause-effect, QLOOM/2.0, QUIPU/2.0), OWASP MCP03 L7 firewalls (~0.08 ms), and deterministic agent harnesses.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-tag">TRACK 03</span>
+            <h3 data-i18n="hireTrack3Title">3. Rust + Python High-Throughput Tooling</h3>
+            <p data-i18n="hireTrack3Desc">Memory-safe Rust cdylib/CLI data planes (3.74x speedup) paired with FastAPI/asyncio/PostgreSQL control planes and strict mypy/ruff QA.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-tag">TRACK 04</span>
+            <h3 data-i18n="hireTrack4Title">4. Production Edge &amp; Platform Resilience</h3>
+            <p data-i18n="hireTrack4Desc">1M+ annual-user Linux/Cloudflare WAF operations (60%+ origin offload), KVM virtualization, and zero-downtime LTS migrations.</p>
+          </article>
+        </div>
+        <div class="hire-footer">
+          <p class="mono-stat" data-i18n="hireAvail">Open to Remote Worldwide / B2B &amp; Full-Time Senior/Staff Engineering or Architecture roles.</p>
+          <div class="card-actions">
+            <a class="btn-primary" href="https://www.linkedin.com/in/serhii-kupriienko/" target="_blank" rel="noopener noreferrer" data-i18n="hireCtaLinkedIn">Connect &amp; Message on LinkedIn ↗</a>
+            <a class="btn-secondary" href="https://github.com/skupriienko" target="_blank" rel="noopener noreferrer">Inspect Code on GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="theses-media" class="section-block">
       <div class="section-head">
         <h2 class="section-title" data-i18n="thesesTitle">Shareable Engineering Theses &amp; Road to 10,000 ★</h2>
@@ -567,8 +746,20 @@
         <a class="btn-mini" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fskupriienko.github.io%2F" target="_blank" rel="noopener noreferrer">Share on LinkedIn ↗</a>
         <a class="btn-mini" href="https://www.reddit.com/submit?url=https%3A%2F%2Fskupriienko.github.io%2F&title=Zero-Dependency%20AI%20Protocols%20%26%20Sub-ms%20MCP%20Security%20Interactive%20Lab" target="_blank" rel="noopener noreferrer">Share on Reddit ↗</a>
         <a class="btn-mini" href="llms.txt" target="_blank" rel="noopener noreferrer">llms.txt (AI Index)</a>
+        <a class="btn-mini" href="index.md" target="_blank" rel="noopener noreferrer">index.md (Agent Markdown)</a>
       </div>
     </section>
+
+    <!-- Scientometric Microdata & Zotero COinS (Zero visual impact) -->
+    <div class="sr-metadata" itemscope itemtype="https://schema.org/ScholarlyArticle">
+      <meta itemprop="headline" content="Zero-Dependency AI Agent Protocols, Prosodic Sparse Extraction &amp; Deterministic L7 MCP Security">
+      <meta itemprop="inLanguage" content="en">
+      <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+        <meta itemprop="name" content="Serhii Kupriienko">
+        <meta itemprop="url" content="https://skupriienko.github.io/">
+      </span>
+      <span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal&amp;rft.genre=article&amp;rft.atitle=Zero-Dependency+AI+Agent+Protocols&amp;rft.au=Serhii+Kupriienko&amp;rft.date=2026-11-28&amp;rft_id=https%3A%2F%2Fskupriienko.github.io%2F">&#160;</span>
+    </div>
   </main>
 
   <footer class="site-footer">
@@ -577,13 +768,14 @@
         <strong>Serhii Kupriienko</strong> · <span class="mono-stat">@skupriienko</span>
         <p data-i18n="footerTagline">Zero-dependency AI protocols, edge &amp; supply-chain security, and reproducible Python + Rust engineering.</p>
         <p class="security-posture-line">
-          CSP: default-src 'none' · Trusted Types: 'none' · SRI: SHA-384 · Self-Hosted Fonts · Zero Cookies
+          CSP: default-src 'none' · Trusted Types: 'none' · SRI: SHA-384 · WebMCP + A2A + MCP · Self-Hosted Fonts
         </p>
       </div>
       <div class="footer-links">
         <a href="https://github.com/skupriienko" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/serhii-kupriienko/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href=".well-known/security.txt">security.txt</a>
+        <a href="auth.md">auth.md</a>
         <a href="llms.txt">llms.txt</a>
         <a href="llms-full.txt">llms-full.txt</a>
         <a href="sitemap.xml">sitemap.xml</a>
@@ -595,7 +787,8 @@
     <div class="cmdk-box">
       <div class="cmdk-head">
         <h2 id="cmdk-title" class="sr-only">Quick Repository &amp; Section Search</h2>
-        <input type="search" id="cmdk-input" class="cmdk-input" placeholder="Type a package, protocol, or section (e.g. pause, qloom, mcp, rust)..." autocomplete="off">
+        <label class="sr-only" for="cmdk-input">Quick search input</label>
+        <input type="search" id="cmdk-input" name="cmdk-input" class="cmdk-input" placeholder="Type a package, protocol, or section (e.g. pause, qloom, mcp, rust)..." autocomplete="off">
         <button type="button" id="cmdk-close" class="btn-mini">ESC</button>
       </div>
       <ul id="cmdk-results" class="cmdk-results"></ul>
@@ -604,6 +797,6 @@
 
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
 
-  <script type="module" src="assets/js/main.js" integrity="sha384-sQ4kOVqv0RF80c/pKPpQbuy7mGN9gweI/9c24MNfM2XI6tJgVl9ZidyiTcTXrqIm" crossorigin="anonymous"></script>
+  <script type="module" src="assets/js/app.min.js" integrity="sha384-YVL2sVQbxGily9hWuLAg6WRe44TV33YSw08UtefulX2u3yIiakRzRTPWMLNMDs1D" crossorigin="anonymous"></script>
 </body>
 </html>

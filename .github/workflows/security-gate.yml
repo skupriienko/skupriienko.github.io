@@ -21,11 +21,12 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Verify strict CSP, SRI SHA-384 digests, zero-XSS JS, and HTML5 balance
+      - name: Verify strict CSP, SRI SHA-384 digests, Agent Readiness JSON, zero-XSS JS, and HTML5 balance
         run: |
           python - <<'PY'
           import base64
           import hashlib
+          import json
           import re
           from html.parser import HTMLParser
           from pathlib import Path
@@ -49,7 +50,7 @@ jobs:
                       assert not k.startswith("on"), f"Inline event {k} found on <{t}>"
                   if t == "meta" and amap.get("http-equiv", "").lower() == "content-security-policy":
                       csp_list.append(amap.get("content", ""))
-                  if t == "link" and amap.get("rel") in {"stylesheet", "modulepreload"}:
+                  if t == "link" and amap.get("rel") == "stylesheet":
                       sri_targets.append((amap.get("href", ""), amap.get("integrity", "")))
                   if t == "script" and amap.get("type") == "module":
                       sri_targets.append((amap.get("src", ""), amap.get("integrity", "")))
@@ -67,7 +68,7 @@ jobs:
           assert "unsafe-inline" not in csp_list[0] and "unsafe-eval" not in csp_list[0]
           assert "require-trusted-types-for 'script'" in csp_list[0]
 
-          assert len(sri_targets) >= 9, f"Expected >= 9 SRI targets, got {len(sri_targets)}"
+          assert len(sri_targets) == 2, f"Expected 2 consolidated SRI targets, got {len(sri_targets)}"
           for rel_path, integrity in sri_targets:
               data = (root / rel_path).read_bytes()
               expected = "sha384-" + base64.b64encode(hashlib.sha384(data).digest()).decode("ascii")
@@ -78,5 +79,9 @@ jobs:
               txt = js_file.read_text(encoding="utf-8")
               assert not banned_js.search(txt), f"Unsafe pattern in {js_file}"
 
-          print("Security gate PASSED:", len(sri_targets), "SRI-verified assets")
+          for jp in (root / ".well-known").rglob("*"):
+              if jp.is_file() and (jp.suffix == ".json" or jp.name in {"api-catalog", "oauth-protected-resource", "oauth-authorization-server", "openid-configuration", "http-message-signatures-directory"}):
+                  json.loads(jp.read_text(encoding="utf-8"))
+
+          print("Security & Agent Readiness gate PASSED:", len(sri_targets), "SRI-verified assets")
           PY

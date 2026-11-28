@@ -1,0 +1,12 @@
+{
+  "resource": "https://skupriienko.github.io",
+  "authorization_servers": [
+    "https://skupriienko.github.io"
+  ],
+  "scopes_supported": [
+    "read:public"
+  ],
+  "bearer_methods_supported": [
+    "header"
+  ]
+}

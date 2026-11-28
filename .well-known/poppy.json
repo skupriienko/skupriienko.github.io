@@ -1,0 +1,30 @@
+{
+  "$schema": "https://personalagentprotocol.org/schemas/v0.1/poppy.json",
+  "protocol_version": "0.1",
+  "organization": {
+    "name": "Serhii Kupriienko (@skupriienko)",
+    "domain": "skupriienko.github.io",
+    "description": "Zero-dependency AI protocols, sub-millisecond MCP security, and cross-platform Python + Rust engineering."
+  },
+  "auth": {
+    "issuer": "https://skupriienko.github.io",
+    "direct": {
+      "scopes": ["poppy:read", "catalog:read"]
+    }
+  },
+  "web": {
+    "browser_session_endpoint": "https://skupriienko.github.io/"
+  },
+  "apis": [
+    {
+      "type": "mcp",
+      "url": "https://skupriienko.github.io/.well-known/mcp/server-card.json",
+      "description": "WebMCP & static MCP discovery card for AI protocol simulators and repository lookup"
+    },
+    {
+      "type": "markdown",
+      "url": "https://skupriienko.github.io/index.md",
+      "description": "Clean Markdown representation for AI grounding"
+    }
+  ]
+}

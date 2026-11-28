@@ -1,0 +1,31 @@
+---
+title: "Serhii Kupriienko — Zero-Dependency AI Protocols, Sub-ms MCP Security & Python/Rust Systems"
+canonical: "https://skupriienko.github.io/"
+content_signal: "ai-train=no, search=yes, ai-input=yes"
+author: "Serhii Kupriienko"
+github: "https://github.com/skupriienko"
+linkedin: "https://www.linkedin.com/in/serhii-kupriienko/"
+---
+
+# Serhii Kupriienko (@skupriienko)
+
+> Software & Systems Engineer (History PhD turned infrastructure architect) scaling PyPI SDKs to **1,000,000+ monthly downloads**, hardening **1,000,000+ annual-user platforms**, and shipping deterministic open standards in Python & Rust.
+
+## Quantified Proof
+- **1,000,000+ / mo** PyPI SDK & package downloads with zero ABI regressions
+- **1,000,000+ / yr** Active platform users served
+- **60%+** Origin scraper/bot traffic offloaded at the Cloudflare WAF edge
+- **533.70 ops/sec** Zero-GPU sparse topic extraction (`3.74x` Rust `cdylib`, `2%–8%` tokens scanned)
+- **~0.08 ms / call** L7 MCP security & 3-strike token-loop circuit breaker
+- **3 OS × Multi-Arch** Reproducible builds across Linux (`x86_64/ARM64`), macOS, and Windows/MSYS2 + CUDA
+
+## Highest-Potential Flagship Projects
+1. **pause-effect** (`MIT`, `v2.0.0`): Prosodic pause-boundary sparse topic extractor (`2%–8%` tokens), zero-GPU 8k context skeletonizer, cadence profiler, and Stdio MCP server. `pip install "git+https://github.com/skupriienko/pause-effect.git"`
+2. **mcp-trust-spend-guard** (`Apache-2.0`, `<200` employees free): Deterministic L7 MCP proxy (`~0.08 ms`), `SHA-256` `mcp-lock.json` pinning, OWASP MCP03:2025 anti-poisoning scanner, STDIO sanitizer, and 3-strike loop breaker. `pip install "git+https://github.com/skupriienko/mcp-trust-spend-guard.git"`
+3. **qloom** (`MIT`, `QLOOM/2.0`): 6-plane algebraic agent state & handoff dialect (`@charter..@pulse`) with lossless `L4->L0` compaction, Bernstein R/W wave planning, and SHA-256 seals. `pip install "git+https://github.com/skupriienko/qloom.git"`
+4. **quipu** (`MIT`, `QUIPU/2.0`): Zero-dependency structured data standard with 100% JSON bijection, typed `@table` grids, inline double-entry math (`^sum`, `^net`), `T0–T3` taint tiers, and SHA-256 seals. `pip install "git+https://github.com/skupriienko/quipu.git"`
+
+## For CTOs, VPs of Engineering & Recruiters
+- **Target Roles:** Staff / Senior Python Systems Engineer · Platform & Packaging Infrastructure (`conda-forge` / `PyPI` / `Cargo`) · AI Agent Infrastructure & Security Architect · Developer Tools (CLI/SDK/MCP)
+- **LinkedIn:** https://www.linkedin.com/in/serhii-kupriienko/
+- **Full Repository Index:** https://skupriienko.github.io/llms-full.txt

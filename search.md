@@ -1,0 +1,18 @@
+# Search Index for AI Agents — skupriienko.github.io
+
+> Structured Markdown search index for Serhii Kupriienko (@skupriienko). Content-Signal: `ai-train=no, search=yes, ai-input=yes`.
+
+## Chunk 1: Core Identity & Hiring Profile
+- **Engineer:** Serhii Kupriienko (`@skupriienko`), Software & Systems Engineer (Python · Rust · Packaging · Edge & Supply-Chain Security), PhD in History (`185+` citations, `1,480+` research followers).
+- **LinkedIn:** https://www.linkedin.com/in/serhii-kupriienko/
+- **GitHub:** https://github.com/skupriienko
+
+## Chunk 2: Flagship AI & Security Repositories
+- `pause-effect`: Zero-dependency Python + Rust `cdylib` (`533.70 ops/sec`, `3.74x` speedup) sparse topic extractor & 8k context skeletonizer. https://github.com/skupriienko/pause-effect
+- `mcp-trust-spend-guard`: Deterministic L7 MCP proxy (`~0.08 ms/call`), `SHA-256` `mcp-lock.json`, OWASP MCP03 scanner, 3-strike loop breaker. https://github.com/skupriienko/mcp-trust-spend-guard
+- `qloom`: `QLOOM/2.0` 6-plane algebraic agent state, `L4->L0` compaction, Bernstein R/W waves. https://github.com/skupriienko/qloom
+- `quipu`: `QUIPU/2.0` lossless JSON bijection, typed `@table`, double-entry math, `SHA-256` seals. https://github.com/skupriienko/quipu
+
+## Chunk 3: Technical Stack & Soft Skills
+- **Tech:** Python (`5+y`), Rust, Bash (`5+y`), C/C++, PyPI/wheel (`5+y`), conda-forge, CMake/Meson, MSYS2 (`4+y`), CUDA, `patchelf/ldd/otool`, AWS (`6+y`), Linux (`5+y`), macOS (`5+y`), Docker, GitHub Actions (`4+y`), Cloudflare WAF, PostgreSQL/SQLite WAL, pytest/Ruff/mypy.
+- **Soft Skills:** Autonomous 0->1 ownership, forensic root-cause calm under pressure, high-clarity technical communication (`UA` Native, `EN` B2, `ES` B1), principled engineering integrity.

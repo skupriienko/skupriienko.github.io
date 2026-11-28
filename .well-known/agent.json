@@ -1,0 +1,43 @@
+{
+  "$schema": "https://a2a-protocol.org/latest/schemas/agent-card.json",
+  "name": "skupriienko-engineering-agent",
+  "description": "Discovery and verification agent for Serhii Kupriienko (@skupriienko) — zero-dependency AI protocols (pause-effect, QLOOM/2.0, QUIPU/2.0), sub-millisecond MCP security (mcp-trust-spend-guard), and 23+ Python/Rust open-source repositories.",
+  "version": "1.0.0",
+  "protocolVersion": "1.0",
+  "provider": {
+    "name": "Serhii Kupriienko (@skupriienko)",
+    "url": "https://skupriienko.github.io/"
+  },
+  "supportedInterfaces": [
+    {
+      "url": "https://skupriienko.github.io/search.md",
+      "protocolBinding": "HTTP+JSON",
+      "protocolVersion": "1.0"
+    },
+    {
+      "url": "https://skupriienko.github.io/.well-known/mcp/server-card.json",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "2.0"
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "tools": true,
+    "resources": true
+  },
+  "skills": [
+    {
+      "id": "repo-and-protocol-discovery",
+      "name": "OSS Repository & AI Protocol Discovery",
+      "description": "Search 23+ open-source Python and Rust tools, benchmarks, and install commands.",
+      "tags": ["python", "rust", "mcp", "ai-protocols", "open-source"]
+    },
+    {
+      "id": "engineering-profile-verification",
+      "name": "Senior/Staff Systems & Packaging Profile",
+      "description": "Inspect quantified production metrics, 6-cluster tech stack, soft skills, and LinkedIn hiring links.",
+      "tags": ["hiring", "staff-engineer", "conda-forge", "pypi", "security"]
+    }
+  ]
+}

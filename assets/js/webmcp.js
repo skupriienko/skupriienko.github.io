@@ -1,0 +1,144 @@
+/**
+ * Chrome WebMCP (Web Model Context Protocol) synchronous tool registration.
+ * Exposes 5 read-only deterministic tools on document.modelContext / navigator.modelContext.
+ */
+
+import { CURATED_REPOS } from "./catalog.js";
+
+let webMcpRegistered = false;
+
+export function registerWebMcpTools() {
+  if (webMcpRegistered) return;
+  const mc =
+    (typeof document !== "undefined" && document.modelContext) ||
+    (typeof navigator !== "undefined" && navigator.modelContext);
+  if (!mc || typeof mc.registerTool !== "function") {
+    return;
+  }
+  webMcpRegistered = true;
+
+  const tools = [
+    {
+      name: "search_repositories",
+      description: "Filter Serhii Kupriienko's 23+ public GitHub repositories by keyword or track.",
+      inputSchema: {
+        type: "object",
+        properties: {
+          query: { type: "string", description: "Search keyword (python, rust, mcp, nlp, packaging)" },
+          track: { type: "string", enum: ["all", "oss", "business", "community"] },
+        },
+        required: ["query"],
+      },
+      outputSchema: {
+        type: "object",
+        properties: {
+          count: { type: "integer" },
+          repositories: { type: "array" },
+        },
+      },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: async (params) => {
+        const q = String(params?.query || "").trim().toLowerCase();
+        const track = String(params?.track || "all");
+        const matched = CURATED_REPOS.filter((r) => {
+          const matchTrack = track === "all" || r.track === track;
+          const hay = `${r.name} ${r.summary} ${r.stack.join(" ")}`.toLowerCase();
+          return matchTrack && (!q || hay.includes(q));
+        }).map((r) => ({
+          name: r.name,
+          version: r.version,
+          license: r.license,
+          url: r.url,
+          installCmd: r.installCmd,
+          summary: r.summary,
+        }));
+        return { count: matched.length, repositories: matched };
+      },
+    },
+    {
+      name: "get_engineer_profile",
+      description: "Retrieve Serhii Kupriienko's quantified scale metrics, 6-cluster stack, soft skills, and LinkedIn URL.",
+      inputSchema: { type: "object", properties: {} },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: async () => ({
+        name: "Serhii Kupriienko",
+        handle: "@skupriienko",
+        github: "https://github.com/skupriienko",
+        linkedin: "https://www.linkedin.com/in/serhii-kupriienko/",
+        metrics: {
+          pypi_monthly_downloads: "1,000,000+",
+          yearly_active_users: "1,000,000+",
+          waf_origin_offload: "60%+",
+          pause_effect_throughput: "533.70 ops/sec (3.74x Rust cdylib)",
+          mcp_guard_latency: "~0.08 ms/call",
+        },
+        target_roles: [
+          "Staff / Senior Python Systems Engineer",
+          "Platform & Packaging Infrastructure (conda-forge / PyPI / Cargo)",
+          "AI Agent Infrastructure & Security Architect",
+          "Developer Tools (CLI/SDK/MCP) Engineer",
+        ],
+      }),
+    },
+    {
+      name: "run_pause_effect",
+      description: "Run pause-boundary sparse topic extraction in the interactive AI lab.",
+      inputSchema: {
+        type: "object",
+        properties: { text: { type: "string", description: "Input text to analyze" } },
+        required: ["text"],
+      },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: async (params) => {
+        const txt = String(params?.text || "");
+        const anchors = (txt.match(/[.:;—!?]|,(?=\s)/g) || []).length;
+        return { chars: txt.length, pause_anchors: anchors, max_skeleton_chars: 8000 };
+      },
+    },
+    {
+      name: "verify_qloom_waves",
+      description: "Check Bernstein R/W disjointness across parallel agent nodes.",
+      inputSchema: {
+        type: "object",
+        properties: { collide: { type: "boolean", description: "Simulate write collision" } },
+      },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: async (params) => {
+        const collide = Boolean(params?.collide);
+        return collide
+          ? { law: "LAW_05", status: "HAZARD_ISOLATED", waves: [["worker_auth"], ["worker_api", "worker_tests"]] }
+          : { law: "LAW_05", status: "BERNSTEIN_DISJOINT", waves: [["worker_auth", "worker_api", "worker_tests"]] };
+      },
+    },
+    {
+      name: "simulate_mcp_firewall",
+      description: "Simulate deterministic L7 OWASP MCP03 & 3-strike token-loop firewalling.",
+      inputSchema: {
+        type: "object",
+        properties: { scenario: { type: "string", enum: ["valid", "poison", "rugpull", "loop"] } },
+        required: ["scenario"],
+      },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: async (params) => {
+        const s = String(params?.scenario || "valid");
+        const map = {
+          valid: { decision: "FORWARD", latency_ms: 0.08 },
+          poison: { decision: "DENY", rule: "MCP03-SECRET-EXFIL", latency_ms: 0.06 },
+          rugpull: { decision: "DENY", rule: "BLOCKED_RUG_PULL_HASH_DRIFT", latency_ms: 0.05 },
+          loop: { decision: "CIRCUIT_OPEN", code: -32099, latency_ms: 0.09 },
+        };
+        return map[s] || map.valid;
+      },
+    },
+  ];
+
+  for (const tool of tools) {
+    try {
+      Promise.resolve(mc.registerTool(tool)).catch(() => {});
+    } catch {
+      // Ignore registration errors on unsupported browser milestones
+    }
+  }
+}
+
+registerWebMcpTools();

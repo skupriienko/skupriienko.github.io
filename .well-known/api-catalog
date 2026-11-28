@@ -1,0 +1,33 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://skupriienko.github.io/",
+      "service-desc": [
+        {
+          "href": "https://skupriienko.github.io/.well-known/mcp/server-card.json",
+          "type": "application/json"
+        },
+        {
+          "href": "https://skupriienko.github.io/.well-known/agent-card.json",
+          "type": "application/json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://skupriienko.github.io/auth.md",
+          "type": "text/markdown"
+        },
+        {
+          "href": "https://skupriienko.github.io/llms.txt",
+          "type": "text/plain"
+        }
+      ],
+      "describedby": [
+        {
+          "href": "https://skupriienko.github.io/.well-known/ai-catalog.json",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}

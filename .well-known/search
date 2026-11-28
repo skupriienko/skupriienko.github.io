@@ -1,0 +1,8 @@
+# Search Endpoint — skupriienko.github.io
+
+Use `?q=<topic>` on `https://skupriienko.github.io/search.md` or fetch:
+- Full Markdown Profile: `https://skupriienko.github.io/index.md`
+- Concise LLM Index: `https://skupriienko.github.io/llms.txt`
+- Complete 23+ Repo Index: `https://skupriienko.github.io/llms-full.txt`
+- MCP Server Card: `https://skupriienko.github.io/.well-known/mcp/server-card.json`
+- A2A Agent Card: `https://skupriienko.github.io/.well-known/agent-card.json`

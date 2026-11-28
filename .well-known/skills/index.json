@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "zero-dep-ai-protocols",
+      "type": "skill-md",
+      "description": "Use pause-effect, QLOOM/2.0, and QUIPU/2.0 zero-dependency Python/Rust protocols for sparse extraction, 8k compaction, Bernstein waves, and SHA-256 provenance.",
+      "url": "https://skupriienko.github.io/.well-known/agent-skills/zero-dep-ai-protocols/SKILL.md",
+      "digest": "sha256:18f1a30df38e6a5e3bd4b58daa1e8eae3594afdacfa594d8eec55c0ed4d772c8"
+    },
+    {
+      "name": "mcp-security-hardening",
+      "type": "skill-md",
+      "description": "Harden Model Context Protocol servers against OWASP MCP03:2025 tool poisoning, schema rug-pulls, and runaway token loops using mcp-trust-spend-guard.",
+      "url": "https://skupriienko.github.io/.well-known/agent-skills/mcp-security-hardening/SKILL.md",
+      "digest": "sha256:aa7bc2fe6b09a24659e22c15d9d2c1be2f4fbbc006bec8cdd4fd4ca5dff927c1"
+    },
+    {
+      "name": "skupriienko-portfolio-lookup",
+      "type": "skill-md",
+      "description": "Query Serhii Kupriienko's 23+ public GitHub repositories, quantified engineering metrics, 6-cluster tech stack, and LinkedIn hiring profile.",
+      "url": "https://skupriienko.github.io/.well-known/agent-skills/skupriienko-portfolio-lookup/SKILL.md",
+      "digest": "sha256:8dac5f6e4af0e852b9e87c4ee40b96da3bb94bcbd1a05a9b89c11ba32354c7b6"
+    }
+  ]
+}
