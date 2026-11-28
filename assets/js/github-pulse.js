@@ -1,9 +1,11 @@
 /**
  * Live GitHub API pulse with 8s AbortController timeout, 15-min sessionStorage cache,
- * and automatic discovery of newly published public repositories.
+ * native <progress> telemetry (zero inline CSSOM mutations), and strict slug/URL validation.
  */
 
-const CACHE_KEY = "skupriienko_gh_pulse_v1";
+import { isValidRepoSlug, isValidSkupriienkoRepoUrl, safeJsonParse } from "./security.js";
+
+const CACHE_KEY = "skupriienko_gh_pulse_v2";
 const CACHE_TTL_MS = 15 * 60 * 1000;
 const TARGET_STARS = 10000;
 const TARGET_DATE = new Date("2027-07-01T00:00:00Z");
@@ -37,7 +39,7 @@ export function applyStarTelemetry(totalStars, publicRepoCount, lang = "en") {
 
   const pct = Math.min(100, Math.max(1.5, (totalStars / TARGET_STARS) * 100));
   if (progressBar) {
-    progressBar.style.width = `${pct.toFixed(1)}%`;
+    progressBar.value = Math.min(TARGET_STARS, Math.max(150, totalStars));
   }
   if (goalText) {
     goalText.textContent =
@@ -51,8 +53,8 @@ export async function fetchGitHubPulse(curatedRepos) {
   try {
     const cachedRaw = window.sessionStorage.getItem(CACHE_KEY);
     if (cachedRaw) {
-      const cached = JSON.parse(cachedRaw);
-      if (Date.now() - cached.savedAt < CACHE_TTL_MS) {
+      const cached = safeJsonParse(cachedRaw);
+      if (cached && Date.now() - cached.savedAt < CACHE_TTL_MS && Array.isArray(cached.data?.repos)) {
         return cached.data;
       }
     }
@@ -73,16 +75,20 @@ export async function fetchGitHubPulse(curatedRepos) {
     if (!resp.ok) {
       throw new Error(`HTTP ${resp.status}`);
     }
-    const items = await resp.json();
+    const rawBody = await resp.text();
+    const items = safeJsonParse(rawBody);
     if (!Array.isArray(items)) {
       throw new Error("Invalid API shape");
     }
 
-    const byName = new Map(items.map((r) => [r.name.toLowerCase(), r]));
+    const byName = new Map();
     let totalStars = 0;
     for (const r of items) {
-      if (!r.private) {
-        totalStars += Number(r.stargazers_count || 0);
+      if (r && typeof r.name === "string" && isValidRepoSlug(r.name)) {
+        byName.set(r.name.toLowerCase(), r);
+        if (!r.private) {
+          totalStars += Number(r.stargazers_count || 0);
+        }
       }
     }
 
@@ -97,12 +103,18 @@ export async function fetchGitHubPulse(curatedRepos) {
       };
     });
 
-    // Surface newly published public repositories automatically if pushed after initial curation
     const knownNames = new Set(curatedRepos.map((c) => c.name.toLowerCase()));
     const ignoredMeta = new Set(["skupriienko", "skupriienko.github.io"]);
     for (const live of items) {
-      const lname = String(live.name || "").toLowerCase();
-      if (!live.private && !knownNames.has(lname) && !ignoredMeta.has(lname) && Number(live.stargazers_count || 0) >= 0) {
+      if (!live || typeof live.name !== "string") continue;
+      const lname = live.name.toLowerCase();
+      if (
+        !live.private &&
+        !knownNames.has(lname) &&
+        !ignoredMeta.has(lname) &&
+        isValidRepoSlug(live.name) &&
+        isValidSkupriienkoRepoUrl(live.html_url)
+      ) {
         if (live.pushed_at && live.pushed_at > "2026-11-27T00:00:00Z") {
           merged.push({
             name: live.name,
@@ -114,7 +126,7 @@ export async function fetchGitHubPulse(curatedRepos) {
             forks: Number(live.forks_count || 0),
             updatedAt: live.pushed_at,
             featuredRank: 99,
-            stack: [live.language || "Python", ...(live.topics || []).slice(0, 2)],
+            stack: [live.language || "Python", ...(Array.isArray(live.topics) ? live.topics.slice(0, 2) : [])],
             summary: live.description || "Newly published repository on GitHub.",
             summaryUk: live.description || "Нещодавно опублікований репозиторій на GitHub.",
             installCmd: `pip install "git+https://github.com/skupriienko/${live.name}.git"`,
@@ -127,7 +139,7 @@ export async function fetchGitHubPulse(curatedRepos) {
     const result = {
       repos: merged,
       totalStars,
-      publicCount: items.filter((r) => !r.private).length,
+      publicCount: items.filter((r) => r && !r.private).length,
     };
 
     try {

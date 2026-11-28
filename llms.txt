@@ -14,7 +14,8 @@
 - [qloom](https://github.com/skupriienko/qloom): `QLOOM/2.0` (`.qloom`) 6-plane algebraic agent state and handoff dialect with lossless `L4->L0` compaction, Bernstein race-free parallel wave planning, and SHA-256 knot seals (MIT).
 - [quipu](https://github.com/skupriienko/quipu): `QUIPU/2.0` (`.quipu`) structured data standard with 100% JSON bijection, typed `@table` grids, inline double-entry math (`^sum`, `^net`), `T0–T3` taint tiers, and SHA-256 seals (MIT).
 
-## Core Specializations
-- Python (`asyncio`, `FastAPI`, `Pandas`, strict typing, `ruff`, `mypy`, `pytest`) & Rust (`cdylib`, `std`-only CLI data planes)
-- Cross-platform packaging (`PyPI`, `conda-forge` / `conda-build`, `Cargo`, `CMake`, `Meson`, ABI diagnostics)
-- Edge & Linux resilience (`Cloudflare WAF` & Bot Management, `Nginx`, `PostgreSQL`, `MariaDB`, `KVM/QEMU`)
+## Core Specializations & Quantified Proof
+- **Scale:** `1,000,000+` monthly PyPI SDK downloads, `1,000,000+` yearly active platform users, `60%+` origin scraper traffic offloaded at the Cloudflare WAF edge
+- **Languages & Packaging:** Python (`asyncio`, `FastAPI`, `Pydantic`, `Pandas`, `ruff`, `mypy`, `pytest`), Rust (`cdylib`, `std`-only CLI), `PyPI`/`wheel`, `conda-forge`/`conda-build`, `Cargo`, `CMake`/`Meson`/`CUDA`, ABI diagnostics (`patchelf`, `nm`, `ldd`, `otool`, `dumpbin`)
+- **Edge, Cloud & Security:** `AWS` (6+ yrs), `Linux` (5+ yrs), `macOS` (5+ yrs), `Windows/MSYS2` (4+ yrs), `Cloudflare WAF`, `PostgreSQL`, `MariaDB`, `SQLite WAL`, `OWASP MCP03`, `SHA-384` SRI, `CSP default-src 'none'`
+- **Cognitive Foundation:** PhD in History (`185+` scholarly citations, `1,480+` international research followers), Incan *Quipu* source corpus builder, encyclopedic ontology architect

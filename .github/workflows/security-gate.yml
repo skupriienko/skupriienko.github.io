@@ -1,0 +1,82 @@
+name: Security & Integrity Gate
+
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  verify-static-security:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify strict CSP, SRI SHA-384 digests, zero-XSS JS, and HTML5 balance
+        run: |
+          python - <<'PY'
+          import base64
+          import hashlib
+          import re
+          from html.parser import HTMLParser
+          from pathlib import Path
+
+          root = Path(".")
+          html = (root / "index.html").read_text(encoding="utf-8")
+
+          voids = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+          stack = []
+          csp_list = []
+          sri_targets = []
+
+          class AuditParser(HTMLParser):
+              def handle_starttag(self, tag, attrs):
+                  t = tag.lower()
+                  if t not in voids:
+                      stack.append(t)
+                  amap = {k.lower(): (v or "") for k, v in attrs}
+                  assert "style" not in amap, f"Inline style= found on <{t}>"
+                  for k in amap:
+                      assert not k.startswith("on"), f"Inline event {k} found on <{t}>"
+                  if t == "meta" and amap.get("http-equiv", "").lower() == "content-security-policy":
+                      csp_list.append(amap.get("content", ""))
+                  if t == "link" and amap.get("rel") in {"stylesheet", "modulepreload"}:
+                      sri_targets.append((amap.get("href", ""), amap.get("integrity", "")))
+                  if t == "script" and amap.get("type") == "module":
+                      sri_targets.append((amap.get("src", ""), amap.get("integrity", "")))
+
+              def handle_endtag(self, tag):
+                  t = tag.lower()
+                  if t in voids:
+                      return
+                  assert stack and stack[-1] == t, f"Unbalanced tag </{t}>"
+                  stack.pop()
+
+          AuditParser().feed(html)
+          assert not stack, f"Unclosed tags: {stack}"
+          assert csp_list and "default-src 'none'" in csp_list[0], "Missing strict CSP default-src 'none'"
+          assert "unsafe-inline" not in csp_list[0] and "unsafe-eval" not in csp_list[0]
+          assert "require-trusted-types-for 'script'" in csp_list[0]
+
+          assert len(sri_targets) >= 9, f"Expected >= 9 SRI targets, got {len(sri_targets)}"
+          for rel_path, integrity in sri_targets:
+              data = (root / rel_path).read_bytes()
+              expected = "sha384-" + base64.b64encode(hashlib.sha384(data).digest()).decode("ascii")
+              assert integrity == expected, f"SRI mismatch on {rel_path}: {integrity} != {expected}"
+
+          banned_js = re.compile(r"\.(?:innerHTML|outerHTML|insertAdjacentHTML|style)\b|document\.write\s*\(|\beval\s*\(")
+          for js_file in (root / "assets" / "js").glob("*.js"):
+              txt = js_file.read_text(encoding="utf-8")
+              assert not banned_js.search(txt), f"Unsafe pattern in {js_file}"
+
+          print("Security gate PASSED:", len(sri_targets), "SRI-verified assets")
+          PY

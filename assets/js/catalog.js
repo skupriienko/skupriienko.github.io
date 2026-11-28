@@ -4,7 +4,7 @@
  * pre-release verification pipeline entry.
  */
 
-export const CURATED_REPOS = [
+export const CURATED_REPOS = Object.freeze([
   {
     name: "pause-effect",
     track: "oss",
@@ -419,9 +419,9 @@ export const CURATED_REPOS = [
     installCmd: "git clone https://github.com/skupriienko/pyxtract.git",
     url: "https://github.com/skupriienko/pyxtract",
   },
-];
+]);
 
-export const PRERELEASE_CARD = {
+export const PRERELEASE_CARD = Object.freeze({
   name: "Next-Wave Commercial & Open-Core Gateways",
   nameUk: "Наступна хвиля Open-Core шлюзів (Pre-Release)",
   track: "business",
@@ -434,4 +434,4 @@ export const PRERELEASE_CARD = {
   summaryUk:
     "Двоконтурні шлюзи на Python + Rust для захисту від вибуху кардинальності метрик, ідемпотентності білінгу, ремонту дрейфу OpenAPI/MCP-специфікацій і комплаєнс-верифікації проходять фінальні гейти TDD та пакування перед публічним релізом на GitHub.",
   url: "https://github.com/skupriienko?tab=repositories",
-};
+});

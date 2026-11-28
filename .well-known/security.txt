@@ -1,0 +1,5 @@
+Contact: https://github.com/skupriienko/skupriienko.github.io/security/advisories/new
+Expires: 2027-11-28T00:00:00.000Z
+Preferred-Languages: en, uk
+Canonical: https://skupriienko.github.io/.well-known/security.txt
+Policy: https://github.com/skupriienko/skupriienko.github.io#security

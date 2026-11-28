@@ -2,6 +2,7 @@
 
 Canonical URL: https://skupriienko.github.io/
 GitHub: https://github.com/skupriienko
+Quantified Track Record: 1,000,000+ monthly PyPI SDK downloads · 1,000,000+ yearly active platform users · 60%+ origin scraper traffic offloaded via WAF · 533.70 ops/sec zero-GPU sparse extraction · ~0.08 ms L7 MCP firewall overhead
 
 ---
 

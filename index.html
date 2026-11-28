@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://avatars.githubusercontent.com; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src https://api.github.com; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Serhii Kupriienko — Zero-Dependency AI Protocols, Sub-ms MCP Security &amp; Python/Rust Systems</title>
-  <meta name="description" content="Engineering showcase and interactive AI protocol lab by Serhii Kupriienko (@skupriienko). Explore pause-effect, QLOOM/2.0, QUIPU/2.0, mcp-trust-spend-guard, and 23+ open-source Python &amp; Rust tools.">
+  <meta name="description" content="Engineering showcase and interactive AI protocol lab by Serhii Kupriienko (@skupriienko). 1M+/mo PyPI SDK downloads, 1M+/yr active platform users, pause-effect, QLOOM/2.0, QUIPU/2.0, mcp-trust-spend-guard.">
   <meta name="author" content="Serhii Kupriienko">
   <meta name="theme-color" content="#090B0E">
   <link rel="canonical" href="https://skupriienko.github.io/">
@@ -14,7 +15,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://skupriienko.github.io/">
   <meta property="og:title" content="Serhii Kupriienko — Zero-Dependency AI Protocols &amp; Sub-ms MCP Security">
-  <meta property="og:description" content="Try pause-effect, QLOOM/2.0 Bernstein wave planning, and OWASP MCP03 L7 firewalling live in your browser. 23+ open-source Python &amp; Rust repositories.">
+  <meta property="og:description" content="1M+/mo PyPI downloads, 1M+/yr users, 60%+ WAF offload. Try pause-effect, QLOOM/2.0, and OWASP MCP03 firewalling live in your browser.">
   <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -24,10 +25,15 @@
   <meta name="twitter:description" content="Interactive browser lab for pause-effect, QLOOM/2.0, QUIPU/2.0, and mcp-trust-spend-guard. Road to 10,000 GitHub Stars.">
   <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Unbounded:wght@500;700;800&display=swap">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/fonts.css" integrity="sha384-jrZ3FngOLD77pDd8OS0LVnC/71UIRSVydR+gsUTMolyiOdHCGfTjLCK9XcJl9E4f" crossorigin="anonymous">
+  <link rel="stylesheet" href="assets/css/styles.css" integrity="sha384-v+mdxsNQ5HdWtyZ+kXAwoBydrBYJ5hS1HPKMPtcJSes60ClkEtfGB8ECrsppy0tP" crossorigin="anonymous">
+  <link rel="modulepreload" href="assets/js/main.js" integrity="sha384-sQ4kOVqv0RF80c/pKPpQbuy7mGN9gweI/9c24MNfM2XI6tJgVl9ZidyiTcTXrqIm" crossorigin="anonymous">
+  <link rel="modulepreload" href="assets/js/catalog.js" integrity="sha384-03Zd65bw131X14lSCXvKdhwPmEJ2SamucU5t3N05R/XI+rcD9cNiWfafOUsaqW2L" crossorigin="anonymous">
+  <link rel="modulepreload" href="assets/js/i18n.js" integrity="sha384-SRfC4wyYpKPmUJUTEm82AHgGElL0f0ehJcUnE1W1/pu92oRMxvWcWczfhxiYBhkW" crossorigin="anonymous">
+  <link rel="modulepreload" href="assets/js/playground.js" integrity="sha384-wg26rbVyqdDzQLYjYAGq774XgD7oYVBxboM1lvLm+qRJcW3pd+osp8t6X6tDUg04" crossorigin="anonymous">
+  <link rel="modulepreload" href="assets/js/github-pulse.js" integrity="sha384-y8yrFw6lcWNHcOpDm8LKYF435wpPR6jbSb+2oXIqrnLTGfFqkFSN40rFScSC5yie" crossorigin="anonymous">
+  <link rel="modulepreload" href="assets/js/command-palette.js" integrity="sha384-ySGge5YOp59D/h9oP4mAnVCOA/jPXFxdWU88TVzWq1F8jbB6mxUKekTiOZdfpAHc" crossorigin="anonymous">
+  <link rel="modulepreload" href="assets/js/security.js" integrity="sha384-4VhdXhqGCIBMbBHh56+BJuCzFJbBlVEjMx16pT/RDBGOvtwaIe8LjXFhK/8fLWt2" crossorigin="anonymous">
 </head>
 <body>
   <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to main content</a>
@@ -43,7 +49,7 @@
         <li><a href="#flagships" data-i18n="navFlagships">Flagships</a></li>
         <li><a href="#ai-lab" data-i18n="navLab">Live AI Lab</a></li>
         <li><a href="#ecosystem" data-i18n="navEcosystem">Ecosystem (23+)</a></li>
-        <li><a href="#systems-track" data-i18n="navSystems">Systems Track</a></li>
+        <li><a href="#skills-mind" data-i18n="navSkillsMind">Skills &amp; Mind</a></li>
         <li><a href="#theses-media" data-i18n="navTheses">Theses &amp; Media</a></li>
       </ul>
 
@@ -70,10 +76,10 @@
     <section id="top" class="hero-section">
       <div class="hero-backdrop" aria-hidden="true"></div>
       <div class="hero-inner">
-        <p class="hero-kicker" data-i18n="heroKicker">PYTHON · RUST · AI PROTOCOLS · EDGE &amp; SUPPLY-CHAIN SECURITY</p>
+        <p class="hero-kicker" data-i18n="heroKicker">PYTHON · RUST · AI PROTOCOLS · CROSS-PLATFORM PACKAGING · EDGE &amp; SUPPLY-CHAIN SECURITY</p>
         <h1 class="hero-title" data-i18n="heroTitle">Zero-dependency AI protocols, sub-millisecond MCP security, and reproducible Python &amp; Rust systems.</h1>
         <p class="hero-subtitle" data-i18n="heroSubtitle">
-          Software &amp; Systems Engineer (History PhD turned infrastructure architect) operating 1M+ annual-user production pipelines and shipping deterministic open standards that replace brittle LLM glue code with verifiable guarantees.
+          Software &amp; Systems Engineer (History PhD turned infrastructure architect) scaling PyPI SDKs to 1,000,000+ monthly downloads, hardening 1,000,000+ annual-user platforms, and shipping deterministic open standards.
         </p>
         <div class="hero-ctas">
           <a class="btn-primary" href="#ai-lab" data-i18n="heroCtaLab">Launch Interactive AI Lab ↓</a>
@@ -84,22 +90,34 @@
         </div>
       </div>
 
-      <div class="telemetry-strip" aria-label="Engineering benchmarks and live repository metrics">
-        <div class="metric-cell">
-          <span class="metric-value" id="metric-repos">29+</span>
-          <span class="metric-label" data-i18n="metricRepos">Public Repositories</span>
+      <div id="proof-numbers" class="telemetry-strip" aria-label="Quantified engineering proof and live metrics">
+        <div class="metric-cell metric-proof">
+          <span class="metric-value">1,000,000+ / mo</span>
+          <span class="metric-label" data-i18n="metricPyPi">Monthly PyPI SDK Downloads</span>
+        </div>
+        <div class="metric-cell metric-proof">
+          <span class="metric-value">1,000,000+ / yr</span>
+          <span class="metric-label" data-i18n="metricUsers">Yearly Active Platform Users</span>
         </div>
         <div class="metric-cell">
-          <span class="metric-value">0 Deps</span>
-          <span class="metric-label" data-i18n="metricDeps">Core Protocol Runtime</span>
+          <span class="metric-value">60%+ Offloaded</span>
+          <span class="metric-label" data-i18n="metricWaf">Origin Scraper Traffic Offloaded</span>
         </div>
         <div class="metric-cell">
-          <span class="metric-value">3.74x</span>
-          <span class="metric-label" data-i18n="metricRust">Rust C-ABI Acceleration</span>
+          <span class="metric-value">533.70 ops/s</span>
+          <span class="metric-label" data-i18n="metricRust">Zero-GPU Sparse Extraction</span>
         </div>
         <div class="metric-cell">
-          <span class="metric-value">&lt;0.11 ms</span>
+          <span class="metric-value">~0.08 ms / call</span>
           <span class="metric-label" data-i18n="metricLatency">L7 MCP Firewall Overhead</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-value">3 OS × Multi-Arch</span>
+          <span class="metric-label" data-i18n="metricPlatforms">Linux · macOS · Windows/MSYS2</span>
+        </div>
+        <div class="metric-cell">
+          <span class="metric-value">8+ Yrs Breadth</span>
+          <span class="metric-label" data-i18n="metricBreadth">E-Com 8y · ML 5y · Ed 4y · Sec 4y</span>
         </div>
         <div class="metric-cell metric-goal">
           <span class="metric-value" id="metric-stars">145 / 10,000 ★</span>
@@ -119,15 +137,15 @@
 
     <section id="flagships" class="section-block">
       <div class="section-head">
-        <h2 class="section-title" data-i18n="flagshipsTitle">Flagship Architecture &amp; Open Standards</h2>
-        <p class="section-lead" data-i18n="flagshipsLead">Engineered to eliminate context rot, prompt-injection escalation, multi-agent race conditions, and runaway token spend.</p>
+        <h2 class="section-title" data-i18n="flagshipsTitle">Highest-Potential Breakthroughs &amp; Open Standards</h2>
+        <p class="section-lead" data-i18n="flagshipsLead">Top four flagship bets engineered to eliminate context rot, prompt-injection escalation, multi-agent race conditions, and runaway token spend.</p>
       </div>
 
       <div class="bento-grid" id="bento-grid">
         <article class="bento-card span-8-2 card-highlight" data-lenses="all ai-protocols python-rust nlp-data">
           <div class="card-meta-row">
-            <span class="pill pill-emerald">MIT · v2.0.0 · Python + Rust cdylib</span>
-            <span class="mono-stat">533.70 ops/sec (3.74x)</span>
+            <span class="pill pill-emerald" data-i18n="badgeTopBet1">Breakout Bet #1 · Zero-GPU NLP</span>
+            <span class="mono-stat">MIT · v2.0.0 · 533.70 ops/sec (3.74x)</span>
           </div>
           <h3>pause-effect</h3>
           <p data-i18n="bentoPauseDesc">
@@ -152,12 +170,12 @@
 
         <article class="bento-card span-4-2 card-security" data-lenses="all appsec-finops ai-protocols python-rust">
           <div class="card-meta-row">
-            <span class="pill pill-amber">Open-Core · Apache-2.0 (&lt;200 Free)</span>
-            <span class="mono-stat">~0.08 ms/call</span>
+            <span class="pill pill-amber" data-i18n="badgeTopBet2">Breakout Bet #2 · Enterprise AI Sec</span>
+            <span class="mono-stat">Apache-2.0 (&lt;200 Free) · ~0.08 ms/call</span>
           </div>
           <h3>mcp-trust-spend-guard</h3>
           <p data-i18n="bentoGuardDesc">
-            Drop-in deterministic L7 MCP Proxy &amp; security gateway. Enforces SHA-256 mcp-lock.json schema pinning, OWASP MCP03:2025 anti-poisoning scans, STDIO stream sanitization, and a 3-strike no-progress token-loop circuit breaker.
+            Drop-in deterministic L7 MCP Proxy &amp; security gateway (~0.08 ms/call). Enforces SHA-256 mcp-lock.json schema pinning, OWASP MCP03:2025 anti-poisoning scans, STDIO stream sanitization, and a 3-strike no-progress token-loop circuit breaker.
           </p>
           <ul class="compact-list">
             <li>CVE-2025-54136 Schema Rug-Pull Defense</li>
@@ -171,10 +189,10 @@
           </div>
         </article>
 
-        <article class="bento-card span-6-1" data-lenses="all ai-protocols python-rust">
+        <article class="bento-card span-6-1 card-highlight" data-lenses="all ai-protocols python-rust">
           <div class="card-meta-row">
-            <span class="pill pill-emerald">MIT · QLOOM/2.0 (.qloom)</span>
-            <span class="mono-stat">10 Static Laws · MCP</span>
+            <span class="pill pill-emerald" data-i18n="badgeTopBet3">Breakout Bet #3 · Agent State</span>
+            <span class="mono-stat">MIT · QLOOM/2.0 · 10 Static Laws</span>
           </div>
           <h3>qloom</h3>
           <p data-i18n="bentoQloomDesc">
@@ -187,10 +205,10 @@
           </div>
         </article>
 
-        <article class="bento-card span-6-1" data-lenses="all ai-protocols python-rust">
+        <article class="bento-card span-6-1 card-highlight" data-lenses="all ai-protocols python-rust">
           <div class="card-meta-row">
-            <span class="pill pill-emerald">MIT · QUIPU/2.0 (.quipu)</span>
-            <span class="mono-stat">100% JSON Bijection</span>
+            <span class="pill pill-emerald" data-i18n="badgeTopBet4">Breakout Bet #4 · Data Standard</span>
+            <span class="mono-stat">MIT · QUIPU/2.0 · 100% JSON Bijection</span>
           </div>
           <h3>quipu</h3>
           <p data-i18n="bentoQuipuDesc">
@@ -398,42 +416,103 @@
       <div class="repo-grid" id="repo-grid" aria-live="polite"></div>
     </section>
 
-    <section id="systems-track" class="section-block">
+    <section id="skills-mind" class="section-block">
       <div class="section-head">
-        <h2 class="section-title" data-i18n="systemsTitle">Systems, Packaging &amp; Edge Track Record</h2>
-        <p class="section-lead" data-i18n="systemsLead">Built on production accountability, cross-platform ABI discipline, and analytical root-cause engineering.</p>
+        <h2 class="section-title" data-i18n="skillsMindTitle">Technical Stack, Soft Skills &amp; Polymathic Horizon</h2>
+        <p class="section-lead" data-i18n="skillsMindLead">Rare convergence of low-level packaging &amp; ABI mastery, high-ownership engineering culture, and deep scholarly systems thinking.</p>
       </div>
 
-      <div class="pillars-grid">
+      <h3 class="sub-section-title" data-i18n="techStackHeading">6-Cluster Technical Arsenal</h3>
+      <div class="clusters-grid">
         <article class="pillar-card">
-          <span class="pillar-tag">01 / PACKAGING &amp; ABI</span>
-          <h3 data-i18n="pillar1Title">Cross-Platform Builds &amp; Ecosystems</h3>
-          <p data-i18n="pillar1Desc">
-            Deep expertise across PyPI wheels, conda-forge / conda-build, and Cargo on Linux (x86_64/ARM64), macOS, and Windows/MSYS2—resolving Python minor-version migrations, CUDA build matrices, CMake/Meson linkages, and ABI stability (ldd, otool, patchelf, dumpbin).
-          </p>
+          <span class="pillar-tag">CLUSTER 01</span>
+          <h4 data-i18n="techCluster1Title">1. Languages &amp; Systems Core</h4>
+          <p data-i18n="techCluster1Body">Python (5+ yrs: asyncio, FastAPI, Pydantic, Pandas, strict typing) · Rust (memory safety, zero-cost abstractions, std-only CLI &amp; cdylib FFI) · Bash scripting (5+ yrs) · C/C++</p>
         </article>
         <article class="pillar-card">
-          <span class="pillar-tag">02 / EDGE &amp; LINUX INFRA</span>
-          <h3 data-i18n="pillar2Title">1M+ User Production Resilience</h3>
-          <p data-i18n="pillar2Desc">
-            End-to-end diagnostics across DNS, Cloudflare WAF &amp; Bot Management (60%+ origin load offloaded from aggressive scrapers), Nginx reverse proxies, MariaDB/PostgreSQL, KVM/QEMU virtualization, and zero-downtime LTS upgrades.
-          </p>
+          <span class="pillar-tag">CLUSTER 02</span>
+          <h4 data-i18n="techCluster2Title">2. Packaging, Compilers &amp; ABI</h4>
+          <p data-i18n="techCluster2Body">PyPI &amp; wheel (5+ yrs) · conda-forge / conda-build · setuptools-scm · CMake / GNU Make / Meson · gcc / clang / MSVC · MSYS2 (4+ yrs) · CUDA · patchelf · nm · ldd · otool · objdump · dumpbin</p>
         </article>
         <article class="pillar-card">
-          <span class="pillar-tag">03 / ZERO-DEP CRAFT</span>
-          <h3 data-i18n="pillar3Title">Python Stdlib + Rust Data Planes</h3>
-          <p data-i18n="pillar3Desc">
-            Zero-dependency Python 3.10+ control planes paired with std-only Rust cdylib/CLI acceleration kernels, strict mypy/ruff verification, and reproducible CI/CD releases with cryptographic audit receipts.
-          </p>
+          <span class="pillar-tag">CLUSTER 03</span>
+          <h4 data-i18n="techCluster3Title">3. AI Protocols, Agents &amp; Data/NLP</h4>
+          <p data-i18n="techCluster3Body">MCP Servers &amp; L7 Gateways · AI-Agent Workflows (2.5+ yrs) · MLOps · ETL &amp; Web Data Extraction at Scale (5+ yrs) · Multilingual &amp; Ukrainian NLP</p>
         </article>
         <article class="pillar-card">
-          <span class="pillar-tag">04 / ANALYTICAL RIGOR</span>
-          <h3 data-i18n="pillar4Title">History PhD → Systems Architect</h3>
-          <p data-i18n="pillar4Desc">
-            Applying historical source criticism and forensic lineage analysis to modern software: untangling dependency graphs, taint provenance, and distributed failure modes by evidence rather than guesswork.
-          </p>
+          <span class="pillar-tag">CLUSTER 04</span>
+          <h4 data-i18n="techCluster4Title">4. Supply-Chain &amp; Edge Security</h4>
+          <p data-i18n="techCluster4Body">Vulnerability &amp; CVE Analysis (4+ yrs) · OWASP MCP03 · SHA-256/384 Lockfiles &amp; SRI · Endpoint &amp; API Security · Cloudflare WAF &amp; Bot Mitigation</p>
+        </article>
+        <article class="pillar-card">
+          <span class="pillar-tag">CLUSTER 05</span>
+          <h4 data-i18n="techCluster5Title">5. Cloud, OS &amp; Hermetic CI/CD</h4>
+          <p data-i18n="techCluster5Body">AWS (6+ yrs) · Linux (5+ yrs) · macOS (5+ yrs) · Docker Multi-Arch · GitHub Actions (4+ yrs) · PostgreSQL · MariaDB · SQLite WAL</p>
+        </article>
+        <article class="pillar-card">
+          <span class="pillar-tag">CLUSTER 06</span>
+          <h4 data-i18n="techCluster6Title">6. Verification &amp; Static Rigor</h4>
+          <p data-i18n="techCluster6Body">pytest (4+ yrs) · Ruff · mypy / Pyright · pre-commit · AST Blast-Radius &amp; Invariant Fuzzing · Classic TDD</p>
         </article>
       </div>
+
+      <h3 class="sub-section-title" data-i18n="softSkillsHeading">Engineering Soft Skills &amp; Operating Principles</h3>
+      <div class="pillars-grid">
+        <article class="pillar-card">
+          <span class="pillar-tag">SOFT SKILL 01</span>
+          <h4 data-i18n="soft1Title">Autonomous 0→1 Ownership</h4>
+          <p data-i18n="soft1Desc">End-to-end responsibility for architecture, release roadmaps, and production SLAs without micromanagement—influencing technical direction directly.</p>
+        </article>
+        <article class="pillar-card">
+          <span class="pillar-tag">SOFT SKILL 02</span>
+          <h4 data-i18n="soft2Title">Forensic Calm Under Pressure</h4>
+          <p data-i18n="soft2Desc">Hypothesis-driven root-cause diagnostics across multi-package dependency deadlocks, binary ABI breaks, and live traffic spikes.</p>
+        </article>
+        <article class="pillar-card">
+          <span class="pillar-tag">SOFT SKILL 03</span>
+          <h4 data-i18n="soft3Title">High-Clarity Communication</h4>
+          <p data-i18n="soft3Desc">Translating complex compiler, security, and architectural trade-offs into crisp specs and actionable reviews. Ukrainian (Native) · English (B2) · Spanish (B1).</p>
+        </article>
+        <article class="pillar-card">
+          <span class="pillar-tag">SOFT SKILL 04</span>
+          <h4 data-i18n="soft4Title">Principled Craft Over Chaos</h4>
+          <p data-i18n="soft4Desc">Championing deterministic builds, automated tests, and clean refactoring roadmaps over brittle shortcuts and unmanaged technical debt.</p>
+        </article>
+      </div>
+
+      <article class="polymath-panel">
+        <div class="polymath-head">
+          <div>
+            <span class="pillar-tag">COGNITIVE FOUNDATION · 185+ CITATIONS · 1,480+ RESEARCH FOLLOWERS</span>
+            <h3 data-i18n="polymathTitle">Polymathic Scale of Mind — Why These Protocols Exist</h3>
+          </div>
+        </div>
+        <p class="polymath-lead" data-i18n="polymathBody">
+          Before engineering cross-platform build matrices and AI protocols, I earned a PhD in History (185+ scholarly citations, 1,480+ international research followers), assembled one of the largest open digital source corpora on Incan Quipu systems, and authored/moderated structured encyclopedic ontologies across Law, Political Science, and Sociology. That discipline—turning chaotic historical manuscripts into verifiable knowledge graphs—directly powers my software architecture:
+        </p>
+        <div class="bridge-grid">
+          <div class="bridge-row">
+            <span class="bridge-src" data-i18n="bridgeRow1Src">Incan Quipu decimal cords &amp; top-cord checksums</span>
+            <span class="bridge-arrow">→</span>
+            <span class="bridge-dst" data-i18n="bridgeRow1Dst">QUIPU/2.0 (.quipu) — Typed tables, double-entry math &amp; SHA-256 seals</span>
+          </div>
+          <div class="bridge-row">
+            <span class="bridge-src" data-i18n="bridgeRow2Src">Andean Z/S structural spin &amp; warp/weft invariants</span>
+            <span class="bridge-arrow">→</span>
+            <span class="bridge-dst" data-i18n="bridgeRow2Dst">QLOOM/2.0 (.qloom) — 6-plane agent state &amp; Bernstein R/W wave locks</span>
+          </div>
+          <div class="bridge-row">
+            <span class="bridge-src" data-i18n="bridgeRow3Src">Prosodic philology &amp; clause end-focus structure</span>
+            <span class="bridge-arrow">→</span>
+            <span class="bridge-dst" data-i18n="bridgeRow3Dst">pause-effect — Zero-GPU 2%–8% sparse topic extraction at 533.70 ops/sec</span>
+          </div>
+          <div class="bridge-row">
+            <span class="bridge-src" data-i18n="bridgeRow4Src">Historical source criticism &amp; provenance chains</span>
+            <span class="bridge-arrow">→</span>
+            <span class="bridge-dst" data-i18n="bridgeRow4Dst">mcp-trust-spend-guard — OWASP MCP03 taint isolation &amp; WORM audit vault</span>
+          </div>
+        </div>
+      </article>
     </section>
 
     <section id="theses-media" class="section-block">
@@ -446,9 +525,7 @@
         <div class="goal-copy">
           <h3 data-i18n="goalHeading">Community Milestone: 10,000 GitHub Stars by July 1, 2027</h3>
           <p id="goal-status-text">Tracking live public stars across @skupriienko repositories. Every star helps open, zero-dependency AI standards reach more engineers.</p>
-          <div class="progress-track" aria-label="Progress toward 10,000 GitHub Stars">
-            <div class="progress-fill" id="star-progress-bar"></div>
-          </div>
+          <progress id="star-progress-bar" class="progress-native" max="10000" value="150" aria-label="Progress toward 10,000 GitHub Stars"></progress>
         </div>
         <div class="goal-quickstars">
           <a class="btn-mini" href="https://github.com/skupriienko/pause-effect" target="_blank" rel="noopener noreferrer">★ pause-effect</a>
@@ -499,10 +576,14 @@
       <div class="footer-brand">
         <strong>Serhii Kupriienko</strong> · <span class="mono-stat">@skupriienko</span>
         <p data-i18n="footerTagline">Zero-dependency AI protocols, edge &amp; supply-chain security, and reproducible Python + Rust engineering.</p>
+        <p class="security-posture-line">
+          CSP: default-src 'none' · Trusted Types: 'none' · SRI: SHA-384 · Self-Hosted Fonts · Zero Cookies
+        </p>
       </div>
       <div class="footer-links">
         <a href="https://github.com/skupriienko" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://www.linkedin.com/in/serhii-kupriienko/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href=".well-known/security.txt">security.txt</a>
         <a href="llms.txt">llms.txt</a>
         <a href="llms-full.txt">llms-full.txt</a>
         <a href="sitemap.xml">sitemap.xml</a>
@@ -523,6 +604,6 @@
 
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
 
-  <script type="module" src="assets/js/main.js"></script>
+  <script type="module" src="assets/js/main.js" integrity="sha384-sQ4kOVqv0RF80c/pKPpQbuy7mGN9gweI/9c24MNfM2XI6tJgVl9ZidyiTcTXrqIm" crossorigin="anonymous"></script>
 </body>
 </html>

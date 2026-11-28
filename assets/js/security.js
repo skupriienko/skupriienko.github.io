@@ -1,6 +1,29 @@
 /**
- * Safe DOM helpers & URL sanitizer (Zero-XSS: textContent + createElement only).
+ * Safe DOM helpers, strict URL/slug allowlists & frame check
+ * (Zero-XSS: textContent + createElement only, zero inline CSSOM mutations).
  */
+
+const REPO_SLUG_RE = /^[A-Za-z0-9._-]{1,80}$/;
+const SKUPRIIENKO_URL_RE = /^https:\/\/github\.com\/skupriienko\/[A-Za-z0-9._-]+$/;
+
+if (window.top !== window.self) {
+  document.documentElement.dataset.framed = "true";
+}
+
+export function isValidRepoSlug(name) {
+  return typeof name === "string" && REPO_SLUG_RE.test(name);
+}
+
+export function isValidSkupriienkoRepoUrl(rawUrl) {
+  return typeof rawUrl === "string" && SKUPRIIENKO_URL_RE.test(rawUrl.trim());
+}
+
+export function safeJsonParse(rawText, maxChars = 512000) {
+  if (typeof rawText !== "string" || rawText.length > maxChars) {
+    return null;
+  }
+  return JSON.parse(rawText);
+}
 
 export function sanitizeUrl(rawUrl) {
   if (typeof rawUrl !== "string") {

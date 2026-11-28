@@ -8,20 +8,24 @@ export const TRANSLATIONS = {
     navFlagships: "Flagships",
     navLab: "Live AI Lab",
     navEcosystem: "Ecosystem (23+)",
-    navSystems: "Systems Track",
+    navSkillsMind: "Skills & Mind",
     navTheses: "Theses & Media",
     navSearch: "Search",
-    heroKicker: "PYTHON · RUST · AI PROTOCOLS · EDGE & SUPPLY-CHAIN SECURITY",
+    heroKicker: "PYTHON · RUST · AI PROTOCOLS · CROSS-PLATFORM PACKAGING · EDGE & SUPPLY-CHAIN SECURITY",
     heroTitle:
       "Zero-dependency AI protocols, sub-millisecond MCP security, and reproducible Python & Rust systems.",
     heroSubtitle:
-      "Software & Systems Engineer (History PhD turned infrastructure architect) operating 1M+ annual-user production pipelines and shipping deterministic open standards that replace brittle LLM glue code with verifiable guarantees.",
+      "Software & Systems Engineer (History PhD turned infrastructure architect) scaling PyPI SDKs to 1,000,000+ monthly downloads, hardening 1,000,000+ annual-user platforms, and shipping deterministic open standards.",
     heroCtaLab: "Launch Interactive AI Lab ↓",
     heroCtaGithub: "Explore & Star on GitHub ↗",
-    metricRepos: "Public Repositories",
-    metricDeps: "Core Protocol Runtime",
-    metricRust: "Rust C-ABI Acceleration",
+    metricPyPi: "Monthly PyPI SDK Downloads",
+    metricUsers: "Yearly Active Platform Users",
+    metricWaf: "Origin Scraper Traffic Offloaded",
+    metricRust: "Zero-GPU Sparse Extraction",
     metricLatency: "L7 MCP Firewall Overhead",
+    metricPlatforms: "Linux · macOS · Windows/MSYS2",
+    metricBreadth: "E-Com 8y · ML 5y · Ed 4y · Sec 4y",
+    metricRepos: "Public Repositories",
     metricGoal: "Goal: July 1, 2027",
     lensCaption: "Audience Lens:",
     lensAll: "All Breakthroughs",
@@ -29,13 +33,17 @@ export const TRANSLATIONS = {
     lensSec: "AppSec & FinOps",
     lensSys: "Python, Rust & Packaging",
     lensNlp: "NLP & Data",
-    flagshipsTitle: "Flagship Architecture & Open Standards",
+    flagshipsTitle: "Highest-Potential Breakthroughs & Open Standards",
     flagshipsLead:
-      "Engineered to eliminate context rot, prompt-injection escalation, multi-agent race conditions, and runaway token spend.",
+      "Top four flagship bets engineered to eliminate context rot, prompt-injection escalation, multi-agent race conditions, and runaway token spend.",
+    badgeTopBet1: "Breakout Bet #1 · Zero-GPU NLP",
+    badgeTopBet2: "Breakout Bet #2 · Enterprise AI Sec",
+    badgeTopBet3: "Breakout Bet #3 · Agent State",
+    badgeTopBet4: "Breakout Bet #4 · Data Standard",
     bentoPauseDesc:
       "Prosodic & orthographic pause-boundary sparse topic extractor, zero-GPU 8k context skeletonizer, and cadence profiler. Scans only 2%–8% of tokens anchored at verified punctuation boundaries with zero runtime dependencies.",
     bentoGuardDesc:
-      "Drop-in deterministic L7 MCP Proxy & security gateway. Enforces SHA-256 mcp-lock.json schema pinning, OWASP MCP03:2025 anti-poisoning scans, STDIO stream sanitization, and a 3-strike no-progress token-loop circuit breaker.",
+      "Drop-in deterministic L7 MCP Proxy & security gateway (~0.08 ms/call). Enforces SHA-256 mcp-lock.json schema pinning, OWASP MCP03:2025 anti-poisoning scans, STDIO stream sanitization, and a 3-strike no-progress token-loop circuit breaker.",
     bentoQloomDesc:
       "6-plane algebraic agent state & handoff dialect (@charter, @lattice, @weave, @contracts, @vault, @pulse) with lossless L4→L0 compaction, Bernstein R/W race-free parallel waves, and SHA-256 knot seals.",
     bentoQuipuDesc:
@@ -78,21 +86,52 @@ export const TRANSLATIONS = {
     trackOss: "MIT Open Source",
     trackBiz: "Open-Core & Pre-Release",
     trackComm: "NLP & Packaging",
-    systemsTitle: "Systems, Packaging & Edge Track Record",
-    systemsLead:
-      "Built on production accountability, cross-platform ABI discipline, and analytical root-cause engineering.",
-    pillar1Title: "Cross-Platform Builds & Ecosystems",
-    pillar1Desc:
-      "Deep expertise across PyPI wheels, conda-forge / conda-build, and Cargo on Linux (x86_64/ARM64), macOS, and Windows/MSYS2—resolving Python minor-version migrations, CUDA build matrices, CMake/Meson linkages, and ABI stability (ldd, otool, patchelf, dumpbin).",
-    pillar2Title: "1M+ User Production Resilience",
-    pillar2Desc:
-      "End-to-end diagnostics across DNS, Cloudflare WAF & Bot Management (60%+ origin load offloaded from aggressive scrapers), Nginx reverse proxies, MariaDB/PostgreSQL, KVM/QEMU virtualization, and zero-downtime LTS upgrades.",
-    pillar3Title: "Python Stdlib + Rust Data Planes",
-    pillar3Desc:
-      "Zero-dependency Python 3.10+ control planes paired with std-only Rust cdylib/CLI acceleration kernels, strict mypy/ruff verification, and reproducible CI/CD releases with cryptographic audit receipts.",
-    pillar4Title: "History PhD → Systems Architect",
-    pillar4Desc:
-      "Applying historical source criticism and forensic lineage analysis to modern software: untangling dependency graphs, taint provenance, and distributed failure modes by evidence rather than guesswork.",
+    skillsMindTitle: "Technical Stack, Soft Skills & Polymathic Horizon",
+    skillsMindLead:
+      "Rare convergence of low-level packaging & ABI mastery, high-ownership engineering culture, and deep scholarly systems thinking.",
+    techStackHeading: "6-Cluster Technical Arsenal",
+    techCluster1Title: "1. Languages & Systems Core",
+    techCluster1Body:
+      "Python (5+ yrs: asyncio, FastAPI, Pydantic, Pandas, strict typing) · Rust (memory safety, zero-cost abstractions, std-only CLI & cdylib FFI) · Bash scripting (5+ yrs) · C/C++",
+    techCluster2Title: "2. Packaging, Compilers & ABI",
+    techCluster2Body:
+      "PyPI & wheel (5+ yrs) · conda-forge / conda-build · setuptools-scm · CMake / GNU Make / Meson · gcc / clang / MSVC · MSYS2 (4+ yrs) · CUDA · patchelf · nm · ldd · otool · objdump · dumpbin",
+    techCluster3Title: "3. AI Protocols, Agents & Data/NLP",
+    techCluster3Body:
+      "MCP Servers & L7 Gateways · AI-Agent Workflows (2.5+ yrs) · MLOps · ETL & Web Data Extraction at Scale (5+ yrs) · Multilingual & Ukrainian NLP",
+    techCluster4Title: "4. Supply-Chain & Edge Security",
+    techCluster4Body:
+      "Vulnerability & CVE Analysis (4+ yrs) · OWASP MCP03 · SHA-256/384 Lockfiles & SRI · Endpoint & API Security · Cloudflare WAF & Bot Mitigation",
+    techCluster5Title: "5. Cloud, OS & Hermetic CI/CD",
+    techCluster5Body:
+      "AWS (6+ yrs) · Linux (5+ yrs) · macOS (5+ yrs) · Docker Multi-Arch · GitHub Actions (4+ yrs) · PostgreSQL · MariaDB · SQLite WAL",
+    techCluster6Title: "6. Verification & Static Rigor",
+    techCluster6Body:
+      "pytest (4+ yrs) · Ruff · mypy / Pyright · pre-commit · AST Blast-Radius & Invariant Fuzzing · Classic TDD",
+    softSkillsHeading: "Engineering Soft Skills & Operating Principles",
+    soft1Title: "Autonomous 0→1 Ownership",
+    soft1Desc:
+      "End-to-end responsibility for architecture, release roadmaps, and production SLAs without micromanagement—influencing technical direction directly.",
+    soft2Title: "Forensic Calm Under Pressure",
+    soft2Desc:
+      "Hypothesis-driven root-cause diagnostics across multi-package dependency deadlocks, binary ABI breaks, and live traffic spikes.",
+    soft3Title: "High-Clarity Communication",
+    soft3Desc:
+      "Translating complex compiler, security, and architectural trade-offs into crisp specs and actionable reviews. Ukrainian (Native) · English (B2) · Spanish (B1).",
+    soft4Title: "Principled Craft Over Chaos",
+    soft4Desc:
+      "Championing deterministic builds, automated tests, and clean refactoring roadmaps over brittle shortcuts and unmanaged technical debt.",
+    polymathTitle: "Polymathic Scale of Mind — Why These Protocols Exist",
+    polymathBody:
+      "Before engineering cross-platform build matrices and AI protocols, I earned a PhD in History (185+ scholarly citations, 1,480+ international research followers), assembled one of the largest open digital source corpora on Incan Quipu systems, and authored/moderated structured encyclopedic ontologies across Law, Political Science, and Sociology. That discipline—turning chaotic historical manuscripts into verifiable knowledge graphs—directly powers my software architecture:",
+    bridgeRow1Src: "Incan Quipu decimal cords & top-cord checksums",
+    bridgeRow1Dst: "QUIPU/2.0 (.quipu) — Typed tables, double-entry math & SHA-256 seals",
+    bridgeRow2Src: "Andean Z/S structural spin & warp/weft invariants",
+    bridgeRow2Dst: "QLOOM/2.0 (.qloom) — 6-plane agent state & Bernstein R/W wave locks",
+    bridgeRow3Src: "Prosodic philology & clause end-focus structure",
+    bridgeRow3Dst: "pause-effect — Zero-GPU 2%–8% sparse topic extraction at 533.70 ops/sec",
+    bridgeRow4Src: "Historical source criticism & provenance chains",
+    bridgeRow4Dst: "mcp-trust-spend-guard — OWASP MCP03 taint isolation & WORM audit vault",
     thesesTitle: "Shareable Engineering Theses & Road to 10,000 ★",
     thesesLead:
       "Built for word-of-mouth adoption across engineering teams, newsletters, and technical media. Star the flagship repos and share the thesis.",
@@ -106,20 +145,24 @@ export const TRANSLATIONS = {
     navFlagships: "Флагмани",
     navLab: "Live AI Лабораторія",
     navEcosystem: "Екосистема (23+)",
-    navSystems: "Системний трек",
+    navSkillsMind: "Навички й масштаб",
     navTheses: "Тези й медіа",
     navSearch: "Пошук",
-    heroKicker: "PYTHON · RUST · ПРОТОКОЛИ ШІ · EDGE ТА SUPPLY-CHAIN БЕЗПЕКА",
+    heroKicker: "PYTHON · RUST · ПРОТОКОЛИ ШІ · КРОСПЛАТФОРМНЕ ПАКУВАННЯ · EDGE ТА SUPPLY-CHAIN БЕЗПЕКА",
     heroTitle:
       "Протоколи ШІ з нулем залежностей, субмілісекундний захист MCP та відтворювані системи на Python і Rust.",
     heroSubtitle:
-      "Software & Systems Engineer (кандидат історичних наук у системній архітектурі), який супроводжує продакшн-інфраструктуру для 1M+ користувачів на рік і створює детерміновані відкриті стандарти замість крихкого LLM-коду.",
+      "Software & Systems Engineer (кандидат історичних наук у системній архітектурі), який масштабував PyPI SDK до 1,000,000+ завантажень на місяць, захищає платформи з 1,000,000+ користувачів на рік і створює детерміновані відкриті стандарти.",
     heroCtaLab: "Запустити AI Лабораторію ↓",
     heroCtaGithub: "Дивитися й ставити ★ на GitHub ↗",
-    metricRepos: "Публічних репозиторіїв",
-    metricDeps: "Залежностей у ядрі протоколів",
-    metricRust: "Прискорення Rust C-ABI",
+    metricPyPi: "Завантажень PyPI SDK / міс",
+    metricUsers: "Активних користувачів / рік",
+    metricWaf: "Трафіку ботів знято на WAF",
+    metricRust: "Розріджена екстракція без GPU",
     metricLatency: "Оверхед L7 MCP-фаєрвола",
+    metricPlatforms: "Linux · macOS · Windows/MSYS2",
+    metricBreadth: "E-Com 8р · ML 5р · Ed 4р · Sec 4р",
+    metricRepos: "Публічних репозиторіїв",
     metricGoal: "Ціль: 1 липня 2027",
     lensCaption: "Фокус аудиторії:",
     lensAll: "Усі прориви",
@@ -127,13 +170,17 @@ export const TRANSLATIONS = {
     lensSec: "AppSec і FinOps",
     lensSys: "Python, Rust і пакування",
     lensNlp: "NLP і дані",
-    flagshipsTitle: "Флагманська архітектура та відкриті стандарти",
+    flagshipsTitle: "Найперспективніші прориви та відкриті стандарти",
     flagshipsLead:
-      "Спроєктовано для усунення деградації контексту, ін'єкцій підказок, гонок даних між агентами та неконтрольованих витрат токенів.",
+      "Чотири головні флагмани, спроєктовані для усунення деградації контексту, ін'єкцій підказок, гонок даних між агентами та неконтрольованих витрат токенів.",
+    badgeTopBet1: "Флагман #1 · Zero-GPU NLP",
+    badgeTopBet2: "Флагман #2 · Enterprise AI Sec",
+    badgeTopBet3: "Флагман #3 · Стан агентів",
+    badgeTopBet4: "Флагман #4 · Стандарт даних",
     bentoPauseDesc:
       "Розріджений екстрактор ключових тем за межами просодичних пауз, 8k-скелетонізатор контексту без GPU та профілювальник каденсу. Сканує лише 2%–8% токенів на верифікованих межах пунктуації з нулем залежностей.",
     bentoGuardDesc:
-      "Детермінований L7 MCP-проксі та шлюз безпеки. Забезпечує SHA-256 пінінг схем mcp-lock.json, сканування OWASP MCP03:2025, очищення STDIO-потоку та 3-кроковий запобіжник нескінченних циклів токенів.",
+      "Детермінований L7 MCP-проксі та шлюз безпеки (~0.08 мс/виклик). Забезпечує SHA-256 пінінг схем mcp-lock.json, сканування OWASP MCP03:2025, очищення STDIO-потоку та 3-кроковий запобіжник нескінченних циклів токенів.",
     bentoQloomDesc:
       "6-площинний алгебраїчний діалект стану агентів (@charter, @lattice, @weave, @contracts, @vault, @pulse) із безвтратним стисненням L4→L0, хвильовим плануванням за Бернштейном і SHA-256 печатками.",
     bentoQuipuDesc:
@@ -176,21 +223,52 @@ export const TRANSLATIONS = {
     trackOss: "MIT Open Source",
     trackBiz: "Open-Core і Pre-Release",
     trackComm: "NLP і пакування",
-    systemsTitle: "Системна інженерія, пакування та Edge-захист",
-    systemsLead:
-      "Побудовано на відповідальності за продакшн, кросплатформній дисципліні ABI та аналітичному пошуку першопричин.",
-    pillar1Title: "Кросплатформні збірки та екосистеми",
-    pillar1Desc:
-      "Глибока експертиза у PyPI wheels, conda-forge / conda-build та Cargo на Linux (x86_64/ARM64), macOS і Windows/MSYS2: міграції версій Python, матриці CUDA, CMake/Meson та діагностика ABI (ldd, otool, patchelf, dumpbin).",
-    pillar2Title: "Надійність навантажених систем (1M+ користувачів)",
-    pillar2Desc:
-      "Наскрізна діагностика DNS, Cloudflare WAF і Bot Management (понад 60% трафіку ботів знято з origin), Nginx, MariaDB/PostgreSQL, віртуалізація KVM/QEMU та безпростійні LTS-оновлення.",
-    pillar3Title: "Python Stdlib + Rust Data Planes",
-    pillar3Desc:
-      "Керуючі площини на чистому Python 3.10+ без залежностей у парі з Rust cdylib/CLI ядрами на чистому std, суворим mypy/ruff контролем і відтворюваними CI/CD релізами.",
-    pillar4Title: "Кандидат історичних наук → Системний архітектор",
-    pillar4Desc:
-      "Застосування наукової критики джерел до інженерії ПЗ: розплутування графів залежностей, походження даних і причин відмов на основі фактів, а не здогадок.",
+    skillsMindTitle: "Технічний стек, Soft Skills та масштаб мислення",
+    skillsMindLead:
+      "Рідкісне поєднання низькорівневої майстерності пакування й ABI, автономної інженерної відповідальності та глибокої наукової школи.",
+    techStackHeading: "6-кластерний технічний арсенал",
+    techCluster1Title: "1. Мови та системне ядро",
+    techCluster1Body:
+      "Python (5+ р.: asyncio, FastAPI, Pydantic, Pandas, сувора типізація) · Rust (безпека пам'яті, zero-cost абстракції, std-only CLI та cdylib FFI) · Bash-скриптинг (5+ р.) · C/C++",
+    techCluster2Title: "2. Пакування, компілятори та ABI",
+    techCluster2Body:
+      "PyPI & wheel (5+ р.) · conda-forge / conda-build · setuptools-scm · CMake / GNU Make / Meson · gcc / clang / MSVC · MSYS2 (4+ р.) · CUDA · patchelf · nm · ldd · otool · objdump · dumpbin",
+    techCluster3Title: "3. Протоколи ШІ, агенти та NLP",
+    techCluster3Body:
+      "MCP-сервери та L7-шлюзи · Агентні потоки ШІ (2.5+ р.) · MLOps · ETL і масштабний збір вебданих (5+ р.) · Мультимовний та український NLP",
+    techCluster4Title: "4. Supply-Chain та Edge-безпека",
+    techCluster4Body:
+      "Аудит вразливостей і CVE (4+ р.) · OWASP MCP03 · SHA-256/384 Lockfiles & SRI · Endpoint & API Security · Cloudflare WAF і захист від ботів",
+    techCluster5Title: "5. Хмара, ОС та відтворюваний CI/CD",
+    techCluster5Body:
+      "AWS (6+ р.) · Linux (5+ р.) · macOS (5+ р.) · Docker Multi-Arch · GitHub Actions (4+ р.) · PostgreSQL · MariaDB · SQLite WAL",
+    techCluster6Title: "6. Верифікація та статичний контроль",
+    techCluster6Body:
+      "pytest (4+ р.) · Ruff · mypy / Pyright · pre-commit · AST Blast-Radius та інваріантний фазинг · Classic TDD",
+    softSkillsHeading: "Інженерні Soft Skills та принципи роботи",
+    soft1Title: "Автономне володіння 0→1",
+    soft1Desc:
+      "Повна відповідальність за архітектуру, дорожні карти релізів і продакшн-SLA без мікроменеджменту — прямий вплив на технічні рішення.",
+    soft2Title: "Аналітичний спокій у кризах",
+    soft2Desc:
+      "Гіпотезно-керована діагностика першопричин у складних дедлоках залежностей, поломках бінарного ABI та піках трафіку.",
+    soft3Title: "Висока ясність комунікації",
+    soft3Desc:
+      "Переклад складних компромісів компіляторів, безпеки й архітектури у чіткі специфікації. Українська (рідна) · Англійська (B2) · Іспанська (B1).",
+    soft4Title: "Принципова інженерна культура",
+    soft4Desc:
+      "Ставка на детерміновані збірки, автоматизовані тести та чистий рефакторинг замість хаотичних костилів і технічного боргу.",
+    polymathTitle: "Масштаб мислення та походження проривів",
+    polymathBody:
+      "Ще до інженерії кросплатформних матриць збірки та протоколів ШІ я захистив дисертацію PhD з історії (185+ наукових цитувань, 1,480+ підписників серед міжнародних дослідників), зібрав один із найбільших у світі відкритих цифрових корпусів джерел про системи інкського кіпу (Quipu), а також створював і модерував структуровані енциклопедичні онтології у галузях права, політології та соціології. Ця дисципліна перетворення хаотичних першоджерел на верифіковані графи знань напряму живить мою програмну архітектуру:",
+    bridgeRow1Src: "Інкське кіпу (десяткові вузли та контрольні шнури)",
+    bridgeRow1Dst: "QUIPU/2.0 (.quipu) — Типізовані таблиці, подвійна бухгалтерія й SHA-256",
+    bridgeRow2Src: "Андське структурне кручення Z/S та інваріанти основи/утоку",
+    bridgeRow2Dst: "QLOOM/2.0 (.qloom) — 6-площинний стан агентів і блокування Бернштейна",
+    bridgeRow3Src: "Просодична філологія та фокус на межах фраз",
+    bridgeRow3Dst: "pause-effect — Розріджена екстракція 2%–8% токенів без GPU (533.70 ops/sec)",
+    bridgeRow4Src: "Історичне джерелознавство та верифікація походження",
+    bridgeRow4Dst: "mcp-trust-spend-guard — Ізоляція недовірених даних OWASP MCP03 і WORM-аудит",
     thesesTitle: "Тези для поширення та шлях до 10,000 ★",
     thesesLead:
       "Створено для органічного поширення серед інженерів, у дайджестах та технічних медіа. Поставте ★ флагманам і поділіться тезою.",
