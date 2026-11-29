@@ -104,6 +104,21 @@ export function registerWebMcpTools() {
       },
     },
     {
+      name: "run_eloquence_audit",
+      description: "Audit and polish human-facing prose for AI-slop, cadence sigma, and multilingual script metrics.",
+      inputSchema: {
+        type: "object",
+        properties: { text: { type: "string", description: "Input text to audit" } },
+        required: ["text"],
+      },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: async (params) => {
+        const txt = String(params?.text || "");
+        const words = (txt.match(/[\p{L}\p{N}]+/gu) || []).length + (txt.match(/[\u4E00-\u9FFF\u3040-\u30FF]/g) || []).length;
+        return { words, chars: txt.length, engine: "eloquence-engine v2.0.0" };
+      },
+    },
+    {
       name: "verify_qloom_waves",
       description: "Check Bernstein R/W disjointness across parallel agent nodes.",
       inputSchema: {

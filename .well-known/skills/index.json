@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Use pause-effect, QLOOM/2.0, and QUIPU/2.0 zero-dependency Python/Rust protocols for sparse extraction, 8k compaction, Bernstein waves, and SHA-256 provenance.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/zero-dep-ai-protocols/SKILL.md",
-      "digest": "sha256:18f1a30df38e6a5e3bd4b58daa1e8eae3594afdacfa594d8eec55c0ed4d772c8"
+      "digest": "sha256:b460681fa1496983a1eaf7a01ca1a2017b2dccc79f24c027681a58de642fcc8f"
     },
     {
       "name": "mcp-security-hardening",

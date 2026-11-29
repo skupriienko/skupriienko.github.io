@@ -24,6 +24,24 @@ export const CURATED_REPOS = Object.freeze([
     url: "https://github.com/skupriienko/pause-effect",
   },
   {
+    name: "eloquence-engine",
+    track: "oss",
+    lenses: ["all", "ai-protocols", "python-rust", "nlp-data"],
+    version: "v2.0.0",
+    license: "MIT",
+    stars: 0,
+    forks: 0,
+    updatedAt: "2026-11-29T23:20:00Z",
+    featuredRank: 2,
+    stack: ["Python 3.10+", "Rust cdylib", "MCP", "10+ Locales", "0 Deps"],
+    summary:
+      "Universal Python + Rust C-ABI human-presentation, classical rhetoric, cadence, euphony & anti-slop engine (79.3 us / 12.81x speedup) across 7 axes, 16 surfaces, CJK/Latin/Cyrillic/Arabic scripts, and a 6-tool Stdio MCP server.",
+    summaryUk:
+      "Універсальний рушій людського представлення, класичної риторики, каденсу, милозвучності й антиштампів на Python + Rust C-ABI (79.3 мкс / 12.81x прискорення) із 7 осями, 16 поверхнями, CJK/Latin/Cyrillic/Arabic та 6-інструментним MCP.",
+    installCmd: 'pip install "git+https://github.com/skupriienko/eloquence-engine.git"',
+    url: "https://github.com/skupriienko/eloquence-engine",
+  },
+  {
     name: "mcp-trust-spend-guard",
     track: "business",
     lenses: ["all", "appsec-finops", "ai-protocols", "python-rust"],

@@ -21,6 +21,9 @@ Quantified Track Record: 1,000,000+ monthly PyPI SDK downloads · 1,000,000+ yea
 - **quipu** (`v2.0.0`, `MIT`): `QUIPU/2.0` (`.quipu`) zero-dependency structured data format with 100% lossless JSON bijection, typed `@table` grids, inline double-entry math (`^sum`, `^net`, `^tol`), `T0–T3` taint tiers, bounded aliases (`<=1024`, immune to YAML CWE-776), and SHA-256 seals.
   - Repo: https://github.com/skupriienko/quipu
   - Install: `pip install "git+https://github.com/skupriienko/quipu.git"`
+- **eloquence-engine** (`v2.0.0`, `MIT`): Deterministic zero-dependency prose auditor, rhetorical cadence scorer, and Stdio MCP server with optional `std`-only Rust `cdylib` core across 15 communication surfaces and Unicode/CJK scripts.
+  - Repo: https://github.com/skupriienko/eloquence-engine
+  - Install: `pip install "git+https://github.com/skupriienko/eloquence-engine.git"`
 
 ## 3. AI Agent Harness, Safety & Code Intelligence Suite (13 MIT Packages)
 - **concurrency-gate** (`v1.1.0`, `MIT`): Bernstein condition validator and conflict-free scheduler for parallel multi-agent workflows. https://github.com/skupriienko/concurrency-gate

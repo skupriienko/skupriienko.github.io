@@ -1430,7 +1430,89 @@ const REPO_LAB_MAP = {
   "skill-breed": { tabId: "tab-astsec", attr: "data-ast-preset", val: "skill_breed" },
   "ukrainian-stopwords": { tabId: "tab-uknlp", attr: "data-uknlp-preset", val: "uk_stopwords" },
   "ukrainian-sentiment": { tabId: "tab-uknlp", attr: "data-uknlp-preset", val: "uk_sentiment" },
+  "eloquence-engine": { tabId: "tab-eloquence" },
 };
+
+const ELOQ_PRESETS = {
+  exec: `Certainly! Let's dive in. In today's fast-paced world, this serves as a game-changer for our infrastructure.
+
+During Tuesday's failover, three billing webhooks vanished between Redis and PostgreSQL. Moving dispatch into the same database transaction cut p99 latency from 420 ms to 19 ms.
+
+I hope this helps!`,
+  rfc: `# Outbox Transaction Boundary
+
+Moving webhook dispatch into the primary PostgreSQL transaction eliminates dual-write event loss. Across 50,000 chaos replays, zero events dropped while p99 latency held at 19 ms.
+
+Approve Thursday 10:00 UTC rollout.`,
+  multi: `The parser failed on byte 42. Switching to UTF-8 scalar scanning fixed the panic.
+
+У висновку: у академічному звіті і у офісі прийнято приймати участь.
+
+データベースの障害が復旧しました。遅延は420ミリ秒から19ミリ秒に低下しました。`,
+};
+
+const ELOQ_SLOP = [
+  "certainly!", "let's dive in", "in today's fast-paced world",
+  "delve", "tapestry", "game-changer", "i hope this helps",
+];
+const ELOQ_JARGON = [
+  "serves as", "utilize", "leverage", "synergy", "приймати участь", "на протязі", "являється",
+];
+
+function initEloquenceLab() {
+  const input = document.getElementById("eloq-input");
+  const surfaceSel = document.getElementById("eloq-surface");
+  const scoreEl = document.getElementById("eloq-score");
+  const sigmaEl = document.getElementById("eloq-sigma");
+  const slopEl = document.getElementById("eloq-slop");
+  const outEl = document.getElementById("eloq-polished");
+  if (!input || !scoreEl || !sigmaEl || !slopEl || !outEl) return;
+
+  const render = () => {
+    const raw = input.value || "";
+    const surface = surfaceSel ? surfaceSel.value : "executive_brief";
+    const low = raw.toLowerCase();
+    const slopHits = ELOQ_SLOP.filter((m) => low.includes(m)).length;
+    const jargonHits = ELOQ_JARGON.filter((m) => low.includes(m)).length;
+
+    const cjkCount = (raw.match(/[\u4E00-\u9FFF\u3040-\u30FF]/g) || []).length;
+    const sents = raw.split(/[.!?。！？]+/).map((s) => s.trim()).filter(Boolean);
+    const lens = sents.map((s) => (s.match(/[\p{L}\p{N}]+/gu) || []).length + (s.match(/[\u4E00-\u9FFF\u3040-\u30FF]/g) || []).length);
+    const mean = lens.length ? lens.reduce((a, b) => a + b, 0) / lens.length : 0;
+    const variance = lens.length >= 2 ? lens.reduce((a, b) => a + (b - mean) ** 2, 0) / lens.length : 0;
+    const sigma = Math.sqrt(variance);
+
+    let score = 100 - slopHits * 12 - jargonHits * 10;
+    if (sents.length >= 5 && sigma < 2.2) score -= 10;
+    score = Math.max(0, Math.round(score * 10) / 10);
+
+    const polished = raw
+      .replace(/^\s*(?:certainly|sure|absolutely|great question)\s*!\s*/i, "")
+      .replace(/^\s*let(?:'s| us)\s+dive\s+in[.!]?\s*/i, "")
+      .replace(/^\s*in\s+today(?:'s|s)\s+fast-paced\s+world[,:]?\s*/i, "")
+      .replace(/\s*i\s+hope\s+this\s+helps[!.]?\s*$/i, "")
+      .trim();
+
+    scoreEl.textContent = `${score.toFixed(1)}/100`;
+    sigmaEl.textContent = sigma.toFixed(2);
+    slopEl.textContent = `${slopHits + jargonHits}`;
+    outEl.textContent = `[surface=${surface} | cjk=${cjkCount} | sents=${sents.length}]\n\n${polished}`;
+  };
+
+  input.value = ELOQ_PRESETS.exec;
+  render();
+  input.addEventListener("input", render);
+  if (surfaceSel) surfaceSel.addEventListener("change", render);
+  for (const btn of document.querySelectorAll("[data-eloq-preset]")) {
+    btn.addEventListener("click", () => {
+      for (const b of document.querySelectorAll("[data-eloq-preset]")) b.classList.remove("is-active");
+      btn.classList.add("is-active");
+      const key = btn.getAttribute("data-eloq-preset") || "exec";
+      input.value = ELOQ_PRESETS[key] || ELOQ_PRESETS.exec;
+      render();
+    });
+  }
+}
 
 export function openRepoInLab(repoName, checkOnly = false) {
   const entry = REPO_LAB_MAP[repoName];
@@ -1467,6 +1549,7 @@ export function initPlayground() {
   initOrchLab();
   initAstSecurityLab();
   initUkNlpLab();
+  initEloquenceLab();
 
   for (const tab of document.querySelectorAll(".lab-tab")) {
     tab.addEventListener("click", () => {

@@ -151,6 +151,14 @@
             "codeRepository": "https://github.com/skupriienko/quipu",
             "programmingLanguage": "Python",
             "license": "https://opensource.org/licenses/MIT"
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "position": 5,
+            "name": "eloquence-engine",
+            "codeRepository": "https://github.com/skupriienko/eloquence-engine",
+            "programmingLanguage": ["Python", "Rust"],
+            "license": "https://opensource.org/licenses/MIT"
           }
         ]
       },
@@ -442,6 +450,9 @@
           <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-uknlp" id="btn-tab-uknlp">
             7. Ukrainian NLP (81★ · 2 Pkgs)
           </button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-eloquence" id="btn-tab-eloquence">
+            8. eloquence-engine (Human Presentation)
+          </button>
         </div>
 
         <div class="lab-panel is-active" id="tab-pause" role="tabpanel" aria-labelledby="btn-tab-pause">
@@ -729,6 +740,60 @@
             </div>
           </div>
         </div>
+
+        <div class="lab-panel" id="tab-eloquence" role="tabpanel" aria-labelledby="btn-tab-eloquence" hidden>
+          <div class="lab-grid">
+            <div class="lab-col">
+              <p class="lab-note">
+                Deterministic zero-dependency prose auditor &amp; rhetorical cadence scorer (<code>eloquence-engine v2.0.0</code>): detects AI-slop, bureaucratic jargon, and sentence-length cadence (&sigma;) across multilingual UTF-8 / CJK surfaces.
+              </p>
+              <div class="preset-row">
+                <span class="mono-label">Sample:</span>
+                <button type="button" class="preset-btn is-active" data-eloq-preset="exec">1. Exec Slop</button>
+                <button type="button" class="preset-btn" data-eloq-preset="rfc">2. Crisp RFC</button>
+                <button type="button" class="preset-btn" data-eloq-preset="multi">3. Multilingual</button>
+              </div>
+              <div class="preset-row">
+                <label class="mono-label" for="eloq-surface">Target Surface:</label>
+                <select id="eloq-surface" name="eloq-surface" class="sort-select">
+                  <option value="executive_brief">executive_brief</option>
+                  <option value="rfc">rfc</option>
+                  <option value="github_readme">github_readme</option>
+                  <option value="ai_chat_response">ai_chat_response</option>
+                  <option value="article">article</option>
+                  <option value="speech">speech</option>
+                </select>
+              </div>
+              <label class="sr-only" for="eloq-input">Prose input for Eloquence Engine audit</label>
+              <textarea id="eloq-input" name="eloq-input" class="lab-textarea" rows="10" maxlength="8000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
+              <div class="lab-toolbar">
+                <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/eloquence-engine.git"'>Copy pip install</button>
+                <a class="btn-mini" href="https://github.com/skupriienko/eloquence-engine" target="_blank" rel="noopener noreferrer">Open eloquence-engine ↗</a>
+              </div>
+            </div>
+            <div class="lab-col lab-output">
+              <div class="status-banner">ELOQUENCE ENGINE · DETERMINISTIC AUDIT</div>
+              <div class="lab-metrics-row">
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="eloq-score">0.0/100</span>
+                  <span class="kpi-lbl">Eloquence Score</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="eloq-sigma">0.00</span>
+                  <span class="kpi-lbl">Cadence (&sigma;)</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="eloq-slop">0</span>
+                  <span class="kpi-lbl">Slop &amp; Jargon</span>
+                </div>
+              </div>
+              <div class="output-block">
+                <h3 class="output-heading">Audited &amp; Stripped Output</h3>
+                <pre class="code-out" id="eloq-polished"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -914,6 +979,7 @@
         </div>
         <div class="goal-quickstars">
           <a class="btn-mini" href="https://github.com/skupriienko/pause-effect" target="_blank" rel="noopener noreferrer">★ pause-effect</a>
+          <a class="btn-mini" href="https://github.com/skupriienko/eloquence-engine" target="_blank" rel="noopener noreferrer">★ eloquence-engine</a>
           <a class="btn-mini" href="https://github.com/skupriienko/qloom" target="_blank" rel="noopener noreferrer">★ qloom</a>
           <a class="btn-mini" href="https://github.com/skupriienko/quipu" target="_blank" rel="noopener noreferrer">★ quipu</a>
           <a class="btn-mini" href="https://github.com/skupriienko/mcp-trust-spend-guard" target="_blank" rel="noopener noreferrer">★ mcp-trust-spend-guard</a>
@@ -1004,6 +1070,6 @@
 
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
 
-  <script type="module" src="assets/js/app.min.js?v=1e7b1c0e4f" integrity="sha384-EUD52BwHYIhww4W8Ni4opKa0tj2mpz+fzc+1okzXQD1/MwkL6ZIpOWxZB/mcq/Z+" crossorigin="anonymous"></script>
+  <script type="module" src="assets/js/app.min.js?v=769adfe311" integrity="sha384-0Y25uj41kwH2qsX5sU7jB/ajEnqNZy6Nz1zLT3Jjcv6i1PKdE2CEPxqQUli8P0cm" crossorigin="anonymous"></script>
 </body>
 </html>
