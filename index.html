@@ -423,8 +423,8 @@
 
     <section id="ai-lab" class="section-block">
       <div class="section-head">
-        <h2 class="section-title" data-i18n="labTitle">Interactive Zero-Install AI &amp; NLP Lab (19 Packages Live)</h2>
-        <p class="section-lead" data-i18n="labLead">Test all 19 flagship, orchestration, safety/harness, and Ukrainian NLP engines directly in your browser—no API keys, zero tracking.</p>
+        <h2 class="section-title" data-i18n="labTitle">Interactive Zero-Install AI &amp; NLP Lab (20 Packages Live)</h2>
+        <p class="section-lead" data-i18n="labLead">Test all 20 flagship, eloquence, orchestration, safety/harness, and Ukrainian NLP engines directly in your browser—no API keys, zero tracking.</p>
       </div>
 
       <div class="lab-shell">
@@ -745,19 +745,21 @@
           <div class="lab-grid">
             <div class="lab-col">
               <p class="lab-note">
-                Deterministic zero-dependency prose auditor &amp; rhetorical cadence scorer (<code>eloquence-engine v2.0.0</code>): detects AI-slop, bureaucratic jargon, and sentence-length cadence (&sigma;) across multilingual UTF-8 / CJK surfaces.
+                Deterministic zero-dependency prose auditor, context-gated ASD-STE100 verifier, and 7-Law Rhetorical FSM (<code>eloquence-engine v2.1.0</code>): detects AI-slop, bureaucratic jargon, and sentence-length cadence (&sigma;) across multilingual UTF-8 / CJK surfaces.
               </p>
               <div class="preset-row">
                 <span class="mono-label">Sample:</span>
                 <button type="button" class="preset-btn is-active" data-eloq-preset="exec">1. Exec Slop</button>
                 <button type="button" class="preset-btn" data-eloq-preset="rfc">2. Crisp RFC</button>
                 <button type="button" class="preset-btn" data-eloq-preset="multi">3. Multilingual</button>
+                <button type="button" class="preset-btn" data-eloq-preset="ste100">4. ASD-STE100 Runbook</button>
               </div>
               <div class="preset-row">
                 <label class="mono-label" for="eloq-surface">Target Surface:</label>
                 <select id="eloq-surface" name="eloq-surface" class="sort-select">
                   <option value="executive_brief">executive_brief</option>
-                  <option value="rfc">rfc</option>
+                  <option value="rfc_adr_memo">rfc_adr_memo (STE100)</option>
+                  <option value="docs_runbook">docs_runbook (STE100)</option>
                   <option value="github_readme">github_readme</option>
                   <option value="ai_chat_response">ai_chat_response</option>
                   <option value="article">article</option>
@@ -800,7 +802,7 @@
     <section id="ecosystem" class="section-block">
       <div class="section-head">
         <h2 class="section-title" data-i18n="ecosystemTitle">Complete Open-Source &amp; Product Directory</h2>
-        <p class="section-lead" data-i18n="ecosystemLead">23 curated public repositories across AI protocols, security gateways, and Python/Rust tooling—plus live updates as new releases ship.</p>
+        <p class="section-lead" data-i18n="ecosystemLead">24 curated public repositories across AI protocols, security gateways, and Python/Rust tooling—plus live updates as new releases ship.</p>
       </div>
 
       <div class="directory-controls">
@@ -809,7 +811,7 @@
           <input type="search" id="repo-search" name="repo-search" class="search-input" maxlength="120" placeholder="Search by name, capability, Python, Rust, MCP, NLP..." autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true">
         </div>
         <div class="track-tabs" role="group" aria-label="Filter by repository track">
-          <button type="button" class="track-btn is-active" data-track="all" data-i18n="trackAll">All (24)</button>
+          <button type="button" class="track-btn is-active" data-track="all" data-i18n="trackAll">All (25)</button>
           <button type="button" class="track-btn" data-track="oss" data-i18n="trackOss">MIT Open Source</button>
           <button type="button" class="track-btn" data-track="business" data-i18n="trackBiz">Open-Core &amp; Pre-Release</button>
           <button type="button" class="track-btn" data-track="community" data-i18n="trackComm">NLP &amp; Packaging</button>
@@ -1070,6 +1072,6 @@
 
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
 
-  <script type="module" src="assets/js/app.min.js?v=769adfe311" integrity="sha384-0Y25uj41kwH2qsX5sU7jB/ajEnqNZy6Nz1zLT3Jjcv6i1PKdE2CEPxqQUli8P0cm" crossorigin="anonymous"></script>
+  <script type="module" src="assets/js/app.min.js?v=ce7d44361f" integrity="sha384-RO+4qEP/0BAAVtD+28xkkaKJ34j+DL7YRvmA/7tTNnbbLtokTYhItUfSGYp12JoE" crossorigin="anonymous"></script>
 </body>
 </html>

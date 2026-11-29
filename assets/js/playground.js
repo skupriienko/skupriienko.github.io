@@ -1449,6 +1449,11 @@ Approve Thursday 10:00 UTC rollout.`,
 У висновку: у академічному звіті і у офісі прийнято приймати участь.
 
 データベースの障害が復旧しました。遅延は420ミリ秒から19ミリ秒に低下しました。`,
+  ste100: `# Runbook: Restart Payment Worker
+
+1. Verify that the worker health endpoint returns HTTP 200.
+2. We should not utilize legacy scripts prior to draining the queue.
+3. Stop the standby node and start the primary worker.`,
 };
 
 const ELOQ_SLOP = [
@@ -1458,6 +1463,7 @@ const ELOQ_SLOP = [
 const ELOQ_JARGON = [
   "serves as", "utilize", "leverage", "synergy", "приймати участь", "на протязі", "являється",
 ];
+const ELOQ_STE_UNAPPROVED = ["utilize", "prior to", "in order to", "commence", "terminate", "facilitate", "verify"];
 
 function initEloquenceLab() {
   const input = document.getElementById("eloq-input");
@@ -1476,14 +1482,23 @@ function initEloquenceLab() {
     const jargonHits = ELOQ_JARGON.filter((m) => low.includes(m)).length;
 
     const cjkCount = (raw.match(/[\u4E00-\u9FFF\u3040-\u30FF]/g) || []).length;
+    const isNonEn = cjkCount > 0 || /[\u0400-\u04FF]/.test(raw);
+    const steActive = !isNonEn && (surface === "docs_runbook" || surface === "rfc_adr_memo");
+    const steHits = steActive ? ELOQ_STE_UNAPPROVED.filter((w) => low.includes(w)) : [];
+
     const sents = raw.split(/[.!?。！？]+/).map((s) => s.trim()).filter(Boolean);
     const lens = sents.map((s) => (s.match(/[\p{L}\p{N}]+/gu) || []).length + (s.match(/[\u4E00-\u9FFF\u3040-\u30FF]/g) || []).length);
     const mean = lens.length ? lens.reduce((a, b) => a + b, 0) / lens.length : 0;
     const variance = lens.length >= 2 ? lens.reduce((a, b) => a + (b - mean) ** 2, 0) / lens.length : 0;
     const sigma = Math.sqrt(variance);
 
-    let score = 100 - slopHits * 12 - jargonHits * 10;
-    if (sents.length >= 5 && sigma < 2.2) score -= 10;
+    const fsmStates = ["HOOK_BLUF"];
+    if (/\d/.test(raw)) fsmStates.push("EVIDENCE");
+    if (/because|therefore|eliminates|dropped|cut/i.test(raw)) fsmStates.push("MECHANISM");
+    if (/approve|deploy|verify|stop|start|runbook/i.test(raw)) fsmStates.push("TAKEAWAY_DECISION");
+
+    let score = 100 - slopHits * 12 - jargonHits * 10 - steHits.length * 6;
+    if (sents.length >= 5 && sigma < 2.2 && !steActive) score -= 10;
     score = Math.max(0, Math.round(score * 10) / 10);
 
     const polished = raw
@@ -1493,10 +1508,14 @@ function initEloquenceLab() {
       .replace(/\s*i\s+hope\s+this\s+helps[!.]?\s*$/i, "")
       .trim();
 
+    const steBanner = steActive
+      ? `STE100=ACTIVE (${steHits.length} hits${steHits.length ? ": " + steHits.join(", ") : ""})`
+      : "STE100=SUPPRESSED (non-EN or non-STE surface)";
+
     scoreEl.textContent = `${score.toFixed(1)}/100`;
     sigmaEl.textContent = sigma.toFixed(2);
-    slopEl.textContent = `${slopHits + jargonHits}`;
-    outEl.textContent = `[surface=${surface} | cjk=${cjkCount} | sents=${sents.length}]\n\n${polished}`;
+    slopEl.textContent = `${slopHits + jargonHits + steHits.length}`;
+    outEl.textContent = `[surface=${surface} | ${steBanner} | FSM=${fsmStates.join(" -> ")}]\n\n${polished}`;
   };
 
   input.value = ELOQ_PRESETS.exec;

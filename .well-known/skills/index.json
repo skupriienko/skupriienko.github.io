@@ -18,9 +18,16 @@
     {
       "name": "skupriienko-portfolio-lookup",
       "type": "skill-md",
-      "description": "Query Serhii Kupriienko's 23+ public GitHub repositories, quantified engineering metrics, 6-cluster tech stack, and LinkedIn hiring profile.",
+      "description": "Query Serhii Kupriienko's 24+ public GitHub repositories, quantified engineering metrics, 6-cluster tech stack, and LinkedIn hiring profile.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/skupriienko-portfolio-lookup/SKILL.md",
       "digest": "sha256:8dac5f6e4af0e852b9e87c4ee40b96da3bb94bcbd1a05a9b89c11ba32354c7b6"
+    },
+    {
+      "name": "eloquence-human-presentation",
+      "type": "skill-md",
+      "description": "Use eloquence-engine v2.1.0 (Python + Rust C-ABI, 0 deps) for human-facing prose auditing, context-gated ASD-STE100, and 7-Law Rhetorical FSM.",
+      "url": "https://skupriienko.github.io/.well-known/agent-skills/eloquence-human-presentation/SKILL.md",
+      "digest": "sha256:2e4bf2f11142554a75faced64705bd14cf38abe8a3d005a57e7a3b622722fae8"
     }
   ]
 }

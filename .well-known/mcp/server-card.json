@@ -98,6 +98,19 @@
         "required": ["content"]
       },
       "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
+    },
+    {
+      "name": "audit_eloquence_prose",
+      "description": "Audit human-facing prose for AI-slop, bureaucratic jargon, context-gated ASD-STE100, and Rhetorical FSM cadence (eloquence-engine v2.1.0).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "text": { "type": "string", "description": "Prose draft to audit" },
+          "surface": { "type": "string", "description": "Target surface slug (docs_runbook, rfc_adr_memo, executive_brief, speech)" }
+        },
+        "required": ["text"]
+      },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
     }
   ]
 }

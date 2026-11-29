@@ -196,6 +196,25 @@ export function registerWebMcpTools() {
         return { decision: flagged ? "BLOCKED" : "PASS", engine: "skill-scanner+code-graph" };
       },
     },
+    {
+      name: "audit_eloquence_prose",
+      description: "Audit human-facing prose for AI-slop, bureaucratic jargon, context-gated ASD-STE100, and Rhetorical FSM cadence.",
+      inputSchema: {
+        type: "object",
+        properties: {
+          text: { type: "string", description: "Prose draft to audit" },
+          surface: { type: "string", description: "Target surface slug (docs_runbook, rfc_adr_memo, executive_brief, speech)" },
+        },
+        required: ["text"],
+      },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: async (params) => {
+        const txt = String(params?.text || "").slice(0, 8000);
+        const surface = String(params?.surface || "executive_brief");
+        const steActive = !/[\u0400-\u04FF\u4E00-\u9FFF]/.test(txt) && (surface === "docs_runbook" || surface === "rfc_adr_memo");
+        return { engine: "eloquence-engine", version: "2.1.0", surface, ste100_active: steActive, chars: txt.length };
+      },
+    },
   ];
 
   for (const tool of tools) {

@@ -29,6 +29,7 @@ agent:
 2. **mcp-trust-spend-guard** (`Apache-2.0`, `<200` employees free): Deterministic L7 MCP proxy (`~0.08 ms`), `SHA-256` `mcp-lock.json` pinning, OWASP MCP03:2025 anti-poisoning scanner, STDIO sanitizer, and 3-strike loop breaker. `pip install "git+https://github.com/skupriienko/mcp-trust-spend-guard.git"`
 3. **qloom** (`MIT`, `QLOOM/2.0`): 6-plane algebraic agent state & handoff dialect (`@charter..@pulse`) with lossless `L4->L0` compaction, Bernstein R/W wave planning, and SHA-256 seals. `pip install "git+https://github.com/skupriienko/qloom.git"`
 4. **quipu** (`MIT`, `QUIPU/2.0`): Zero-dependency structured data standard with 100% JSON bijection, typed `@table` grids, inline double-entry math (`^sum`, `^net`), `T0–T3` taint tiers, and SHA-256 seals. `pip install "git+https://github.com/skupriienko/quipu.git"`
+5. **eloquence-engine** (`MIT`, `v2.1.0`): Universal Python + Rust C-ABI human-presentation engine with context-gated ASD-STE100, 7-Law Rhetorical FSM, 6-stage chain, 10+ locales, and 10-tool Stdio MCP server. `pip install "git+https://github.com/skupriienko/eloquence-engine.git"`
 5. **eloquence-engine** (`MIT`, `v2.0.0`): Deterministic zero-dependency prose auditor, rhetorical cadence scorer, and Stdio MCP server with optional Rust `cdylib` core across 15 communication surfaces. `pip install "git+https://github.com/skupriienko/eloquence-engine.git"`
 
 ## Core Technical Capabilities
