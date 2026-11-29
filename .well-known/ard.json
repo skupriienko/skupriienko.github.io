@@ -1,0 +1,52 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Serhii Kupriienko (@skupriienko) — AI Protocols & Systems Hub",
+    "identifier": "did:web:skupriienko.github.io"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:skupriienko.github.io:server:mcp",
+      "displayName": "Skupriienko AI Protocol Lab MCP Server Card",
+      "type": "application/mcp-server-card+json",
+      "url": "https://skupriienko.github.io/.well-known/mcp/server-card.json",
+      "representativeQueries": [
+        "pause-effect zero-GPU sparse topic extractor benchmark",
+        "QLOOM/2.0 Bernstein wave scheduler and SHA-256 seal",
+        "mcp-trust-spend-guard OWASP MCP03 L7 proxy"
+      ]
+    },
+    {
+      "identifier": "urn:air:skupriienko.github.io:agent:engineering",
+      "displayName": "Serhii Kupriienko Engineering & OSS Agent",
+      "type": "application/agent-card+json",
+      "url": "https://skupriienko.github.io/.well-known/agent-card.json",
+      "representativeQueries": [
+        "Serhii Kupriienko Python Rust packaging engineering profile",
+        "1M+ monthly PyPI SDK downloads systems architect",
+        "open-source AI agent protocols by skupriienko"
+      ]
+    },
+    {
+      "identifier": "urn:air:skupriienko.github.io:skills:index",
+      "displayName": "Skupriienko Agent Skills Registry",
+      "type": "application/json",
+      "url": "https://skupriienko.github.io/.well-known/agent-skills/index.json",
+      "representativeQueries": [
+        "zero-dependency AI protocols skill guide",
+        "MCP security hardening OWASP MCP03 checklist",
+        "skupriienko open-source portfolio lookup"
+      ]
+    },
+    {
+      "identifier": "urn:air:skupriienko.github.io:search:markdown",
+      "displayName": "Markdown Search & Grounding Index",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://skupriienko.github.io/search.md",
+      "representativeQueries": [
+        "search skupriienko repositories and tech stack",
+        "find Python and Rust open-source packages"
+      ]
+    }
+  ]
+}

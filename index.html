@@ -10,6 +10,7 @@
   <meta name="description" content="Engineering showcase and interactive AI protocol lab by Serhii Kupriienko (@skupriienko). 1M+/mo PyPI SDK downloads, 1M+/yr active platform users, pause-effect, QLOOM/2.0, QUIPU/2.0, mcp-trust-spend-guard.">
   <meta name="author" content="Serhii Kupriienko">
   <meta name="theme-color" content="#FAF9F6">
+  <meta name="google-site-verification" content="KqYum6SpRMzUPTllg2J_2E1Z_0uY70HD12VLZMDKTR8">
 
   <!-- Content Signals & Agentic Web Discovery -->
   <meta name="content-signal" content="ai-train=no, search=yes, ai-input=yes">
@@ -36,6 +37,7 @@
   <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/index.md" title="Markdown for AI Agents">
   <link rel="api-catalog" href="https://skupriienko.github.io/.well-known/api-catalog">
   <link rel="ai-catalog" href="https://skupriienko.github.io/.well-known/ai-catalog.json">
+  <link rel="ard" href="https://skupriienko.github.io/.well-known/ai-catalog.json">
   <link rel="service-desc" href="https://skupriienko.github.io/.well-known/mcp/server-card.json">
   <link rel="service-doc" href="https://skupriienko.github.io/auth.md">
   <link rel="describedby" href="https://skupriienko.github.io/llms.txt">
@@ -53,9 +55,10 @@
   <meta name="twitter:description" content="Interactive browser lab for pause-effect, QLOOM/2.0, QUIPU/2.0, and mcp-trust-spend-guard. Road to 10,000 GitHub Stars.">
   <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
 
-  <link rel="preload" href="assets/fonts/font-c4064400db37.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/font-9b3963915707.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/font-6d5e7fb80500.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/styles.css?v=750e6a6634" integrity="sha384-wy6ez9FDclJzWO8z8WowtFUqhjsZlRJuSyH114xHBsgAWXMLjwYgaeZcg3zqF/Nn" crossorigin="anonymous">
+  <link rel="preload" href="assets/fonts/font-cc27b3047125.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/styles.min.css?v=a87e739217" integrity="sha384-3Ak9z8+99AtxypHdi1giXj+iYCZedlF+QSVZau1ZA9lI5Cmb7wlZznLqZbmzCHKB" crossorigin="anonymous">
 
   <script type="application/ld+json">
   {
@@ -183,23 +186,20 @@
       </ul>
 
       <div class="nav-actions">
-        <button type="button" id="cmdk-trigger" class="icon-btn mono-btn" aria-label="Open quick command search">
-          <span data-i18n="navSearch">Search</span>
-          <kbd class="kbd-hint">Ctrl+K</kbd>
-        </button>
-        <button type="button" id="lang-toggle" class="icon-btn mono-btn" aria-label="Switch language">EN / УКР</button>
+        <button type="button" id="cmdk-trigger" class="icon-btn mono-btn"><span data-i18n="navSearch">Search</span><kbd class="kbd-hint" aria-hidden="true">Ctrl+K</kbd></button>
+        <button type="button" id="lang-toggle" class="icon-btn mono-btn" aria-label="EN / УКР — Switch language">EN / УКР</button>
         <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme">
           <svg class="icon-svg" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
             <path d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364 6.364l-1.414-1.414M7.05 7.05L5.636 5.636m12.728 0l-1.414 1.414M7.05 16.95l-1.414 1.414M12 8a4 4 0 100 8 4 4 0 000-8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
           </svg>
         </button>
-        <a class="icon-btn" href="https://www.linkedin.com/in/serhii-kupriienko/" target="_blank" rel="noopener noreferrer" aria-label="Serhii Kupriienko on LinkedIn">in LinkedIn</a>
+        <a class="icon-btn" href="https://www.linkedin.com/in/serhii-kupriienko/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">in</span> <span>LinkedIn</span></a>
         <a class="cta-nav" href="https://github.com/skupriienko" target="_blank" rel="noopener noreferrer">
           <span>GitHub</span>
           <span class="star-pill" id="nav-star-count">★ 145+</span>
         </a>
         <details class="mobile-nav" id="mobile-nav-details">
-          <summary class="icon-btn" aria-label="Open mobile navigation menu">Menu ☰</summary>
+          <summary class="icon-btn"><span>Menu</span> <span aria-hidden="true">☰</span></summary>
           <div class="mobile-nav-menu">
             <a href="#flagships" data-i18n="navFlagships">Flagships</a>
             <a href="#ai-lab" data-i18n="navLab">Live AI Lab</a>
@@ -460,7 +460,7 @@
                 </select>
               </div>
               <label class="sr-only" for="pause-input">Input text for pause-effect extraction</label>
-              <textarea id="pause-input" name="pause-input" class="lab-textarea" rows="10" maxlength="25000" spellcheck="false"></textarea>
+              <textarea id="pause-input" name="pause-input" class="lab-textarea" rows="10" maxlength="25000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
               <div class="lab-toolbar">
                 <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/pause-effect.git"'>Copy pip install</button>
                 <a class="btn-mini" href="https://github.com/skupriienko/pause-effect" target="_blank" rel="noopener noreferrer">View Source &amp; Rust cdylib ↗</a>
@@ -564,7 +564,7 @@
                 <button type="button" class="preset-btn" data-quipu-preset="tamper">Tampered Row Test</button>
               </div>
               <label class="sr-only" for="quipu-input">JSON input for QUIPU/2.0 table encoder</label>
-              <textarea id="quipu-input" name="quipu-input" class="lab-textarea" rows="10" maxlength="16000" spellcheck="false"></textarea>
+              <textarea id="quipu-input" name="quipu-input" class="lab-textarea" rows="10" maxlength="16000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
               <div class="lab-toolbar">
                 <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/quipu.git"'>Copy pip install</button>
                 <a class="btn-mini" href="https://github.com/skupriienko/quipu" target="_blank" rel="noopener noreferrer">QUIPU/2.0 Spec ↗</a>
@@ -609,7 +609,7 @@
                 <button type="button" class="preset-btn" data-orch-preset="concurrency_gate">5. concurrency-gate</button>
               </div>
               <label class="sr-only" for="orch-input">Input query, DAG, traceback, or R/W locks for Orchestration and Memory Lab</label>
-              <textarea id="orch-input" name="orch-input" class="lab-textarea" rows="10" maxlength="16000" spellcheck="false"></textarea>
+              <textarea id="orch-input" name="orch-input" class="lab-textarea" rows="10" maxlength="16000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
               <div class="lab-toolbar">
                 <button type="button" class="btn-mini copy-install-btn" id="orch-copy-pkg" data-cmd='pip install "git+https://github.com/skupriienko/bounded-search.git"'>Copy bounded-search</button>
                 <a class="btn-mini" id="orch-repo-link" href="https://github.com/skupriienko/bounded-search" target="_blank" rel="noopener noreferrer">Open bounded-search ↗</a>
@@ -657,7 +657,7 @@
                 <button type="button" class="preset-btn" data-ast-preset="skill_breed">8. skill-breed</button>
               </div>
               <label class="sr-only" for="ast-input">Source, spec, or skill content for 8-package Safety and Harness Gate Lab</label>
-              <textarea id="ast-input" name="ast-input" class="lab-textarea" rows="10" maxlength="16000" spellcheck="false"></textarea>
+              <textarea id="ast-input" name="ast-input" class="lab-textarea" rows="10" maxlength="16000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
               <div class="lab-toolbar">
                 <button type="button" class="btn-mini copy-install-btn" id="ast-copy-pkg" data-cmd='pip install "git+https://github.com/skupriienko/code-graph.git"'>Copy code-graph</button>
                 <a class="btn-mini" id="ast-repo-link" href="https://github.com/skupriienko/code-graph" target="_blank" rel="noopener noreferrer">Open code-graph ↗</a>
@@ -700,7 +700,7 @@
                 <button type="button" class="preset-btn" data-uknlp-preset="uk_sentiment">3. ukrainian-sentiment (15★)</button>
               </div>
               <label class="sr-only" for="uknlp-input">Ukrainian text for stopwords cleaning and sentiment polarity analysis</label>
-              <textarea id="uknlp-input" name="uknlp-input" class="lab-textarea" rows="10" maxlength="16000" spellcheck="false"></textarea>
+              <textarea id="uknlp-input" name="uknlp-input" class="lab-textarea" rows="10" maxlength="16000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
               <div class="lab-toolbar">
                 <button type="button" class="btn-mini copy-install-btn" data-cmd="pip install ukrainian-stopwords">pip install ukrainian-stopwords</button>
                 <button type="button" class="btn-mini copy-install-btn" data-cmd="pip install ukrainian-sentiment">pip install ukrainian-sentiment</button>
@@ -741,7 +741,7 @@
       <div class="directory-controls">
         <div class="search-wrap">
           <label class="sr-only" for="repo-search">Search repositories</label>
-          <input type="search" id="repo-search" name="repo-search" class="search-input" maxlength="120" placeholder="Search by name, capability, Python, Rust, MCP, NLP..." autocomplete="off">
+          <input type="search" id="repo-search" name="repo-search" class="search-input" maxlength="120" placeholder="Search by name, capability, Python, Rust, MCP, NLP..." autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true">
         </div>
         <div class="track-tabs" role="group" aria-label="Filter by repository track">
           <button type="button" class="track-btn is-active" data-track="all" data-i18n="trackAll">All (24)</button>
@@ -995,7 +995,7 @@
       <div class="cmdk-head">
         <h2 id="cmdk-title" class="sr-only">Quick Repository &amp; Section Search</h2>
         <label class="sr-only" for="cmdk-input">Quick search input</label>
-        <input type="search" id="cmdk-input" name="cmdk-input" class="cmdk-input" maxlength="120" placeholder="Type a package, protocol, or section (e.g. pause, qloom, mcp, rust)..." autocomplete="off">
+        <input type="search" id="cmdk-input" name="cmdk-input" class="cmdk-input" maxlength="120" placeholder="Type a package, protocol, or section (e.g. pause, qloom, mcp, rust)..." autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true">
         <button type="button" id="cmdk-close" class="btn-mini">ESC</button>
       </div>
       <ul id="cmdk-results" class="cmdk-results"></ul>
@@ -1004,6 +1004,6 @@
 
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
 
-  <script type="module" src="assets/js/app.min.js?v=b8f39e6d12" integrity="sha384-DVa9cin5bQXXNBPXiVjJJaPE0FpmGhwitN5JA41ETnxNKGMEZHIvS6gu+040zhCc" crossorigin="anonymous"></script>
+  <script type="module" src="assets/js/app.min.js?v=1e7b1c0e4f" integrity="sha384-EUD52BwHYIhww4W8Ni4opKa0tj2mpz+fzc+1okzXQD1/MwkL6ZIpOWxZB/mcq/Z+" crossorigin="anonymous"></script>
 </body>
 </html>

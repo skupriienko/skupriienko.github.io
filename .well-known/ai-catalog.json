@@ -41,7 +41,7 @@
     {
       "identifier": "urn:air:skupriienko.github.io:search:markdown",
       "displayName": "Markdown Search & Grounding Index",
-      "type": "text/markdown",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
       "url": "https://skupriienko.github.io/search.md",
       "representativeQueries": [
         "search skupriienko repositories and tech stack",

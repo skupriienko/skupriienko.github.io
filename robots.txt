@@ -44,5 +44,5 @@ Disallow: /
 
 # 5. Sitemaps & Agent Discovery
 Sitemap: https://skupriienko.github.io/sitemap.xml
-Agentmap: https://skupriienko.github.io/.well-known/ai-catalog.json
+# Agentmap: https://skupriienko.github.io/.well-known/ai-catalog.json
 # LLM-Manifest: https://skupriienko.github.io/llms.txt
