@@ -27,7 +27,19 @@ For automated agent ecosystems validating OAuth/OIDC discovery metadata:
 
 ## Agent Registration
 
-This is a static read-only public engineering hub (`read:public`). No client registration, API key, or bearer token is required to read Markdown endpoints, A2A cards, MCP server cards, or `SKILL.md` manifests. Autonomous agents may operate anonymously (`grant_types_supported`: `urn:ietf:params:oauth:grant-type:jwt-bearer` or `anonymous`).
+This is a static read-only public engineering hub (`read:public`). No client registration, API key, or bearer token is required to read Markdown endpoints, A2A cards, MCP server cards, or `SKILL.md` manifests. Autonomous agents may operate under `anonymous` or `identity_assertion` (`urn:ietf:params:oauth:token-type:id-jag`, `verified_email`) discovery flows with `access_token` or `api_key` bearer header semantics (`grant_types_supported`: `urn:ietf:params:oauth:grant-type:jwt-bearer`).
+
+## Claim Ceremony {#claim}
+
+- **Claim URI:** https://skupriienko.github.io/auth.md#claim
+- **Supported Credential Types:** `access_token`, `api_key`
+- **Procedure:** Because all public engineering resources are static and read-only (`read:public`), no interactive human claim ceremony is required for public discovery.
+
+## Revocation & Security Events {#revoke}
+
+- **Revocation URI:** https://skupriienko.github.io/auth.md#revoke
+- **Events Supported:** https://schemas.openid.net/secevent/oauth/event-type/token-revoked
+- **Public Verification Keys:** https://skupriienko.github.io/.well-known/http-message-signatures-directory
 
 ## Contact & Responsible Security Disclosure
 - **GitHub:** https://github.com/skupriienko

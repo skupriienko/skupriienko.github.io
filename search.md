@@ -1,4 +1,13 @@
-# Search Index for AI Agents — skupriienko.github.io
+---
+title: "Search Index for AI Agents — skupriienko.github.io"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://skupriienko.github.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+---
+
+# Search results for: "{query}"
 
 > Structured Markdown search index for Serhii Kupriienko (@skupriienko). Content-Signal: `ai-train=no, search=yes, ai-input=yes`.
 

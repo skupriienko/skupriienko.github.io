@@ -1,4 +1,4 @@
-# Search Endpoint — skupriienko.github.io
+# Search results for: "{query}"
 
 Use `?q=<topic>` on `https://skupriienko.github.io/search.md` or fetch:
 - Full Markdown Profile: `https://skupriienko.github.io/index.md`

@@ -5,6 +5,11 @@ content_signal: "ai-train=no, search=yes, ai-input=yes"
 author: "Serhii Kupriienko"
 github: "https://github.com/skupriienko"
 linkedin: "https://www.linkedin.com/in/serhii-kupriienko/"
+agent:
+  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
+  endpoint: "https://skupriienko.github.io/.well-known/search?q={query}"
+  method: "GET"
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
 ---
 
 # Serhii Kupriienko (@skupriienko)
