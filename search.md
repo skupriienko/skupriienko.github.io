@@ -21,7 +21,7 @@ agent:
 - `mcp-trust-spend-guard`: Deterministic L7 MCP proxy (`~0.08 ms/call`), `SHA-256` `mcp-lock.json`, OWASP MCP03 scanner, 3-strike loop breaker. https://github.com/skupriienko/mcp-trust-spend-guard
 - `qloom`: `QLOOM/2.0` 6-plane algebraic agent state, `L4->L0` compaction, Bernstein R/W waves. https://github.com/skupriienko/qloom
 - `quipu`: `QUIPU/2.0` lossless JSON bijection, typed `@table`, double-entry math, `SHA-256` seals. https://github.com/skupriienko/quipu
-- `eloquence-engine`: `v2.1.0` deterministic prose auditor, context-gated `ASD-STE100` Issue 9 verifier, 7-Law Rhetorical FSM, 6-stage chain, and 10-tool Stdio MCP server with optional Rust `cdylib` core. https://github.com/skupriienko/eloquence-engine
+- `eloquence-engine`: `v2.2.0` deterministic prose auditor, context-gated `ASD-STE100` Issue 9 verifier, 7-Law Rhetorical FSM, 6-stage chain, and 11-tool Stdio MCP server with optional Rust `cdylib` core. https://github.com/skupriienko/eloquence-engine
 
 ## Chunk 3: Technical Stack & Soft Skills
 - **Tech:** Python (`5+y`), Rust, Vanilla ES6+ / HTML5 Canvas, Bash (`5+y`), C/C++, PyPI/wheel (`5+y`), conda-forge (`--only-binary` ABI), CMake/Meson, MSYS2 (`4+y`), CUDA, `patchelf/ldd/otool`, Agentic RAG, Docling / TableFormer / PyMuPDF / `python-docx`, SQLite FTS5, Knowledge Graphs, Nginx, KVM/QEMU, Blue-Green migrations, AWS S3 (object storage), Linux (`5+y`), macOS (`5+y`), Docker, GitHub Actions (`4+y`), Cloudflare WAF/mTLS, `systemd` sandboxing (`ProtectSystem=strict`), PostgreSQL/MariaDB/Redis/SQLite WAL, Core Web Vitals, Schema.org JSON-LD, pytest/Ruff/mypy.

@@ -1,11 +1,11 @@
 ---
 name: eloquence-human-presentation
 type: Skill
-description: Use eloquence-engine v2.1.0 (Python + Rust C-ABI, 0 deps) to audit human-facing prose, enforce context-gated ASD-STE100 Issue 9 on technical docs, and verify 7-Law Rhetorical FSM structure.
-version: "2.1.0"
+description: Use eloquence-engine v2.2.0 (Python + Rust C-ABI, 0 deps) to audit human-facing prose, enforce context-gated ASD-STE100 Issue 9 on technical docs, and verify 7-Law Rhetorical FSM structure.
+version: "2.2.0"
 ---
 
-# Eloquence Human Presentation (`eloquence-engine v2.1.0`)
+# Eloquence Human Presentation (`eloquence-engine v2.2.0`)
 
 Use `eloquence-engine` (`https://github.com/skupriienko/eloquence-engine`) when generating or reviewing **human-facing prose** across 8 domains, 8 audiences, 8 intents, 16 target surfaces, and 10+ languages:
 

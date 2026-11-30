@@ -38,7 +38,7 @@ Quantified Track Record: 1,000,000+ monthly PyPI SDK downloads · 1,000,000+ yea
 - **ai-native-sdlc** (`v1.1.0`, `MIT`): 6-phase artifact loop engine (`intent -> spec -> plan -> tasks -> tests -> gated release`). https://github.com/skupriienko/ai-native-sdlc
 - **l2-meta-harness** (`v1.1.0`, `MIT`): Level-2 recursive meta-harness auditing agent skills, token budgets, invariants, and hooks. https://github.com/skupriienko/l2-meta-harness
 - **ste-writer** (`v1.1.0`, `MIT`): ASD-STE100 Issue 9 and anti-fluff technical writing linter for specs and prompts. https://github.com/skupriienko/ste-writer
-- **eloquence-engine** (`v2.1.0`, `MIT`): Universal Python + Rust C-ABI human-presentation engine with context-gated ASD-STE100, 7-Law Rhetorical FSM, 6-stage chain, 10+ locales, and 10-tool Stdio MCP server. https://github.com/skupriienko/eloquence-engine
+- **eloquence-engine** (`v2.2.0`, `MIT`): Universal Python + Rust C-ABI human-presentation engine with context-gated ASD-STE100, 7-Law Rhetorical FSM, 6-stage chain, 10+ locales, and 11-tool Stdio MCP server. https://github.com/skupriienko/eloquence-engine
 - **skill-breed** (`v1.0.0`, `MIT`): Biomimetic 4-allele interspecific cross-breeding and genetic synthesis engine for AI skills. https://github.com/skupriienko/skill-breed
 
 ## 4. Community NLP, Packaging & Data Ecosystem (6 Repositories)

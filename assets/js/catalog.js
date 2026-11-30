@@ -27,7 +27,7 @@ export const CURATED_REPOS = Object.freeze([
     name: "eloquence-engine",
     track: "oss",
     lenses: ["all", "ai-protocols", "python-rust", "nlp-data"],
-    version: "v2.1.0",
+    version: "v2.2.0",
     license: "MIT",
     stars: 0,
     forks: 0,
@@ -35,9 +35,9 @@ export const CURATED_REPOS = Object.freeze([
     featuredRank: 2,
     stack: ["Python 3.10+", "Rust cdylib", "MCP (10 Tools)", "ASD-STE100", "0 Deps"],
     summary:
-      "Universal Python + Rust C-ABI human-presentation, classical rhetoric, cadence, euphony & anti-slop engine (v2.1.0) featuring context-gated ASD-STE100 Issue 9, a 7-Law Rhetorical FSM + fuzzer, 6-stage deterministic pipeline, 10+ locales, and a 10-tool Stdio MCP server.",
+      "Universal Python + Rust C-ABI human-presentation, classical rhetoric, cadence, euphony & anti-slop engine (v2.2.0) featuring context-gated ASD-STE100 Issue 9, a 7-Law Rhetorical FSM + fuzzer, 6-stage deterministic pipeline, 10+ locales, and a 11-tool Stdio MCP server.",
     summaryUk:
-      "Універсальний рушій людського представлення, класичної риторики, каденсу, милозвучності й антиштампів на Python + Rust C-ABI (v2.1.0) із контекстно-керованим ASD-STE100 Issue 9, 7-законним риторичним FSM, 6-етапним конвеєром, 10+ локалями та 10-інструментним MCP.",
+      "Універсальний рушій людського представлення, класичної риторики, каденсу, милозвучності й антиштампів на Python + Rust C-ABI (v2.2.0) із контекстно-керованим ASD-STE100 Issue 9, 7-законним риторичним FSM, 6-етапним конвеєром, 10+ локалями та 10-інструментним MCP.",
     installCmd: 'pip install "git+https://github.com/skupriienko/eloquence-engine.git"',
     url: "https://github.com/skupriienko/eloquence-engine",
   },

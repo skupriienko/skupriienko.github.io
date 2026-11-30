@@ -101,7 +101,7 @@
     },
     {
       "name": "audit_eloquence_prose",
-      "description": "Audit human-facing prose for AI-slop, bureaucratic jargon, context-gated ASD-STE100, and Rhetorical FSM cadence (eloquence-engine v2.1.0).",
+      "description": "Audit human-facing prose for AI-slop, bureaucratic jargon, context-gated ASD-STE100, and Rhetorical FSM cadence (eloquence-engine v2.2.0).",
       "inputSchema": {
         "type": "object",
         "properties": {

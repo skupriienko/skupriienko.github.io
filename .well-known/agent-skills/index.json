@@ -27,7 +27,7 @@
       "type": "skill-md",
       "description": "Use eloquence-engine v2.1.0 (Python + Rust C-ABI, 0 deps) for human-facing prose auditing, context-gated ASD-STE100, and 7-Law Rhetorical FSM.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/eloquence-human-presentation/SKILL.md",
-      "digest": "sha256:2e4bf2f11142554a75faced64705bd14cf38abe8a3d005a57e7a3b622722fae8"
+      "digest": "sha256:aa971c66c5bfda663f79188831fff8c6574d6d46118ba5dee01c416374dc5266"
     }
   ]
 }

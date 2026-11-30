@@ -212,7 +212,7 @@ export function registerWebMcpTools() {
         const txt = String(params?.text || "").slice(0, 8000);
         const surface = String(params?.surface || "executive_brief");
         const steActive = !/[\u0400-\u04FF\u4E00-\u9FFF]/.test(txt) && (surface === "docs_runbook" || surface === "rfc_adr_memo");
-        return { engine: "eloquence-engine", version: "2.1.0", surface, ste100_active: steActive, chars: txt.length };
+        return { engine: "eloquence-engine", version: "2.2.0", surface, ste100_active: steActive, chars: txt.length };
       },
     },
   ];
