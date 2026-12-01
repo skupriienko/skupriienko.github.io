@@ -41,3 +41,5 @@ agent:
 - **Target Roles:** Staff / Senior Python Systems Engineer · Platform & Packaging Infrastructure (`conda-forge` / `PyPI` / `Cargo`) · AI Agent Infrastructure & Security Architect · Developer Tools (CLI/SDK/MCP)
 - **LinkedIn:** https://www.linkedin.com/in/serhii-kupriienko/
 - **Full Repository Index:** https://skupriienko.github.io/llms-full.txt
+- **rationale-engine (`v1.0.0`, MIT)**: First-Principles 5-Layer Proposal Rationale, Generic & Software Engineering profiles, MCDA +/-15% sensitivity, 7-Law FSM & 11-tool MCP — https://github.com/skupriienko/rationale-engine (Live Lab: https://skupriienko.github.io/#tab-rationale)
+- **pravopys (`v1.0.0`, MIT)**: Ruff-inspired Ukrainian Orthography 2026 (§§ 1–168 + 8,942 Покажчик entries) linter, idempotent formatter, Stdio LSP & 12-tool MCP engine (Python + Rust C-ABI, 0 deps) — https://github.com/skupriienko/pravopys

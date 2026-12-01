@@ -28,6 +28,20 @@
       "description": "Use eloquence-engine v2.1.0 (Python + Rust C-ABI, 0 deps) for human-facing prose auditing, context-gated ASD-STE100, and 7-Law Rhetorical FSM.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/eloquence-human-presentation/SKILL.md",
       "digest": "sha256:aa971c66c5bfda663f79188831fff8c6574d6d46118ba5dee01c416374dc5266"
+    },
+    {
+      "name": "first-principles-rationale",
+      "type": "skill-md",
+      "description": "Use rationale-engine v2.0.0 (Python + Pure Safe Rust, 0 deps) for First-Principles 5-Layer Proposal Rationale across Generic Strategy, Software Engineering, and AI/ML systems.",
+      "url": "https://skupriienko.github.io/.well-known/agent-skills/first-principles-rationale/SKILL.md",
+      "digest": "sha256:ce8d1589b3a230b0c868ba2d1f1b39acfc2bdfa6c65e242beb8388b7635e6bfa"
+    },
+    {
+      "name": "ukrainian-pravopys",
+      "type": "skill-md",
+      "description": "Use pravopys v1.0.0 (Python + Rust C-ABI, 0 deps) for Ruff-style Ukrainian Orthography 2026 (§§ 1-168 + 8,942 Покажчик) linting, idempotent formatting, Stdio LSP, and 12-tool MCP.",
+      "url": "https://skupriienko.github.io/.well-known/agent-skills/ukrainian-pravopys/SKILL.md",
+      "digest": "sha256:bd96e8464237182838ad6e3b4c948c7bcc3d2def8e9388e1eeb31c5b5ec5bbba"
     }
   ]
 }

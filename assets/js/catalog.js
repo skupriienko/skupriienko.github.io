@@ -42,6 +42,42 @@ export const CURATED_REPOS = Object.freeze([
     url: "https://github.com/skupriienko/eloquence-engine",
   },
   {
+    name: "rationale-engine",
+    track: "oss",
+    lenses: ["all", "ai-protocols", "python-rust"],
+    version: "v2.0.0",
+    license: "MIT",
+    stars: 0,
+    forks: 0,
+    updatedAt: "2026-12-01T14:00:00Z",
+    featuredRank: 3,
+    stack: ["Python 3.10+", "Rust cdylib", "MCP (12 Tools)", "8 Audiences", "7 Formats"],
+    summary:
+      "First-Principles 5-Layer Proposal Rationale engine (Python + Pure Safe Rust, 0 deps) for Generic Strategy, Software Engineering & AI/ML systems, with 8-audience rigor advisor, 42 epistemic rules (anti-sycophancy & ML baseline gates), MCDA +/-15% sensitivity, 7 export formats, 7-Law FSM, and a 12-tool Stdio MCP server.",
+    summaryUk:
+      "Рушій першопринципного 5-шарового обґрунтування рішень (Python + Pure Safe Rust, 0 залежностей) для загальної стратегії, програмної інженерії та AI/ML із радником суворості для 8 аудиторій, 42 епістемічними правилами, MCDA +/-15% чутливістю, 7 форматами експорту, 7-законним FSM та 12-інструментним MCP.",
+    installCmd: 'pip install "git+https://github.com/skupriienko/rationale-engine.git"',
+    url: "https://github.com/skupriienko/rationale-engine",
+  },
+  {
+    name: "pravopys",
+    track: "oss",
+    lenses: ["all", "ai-protocols", "python-rust", "nlp-data"],
+    version: "v1.0.0",
+    license: "MIT",
+    stars: 0,
+    forks: 0,
+    updatedAt: "2026-12-01T14:15:00Z",
+    featuredRank: 4,
+    stack: ["Python 3.10+", "Rust cdylib", "MCP (12 Tools)", "LSP", "0 Deps"],
+    summary:
+      "Ruff-inspired Ukrainian Orthography 2026 (§§ 1–168 + 8,942 Покажчик entries) linter, idempotent formatter, Stdio LSP server, 7-Law FSM, DOCX adapter, and 12-tool Stdio MCP server with optional Rust C-ABI scanner.",
+    summaryUk:
+      "Лінтер та ідемпотентний форматтер чинного українського правопису 2026 (§§ 1–168 + 8 942 одиниці Покажчика) за архітектурою Ruff, Stdio LSP, 7-законний FSM та 12-інструментний MCP із Rust C-ABI.",
+    installCmd: 'pip install "git+https://github.com/skupriienko/pravopys.git"',
+    url: "https://github.com/skupriienko/pravopys",
+  },
+  {
     name: "mcp-trust-spend-guard",
     track: "business",
     lenses: ["all", "appsec-finops", "ai-protocols", "python-rust"],

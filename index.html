@@ -453,6 +453,9 @@
           <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-eloquence" id="btn-tab-eloquence">
             8. eloquence-engine (Human Presentation)
           </button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-rationale" id="btn-tab-rationale">
+            9. rationale-engine (5-Layer Rationale)
+          </button>
         </div>
 
         <div class="lab-panel is-active" id="tab-pause" role="tabpanel" aria-labelledby="btn-tab-pause">
@@ -796,6 +799,59 @@
             </div>
           </div>
         </div>
+
+        <div class="lab-panel" id="tab-rationale" role="tabpanel" aria-labelledby="btn-tab-rationale" hidden>
+          <div class="lab-grid">
+            <div class="lab-col">
+              <p class="lab-note">
+                First-Principles 5-Layer Proposal Rationale verifier (<code>rationale-engine v2.0.0</code>): audits <strong>Generic Strategy</strong>, <strong>Software Engineering</strong>, and <strong>AI/ML</strong> proposals across monotonic layers, anti-sycophancy gates, One-Way Door kill criteria, and code-fence isolation.
+              </p>
+              <div class="preset-row">
+                <span class="mono-label">Sample:</span>
+                <button type="button" class="preset-btn is-active" data-rat-preset="generic">1. Generic Strategy</button>
+                <button type="button" class="preset-btn" data-rat-preset="se">2. Software Engineering</button>
+                <button type="button" class="preset-btn" data-rat-preset="weak">3. Weak Changelog</button>
+                <button type="button" class="preset-btn" data-rat-preset="ml">4. AI/ML RAG Gate</button>
+              </div>
+              <div class="preset-row">
+                <label class="mono-label" for="rat-profile">Domain Profile:</label>
+                <select id="rat-profile" name="rat-profile" class="sort-select">
+                  <option value="auto">auto (infer)</option>
+                  <option value="generic">generic</option>
+                  <option value="software-engineering">software-engineering</option>
+                  <option value="ai-ml-systems">ai-ml-systems</option>
+                </select>
+              </div>
+              <label class="sr-only" for="rat-input">Proposal Markdown for Rationale Engine audit</label>
+              <textarea id="rat-input" name="rat-input" class="lab-textarea" rows="10" maxlength="8000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
+              <div class="lab-toolbar">
+                <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/rationale-engine.git"'>Copy pip install</button>
+                <a class="btn-mini" href="https://github.com/skupriienko/rationale-engine" target="_blank" rel="noopener noreferrer">Open rationale-engine ↗</a>
+              </div>
+            </div>
+            <div class="lab-col lab-output">
+              <div class="status-banner">RATIONALE ENGINE · 5-LAYER EPISTEMIC GATE</div>
+              <div class="lab-metrics-row">
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="rat-score">0.0/100</span>
+                  <span class="kpi-lbl">Rationale Score</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="rat-layers">0/5</span>
+                  <span class="kpi-lbl">Layers Matched</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="rat-door">Two-Way</span>
+                  <span class="kpi-lbl">Door Type</span>
+                </div>
+              </div>
+              <div class="output-block">
+                <h3 class="output-heading">Verification Receipt</h3>
+                <pre class="code-out" id="rat-report"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -1072,6 +1128,6 @@
 
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
 
-  <script type="module" src="assets/js/app.min.js?v=3ce1a402a4" integrity="sha384-YTMhn/96kT6+lL3XR9PMP5yG1yn9CFy7VutpTVS5M2aSZkCw7oByS6W+G1TkOeyg" crossorigin="anonymous"></script>
+  <script type="module" src="assets/js/app.min.js?v=ed095cf2ce" integrity="sha384-3k1PLCqsjRGK0an2xCfgXdyBwTmd/5KO8LZcL43fDCX45wtS6aaOBfWSHDwXg4cU" crossorigin="anonymous"></script>
 </body>
 </html>

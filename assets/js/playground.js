@@ -1431,6 +1431,7 @@ const REPO_LAB_MAP = {
   "ukrainian-stopwords": { tabId: "tab-uknlp", attr: "data-uknlp-preset", val: "uk_stopwords" },
   "ukrainian-sentiment": { tabId: "tab-uknlp", attr: "data-uknlp-preset", val: "uk_sentiment" },
   "eloquence-engine": { tabId: "tab-eloquence" },
+  "rationale-engine": { tabId: "tab-rationale" },
 };
 
 const ELOQ_PRESETS = {
@@ -1533,6 +1534,130 @@ function initEloquenceLab() {
   }
 }
 
+const RATIONALE_PRESETS = {
+  generic: `# Proposal Rationale: Regional Hub Consolidation
+
+## Decision 1: Consolidate 3 Depots into 1 Automated Hub
+
+### 1. First-Principles Laws & Domain Axioms
+Safety-stock holding cost scales with the square root of independent depots, while lease overhead is linear.
+
+### 2. Pre-Mortem Failure Modes, Risks & Asymmetry
+A carrier strike at a single hub halts 100% of same-day deliveries (severe downside asymmetry).
+
+### 3. Alternatives Matrix, Via Negativa & Reversibility Door
+Compare 3-depot status quo vs 2-hub vs 1-hub (One-Way Door on 5-year lease); Via Negativa: prune 40% slow-moving SKUs first.
+
+### 4. Concrete Operational Mechanism & Ownership Bindings
+Operations Director owns the 90-day transition SLA and dual-carrier failover contracts.
+
+### 5. Stress Edge Cases, Metrics & Falsifiable Kill Criteria
+Stress-test 2.5x holiday peak; kill criteria / rollback: if on-time delivery drops below 97.5% for 14 days, activate regional 3PL overflow.`,
+  se: `# Engineering Rationale: Descriptor-Pinned Streaming
+
+## Decision 1: Eliminate TOCTOU Path Checks
+
+### 1. CS / OS / Protocol Fundamentals
+POSIX path strings are mutable lookups, whereas an open fd binds permanently to a kernel inode; Base64 encodes 3 octets into 4 chars.
+
+### 2. Threat Model / Failure Mode
+Checking Path.exists() before open() creates a TOCTOU race window (CWE-367) for symlink swaps or blocking FIFOs (CWE-400).
+
+### 3. Engineering Trade-off & Design Choice
+Compare full-file RAM buffering vs O_NOFOLLOW + fstat (Two-Way Door, 1.x SemVer compatible).
+
+### 4. Language Runtime & Stdlib Implementation
+encode_file() calls os.open(..., os.O_RDONLY | os.O_NOFOLLOW), checks stat.S_ISREG(os.fstat(fd).st_mode), and streams via os.fdopen(fd, "rb").
+
+### 5. SDK / Package Use Cases & Edge Cases
+Safe on shared container /tmp volumes, FIFOs, and chunk_size=1, with immediate feature-flag rollback.`,
+  weak: `## Decision 1: Cache Layer
+Switched to Redis because it is obviously best practice. TODO: add details later.`,
+  ml: `# Proposal: RAG vs Lexical Retrieval
+
+## Decision 1: Keep BM25 + Prefix Trie Before Adding Vector DB
+
+### 1. Information-Theoretic & Compute Fundamentals
+Exact lexical prefix matching runs in O(log N) memory-mapped time, whereas dense vector HNSW adds embedding latency and O(N*d) RAM.
+
+### 2. Hallucination, Prompt-Injection & Cost Failure Mode
+Blind LLM retries on noisy chunks spike token spend 40x and leak prompt-injected context (CWE-20).
+
+### 3. Model/Deterministic Trade-off & Compatibility
+Compare BM25 deterministic baseline vs dense RAG (Two-Way Door); preserve existing JSON API schema.
+
+### 4. Runtime Pipeline, Guardrails & Tool Bindings
+Gate retrieval with a 15 ms latency cap and strict schema validation before synthesis.
+
+### 5. Adversarial Edge Cases, Evals & Kill Criteria
+Evaluate rare acronyms and empty queries; fallback to deterministic lexical search if p99 > 25 ms.`,
+};
+
+function initRationaleLab() {
+  const input = document.getElementById("rat-input");
+  const profileSel = document.getElementById("rat-profile");
+  const scoreEl = document.getElementById("rat-score");
+  const layersEl = document.getElementById("rat-layers");
+  const doorEl = document.getElementById("rat-door");
+  const outEl = document.getElementById("rat-report");
+  if (!input || !scoreEl || !layersEl || !doorEl || !outEl) return;
+
+  const layerPatterns = [
+    { name: "L1 Axioms/CS", re: /^#{1,4}\s*(?:1\.\s*)?(?:first-principles|domain axioms|cs \/ os \/ protocol)/im },
+    { name: "L2 Pre-Mortem/Threat", re: /^#{1,4}\s*(?:2\.\s*)?(?:pre-mortem|failure mode|threat model)/im },
+    { name: "L3 Trade-off/Door", re: /^#{1,4}\s*(?:3\.\s*)?(?:alternatives matrix|via negativa|engineering trade-off|trade-off)/im },
+    { name: "L4 Mechanism/Runtime", re: /^#{1,4}\s*(?:4\.\s*)?(?:concrete operational|language runtime|runtime & stdlib)/im },
+    { name: "L5 Edge/Kill", re: /^#{1,4}\s*(?:5\.\s*)?(?:stress edge|falsifiable kill|sdk \/ package|edge cases)/im },
+  ];
+
+  const render = () => {
+    const raw = input.value || "";
+    const profile = profileSel ? profileSel.value : "auto";
+    const stripped = raw.replace(/```[\s\S]*?```/g, "").replace(/`[^`]*`/g, "");
+    const found = [];
+    for (const lp of layerPatterns) {
+      const m = lp.re.exec(stripped);
+      if (m) found.push({ name: lp.name, idx: m.index });
+    }
+    let ordered = true;
+    for (let i = 1; i < found.length; i++) {
+      if (found[i - 1].idx >= found[i].idx) ordered = false;
+    }
+    const todoHits = (stripped.match(/\b(?:todo|tbd|fixme)\b/gi) || []).length;
+    const isOneWay = /\bone-way door\b|\birreversible\b/i.test(stripped);
+    const hasKill = /\b(?:kill criteria|rollback|revert|abort trigger)\b/i.test(stripped);
+
+    let score = found.length * 20;
+    if (!ordered) score -= 10;
+    if (todoHits > 0) score -= 16;
+    if (isOneWay && !hasKill) score -= 12;
+    score = Math.max(0, Math.min(100, score));
+    const passed = found.length === 5 && ordered && todoHits === 0 && (!isOneWay || hasKill);
+
+    scoreEl.textContent = `${score.toFixed(1)}/100`;
+    layersEl.textContent = `${found.length}/5`;
+    doorEl.textContent = isOneWay ? "One-Way" : "Two-Way";
+    outEl.textContent =
+      `[profile=${profile} | status=${passed ? "PASS" : "NEEDS_RATIONALE"} | order=${ordered ? "OK" : "INVERTED"} | kill_gate=${hasKill ? "OK" : "MISSING"}]\n` +
+      `Layers matched: ${found.map((f) => f.name).join(" -> ") || "None"}\n` +
+      (todoHits ? `Warning: ${todoHits} unresolved TODO/TBD outside code spans.\n` : "");
+  };
+
+  input.value = RATIONALE_PRESETS.generic;
+  render();
+  input.addEventListener("input", render);
+  if (profileSel) profileSel.addEventListener("change", render);
+  for (const btn of document.querySelectorAll("[data-rat-preset]")) {
+    btn.addEventListener("click", () => {
+      for (const b of document.querySelectorAll("[data-rat-preset]")) b.classList.remove("is-active");
+      btn.classList.add("is-active");
+      const key = btn.getAttribute("data-rat-preset") || "generic";
+      input.value = RATIONALE_PRESETS[key] || RATIONALE_PRESETS.generic;
+      render();
+    });
+  }
+}
+
 export function openRepoInLab(repoName, checkOnly = false) {
   const entry = REPO_LAB_MAP[repoName];
   if (!entry) return false;
@@ -1569,6 +1694,7 @@ export function initPlayground() {
   initAstSecurityLab();
   initUkNlpLab();
   initEloquenceLab();
+  initRationaleLab();
 
   for (const tab of document.querySelectorAll(".lab-tab")) {
     tab.addEventListener("click", () => {

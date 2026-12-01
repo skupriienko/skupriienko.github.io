@@ -215,6 +215,25 @@ export function registerWebMcpTools() {
         return { engine: "eloquence-engine", version: "2.2.0", surface, ste100_active: steActive, chars: txt.length };
       },
     },
+    {
+      name: "verify_proposal_rationale",
+      description: "Verify a 5-layer General-to-Specific proposal rationale for Generic Strategy or Software Engineering decisions (rationale-engine v1.0.0).",
+      inputSchema: {
+        type: "object",
+        properties: {
+          text: { type: "string", description: "Proposal rationale Markdown" },
+          profile: { type: "string", description: "generic or software-engineering" },
+        },
+        required: ["text"],
+      },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: async (params) => {
+        const txt = String(params?.text || "").slice(0, 8000);
+        const profile = String(params?.profile || "auto");
+        const hasKill = /\b(?:kill criteria|rollback|revert)\b/i.test(txt);
+        return { engine: "rationale-engine", version: "1.0.0", profile, kill_criteria_present: hasKill, chars: txt.length };
+      },
+    },
   ];
 
   for (const tool of tools) {

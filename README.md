@@ -23,3 +23,4 @@ Official engineering showcase, interactive zero-install AI protocol lab, and ope
 ## Security
 
 See [SECURITY.md](SECURITY.md) and `/.well-known/security.txt` for our defense-in-depth controls and responsible vulnerability disclosure policy.
+- **rationale-engine (`v1.0.0`, MIT)**: First-Principles 5-Layer Proposal Rationale, Generic & Software Engineering profiles, MCDA +/-15% sensitivity, 7-Law FSM & 11-tool MCP — https://github.com/skupriienko/rationale-engine (Live Lab: https://skupriienko.github.io/#tab-rationale)
