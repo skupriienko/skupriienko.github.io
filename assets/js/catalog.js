@@ -69,11 +69,11 @@ export const CURATED_REPOS = Object.freeze([
     forks: 0,
     updatedAt: "2026-12-01T14:15:00Z",
     featuredRank: 4,
-    stack: ["Python 3.10+", "Rust cdylib", "MCP (12 Tools)", "LSP", "0 Deps"],
+    stack: ["Python 3.10+", "Safe Rust (0 unsafe)", "MCP (12 Tools)", "LSP", "0 Deps"],
     summary:
-      "Ruff-inspired Ukrainian Orthography 2026 (§§ 1–168 + 8,942 Покажчик entries) linter, idempotent formatter, Stdio LSP server, 7-Law FSM, DOCX adapter, and 12-tool Stdio MCP server with optional Rust C-ABI scanner.",
+      "Ruff-inspired Ukrainian Orthography 2026 (§§ 1–168 + 8,942 Покажчик entries) linter, idempotent formatter, Stdio LSP server, 7-Law FSM, DOCX adapter, and 12-tool Stdio MCP server with optional Pure Safe Rust (#![forbid(unsafe_code)]) scanner.",
     summaryUk:
-      "Лінтер та ідемпотентний форматтер чинного українського правопису 2026 (§§ 1–168 + 8 942 одиниці Покажчика) за архітектурою Ruff, Stdio LSP, 7-законний FSM та 12-інструментний MCP із Rust C-ABI.",
+      "Лінтер та ідемпотентний форматтер чинного українського правопису 2026 (§§ 1–168 + 8 942 одиниці Покажчика) за архітектурою Ruff, Stdio LSP, 7-законний FSM та 12-інструментний MCP із чистим безпечним Rust (#![forbid(unsafe_code)]).",
     installCmd: 'pip install "git+https://github.com/skupriienko/pravopys.git"',
     url: "https://github.com/skupriienko/pravopys",
   },
