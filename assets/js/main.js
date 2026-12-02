@@ -20,7 +20,7 @@ const state = {
   query: "",
   repos: [...CURATED_REPOS],
   totalStars: 145,
-  publicCount: 29,
+  publicCount: 30,
 };
 
 function sortRepos(list) {

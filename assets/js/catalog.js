@@ -78,6 +78,24 @@ export const CURATED_REPOS = Object.freeze([
     url: "https://github.com/skupriienko/pravopys",
   },
   {
+    name: "roster-engine",
+    track: "oss",
+    lenses: ["all", "ai-protocols", "python-rust", "appsec-finops"],
+    version: "v1.0.0",
+    license: "Apache-2.0",
+    stars: 0,
+    forks: 0,
+    updatedAt: "2026-12-02T14:00:00Z",
+    featuredRank: 5,
+    stack: ["Python", "Rust", "MCP", "Zero-Deps"],
+    summary:
+      "Multi-agent orchestration & governance runtime (Python + Pure Safe Rust, 0 deps) featuring 10 canonical echelons, lexical BM25 routing, Bernstein R/W wave planning, ScoutDownshift & ConductorBloat guards, Risk-Door dialectical arbitration, and a 12-tool Stdio MCP server.",
+    summaryUk:
+      "Рушій оркестрації та управління мультиагентними роями (Python + чистий безпечний Rust, 0 залежностей): 10 канонічних ешелонів, лексичний маршрутизатор BM25, хвильове планування Бернштейна, запобіжники ScoutDownshift і ConductorBloat, арбітраж ризик-дверей та 12-інструментний Stdio MCP.",
+    installCmd: 'pip install "git+https://github.com/skupriienko/roster-engine.git"',
+    url: "https://github.com/skupriienko/roster-engine",
+  },
+  {
     name: "mcp-trust-spend-guard",
     track: "business",
     lenses: ["all", "appsec-finops", "ai-protocols", "python-rust"],

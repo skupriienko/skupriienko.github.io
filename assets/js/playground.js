@@ -1432,6 +1432,7 @@ const REPO_LAB_MAP = {
   "ukrainian-sentiment": { tabId: "tab-uknlp", attr: "data-uknlp-preset", val: "uk_sentiment" },
   "eloquence-engine": { tabId: "tab-eloquence" },
   "rationale-engine": { tabId: "tab-rationale" },
+  "roster-engine": { tabId: "tab-roster" },
 };
 
 const ELOQ_PRESETS = {
@@ -1658,6 +1659,301 @@ function initRationaleLab() {
   }
 }
 
+const ROSTER_ECHELONS = [
+  {
+    echelon: "conductor",
+    id: "conductor-core",
+    tier: "STANDARD",
+    door: "TWO_WAY_DOOR",
+    doc: "conductor orchestrate coordinate parallel wave dispatch stage gatekeeper delegate schedule multi-agent swarm",
+  },
+  {
+    echelon: "architect",
+    id: "architect-systems",
+    tier: "DEEP_PRO",
+    door: "TWO_WAY_DOOR",
+    doc: "architect systems design specification contract schema interface boundary trade-off protocol",
+  },
+  {
+    echelon: "senior_builder",
+    id: "builder-senior-core",
+    tier: "STANDARD",
+    door: "TWO_WAY_DOOR",
+    doc: "senior builder implement core module python rust typing api feature refactor component production code",
+  },
+  {
+    echelon: "junior_patcher",
+    id: "patcher-junior-chore",
+    tier: "FLASH",
+    door: "TWO_WAY_DOOR",
+    doc: "junior patcher mechanical edit lint format documentation chore boilerplate rename cleanup",
+  },
+  {
+    echelon: "scout_researcher",
+    id: "scout-codebase",
+    tier: "FLASH",
+    door: "READ_ONLY",
+    doc: "scout researcher read-only recon survey codebase map symbols search audit dependencies security files",
+  },
+  {
+    echelon: "tdd_tester",
+    id: "tester-tdd",
+    tier: "STANDARD",
+    door: "TWO_WAY_DOOR",
+    doc: "tdd tester test verification pytest unittest red-green-refactor regression witness assert coverage",
+  },
+  {
+    echelon: "skeptic_reviewer",
+    id: "reviewer-skeptic",
+    tier: "CROSS_POOL_VERIFIER",
+    door: "READ_ONLY",
+    doc: "skeptic reviewer adversarial cross-pool review edge cases invariant challenge audit verify",
+  },
+  {
+    echelon: "dialectical_arbiter",
+    id: "arbiter-dialectical",
+    tier: "DEEP_PRO",
+    door: "ONE_WAY_DOOR",
+    doc: "dialectical arbiter risk-door one-way irreversible production migration drop schema governance escalation",
+  },
+  {
+    echelon: "visual_ui_reviewer",
+    id: "reviewer-visual-ui",
+    tier: "STANDARD",
+    door: "READ_ONLY",
+    doc: "visual ui reviewer layout screenshot diff accessibility responsive dom css playwright",
+  },
+  {
+    echelon: "quartermaster",
+    id: "quartermaster-ops",
+    tier: "FLASH_LITE",
+    door: "READ_ONLY",
+    doc: "quartermaster capacity quota readiness budget wave pack loc schedule overnight prestage",
+  },
+];
+
+const ROSTER_PRESETS = {
+  lean_coding_5: {
+    prompt: "Scout codebase symbols, implement core Rust module, and run TDD pytest regression checks.",
+    files: 5,
+    reads: 2,
+    quota: 42,
+    collision: "disjoint",
+    door: "TWO_WAY_DOOR",
+    tasks: [
+      { id: "scout_repo", r: ["src/lib.rs", "Cargo.toml"], w: [] },
+      { id: "build_core", r: ["src/spec.md"], w: ["src/engine.rs"] },
+      { id: "write_tdd", r: ["src/spec.md"], w: ["tests/test_engine.py"] },
+      { id: "lint_docs", r: ["README.md"], w: ["docs/usage.md"] },
+    ],
+  },
+  overnight_bernstein_wave: {
+    prompt: "Overnight capacity pack: batch patch 12 files, resolve read/write lock hazards, and guard quota.",
+    files: 12,
+    reads: 6,
+    quota: 84,
+    collision: "rw_hazard",
+    door: "TWO_WAY_DOOR",
+    tasks: [
+      { id: "patch_auth", r: ["src/config.py"], w: ["src/auth.py"] },
+      { id: "test_auth", r: ["src/auth.py"], w: ["tests/test_auth.py"] },
+      { id: "patch_api", r: ["src/auth.py"], w: ["src/api.py"] },
+      { id: "harden_auth", r: ["src/policy.json"], w: ["src/auth.py"] },
+    ],
+  },
+  one_way_door_arbitration: {
+    prompt: "Arbitrate irreversible one-way production database schema migration and security escalation.",
+    files: 2,
+    reads: 1,
+    quota: 35,
+    collision: "rw_hazard",
+    door: "ONE_WAY_DOOR",
+    tasks: [
+      { id: "audit_schema", r: ["db/migrations/004.sql"], w: [] },
+      { id: "apply_ddl", r: ["db/schema.sql"], w: ["db/migrations/004.sql"] },
+      { id: "verify_lock", r: ["db/migrations/004.sql"], w: ["db/audit.log"] },
+    ],
+  },
+};
+
+function tokenizeRosterTerms(text) {
+  return (String(text || "").toLowerCase().match(/[a-z0-9_-]{2,}/g) || []);
+}
+
+function rankEchelonsBm25(prompt) {
+  const queryTerms = Array.from(new Set(tokenizeRosterTerms(prompt)));
+  const docs = ROSTER_ECHELONS.map((entry) => {
+    const terms = tokenizeRosterTerms(`${entry.echelon} ${entry.id} ${entry.doc}`);
+    const tf = new Map();
+    for (const t of terms) tf.set(t, (tf.get(t) || 0) + 1);
+    return { entry, len: Math.max(1, terms.length), tf };
+  });
+  const nDocs = docs.length;
+  const avgLen = docs.reduce((acc, d) => acc + d.len, 0) / Math.max(1, nDocs);
+  const k1 = 1.5;
+  const b = 0.75;
+
+  const scored = docs.map((d) => {
+    let score = 0;
+    for (const q of queryTerms) {
+      let df = 0;
+      for (const other of docs) {
+        if (other.tf.has(q)) df += 1;
+      }
+      if (df === 0) continue;
+      const idf = Math.log(1 + (nDocs - df + 0.5) / (df + 0.5));
+      const freq = d.tf.get(q) || 0;
+      if (freq > 0) {
+        score += idf * ((freq * (k1 + 1)) / (freq + k1 * (1 - b + (b * d.len) / avgLen)));
+      }
+    }
+    return { ...d.entry, score };
+  });
+  scored.sort((a, bItem) => bItem.score - a.score || a.echelon.localeCompare(bItem.echelon));
+  return scored.slice(0, 3);
+}
+
+function detectBernsteinHazard(taskA, taskB) {
+  const rA = new Set(taskA.r);
+  const wA = new Set(taskA.w);
+  const rB = new Set(taskB.r);
+  const wB = new Set(taskB.w);
+  const hazards = [];
+  for (const p of rA) if (wB.has(p)) hazards.push(`R∩W(${p})`);
+  for (const p of wA) if (rB.has(p)) hazards.push(`W∩R(${p})`);
+  for (const p of wA) if (wB.has(p)) hazards.push(`W∩W(${p})`);
+  return hazards;
+}
+
+function planBernsteinWaves(tasks, forceHazard) {
+  const effectiveTasks = tasks.map((t) => ({ id: t.id, r: [...t.r], w: [...t.w] }));
+  if (forceHazard && effectiveTasks.length >= 3) {
+    effectiveTasks[0].w = Array.from(new Set([...effectiveTasks[0].w, "src/shared_state.py"]));
+    effectiveTasks[1].r = Array.from(new Set([...effectiveTasks[1].r, "src/shared_state.py"]));
+    effectiveTasks[2].w = Array.from(new Set([...effectiveTasks[2].w, "src/shared_state.py"]));
+  }
+  const waves = [];
+  const hazardLog = [];
+  for (const task of effectiveTasks) {
+    let placed = false;
+    for (const wave of waves) {
+      const waveHazards = [];
+      for (const existing of wave) {
+        const hz = detectBernsteinHazard(existing, task);
+        if (hz.length > 0) waveHazards.push(`${existing.id}<->${task.id}: ${hz.join(", ")}`);
+      }
+      if (waveHazards.length === 0) {
+        wave.push(task);
+        placed = true;
+        break;
+      }
+      hazardLog.push(...waveHazards);
+    }
+    if (!placed) waves.push([task]);
+  }
+  return { waves, hazardLog };
+}
+
+function initRosterLab() {
+  const presetSel = document.getElementById("roster-preset");
+  const promptInput = document.getElementById("roster-prompt");
+  const filesInput = document.getElementById("roster-files");
+  const readsInput = document.getElementById("roster-reads");
+  const quotaInput = document.getElementById("roster-quota");
+  const collisionSel = document.getElementById("roster-collision");
+  const doorSel = document.getElementById("roster-door");
+  const runBtn = document.getElementById("roster-run-btn");
+  const bannerEl = document.getElementById("roster-banner");
+  const topEl = document.getElementById("roster-top-echelon");
+  const wavesEl = document.getElementById("roster-waves");
+  const verdictEl = document.getElementById("roster-verdict");
+  const outEl = document.getElementById("roster-report");
+  if (!promptInput || !topEl || !wavesEl || !verdictEl || !outEl) return;
+
+  let activePreset = ROSTER_PRESETS.lean_coding_5;
+
+  const applyPreset = (key) => {
+    const p = ROSTER_PRESETS[key] || ROSTER_PRESETS.lean_coding_5;
+    activePreset = p;
+    promptInput.value = p.prompt;
+    if (filesInput) filesInput.value = String(p.files);
+    if (readsInput) readsInput.value = String(p.reads);
+    if (quotaInput) quotaInput.value = String(p.quota);
+    if (collisionSel) collisionSel.value = p.collision;
+    if (doorSel) doorSel.value = p.door;
+  };
+
+  const render = () => {
+    const prompt = (promptInput.value || "").trim();
+    const files = Math.max(0, Number(filesInput?.value || 0));
+    const reads = Math.max(0, Number(readsInput?.value || 0));
+    const quota = Math.max(0, Math.min(100, Number(quotaInput?.value || 0)));
+    const collisionMode = collisionSel ? collisionSel.value : "disjoint";
+    const door = doorSel ? doorSel.value : "TWO_WAY_DOOR";
+
+    const top3 = rankEchelonsBm25(prompt);
+    const topMatch = top3[0];
+    const forceHazard = collisionMode === "rw_hazard";
+    const { waves, hazardLog } = planBernsteinWaves(activePreset.tasks, forceHazard);
+
+    const scoutModel = files > 3 ? "flash (DOWNSHIFTED)" : "standard (ALLOWED)";
+    const bloatReasons = [];
+    if (reads > 4) bloatReasons.push(`reads=${reads}>4`);
+    if (quota >= 80) bloatReasons.push(`quota=${quota}%>=80%`);
+    const bloatStatus = bloatReasons.length > 0 ? `TRIPPED (${bloatReasons.join(", ")})` : "OK";
+
+    const verdict = door === "ONE_WAY_DOOR" ? "WAITING_HUMAN" : "AUTO_RESOLVED";
+    const guardFlags = (files > 3 ? 1 : 0) + (bloatReasons.length > 0 ? 1 : 0);
+
+    topEl.textContent = topMatch ? topMatch.echelon : "conductor";
+    wavesEl.textContent = `${waves.length}w / ${guardFlags}g`;
+    verdictEl.textContent = verdict;
+
+    if (bannerEl) {
+      bannerEl.textContent =
+        verdict === "WAITING_HUMAN"
+          ? "ROSTER ENGINE · ONE_WAY_DOOR HALTED FOR HUMAN SIGN-OFF"
+          : `ROSTER ENGINE · ${waves.length} BERNSTEIN WAVE(S) · ${verdict}`;
+    }
+
+    const lines = [
+      "=== 1. Lexical BM25 Routing (Top 3 / 10 Echelons) ===",
+      ...top3.map(
+        (m, idx) => `  #${idx + 1} ${m.echelon.padEnd(20, " ")} [${m.id}] tier=${m.tier} bm25=${m.score.toFixed(3)}`,
+      ),
+      "",
+      "=== 2. Bernstein-Disjoint Wave Planner (R∩W, W∩R, W∩W) ===",
+      ...waves.map((w, i) => `  Wave ${i + 1}: [${w.map((t) => t.id).join(", ")}]`),
+      hazardLog.length > 0
+        ? `  Hazards split: ${Array.from(new Set(hazardLog)).join(" | ")}`
+        : "  Hazards split: none (100% Bernstein-disjoint)",
+      "",
+      "=== 3. Runtime Guards ===",
+      `  ScoutDownshiftGuard   : files=${files} -> ${scoutModel}`,
+      `  ConductorBloatBreaker : reads=${reads}, quota=${quota}% -> ${bloatStatus}`,
+      "",
+      "=== 4. DialecticalArbiter ===",
+      `  RiskDoor=${door} -> Verdict=${verdict}`,
+    ];
+    outEl.textContent = lines.join("\n");
+  };
+
+  applyPreset("lean_coding_5");
+  render();
+
+  presetSel?.addEventListener("change", () => {
+    applyPreset(presetSel.value);
+    render();
+  });
+  runBtn?.addEventListener("click", render);
+  promptInput.addEventListener("input", render);
+  filesInput?.addEventListener("input", render);
+  readsInput?.addEventListener("input", render);
+  quotaInput?.addEventListener("input", render);
+  collisionSel?.addEventListener("change", render);
+  doorSel?.addEventListener("change", render);
+}
+
 export function openRepoInLab(repoName, checkOnly = false) {
   const entry = REPO_LAB_MAP[repoName];
   if (!entry) return false;
@@ -1695,6 +1991,7 @@ export function initPlayground() {
   initUkNlpLab();
   initEloquenceLab();
   initRationaleLab();
+  initRosterLab();
 
   for (const tab of document.querySelectorAll(".lab-tab")) {
     tab.addEventListener("click", () => {

@@ -159,6 +159,14 @@
             "codeRepository": "https://github.com/skupriienko/eloquence-engine",
             "programmingLanguage": ["Python", "Rust"],
             "license": "https://opensource.org/licenses/MIT"
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "position": 6,
+            "name": "roster-engine",
+            "codeRepository": "https://github.com/skupriienko/roster-engine",
+            "programmingLanguage": ["Python", "Rust"],
+            "license": "https://www.apache.org/licenses/LICENSE-2.0"
           }
         ]
       },
@@ -188,7 +196,7 @@
       <ul class="nav-links">
         <li><a href="#flagships" data-i18n="navFlagships">Flagships</a></li>
         <li><a href="#ai-lab" data-i18n="navLab">Live AI Lab</a></li>
-        <li><a href="#ecosystem" data-i18n="navEcosystem">Ecosystem (23+)</a></li>
+        <li><a href="#ecosystem" data-i18n="navEcosystem">Ecosystem (27+)</a></li>
         <li><a href="#skills-mind" data-i18n="navSkillsMind">Skills &amp; Mind</a></li>
         <li><a href="#hire-me" data-i18n="navHireMe">Hire / LinkedIn</a></li>
       </ul>
@@ -211,7 +219,7 @@
           <div class="mobile-nav-menu">
             <a href="#flagships" data-i18n="navFlagships">Flagships</a>
             <a href="#ai-lab" data-i18n="navLab">Live AI Lab</a>
-            <a href="#ecosystem" data-i18n="navEcosystem">Ecosystem (23+)</a>
+            <a href="#ecosystem" data-i18n="navEcosystem">Ecosystem (27+)</a>
             <a href="#skills-mind" data-i18n="navSkillsMind">Skills &amp; Mind</a>
             <a href="#hire-me" data-i18n="navHireMe">Hire / LinkedIn</a>
             <a href="#theses-media" data-i18n="navTheses">Theses &amp; Media</a>
@@ -423,8 +431,8 @@
 
     <section id="ai-lab" class="section-block">
       <div class="section-head">
-        <h2 class="section-title" data-i18n="labTitle">Interactive Zero-Install AI &amp; NLP Lab (20 Packages Live)</h2>
-        <p class="section-lead" data-i18n="labLead">Test all 20 flagship, eloquence, orchestration, safety/harness, and Ukrainian NLP engines directly in your browser—no API keys, zero tracking.</p>
+        <h2 class="section-title" data-i18n="labTitle">Interactive Zero-Install AI &amp; NLP Lab (21 Packages Live)</h2>
+        <p class="section-lead" data-i18n="labLead">Test all 21 flagship, eloquence, orchestration, safety/harness, and Ukrainian NLP engines directly in your browser—no API keys, zero tracking.</p>
       </div>
 
       <div class="lab-shell">
@@ -455,6 +463,9 @@
           </button>
           <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-rationale" id="btn-tab-rationale">
             9. rationale-engine (5-Layer Rationale)
+          </button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-roster" id="btn-tab-roster">
+            10. roster-engine (Multi-Agent Governance)
           </button>
         </div>
 
@@ -852,13 +863,80 @@
             </div>
           </div>
         </div>
+
+        <div class="lab-panel" id="tab-roster" role="tabpanel" aria-labelledby="btn-tab-roster" hidden>
+          <div class="lab-grid">
+            <div class="lab-col">
+              <p class="lab-note">
+                Multi-agent orchestration &amp; governance runtime (<code>roster-engine v1.0.0</code>, Apache-2.0): routes tasks via lexical BM25 across 10 canonical echelons, plans Bernstein-disjoint waves, enforces <code>ScoutDownshiftGuard</code> &amp; <code>ConductorBloatBreaker</code>, and arbitrates reversibility doors.
+              </p>
+              <div class="preset-row">
+                <label class="mono-label" for="roster-preset">Scenario Preset:</label>
+                <select id="roster-preset" name="roster-preset" class="sort-select">
+                  <option value="lean_coding_5" selected>1. Lean Coding 5-Agent Squad</option>
+                  <option value="overnight_bernstein_wave">2. Overnight Bernstein Wave</option>
+                  <option value="one_way_door_arbitration">3. One-Way Door Arbitration</option>
+                </select>
+              </div>
+              <div class="preset-row">
+                <label class="mono-label" for="roster-files">Files:</label>
+                <input type="number" id="roster-files" name="roster-files" class="sort-select" min="1" max="50" value="5" maxlength="3">
+                <label class="mono-label" for="roster-reads">Direct Reads:</label>
+                <input type="number" id="roster-reads" name="roster-reads" class="sort-select" min="0" max="20" value="2" maxlength="3">
+                <label class="mono-label" for="roster-quota">Quota %:</label>
+                <input type="number" id="roster-quota" name="roster-quota" class="sort-select" min="0" max="100" value="42" maxlength="3">
+              </div>
+              <div class="preset-row">
+                <label class="mono-label" for="roster-collision">R/W Lock Mode:</label>
+                <select id="roster-collision" name="roster-collision" class="sort-select">
+                  <option value="disjoint" selected>Bernstein Disjoint (Parallel)</option>
+                  <option value="rw_hazard">R∩W / W∩W Hazard (Split Waves)</option>
+                </select>
+                <label class="mono-label" for="roster-door">Risk Door:</label>
+                <select id="roster-door" name="roster-door" class="sort-select">
+                  <option value="READ_ONLY">READ_ONLY</option>
+                  <option value="TWO_WAY_DOOR" selected>TWO_WAY_DOOR</option>
+                  <option value="ONE_WAY_DOOR">ONE_WAY_DOOR</option>
+                </select>
+              </div>
+              <label class="sr-only" for="roster-prompt">Task prompt for Roster Engine routing and governance</label>
+              <textarea id="roster-prompt" name="roster-prompt" class="lab-textarea" rows="5" maxlength="500" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
+              <div class="lab-toolbar">
+                <button type="button" id="roster-run-btn" class="btn-mini btn-accent-outline">Run Governance Check</button>
+                <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/roster-engine.git"'>Copy pip install</button>
+                <a class="btn-mini" href="https://github.com/skupriienko/roster-engine" target="_blank" rel="noopener noreferrer">Open roster-engine ↗</a>
+              </div>
+            </div>
+            <div class="lab-col lab-output">
+              <div class="status-banner" id="roster-banner">ROSTER ENGINE · 10-ECHELON GOVERNANCE GATE</div>
+              <div class="lab-metrics-row">
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="roster-top-echelon">conductor</span>
+                  <span class="kpi-lbl">Top Echelon</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="roster-waves">1w / 1g</span>
+                  <span class="kpi-lbl">Waves / Guards</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="roster-verdict">AUTO_RESOLVED</span>
+                  <span class="kpi-lbl">Arbitration</span>
+                </div>
+              </div>
+              <div class="output-block">
+                <h3 class="output-heading">Governance Trace &amp; Receipt</h3>
+                <pre class="code-out" id="roster-report"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <section id="ecosystem" class="section-block">
       <div class="section-head">
         <h2 class="section-title" data-i18n="ecosystemTitle">Complete Open-Source &amp; Product Directory</h2>
-        <p class="section-lead" data-i18n="ecosystemLead">24 curated public repositories across AI protocols, security gateways, and Python/Rust tooling—plus live updates as new releases ship.</p>
+        <p class="section-lead" data-i18n="ecosystemLead">27 curated public repositories across AI protocols, security gateways, and Python/Rust tooling—plus live updates as new releases ship.</p>
       </div>
 
       <div class="directory-controls">
@@ -867,7 +945,7 @@
           <input type="search" id="repo-search" name="repo-search" class="search-input" maxlength="120" placeholder="Search by name, capability, Python, Rust, MCP, NLP..." autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true">
         </div>
         <div class="track-tabs" role="group" aria-label="Filter by repository track">
-          <button type="button" class="track-btn is-active" data-track="all" data-i18n="trackAll">All (25)</button>
+          <button type="button" class="track-btn is-active" data-track="all" data-i18n="trackAll">All (28)</button>
           <button type="button" class="track-btn" data-track="oss" data-i18n="trackOss">MIT Open Source</button>
           <button type="button" class="track-btn" data-track="business" data-i18n="trackBiz">Open-Core &amp; Pre-Release</button>
           <button type="button" class="track-btn" data-track="community" data-i18n="trackComm">NLP &amp; Packaging</button>
@@ -1128,6 +1206,6 @@
 
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
 
-  <script type="module" src="assets/js/app.min.js?v=3bf901e815" integrity="sha384-8SyK3A8vbrPiJXRbGkkYFeTYX1cH1R3jU0IqVxqDQ6FYJwXm7y162jjtzeel2bBf" crossorigin="anonymous"></script>
+  <script type="module" src="assets/js/app.min.js?v=01a9f35325" integrity="sha384-kErmdqTyV9xP/nb7hJfJHgDyokmpRQV3neksemt0Vu7zrMHq5fmWvhJjvaH0iSRt" crossorigin="anonymous"></script>
 </body>
 </html>

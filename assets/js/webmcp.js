@@ -20,7 +20,7 @@ export function registerWebMcpTools() {
   const tools = [
     {
       name: "search_repositories",
-      description: "Filter Serhii Kupriienko's 23+ public GitHub repositories by keyword or track.",
+      description: "Filter Serhii Kupriienko's 27+ public GitHub repositories by keyword or track.",
       inputSchema: {
         type: "object",
         properties: {
@@ -232,6 +232,42 @@ export function registerWebMcpTools() {
         const profile = String(params?.profile || "auto");
         const hasKill = /\b(?:kill criteria|rollback|revert)\b/i.test(txt);
         return { engine: "rationale-engine", version: "1.0.0", profile, kill_criteria_present: hasKill, chars: txt.length };
+      },
+    },
+    {
+      name: "roster_govern",
+      description: "Route tasks via BM25 across 10 canonical echelons, plan Bernstein-disjoint waves, evaluate ScoutDownshift & ConductorBloat guards, and arbitrate Risk Doors (roster-engine v1.0.0).",
+      inputSchema: {
+        type: "object",
+        properties: {
+          prompt: { type: "string", description: "Task prompt to route across 10 echelons" },
+          files: { type: "integer", description: "Target file count (triggers ScoutDownshiftGuard when > 3)" },
+          direct_reads: { type: "integer", description: "Conductor direct read count (triggers BloatBreaker when > 4)" },
+          quota_pct: { type: "integer", description: "Token quota usage percentage 0-100 (triggers BloatBreaker when >= 80)" },
+          door_type: { type: "string", enum: ["READ_ONLY", "TWO_WAY_DOOR", "ONE_WAY_DOOR"] },
+        },
+        required: ["prompt"],
+      },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: async (params) => {
+        const prompt = String(params?.prompt || "").slice(0, 500);
+        const files = Math.max(0, Number(params?.files ?? 1));
+        const reads = Math.max(0, Number(params?.direct_reads ?? 0));
+        const quota = Math.max(0, Math.min(100, Number(params?.quota_pct ?? 20)));
+        const door = String(params?.door_type || "TWO_WAY_DOOR");
+        const scoutModel = files > 3 ? "flash" : "standard";
+        const bloatTripped = reads > 4 || quota >= 80;
+        const verdict = door === "ONE_WAY_DOOR" ? "WAITING_HUMAN" : "AUTO_RESOLVED";
+        return {
+          engine: "roster-engine",
+          version: "1.0.0",
+          echelons: 10,
+          scout_model: scoutModel,
+          bloat_breaker: bloatTripped ? "TRIPPED" : "OK",
+          door_type: door,
+          arbitration_verdict: verdict,
+          chars: prompt.length,
+        };
       },
     },
   ];

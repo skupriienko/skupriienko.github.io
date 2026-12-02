@@ -17,7 +17,7 @@
   "tools": [
     {
       "name": "search_repositories",
-      "description": "Filter Serhii Kupriienko's 23+ public GitHub repositories by keyword, stack, or audience track.",
+      "description": "Filter Serhii Kupriienko's 27+ public GitHub repositories by keyword, stack, or audience track.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -122,6 +122,22 @@
           "profile": { "type": "string", "description": "generic or software-engineering" }
         },
         "required": ["text"]
+      },
+      "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
+    },
+    {
+      "name": "roster_govern",
+      "description": "Route tasks via BM25 across 10 canonical echelons, plan Bernstein-disjoint waves, evaluate ScoutDownshift & ConductorBloat guards, and arbitrate Risk Doors (roster-engine v1.0.0).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "prompt": { "type": "string", "description": "Task prompt to route across 10 echelons" },
+          "files": { "type": "integer", "description": "Target file count (triggers ScoutDownshiftGuard when > 3)" },
+          "direct_reads": { "type": "integer", "description": "Conductor direct read count (triggers BloatBreaker when > 4)" },
+          "quota_pct": { "type": "integer", "description": "Token quota usage percentage 0-100 (triggers BloatBreaker when >= 80)" },
+          "door_type": { "type": "string", "enum": ["READ_ONLY", "TWO_WAY_DOOR", "ONE_WAY_DOOR"] }
+        },
+        "required": ["prompt"]
       },
       "annotations": { "readOnlyHint": true, "destructiveHint": false, "idempotentHint": true }
     }

@@ -42,6 +42,13 @@
       "description": "Use pravopys v1.0.0 (Python + Pure Safe Rust #![forbid(unsafe_code)], 0 deps) for Ruff-style Ukrainian Orthography 2026 (§§ 1-168 + 8,942 Покажчик) linting, idempotent formatting, Stdio LSP, and 12-tool MCP.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/ukrainian-pravopys/SKILL.md",
       "digest": "sha256:bd96e8464237182838ad6e3b4c948c7bcc3d2def8e9388e1eeb31c5b5ec5bbba"
+    },
+    {
+      "name": "roster-governance",
+      "type": "skill-md",
+      "description": "Use roster-engine v1.0.0 (Python + Pure Safe Rust, Apache-2.0, 0 deps) for multi-agent orchestration across 10 canonical echelons, BM25 routing, Bernstein R/W wave planning, ScoutDownshift & ConductorBloat guards, and Risk-Door arbitration.",
+      "url": "https://skupriienko.github.io/.well-known/agent-skills/roster-governance/SKILL.md",
+      "digest": "sha256:10f4b391c81380c8fb45a5b2d310332eb768aa64fb58471710f68079acc64f95"
     }
   ]
 }
