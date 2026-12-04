@@ -3,8 +3,6 @@
 # Specification: Content Signals + Academic Indexing + AI Search + Agent Discovery
 # ==============================================================================
 
-Content-Signal: ai-train=no, search=yes, ai-input=yes
-
 # 1. Academic & General Search Engines
 User-agent: Googlebot
 User-agent: Googlebot-Scholar
@@ -23,6 +21,7 @@ Allow: /
 
 # 3. General Crawlers
 User-agent: *
+Content-Signal: ai-train=no, search=yes, ai-input=yes
 Allow: /
 Disallow: /.git/
 
