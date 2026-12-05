@@ -491,6 +491,22 @@ export const CURATED_REPOS = Object.freeze([
     installCmd: "git clone https://github.com/skupriienko/pyxtract.git",
     url: "https://github.com/skupriienko/pyxtract",
   },
+  {
+    name: "siglum",
+    track: "oss",
+    lenses: ["all", "ai-protocols", "python-rust"],
+    version: "v0.1.0",
+    license: "Apache-2.0",
+    featuredRank: 24,
+    labTab: "tab-siglum",
+    stack: ["Python", "Pure Safe Rust", "OKF v0.3", "MCP"],
+    summary:
+      "Zero-dependency Open Knowledge Format (OKF) v0.3 engine with Pure Safe Rust core, CLI, and Stdio MCP server.",
+    summaryUk:
+      "Рушій Open Knowledge Format (OKF) v0.3 без зовнішніх залежностей із Pure Safe Rust ядром, CLI та Stdio MCP-сервером.",
+    installCmd: 'pip install "git+https://github.com/skupriienko/siglum.git"',
+    url: "https://github.com/skupriienko/siglum",
+  },
 ]);
 
 export const PRERELEASE_CARD = Object.freeze({

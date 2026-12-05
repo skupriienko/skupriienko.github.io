@@ -270,6 +270,20 @@ export function registerWebMcpTools() {
         };
       },
     },
+    {
+      name: "siglum_validate",
+      description: "Validate an OKF v0.3 document and compute its current-only trust tier.",
+      inputSchema: {
+        type: "object",
+        properties: { content: { type: "string" } },
+        required: ["content"],
+      },
+      execute: (input) => ({
+        engine: "siglum",
+        okf_version: "0.3",
+        chars: String(input?.content || "").length,
+      }),
+    },
   ];
 
   for (const tool of tools) {

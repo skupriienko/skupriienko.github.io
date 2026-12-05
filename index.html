@@ -467,6 +467,9 @@
           <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-roster" id="btn-tab-roster">
             10. roster-engine (Multi-Agent Governance)
           </button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-siglum" id="btn-tab-siglum">
+            11. siglum (OKF v0.3)
+          </button>
         </div>
 
         <div class="lab-panel is-active" id="tab-pause" role="tabpanel" aria-labelledby="btn-tab-pause">
@@ -930,6 +933,50 @@
             </div>
           </div>
         </div>
+
+        <div class="lab-panel" id="tab-siglum" role="tabpanel" aria-labelledby="btn-tab-siglum" hidden>
+          <div class="lab-grid">
+            <div class="lab-col">
+              <div class="preset-row">
+                <label class="mono-label" for="siglum-preset">OKF v0.3 Preset:</label>
+                <select id="siglum-preset" name="siglum-preset" class="sort-select">
+                  <option value="human" selected>Human-Reviewed Concept</option>
+                  <option value="i204">Agent Edit -&gt; I204 Trust Drop</option>
+                  <option value="deprecated">Deprecated + superseded_by</option>
+                  <option value="escape">Attested Computation &amp; Path Guard</option>
+                </select>
+              </div>
+              <label class="sr-only" for="siglum-input">OKF v0.3 Markdown frontmatter and body</label>
+              <textarea id="siglum-input" name="siglum-input" class="lab-textarea" rows="7" maxlength="4000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
+              <div class="lab-toolbar">
+                <button type="button" id="siglum-run-btn" class="btn-mini btn-accent-outline">Run OKF v0.3 Audit</button>
+                <button type="button" class="btn-mini copy-install-btn" data-cmd='pip install "git+https://github.com/skupriienko/siglum.git"'>Copy pip install</button>
+                <a class="btn-mini" href="https://github.com/skupriienko/siglum" target="_blank" rel="noopener noreferrer">Open siglum ↗</a>
+              </div>
+            </div>
+            <div class="lab-col lab-output">
+              <div class="status-banner" id="siglum-banner">SIGLUM · OKF v0.3 TRUST &amp; PATH ENGINE</div>
+              <div class="lab-metrics-row">
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="siglum-tier">human-reviewed</span>
+                  <span class="kpi-lbl">Trust Tier</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="siglum-diags">0</span>
+                  <span class="kpi-lbl">Diagnostics</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="siglum-status">PASS</span>
+                  <span class="kpi-lbl">OKF v0.3</span>
+                </div>
+              </div>
+              <div class="output-block">
+                <h3 class="output-heading">Validation &amp; Trust Receipt</h3>
+                <pre class="code-out" id="siglum-report"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -1206,6 +1253,6 @@
 
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
 
-  <script type="module" src="assets/js/app.min.js?v=01a9f35325" integrity="sha384-kErmdqTyV9xP/nb7hJfJHgDyokmpRQV3neksemt0Vu7zrMHq5fmWvhJjvaH0iSRt" crossorigin="anonymous"></script>
+  <script type="module" src="assets/js/app.min.js?v=1e06b745e8" integrity="sha384-DBwdjGztTrL9eI/civbgwxGWb8pD/hI4NXxWhRJhSEUNhOuaKMGeFmY59ytNv69M" crossorigin="anonymous"></script>
 </body>
 </html>

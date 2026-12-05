@@ -1992,6 +1992,7 @@ export function initPlayground() {
   initEloquenceLab();
   initRationaleLab();
   initRosterLab();
+  initSiglumLab();
 
   for (const tab of document.querySelectorAll(".lab-tab")) {
     tab.addEventListener("click", () => {
@@ -2022,4 +2023,71 @@ export function initPlayground() {
   };
   syncFromHash();
   window.addEventListener("hashchange", syncFromHash);
+}
+
+function initSiglumLab() {
+  const presetEl = document.getElementById("siglum-preset");
+  const inputEl = document.getElementById("siglum-input");
+  const runBtn = document.getElementById("siglum-run-btn");
+  const tierEl = document.getElementById("siglum-tier");
+  const diagsEl = document.getElementById("siglum-diags");
+  const statusEl = document.getElementById("siglum-status");
+  const reportEl = document.getElementById("siglum-report");
+  if (!presetEl || !inputEl || !runBtn || !tierEl || !diagsEl || !statusEl || !reportEl) return;
+
+  const PRESETS = {
+    human: '---\ntype: Metric\ntitle: Gross Margin\ngenerated: { by: "human:alice", at: "2026-12-05T10:00:00Z" }\nverified:\n  - { by: "human:alice", at: "2026-12-05T10:00:00Z" }\nstale_after: "2027-06-01"\n---\n# Gross Margin',
+    i204: '---\ntype: Metric\ntitle: Gross Margin\ngenerated: { by: "agent/1.0", at: "2026-12-05T12:00:00Z" }\nverified:\n  - { by: "human:alice", at: "2026-12-01T00:00:00Z" }\n---\n# Gross Margin',
+    deprecated: '---\ntype: Metric\ntitle: Legacy Margin\nstatus: deprecated\nsuperseded_by: /metrics/gross_margin.md\n---\n# Legacy Margin',
+    escape: '---\ntype: Attested Computation\nruntime: python\nsources:\n  - id: bad\n    resource: ../../etc/passwd\n---\n# Computation',
+  };
+
+  const evaluate = () => {
+    const raw = inputEl.value || "";
+    const diags = [];
+    const genMatch = raw.match(/generated:[^\n]*at:\s*["']?([0-9T:\-+Z]+)/);
+    const verMatches = [...raw.matchAll(/by:\s*["']?([^,"'}\n]+)["']?,\s*at:\s*["']?([0-9T:\-+Z]+)/g)];
+    const genTs = genMatch ? Date.parse(genMatch[1]) : NaN;
+    let currentHuman = false;
+    let currentMachine = false;
+    let staleHist = 0;
+    for (const m of verMatches) {
+      const by = m[1].trim();
+      const vTs = Date.parse(m[2]);
+      if (Number.isNaN(vTs)) continue;
+      if (Number.isNaN(genTs) || vTs >= genTs) {
+        if (by.startsWith("human:")) currentHuman = true;
+        else currentMachine = true;
+      } else {
+        staleHist += 1;
+      }
+    }
+    const tier = currentHuman ? "human-reviewed" : currentMachine ? "machine-confirmed" : "unverified";
+    if (staleHist > 0 && !currentHuman && !currentMachine) {
+      diags.push("[INFO] I204: All verified events are older than generated.at; trust tier is unverified");
+    }
+    if (raw.includes("../../")) {
+      diags.push("[ERROR] E301: Path escapes bundle root");
+    }
+    if (/superseded_by:/.test(raw) && !/status:\s*deprecated/.test(raw)) {
+      diags.push("[ERROR] E206: superseded_by requires status: deprecated");
+    }
+    const hasErr = diags.some((d) => d.startsWith("[ERROR]"));
+    tierEl.textContent = tier;
+    diagsEl.textContent = String(diags.length);
+    statusEl.textContent = hasErr ? "FAIL" : "PASS";
+    reportEl.textContent = JSON.stringify(
+      { okf_version: "0.3", trust_tier: tier, diagnostics: diags },
+      null,
+      2,
+    );
+  };
+
+  presetEl.addEventListener("change", () => {
+    inputEl.value = PRESETS[presetEl.value] || PRESETS.human;
+    evaluate();
+  });
+  runBtn.addEventListener("click", evaluate);
+  inputEl.value = PRESETS.human;
+  evaluate();
 }
