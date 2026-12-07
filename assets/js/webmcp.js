@@ -20,12 +20,25 @@ export function registerWebMcpTools() {
   const tools = [
     {
       name: "search_repositories",
-      description: "Filter Serhii Kupriienko's 27+ public GitHub repositories by keyword or track.",
+      description: "Filter Serhii Kupriienko's 93 public GitHub repositories by keyword, cluster, or track.",
       inputSchema: {
         type: "object",
         properties: {
-          query: { type: "string", description: "Search keyword (python, rust, mcp, nlp, packaging)" },
-          track: { type: "string", enum: ["all", "oss", "business", "community"] },
+          query: { type: "string", description: "Search keyword (python, rust, mcp, nlp, triz, ast)" },
+          cluster: {
+            type: "string",
+            enum: [
+              "all",
+              "agent-protocols",
+              "code-ci-gates",
+              "appsec-supply",
+              "epistemic-logic",
+              "strategy-triz",
+              "cognitive-focus",
+              "rhetoric-nlp",
+            ],
+          },
+          track: { type: "string", enum: ["all", "core-protocols", "oss-diamonds", "open-core", "safe-rust"] },
         },
         required: ["query"],
       },
@@ -39,13 +52,19 @@ export function registerWebMcpTools() {
       annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
       execute: async (params) => {
         const q = String(params?.query || "").trim().toLowerCase();
+        const cluster = String(params?.cluster || "all");
         const track = String(params?.track || "all");
         const matched = CURATED_REPOS.filter((r) => {
-          const matchTrack = track === "all" || r.track === track;
-          const hay = `${r.name} ${r.summary} ${r.stack.join(" ")}`.toLowerCase();
-          return matchTrack && (!q || hay.includes(q));
+          const matchCluster = cluster === "all" || r.cluster === cluster;
+          const matchTrack =
+            track === "all" ||
+            (track === "safe-rust" ? Boolean(r.hasRust) : r.track === track);
+          const hay = `${r.name} ${r.cluster || ""} ${r.summary} ${r.stack.join(" ")}`.toLowerCase();
+          return matchCluster && matchTrack && (!q || hay.includes(q));
         }).map((r) => ({
           name: r.name,
+          cluster: r.cluster,
+          track: r.track,
           version: r.version,
           license: r.license,
           url: r.url,
@@ -346,6 +365,34 @@ export function registerWebMcpTools() {
         min_pairwise_distance: 0.343966,
         non_overlap_invariant: "Discovery != Plan != Execute != Verify; author != verifier; W_i ∩ W_j = ∅",
       }),
+    },
+    {
+      name: "run_diamond_workbench",
+      description:
+        "Inspect and deterministically evaluate any of the 62 BWI Python/Pure-Safe-Rust/MCP diamonds or semver-gate with MCP JSON-RPC 2026-07-28 output.",
+      inputSchema: {
+        type: "object",
+        properties: {
+          repo: { type: "string", description: "Repository slug (e.g. toc-flow-profiler, arg-borrow-compiler, cogload-chronos-htop)" },
+          text: { type: "string", description: "Input payload to evaluate" },
+        },
+        required: ["repo"],
+      },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: (input) => {
+        const slug = String(input?.repo || "toc-flow-profiler").slice(0, 80);
+        const found = CURATED_REPOS.find((r) => r.name === slug) || CURATED_REPOS[0];
+        return {
+          repository: found.name,
+          cluster: found.cluster,
+          track: found.track,
+          mcda: found.mcda || 90.0,
+          has_rust: Boolean(found.hasRust),
+          mcp_protocol: "2026-07-28",
+          install_cmd: found.installCmd,
+          chars: String(input?.text || "").length,
+        };
+      },
     },
   ];
 

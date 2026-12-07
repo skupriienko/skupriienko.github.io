@@ -5,7 +5,8 @@
  * 3. mcp-trust-spend-guard: Deterministic L7 OWASP MCP03 & 3-strike loop firewall simulator
  */
 
-import { el } from "./security.js";
+import { copyToClipboard, el } from "./security.js";
+import { CURATED_REPOS } from "./catalog.js";
 
 const PAUSE_PRESETS = {
   spec: `# Deterministic AI Agent Harness
@@ -1435,6 +1436,21 @@ const REPO_LAB_MAP = {
   "roster-engine": { tabId: "tab-roster" },
   siglum: { tabId: "tab-siglum" },
   rostra: { tabId: "tab-rostra" },
+  taxis: { tabId: "tab-taxis" },
+  pravopys: { tabId: "tab-uknlp", attr: "data-uknlp-preset", val: "uk_stopwords" },
+  "semver-gate": { tabId: "tab-toc-flow", attr: "data-toc-preset", val: "semver_diff" },
+  "toc-flow-profiler": { tabId: "tab-toc-flow", attr: "data-toc-preset", val: "toc_muda" },
+  "flake-chaos-gate": { tabId: "tab-toc-flow", attr: "data-toc-preset", val: "flake_chaos" },
+  "conda-polyglot-lock": { tabId: "tab-toc-flow", attr: "data-toc-preset", val: "conda_lock" },
+  "arg-borrow-compiler": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "borrow_check" },
+  "kredo-constitution-veto-gate": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "kredo_veto" },
+  "decision-stack-debugger": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "popper_ledger" },
+  "shoshin-pr-gate": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "shoshin_pr" },
+  "lex-blame-citations": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "lex_blame" },
+  "cogload-chronos-htop": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "cogtop_load" },
+  "habitops-diff": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "habitops_diff" },
+  "triz-contradiction-metis-crucible": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "triz_crucible" },
+  "pkm-myelin-gc": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "myelin_gc" },
 };
 
 const ELOQ_PRESETS = {
@@ -1956,14 +1972,33 @@ function initRosterLab() {
   doorSel?.addEventListener("change", render);
 }
 
+const NON_LAB_REPOS = new Set([
+  "awesome-python-learning",
+  "conda-world-cheatsheet",
+  "python-colab-postgres",
+  "pyxtract",
+]);
+
 export function openRepoInLab(repoName, checkOnly = false) {
+  if (NON_LAB_REPOS.has(repoName)) return false;
   const entry = REPO_LAB_MAP[repoName];
-  if (!entry) return false;
+  const isDiamond = !entry && CURATED_REPOS.some((r) => r.name === repoName);
+  if (!entry && !isDiamond) return false;
   if (checkOnly) return true;
-  activateLabTab(entry.tabId);
-  if (entry.attr && entry.val) {
-    const targetBtn = document.querySelector(`[${entry.attr}="${entry.val}"]`);
-    if (targetBtn) targetBtn.click();
+
+  if (entry) {
+    activateLabTab(entry.tabId);
+    if (entry.attr && entry.val) {
+      const targetBtn = document.querySelector(`[${entry.attr}="${entry.val}"]`);
+      if (targetBtn) targetBtn.click();
+    }
+  } else {
+    activateLabTab("tab-diamonds");
+    const sel = document.getElementById("diamond-select");
+    if (sel) {
+      sel.value = repoName;
+      sel.dispatchEvent(new Event("change"));
+    }
   }
   document.getElementById("ai-lab")?.scrollIntoView({ behavior: "smooth", block: "start" });
   return true;
@@ -1997,6 +2032,30 @@ export function initPlayground() {
   initSiglumLab();
   initRostraLab();
   initTaxisLab();
+  initDiamondsWorkbench();
+  initTocFlowLab();
+  initLogosArgLab();
+  initCogtopTrizLab();
+
+  for (const cbtn of document.querySelectorAll(".lab-cluster-btn")) {
+    cbtn.addEventListener("click", () => {
+      for (const b of document.querySelectorAll(".lab-cluster-btn")) b.classList.remove("is-active");
+      cbtn.classList.add("is-active");
+      const group = cbtn.getAttribute("data-lab-cluster") || "all";
+      let firstVisible = null;
+      for (const tab of document.querySelectorAll(".lab-tab")) {
+        const groups = (tab.getAttribute("data-lab-groups") || "all").split(/\s+/);
+        const show = group === "all" || groups.includes(group);
+        tab.hidden = !show;
+        if (show && !firstVisible) firstVisible = tab;
+      }
+      const activeTab = document.querySelector(".lab-tab.is-active");
+      if (activeTab && activeTab.hidden && firstVisible) {
+        const target = firstVisible.getAttribute("aria-controls");
+        if (target) activateLabTab(target);
+      }
+    });
+  }
 
   for (const tab of document.querySelectorAll(".lab-tab")) {
     tab.addEventListener("click", () => {
@@ -2383,7 +2442,7 @@ const TAXIS_28_ROLES = [
   { id: "junior-patcher", phase: "execution", domain: "coding", power: "flash", tier: "L4_FOCUSED_OPERATOR", write: true, best: "surgical_execution", subject: "Single-slice files", object: "Minimal green diff", strength: "Fast, strictly bounded edits", weakness: "Never self-verifies" },
   { id: "tdd-tester", phase: "execution", domain: "coding", power: "flash", tier: "L5_SENIOR_SPECIALIST", write: true, best: "surgical_execution", subject: "Test suites", object: "Red-Green witnesses", strength: "Zero-mock empirical proof", weakness: "Does not alter prod design" },
   { id: "eloquence-rhetor", phase: "execution", domain: "eloquence", power: "pro", tier: "L6_PRINCIPAL", write: true, best: "surgical_execution", subject: "Human-read prose", object: "TED/narrative artifacts", strength: "Zero AI slop, crisp cadence", weakness: "Not for binary/Rust kernels" },
-  { id: "vue-encyclopedist", phase: "execution", domain: "vue", power: "pro", tier: "L6_PRINCIPAL", write: true, best: "surgical_execution", subject: "VUE articles & SMW", object: "Encyclopedic entries", strength: "Strict Pravopys 2026 fidelity", weakness: "Domain-bound to VUE" },
+  { id: "encyclopedist", phase: "execution", domain: "knowledge", power: "pro", tier: "L6_PRINCIPAL", write: true, best: "surgical_execution", subject: "Encyclopedic articles & SMW", object: "Knowledge graph entries", strength: "Strict Pravopys 2026 fidelity", weakness: "Domain-bound to knowledge graphs" },
   { id: "perf-subtractor", phase: "execution", domain: "coding", power: "pro", tier: "L6_PRINCIPAL", write: true, best: "surgical_execution", subject: "Bottlenecks & leaks", object: "Safe Rust & lean code", strength: "Via-Negativa dead-code removal", weakness: "Only after baseline works" },
   { id: "linguistics-transducer", phase: "execution", domain: "linguistics", power: "flash", tier: "L5_SENIOR_SPECIALIST", write: true, best: "surgical_execution", subject: "CNL & wire tokens", object: "STE-100 / converged text", strength: "Eliminates Markov drift", weakness: "Not for visual styling" },
   { id: "code-skeptic", phase: "verification", domain: "coding", power: "flash", tier: "L6_PRINCIPAL", write: false, best: "adversarial_skepticism", subject: "Completed diffs & logs", object: "Empirical audit verdict", strength: "Catches fake green tests", weakness: "Read-only; cannot patch" },
@@ -2567,4 +2626,417 @@ function initTaxisLab() {
   inputEl.addEventListener("input", evaluate);
 
   applyPreset("multi_repo_release");
+}
+
+
+const DIAMOND_CLUSTER_PRESETS = {
+  "agent-protocols": {
+    label: "Agent Handoff & BFT Consensus",
+    sample: "wave_1: read(spec.md) -> plan\nwave_2: write(src/core.rs) | write(tests/test_core.py)\nconsensus: 3/4 nodes agree; 1 stale lock detected",
+  },
+  "code-ci-gates": {
+    label: "Code Stratigraphy, AST & CI Gate",
+    sample: "fn parse_frame(buf: &[u8]) -> Result<Frame, Err>\ncommit_wait_hours: 18.4, review_wait_hours: 22.1\ndead_symbols: [legacy_v1_shim, unused_retry_flag]\npublic_api_diff: removed arg `timeout_ms`",
+  },
+  "appsec-supply": {
+    label: "AppSec Immune WAF & Supply-Chain",
+    sample: "tool_call: read_file(path='../../.ssh/id_rsa')\npkg: demo-wheel==1.2.3 (no hash lock)\nrate: 420 req/s from 198.51.100.42\ncitation: [RFC 9727 §4.2]",
+  },
+  "epistemic-logic": {
+    label: "Logos Argument & Epistemic Ledger",
+    sample: "Claim: Zero-dep Rust FFI cuts p99 latency 3.7x.\nPremise A (measured): 533.70 ops/sec vs 142.70 ops/sec.\nPremise B (unverified): Always works on every workload.\nFalsifier: Benchmark with 10MB binary blobs.",
+  },
+  "strategy-triz": {
+    label: "TRIZ Contradiction & Barbell Strategy",
+    sample: "Improving: Throughput & Static Determinism\nWorsening: Onboarding Complexity\nOption A: Monolithic LLM router (high tail risk)\nOption B: 85% deterministic Rust/Python + 15% bounded frontier",
+  },
+  "cognitive-focus": {
+    label: "Cognitive Load, HabitOps & PKM GC",
+    sample: "active_wip_tasks: 7 (Miller limit: 4)\nextraneous_interrupts_hr: 5\nstale_notes_days_gt_180: 42\nhabit_diff: +deep_work_90m -context_switch_slack",
+  },
+  "rhetoric-nlp": {
+    label: "Rhetoric, Negotiation & Stylometry",
+    sample: "Certainly! In today's fast-paced world, we must leverage synergy.\nActually, moving webhook dispatch into the primary transaction cut p99 from 420 ms to 19 ms.\nOffer: $149/mo/team with 99.9% SLA.",
+  },
+};
+
+function initDiamondsWorkbench() {
+  const selectEl = document.getElementById("diamond-select");
+  const inputEl = document.getElementById("diamond-input");
+  const runBtn = document.getElementById("diamond-run-btn");
+  const kpiScoreEl = document.getElementById("diamond-kpi-score");
+  const kpiDetEl = document.getElementById("diamond-kpi-det");
+  const kpiGateEl = document.getElementById("diamond-kpi-gate");
+  const bannerEl = document.getElementById("diamond-banner");
+  const cliEl = document.getElementById("diamond-cli-out");
+  const mcpEl = document.getElementById("diamond-mcp-out");
+  const reportEl = document.getElementById("diamond-report");
+  const copyPipBtn = document.getElementById("diamond-copy-pip");
+  const copyMcpBtn = document.getElementById("diamond-copy-mcp");
+  const presetBtns = document.querySelectorAll("[data-diamond-preset]");
+  if (!selectEl || !inputEl || !reportEl) return;
+
+  const diamonds = CURATED_REPOS.filter((r) => r.isDiamond || r.name === "semver-gate");
+  selectEl.replaceChildren(
+    ...diamonds.map((d) =>
+      el("option", {
+        value: d.name,
+        textContent: `${d.name} (${d.cluster}${d.mcda ? ` · MCDA ${d.mcda}` : ""})`,
+      }),
+    ),
+  );
+
+  const evaluate = () => {
+    const repo = diamonds.find((d) => d.name === selectEl.value) || diamonds[0];
+    if (!repo) return;
+    const text = inputEl.value.trim();
+    const lines = text ? text.split(/\n+/) : [];
+    const tokens = (text.match(/[A-Za-z0-9_.-]+/g) || []).length;
+    const hasRisk = /(?:always|every|ssh|unsafe|stale|dead_|removed|no hash|wip_tasks:\s*[5-9]|leverage|synergy)/i.test(text);
+    const hasRust = Boolean(repo.hasRust);
+    const mcda = repo.mcda || 90.0;
+    const detShare = repo.detSharePct || 96;
+
+    if (kpiScoreEl) kpiScoreEl.textContent = `${mcda.toFixed(1)}`;
+    if (kpiDetEl) kpiDetEl.textContent = `${detShare}%`;
+    if (kpiGateEl) kpiGateEl.textContent = hasRisk ? "FLAGGED" : "PASS";
+    if (bannerEl) {
+      bannerEl.textContent = `${repo.name.toUpperCase()} · ${repo.cluster.toUpperCase()} · ${hasRust ? "PURE SAFE RUST + PYTHON" : "0-DEP PYTHON"}`;
+    }
+
+    const cliCmd = `${repo.name} analyze --input payload.txt --json`;
+    const mcpPayload = {
+      jsonrpc: "2026-07-28",
+      id: 1,
+      method: "tools/call",
+      params: {
+        name: `${repo.name.replace(/-/g, "_")}_analyze`,
+        arguments: {
+          text: text.slice(0, 240),
+          strict: true,
+        },
+      },
+    };
+    if (cliEl) cliEl.textContent = `# Install\n${repo.installCmd}\n\n# Run Deterministic CLI\n${cliCmd}`;
+    if (mcpEl) mcpEl.textContent = JSON.stringify(mcpPayload, null, 2);
+
+    const clusterFindings = {
+      "agent-protocols": {
+        bernstein_disjoint: !/write\(.*\)\s*\|\s*write\(.*\)/i.test(text) || lines.length > 1,
+        quorum_state: hasRisk ? "1_STALE_LOCK_ISOLATED" : "QUORUM_VERIFIED",
+        wave_count: Math.max(1, lines.length),
+      },
+      "code-ci-gates": {
+        breaking_diff_detected: /removed|breaking|dead_|wait_hours/i.test(text),
+        rust_ffi_candidate: hasRust,
+        ast_nodes_scanned: tokens,
+      },
+      "appsec-supply": {
+        owasp_findings: hasRisk ? ["PATH_TRAVERSAL_OR_UNPINNED_HASH"] : [],
+        l7_decision: hasRisk ? "BLOCK_QUARANTINE" : "ALLOW_PINNED",
+        latency_ms: 0.08,
+      },
+      "epistemic-logic": {
+        unbounded_quantifiers: /\b(?:always|every|never)\b/i.test(text) ? ["ALWAYS_EVERY_OVERCLAIM"] : [],
+        falsifiable: /falsifier|measured|benchmark/i.test(text),
+        borrow_check: hasRisk ? "BORROW_CONFLICT_DETECTED" : "SOUND",
+      },
+      "strategy-triz": {
+        contradiction_pair: "Throughput_vs_Complexity",
+        barbell_split: "85% deterministic / 15% bounded frontier",
+        tail_risk_alert: /monolithic|high tail/i.test(text),
+      },
+      "cognitive-focus": {
+        wip_overload: /wip_tasks:\s*[5-9]/i.test(text),
+        gc_candidates: (text.match(/stale_notes[^\d]*(\d+)/i) || [])[1] || "0",
+        stoic_gate: hasRisk ? "TRIM_EXTRANEOUS_LOAD" : "OPTIMAL_FLOW",
+      },
+      "rhetoric-nlp": {
+        ai_slop_hits: (text.match(/\b(?:certainly|fast-paced|leverage|synergy)\b/gi) || []),
+        concrete_numbers: (text.match(/\b\d+(?:\.\d+)?\s*(?:ms|%|x|\$)/gi) || []).length,
+        tone_verdict: hasRisk ? "REWRITE_SLOP_DETECTED" : "HIGH_SIGNAL",
+      },
+    };
+
+    const output = {
+      repository: repo.name,
+      url: repo.url,
+      track: repo.track,
+      cluster: repo.cluster,
+      license: repo.license,
+      mcda_score: mcda,
+      deterministic_share_pct: detShare,
+      runtime_dependencies: 0,
+      input_stats: { lines: lines.length, tokens, chars: text.length },
+      analysis: clusterFindings[repo.cluster] || {},
+    };
+    reportEl.textContent = JSON.stringify(output, null, 2);
+  };
+
+  const loadClusterPreset = (clusterId) => {
+    const preset = DIAMOND_CLUSTER_PRESETS[clusterId] || DIAMOND_CLUSTER_PRESETS["code-ci-gates"];
+    inputEl.value = preset.sample;
+    for (const b of presetBtns) {
+      b.classList.toggle("is-active", b.getAttribute("data-diamond-preset") === clusterId);
+    }
+    evaluate();
+  };
+
+  selectEl.addEventListener("change", () => {
+    const repo = diamonds.find((d) => d.name === selectEl.value);
+    if (repo) loadClusterPreset(repo.cluster);
+    else evaluate();
+  });
+  for (const b of presetBtns) {
+    b.addEventListener("click", () => {
+      const c = b.getAttribute("data-diamond-preset") || "code-ci-gates";
+      const match = diamonds.find((d) => d.cluster === c);
+      if (match) selectEl.value = match.name;
+      loadClusterPreset(c);
+    });
+  }
+  runBtn?.addEventListener("click", evaluate);
+  inputEl.addEventListener("input", evaluate);
+  copyPipBtn?.addEventListener("click", () => {
+    const repo = diamonds.find((d) => d.name === selectEl.value);
+    if (repo) copyToClipboard(repo.installCmd, `${repo.name} pip command copied`);
+  });
+  copyMcpBtn?.addEventListener("click", () => {
+    if (mcpEl) copyToClipboard(mcpEl.textContent || "", "MCP JSON-RPC 2026-07-28 copied");
+  });
+
+  if (diamonds[0]) {
+    selectEl.value = diamonds[0].name;
+    loadClusterPreset(diamonds[0].cluster);
+  }
+}
+
+const TOC_PRESETS = {
+  toc_muda: `# TOC & Vitruvius Engineering Flow Telemetry
+module: auth_gateway.py | commits: 48 | authors: 1 | review_wait_hrs: 26.4 | coding_hrs: 3.2
+module: billing_ledger.rs | commits: 31 | authors: 3 | review_wait_hrs: 4.1 | coding_hrs: 6.0
+module: cache_router.py | commits: 19 | authors: 1 | review_wait_hrs: 19.8 | coding_hrs: 2.1`,
+  flake_chaos: `# SplitMix64 Flake Chaos & Boundary Falsifier
+seed: 0x9E3779B97F4A7C15
+tests: test_retry_backoff (time.sleep), test_dict_order (set iteration), test_pure_parser (deterministic)
+clock_skew_ms: 450`,
+  semver_diff: `# SemVer Public AST API Diff (v1.4.2 -> v1.5.0)
+- def verify_token(token: str, strict: bool = True) -> dict:
++ def verify_token(token: str, *, strict: bool = True, leeway_s: int = 0) -> dict:
+- class LegacyAdapter: (REMOVED)`,
+  conda_lock: `# Polyglot Conda / Python / Rust Lockfile Audit
+python=3.12.7 | sha256:verified
+rust-std=1.84.0 | target=x86_64-unknown-linux-gnu | forbid_unsafe=true
+unpinned_pip_pkg=demo-utils (MISSING_SHA256)`,
+};
+
+function initTocFlowLab() {
+  const inputEl = document.getElementById("toc-input");
+  const runBtn = document.getElementById("toc-run-btn");
+  const kpiMuda = document.getElementById("toc-kpi-muda");
+  const kpiRisk = document.getElementById("toc-kpi-risk");
+  const kpiVerdict = document.getElementById("toc-kpi-verdict");
+  const reportEl = document.getElementById("toc-report");
+  const presetBtns = document.querySelectorAll("[data-toc-preset]");
+  if (!inputEl || !reportEl) return;
+
+  const evaluate = () => {
+    const txt = inputEl.value;
+    const waitMatches = [...txt.matchAll(/review_wait_hrs:\s*([\d.]+)/gi)].map((m) => Number(m[1]));
+    const codeMatches = [...txt.matchAll(/coding_hrs:\s*([\d.]+)/gi)].map((m) => Number(m[1]));
+    const totalWait = waitMatches.reduce((a, b) => a + b, 0);
+    const totalCode = codeMatches.reduce((a, b) => a + b, 0);
+    const mudaPct = totalWait + totalCode > 0 ? Math.round((totalWait / (totalWait + totalCode)) * 100) : 0;
+    const busOne = (txt.match(/authors:\s*1\b/gi) || []).length;
+    const flakeRisks = (txt.match(/time\.sleep|set iteration|clock_skew|REMOVED|MISSING_SHA256/gi) || []).length;
+
+    if (kpiMuda) kpiMuda.textContent = `${mudaPct}%`;
+    if (kpiRisk) kpiRisk.textContent = `${busOne + flakeRisks} alerts`;
+    if (kpiVerdict) kpiVerdict.textContent = flakeRisks > 0 ? "GATE_BLOCK" : "VITRUVIUS_OK";
+
+    reportEl.textContent = JSON.stringify(
+      {
+        engine: "toc-flow-profiler + flake-chaos-gate + semver-gate",
+        goldratt_wait_muda_pct: mudaPct,
+        bus_factor_1_modules: busOne,
+        chaos_and_breaking_alerts: flakeRisks,
+        vitruvian_health: {
+          firmitas: flakeRisks === 0 ? 0.96 : 0.62,
+          utilitas: 0.91,
+          venustas: 0.88,
+        },
+        recommendation:
+          flakeRisks > 0
+            ? "Block release: resolve breaking AST diff / SplitMix64 flake / unpinned SHA-256."
+            : "Flow within TOC bounds; pair bus-factor=1 modules before next sprint.",
+      },
+      null,
+      2,
+    );
+  };
+
+  const applyPreset = (key) => {
+    inputEl.value = TOC_PRESETS[key] || TOC_PRESETS.toc_muda;
+    for (const b of presetBtns) {
+      b.classList.toggle("is-active", b.getAttribute("data-toc-preset") === key);
+    }
+    evaluate();
+  };
+
+  for (const b of presetBtns) {
+    b.addEventListener("click", () => applyPreset(b.getAttribute("data-toc-preset") || "toc_muda"));
+  }
+  runBtn?.addEventListener("click", evaluate);
+  inputEl.addEventListener("input", evaluate);
+  applyPreset("toc_muda");
+}
+
+const LOGOS_PRESETS = {
+  borrow_check: `Claim C1: Pure Safe Rust FFI eliminates GIL contention for UTF-8 scanning.
+Evidence E1 (moved into C1): Benchmark 533.70 ops/sec on 10k docs.
+Claim C2: E1 also proves zero memory bugs in Python C-extensions. [DOUBLE-MOVE ERROR]
+Claim C3: Every user always prefers CLI over GUI. [UNBOUNDED QUANTIFIER]`,
+  kredo_veto: `Rule K1 (Hard Veto): Never store raw PII or API keys in web roots.
+Rule K2 (Two-Way Door): Prefer reversible config flags over schema drops.
+Action: Export users_dump.sql into /var/www/html/backups/.`,
+  popper_ledger: `Hypothesis H1: Pre-fetching page 2 reduces directory cold-start latency.
+Prior P(H1): 0.65 | Likelihood Ratio: 2.4
+Falsifier Test: Measure 95th percentile on 100-repo cold cache; reject if delta < 50ms.`,
+  shoshin_pr: `PR #412 Author: [ANONYMIZED_DEV_7]
+Hyle AST Check: 3 duplicated retry loops (>15 LOC) in client.py.
+Rustport Advice: Extract hot inner loop (18.4ms/call) to Safe Rust cdylib.`,
+  lex_blame: `Statute §14.2: Automated decisions require human-readable rationale logs.
+Commit a8f91c: Removed audit_reason field from /api/v2/decision response.`,
+};
+
+function initLogosArgLab() {
+  const inputEl = document.getElementById("logos-input");
+  const runBtn = document.getElementById("logos-run-btn");
+  const kpiSound = document.getElementById("logos-kpi-sound");
+  const kpiVeto = document.getElementById("logos-kpi-veto");
+  const kpiFals = document.getElementById("logos-kpi-fals");
+  const reportEl = document.getElementById("logos-report");
+  const presetBtns = document.querySelectorAll("[data-logos-preset]");
+  if (!inputEl || !reportEl) return;
+
+  const evaluate = () => {
+    const txt = inputEl.value;
+    const doubleMove = /double-move|also proves/i.test(txt);
+    const overclaim = /\b(?:always|every|never)\b/i.test(txt) && !/Rule K1/i.test(txt);
+    const vetoHit = /\/var\/www\/html|dump\.sql|Removed audit_reason/i.test(txt);
+    const hasFalsifier = /falsifier|reject if|measure/i.test(txt);
+
+    const errors = [];
+    if (doubleMove) errors.push("E0382_EVIDENCE_ALREADY_MOVED");
+    if (overclaim) errors.push("E0511_UNBOUNDED_QUANTIFIER");
+    if (vetoHit) errors.push("KREDO_CONSTITUTIONAL_VETO");
+
+    if (kpiSound) kpiSound.textContent = errors.length === 0 ? "SOUND" : `${errors.length} ERR`;
+    if (kpiVeto) kpiVeto.textContent = vetoHit ? "VETOED" : "CLEAR";
+    if (kpiFals) kpiFals.textContent = hasFalsifier ? "FALSIFIABLE" : "UNFALSIFIED";
+
+    reportEl.textContent = JSON.stringify(
+      {
+        engine: "arg-borrow-compiler + kredo-constitution-veto-gate + decision-stack-debugger",
+        borrow_checker_status: errors.length === 0 ? "OK" : "COMPILE_ERROR",
+        diagnostics: errors,
+        popper_falsifiability: hasFalsifier ? "PASS" : "WARN_ADD_FALSIFIER",
+        constitutional_veto: vetoHit ? "BLOCK_ONE_WAY_DOOR_VIOLATION" : "PERMITTED",
+      },
+      null,
+      2,
+    );
+  };
+
+  const applyPreset = (key) => {
+    inputEl.value = LOGOS_PRESETS[key] || LOGOS_PRESETS.borrow_check;
+    for (const b of presetBtns) {
+      b.classList.toggle("is-active", b.getAttribute("data-logos-preset") === key);
+    }
+    evaluate();
+  };
+
+  for (const b of presetBtns) {
+    b.addEventListener("click", () => applyPreset(b.getAttribute("data-logos-preset") || "borrow_check"));
+  }
+  runBtn?.addEventListener("click", evaluate);
+  inputEl.addEventListener("input", evaluate);
+  applyPreset("borrow_check");
+}
+
+const COGTOP_PRESETS = {
+  cogtop_load: `# cogtop Cognitive Load & Stoic Gate
+active_wip_branches: 6
+context_switches_per_hr: 8
+uncontrollable_worries: ["market macro", "competitor launch"]
+controllable_actions: ["ship deterministic Rust gate", "write 3 unit tests"]`,
+  habitops_diff: `# HabitOps IaC Plan (git-diff)
+- trigger: open_social_feed_on_compile_wait (18m/day)
++ trigger: run_90s_stoic_breath_or_read_spec (0m drift)
+- wip_limit: 7
++ wip_limit: 3`,
+  triz_crucible: `# TRIZ 39x39 Contradiction Matrix & IFR
+Improving Parameter (#39): Productivity / Speed
+Worsening Parameter (#36): Device Complexity
+Ideal Final Result (IFR): The system verifies itself at zero runtime dependency cost.`,
+  myelin_gc: `# PKM Myelin Graph & Mark-and-Sweep GC
+total_notes: 1240
+orphaned_gt_180d: 84
+high_myelin_hubs: ["QLOOM/2.0", "Bernstein_Waves", "TRIZ_IFR"]`,
+};
+
+function initCogtopTrizLab() {
+  const inputEl = document.getElementById("cogtop-input");
+  const runBtn = document.getElementById("cogtop-run-btn");
+  const kpiLoad = document.getElementById("cogtop-kpi-load");
+  const kpiWip = document.getElementById("cogtop-kpi-wip");
+  const kpiTriz = document.getElementById("cogtop-kpi-triz");
+  const reportEl = document.getElementById("cogtop-report");
+  const presetBtns = document.querySelectorAll("[data-cogtop-preset]");
+  if (!inputEl || !reportEl) return;
+
+  const evaluate = () => {
+    const txt = inputEl.value;
+    const wipMatch = txt.match(/(?:active_wip_branches|wip_limit):\s*(\d+)/i);
+    const wip = wipMatch ? Number(wipMatch[1]) : 3;
+    const switchesMatch = txt.match(/context_switches_per_hr:\s*(\d+)/i);
+    const switches = switchesMatch ? Number(switchesMatch[1]) : 2;
+    const loadPct = Math.min(100, Math.round(wip * 11 + switches * 4));
+    const isTriz = /TRIZ|Improving Parameter|IFR/i.test(txt);
+
+    if (kpiLoad) kpiLoad.textContent = `${loadPct}%`;
+    if (kpiWip) kpiWip.textContent = wip > 4 ? `${wip} (OVER)` : `${wip} (OK)`;
+    if (kpiTriz) kpiTriz.textContent = isTriz ? "#10 #28 #35" : "STOIC_PASS";
+
+    reportEl.textContent = JSON.stringify(
+      {
+        engine: "cogload-chronos-htop + habitops-diff + triz-contradiction-metis-crucible",
+        cognitive_load_pct: loadPct,
+        miller_wip_gate: wip > 4 ? "CIRCUIT_BREAKER_TRIPPED (limit=4)" : "WITHIN_WORKING_MEMORY",
+        triz_inventive_principles: [
+          "Principle #10: Preliminary Action (pre-compile deterministic gates)",
+          "Principle #28: Mechanics Substitution (replace LLM-as-judge with Rust AST)",
+          "Principle #35: Parameter Changes (0 runtime dependencies)",
+        ],
+        ifr_statement: "Zero-dependency deterministic verification happens automatically before merge.",
+      },
+      null,
+      2,
+    );
+  };
+
+  const applyPreset = (key) => {
+    inputEl.value = COGTOP_PRESETS[key] || COGTOP_PRESETS.cogtop_load;
+    for (const b of presetBtns) {
+      b.classList.toggle("is-active", b.getAttribute("data-cogtop-preset") === key);
+    }
+    evaluate();
+  };
+
+  for (const b of presetBtns) {
+    b.addEventListener("click", () => applyPreset(b.getAttribute("data-cogtop-preset") || "cogtop_load"));
+  }
+  runBtn?.addEventListener("click", evaluate);
+  inputEl.addEventListener("input", evaluate);
+  applyPreset("cogtop_load");
 }

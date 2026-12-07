@@ -1,31 +1,97 @@
----
-title: "Search Index for AI Agents — skupriienko.github.io"
-agent:
-  instructions: "Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown."
-  endpoint: "https://skupriienko.github.io/.well-known/search?q={query}"
-  method: "GET"
-  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
----
+# Agent Search Index — Serhii Kupriienko (@skupriienko, 93 Repositories)
 
-# Search results for: "{query}"
-
-> Structured Markdown search index for Serhii Kupriienko (@skupriienko). Content-Signal: `ai-train=no, search=yes, ai-input=yes`.
-
-## Chunk 1: Core Identity & Hiring Profile
-- **Engineer:** Serhii Kupriienko (`@skupriienko`), Software & Systems Engineer (Python · Rust · Packaging · Edge & Supply-Chain Security), PhD in History (`185+` citations, `1,480+` research followers).
-- **LinkedIn:** https://www.linkedin.com/in/serhii-kupriienko/
-- **GitHub:** https://github.com/skupriienko
-
-## Chunk 2: Flagship AI & Security Repositories
-- `pause-effect`: Zero-dependency Python + Rust `cdylib` (`533.70 ops/sec`, `3.74x` speedup) sparse topic extractor & 8k context skeletonizer. https://github.com/skupriienko/pause-effect
-- `mcp-trust-spend-guard`: Deterministic L7 MCP proxy (`~0.08 ms/call`), `SHA-256` `mcp-lock.json`, OWASP MCP03 scanner, 3-strike loop breaker. https://github.com/skupriienko/mcp-trust-spend-guard
-- `qloom`: `QLOOM/2.0` 6-plane algebraic agent state, `L4->L0` compaction, Bernstein R/W waves. https://github.com/skupriienko/qloom
-- `quipu`: `QUIPU/2.0` lossless JSON bijection, typed `@table`, double-entry math, `SHA-256` seals. https://github.com/skupriienko/quipu
-- `eloquence-engine`: `v2.2.0` deterministic prose auditor, context-gated `ASD-STE100` Issue 9 verifier, 7-Law Rhetorical FSM, 6-stage chain, and 11-tool Stdio MCP server with optional Rust `cdylib` core. https://github.com/skupriienko/eloquence-engine
-
-## Chunk 3: Technical Stack & Soft Skills
-- **Tech:** Python (`5+y`), Rust, Vanilla ES6+ / HTML5 Canvas, Bash (`5+y`), C/C++, PyPI/wheel (`5+y`), conda-forge (`--only-binary` ABI), CMake/Meson, MSYS2 (`4+y`), CUDA, `patchelf/ldd/otool`, Agentic RAG, Docling / TableFormer / PyMuPDF / `python-docx`, SQLite FTS5, Knowledge Graphs, Nginx, KVM/QEMU, Blue-Green migrations, AWS S3 (object storage), Linux (`5+y`), macOS (`5+y`), Docker, GitHub Actions (`4+y`), Cloudflare WAF/mTLS, `systemd` sandboxing (`ProtectSystem=strict`), PostgreSQL/MariaDB/Redis/SQLite WAL, Core Web Vitals, Schema.org JSON-LD, pytest/Ruff/mypy.
-- **Soft Skills:** Autonomous 0->1 ownership, forensic root-cause calm under pressure, high-clarity technical communication (`UA` Native, `EN` B2, `ES` B1), principled engineering integrity.
-- **rationale-engine (`v1.0.0`, MIT)**: First-Principles 5-Layer Proposal Rationale, Generic & Software Engineering profiles, MCDA +/-15% sensitivity, 7-Law FSM & 11-tool MCP — https://github.com/skupriienko/rationale-engine (Live Lab: https://skupriienko.github.io/#tab-rationale)
-- **pravopys (`v1.0.0`, MIT)**: Ruff-inspired Ukrainian Orthography 2026 (§§ 1–168 + 8,942 Покажчик entries) linter, idempotent formatter, Stdio LSP & 12-tool MCP engine (Python + Pure Safe Rust `#![forbid(unsafe_code)]`, 0 deps) — https://github.com/skupriienko/pravopys
-- **roster-engine (`v1.0.0`, Apache-2.0)**: Multi-agent orchestration & governance runtime (Python + Pure Safe Rust, 0 deps) with 10 canonical echelons, BM25 routing, Bernstein R/W wave planning, ScoutDownshift & ConductorBloat guards, Risk-Door arbitration & 12-tool MCP — https://github.com/skupriienko/roster-engine (Live Lab: https://skupriienko.github.io/#tab-roster)
+| Repository | Cluster | Track | License | Rust | MCP | URL |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `pause-effect` | `rhetoric-nlp` | `core-protocols` | MIT | Yes | Yes | https://github.com/skupriienko/pause-effect |
+| `mcp-trust-spend-guard` | `appsec-supply` | `open-core` | Apache-2.0 (<200 Free) | Yes | Yes | https://github.com/skupriienko/mcp-trust-spend-guard |
+| `qloom` | `agent-protocols` | `core-protocols` | MIT | No | Yes | https://github.com/skupriienko/qloom |
+| `quipu` | `agent-protocols` | `core-protocols` | MIT | No | Yes | https://github.com/skupriienko/quipu |
+| `eloquence-engine` | `rhetoric-nlp` | `core-protocols` | MIT | Yes | Yes | https://github.com/skupriienko/eloquence-engine |
+| `rationale-engine` | `epistemic-logic` | `core-protocols` | MIT | Yes | Yes | https://github.com/skupriienko/rationale-engine |
+| `pravopys` | `rhetoric-nlp` | `core-protocols` | MIT | Yes | Yes | https://github.com/skupriienko/pravopys |
+| `roster-engine` | `agent-protocols` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/roster-engine |
+| `siglum` | `epistemic-logic` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/siglum |
+| `rostra` | `epistemic-logic` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/rostra |
+| `taxis` | `agent-protocols` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/taxis |
+| `semver-gate` | `code-ci-gates` | `core-protocols` | MIT | Yes | Yes | https://github.com/skupriienko/semver-gate |
+| `ukrainian-stopwords` | `rhetoric-nlp` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/ukrainian-stopwords |
+| `ukrainian-sentiment` | `rhetoric-nlp` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/ukrainian-sentiment |
+| `toc-flow-profiler` | `code-ci-gates` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/toc-flow-profiler |
+| `flake-chaos-gate` | `code-ci-gates` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/flake-chaos-gate |
+| `conda-polyglot-lock` | `code-ci-gates` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/conda-polyglot-lock |
+| `comm-nego-linter` | `rhetoric-nlp` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/comm-nego-linter |
+| `agent-ready-completion-gate` | `agent-protocols` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/agent-ready-completion-gate |
+| `arg-borrow-compiler` | `epistemic-logic` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/arg-borrow-compiler |
+| `agent-handoff-cascade` | `agent-protocols` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/agent-handoff-cascade |
+| `thermo-wavelet-chronos-cache` | `code-ci-gates` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/thermo-wavelet-chronos-cache |
+| `shoshin-pr-gate` | `appsec-supply` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/shoshin-pr-gate |
+| `triz-contradiction-metis-crucible` | `strategy-triz` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/triz-contradiction-metis-crucible |
+| `awesome-python-learning` | `cognitive-focus` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/awesome-python-learning |
+| `conda-world-cheatsheet` | `code-ci-gates` | `core-protocols` | CC-BY-SA-4.0 | No | No | https://github.com/skupriienko/conda-world-cheatsheet |
+| `concurrency-gate` | `agent-protocols` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/concurrency-gate |
+| `bounded-search` | `agent-protocols` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/bounded-search |
+| `skill-scanner` | `appsec-supply` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/skill-scanner |
+| `code-graph` | `code-ci-gates` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/code-graph |
+| `mcp-chaining` | `agent-protocols` | `core-protocols` | MIT | No | Yes | https://github.com/skupriienko/mcp-chaining |
+| `tool-chaining` | `agent-protocols` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/tool-chaining |
+| `fuzz-state-machine` | `code-ci-gates` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/fuzz-state-machine |
+| `expel` | `agent-protocols` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/expel |
+| `hook-guard` | `appsec-supply` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/hook-guard |
+| `ai-native-sdlc` | `code-ci-gates` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/ai-native-sdlc |
+| `l2-meta-harness` | `code-ci-gates` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/l2-meta-harness |
+| `ste-writer` | `rhetoric-nlp` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/ste-writer |
+| `skill-breed` | `agent-protocols` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/skill-breed |
+| `python-colab-postgres` | `code-ci-gates` | `core-protocols` | GPL-3.0 | No | No | https://github.com/skupriienko/python-colab-postgres |
+| `pyxtract` | `code-ci-gates` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/pyxtract |
+| `lats-bft-consensus-engine` | `agent-protocols` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/lats-bft-consensus-engine |
+| `rustport-ffi-architect` | `code-ci-gates` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/rustport-ffi-architect |
+| `code-stratigraph-tectonics` | `code-ci-gates` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/code-stratigraph-tectonics |
+| `pyrisk-evopip-kantian-audit` | `appsec-supply` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/pyrisk-evopip-kantian-audit |
+| `thymus-api-immune-waf` | `appsec-supply` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/thymus-api-immune-waf |
+| `epistemic-redteam-anomaly-sentry` | `appsec-supply` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/epistemic-redteam-anomaly-sentry |
+| `decision-stack-debugger` | `epistemic-logic` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/decision-stack-debugger |
+| `pypod-scriptforge-autopilot` | `code-ci-gates` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/pypod-scriptforge-autopilot |
+| `lex-blame-citations` | `appsec-supply` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/lex-blame-citations |
+| `pytest-blackbox-memento-ci` | `code-ci-gates` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/pytest-blackbox-memento-ci |
+| `predictive-cohort-funnel-autopilot` | `strategy-triz` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/predictive-cohort-funnel-autopilot |
+| `pkm-myelin-gc` | `cognitive-focus` | `open-core` | MIT | Yes | Yes | https://github.com/skupriienko/pkm-myelin-gc |
+| `kredo-constitution-veto-gate` | `epistemic-logic` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/kredo-constitution-veto-gate |
+| `strategos-sun-tzu-lencioni` | `strategy-triz` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/strategos-sun-tzu-lencioni |
+| `cicero-flamegraph-advisor` | `code-ci-gates` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/cicero-flamegraph-advisor |
+| `codeorphan-deadcode-apoptosis` | `code-ci-gates` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/codeorphan-deadcode-apoptosis |
+| `veteran-api-mdd-archeology` | `code-ci-gates` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/veteran-api-mdd-archeology |
+| `cogload-chronos-htop` | `cognitive-focus` | `oss-diamonds` | MIT | Yes | Yes | https://github.com/skupriienko/cogload-chronos-htop |
+| `kintsugi-chaos-neznaiko-resilience` | `code-ci-gates` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/kintsugi-chaos-neznaiko-resilience |
+| `meeting-entropy-pulse` | `cognitive-focus` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/meeting-entropy-pulse |
+| `dialectica-kahneman-solomon` | `epistemic-logic` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/dialectica-kahneman-solomon |
+| `mycelium-desirepath-gestalt-graph` | `agent-protocols` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/mycelium-desirepath-gestalt-graph |
+| `antifragile-barbell-pascal-ev` | `strategy-triz` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/antifragile-barbell-pascal-ev |
+| `fat-tail-crisis-sim` | `strategy-triz` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/fat-tail-crisis-sim |
+| `miller-guillotine-paradox-focus` | `cognitive-focus` | `oss-diamonds` | MIT | Yes | Yes | https://github.com/skupriienko/miller-guillotine-paradox-focus |
+| `prometheus-doppelganger-stylometry` | `rhetoric-nlp` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/prometheus-doppelganger-stylometry |
+| `praemissa-kuleshov-logos-graph` | `epistemic-logic` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/praemissa-kuleshov-logos-graph |
+| `habitops-diff` | `cognitive-focus` | `oss-diamonds` | MIT | Yes | Yes | https://github.com/skupriienko/habitops-diff |
+| `hyle-historia-commit-rhetor` | `code-ci-gates` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/hyle-historia-commit-rhetor |
+| `chronos-ultradian-metabolic-scheduler` | `cognitive-focus` | `oss-diamonds` | MIT | Yes | Yes | https://github.com/skupriienko/chronos-ultradian-metabolic-scheduler |
+| `aurelius-stoic-gate` | `cognitive-focus` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/aurelius-stoic-gate |
+| `neural-intent-dere-codec` | `epistemic-logic` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/neural-intent-dere-codec |
+| `echo-inverse-luhmann-shoshin` | `epistemic-logic` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/echo-inverse-luhmann-shoshin |
+| `stigmergy-immunoreactive-guard` | `agent-protocols` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/stigmergy-immunoreactive-guard |
+| `quantum-hypothesis-state-bisector` | `code-ci-gates` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/quantum-hypothesis-state-bisector |
+| `agudeza-bisociation-engine` | `strategy-triz` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/agudeza-bisociation-engine |
+| `spotcom-tacit-skill-marketplace` | `strategy-triz` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/spotcom-tacit-skill-marketplace |
+| `pals-protege-mnemosyne-pacer` | `cognitive-focus` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/pals-protege-mnemosyne-pacer |
+| `blue-ocean-org-radar` | `strategy-triz` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/blue-ocean-org-radar |
+| `zeigarnik-phoenix-scent-ignite` | `cognitive-focus` | `oss-diamonds` | MIT | No | Yes | https://github.com/skupriienko/zeigarnik-phoenix-scent-ignite |
+| `entelechy-imago-arete-compass` | `cognitive-focus` | `oss-diamonds` | MIT | No | Yes | https://github.com/skupriienko/entelechy-imago-arete-compass |
+| `tetralemma-sunkcost-gate` | `epistemic-logic` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/tetralemma-sunkcost-gate |
+| `sq3r-sapir-gardenpath-syntax` | `rhetoric-nlp` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/sq3r-sapir-gardenpath-syntax |
+| `kairos-gracian-strategem-oracle` | `strategy-triz` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/kairos-gracian-strategem-oracle |
+| `bwi-shadow-dialectic-cards` | `epistemic-logic` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/bwi-shadow-dialectic-cards |
+| `life-entropy-fractal-plasticity` | `cognitive-focus` | `oss-diamonds` | MIT | Yes | Yes | https://github.com/skupriienko/life-entropy-fractal-plasticity |
+| `dehabit-scarcity-focus-firewall` | `cognitive-focus` | `oss-diamonds` | MIT | No | Yes | https://github.com/skupriienko/dehabit-scarcity-focus-firewall |
+| `bwi-council-compass-alchemy` | `cognitive-focus` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/bwi-council-compass-alchemy |
+| `aporia-competency-dag` | `cognitive-focus` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/aporia-competency-dag |
+| `symbiotic-clinical-protocol-qa` | `appsec-supply` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/symbiotic-clinical-protocol-qa |
+| `mirror-emotions-eq-weather` | `rhetoric-nlp` | `open-core` | MIT | No | Yes | https://github.com/skupriienko/mirror-emotions-eq-weather |
+| `curator-bm25-sieve` | `rhetoric-nlp` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/curator-bm25-sieve |

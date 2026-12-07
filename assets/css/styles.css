@@ -811,6 +811,7 @@ body {
 }
 
 .lens-btn,
+.cluster-btn,
 .track-btn,
 .preset-btn,
 .scenario-btn,
@@ -832,6 +833,7 @@ body {
 }
 
 .lens-btn:hover,
+.cluster-btn:hover,
 .track-btn:hover,
 .preset-btn:hover,
 .scenario-btn:hover,
@@ -841,6 +843,7 @@ body {
 }
 
 .lens-btn.is-active,
+.cluster-btn.is-active,
 .track-btn.is-active,
 .preset-btn.is-active,
 .scenario-btn.is-active {
@@ -1846,4 +1849,29 @@ body {
   *::after {
     transition: none !important;
   }
+}
+
+.cluster-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.lab-cluster-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem 0;
+}
+
+.lab-tab[hidden] {
+  display: none;
+}
+
+.directory-expand-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.75rem;
 }

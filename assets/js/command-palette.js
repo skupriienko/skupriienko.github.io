@@ -6,8 +6,8 @@ import { el } from "./security.js";
 
 const SECTIONS = [
   { label: "Flagship Architecture & Bento Showcase", href: "#flagships", meta: "Section" },
-  { label: "Interactive Zero-Install AI Protocol Lab (6 Engines)", href: "#ai-lab", meta: "Lab" },
-  { label: "Complete Open-Source & Product Directory", href: "#ecosystem", meta: "Directory" },
+  { label: "Interactive Zero-Install AI Lab (17 Tabs · 88+ Repos)", href: "#ai-lab", meta: "Lab" },
+  { label: "Complete 93-Repo Open-Source & Product Directory", href: "#ecosystem", meta: "Directory" },
   { label: "Technical Stack, Soft Skills & Polymathic Horizon", href: "#skills-mind", meta: "Skills" },
   { label: "For CTOs, VPs of Engineering & Recruiters", href: "#hire-me", meta: "Hiring" },
   { label: "Shareable Theses & Road to 10,000 Stars", href: "#theses-media", meta: "Growth" },
@@ -24,12 +24,16 @@ export function initCommandPalette(getRepos) {
   const renderResults = (query) => {
     const q = query.trim().toLowerCase();
     const repoMatches = getRepos()
-      .filter((r) => !q || r.name.toLowerCase().includes(q) || r.summary.toLowerCase().includes(q) || r.stack.join(" ").toLowerCase().includes(q))
-      .slice(0, 8)
+      .filter((r) => {
+        if (!q) return true;
+        const hay = `${r.name} ${r.cluster || ""} ${r.track || ""} ${r.summary} ${r.stack.join(" ")}`.toLowerCase();
+        return hay.includes(q);
+      })
+      .slice(0, 10)
       .map((r) => ({
         label: r.name,
         href: r.url,
-        meta: `${r.license} · ★ ${r.stars}`,
+        meta: `${r.cluster || r.license} · ★ ${r.stars}`,
         external: true,
       }));
 

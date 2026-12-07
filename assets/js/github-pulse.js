@@ -5,7 +5,7 @@
 
 import { isValidRepoSlug, isValidSkupriienkoRepoUrl, safeJsonParse } from "./security.js";
 
-const CACHE_KEY = "skupriienko_gh_pulse_v2";
+const CACHE_KEY = "skupriienko_gh_pulse_v3";
 const CACHE_TTL_MS = 15 * 60 * 1000;
 const TARGET_STARS = 10000;
 const TARGET_DATE = new Date("2027-07-01T00:00:00Z");
@@ -65,23 +65,30 @@ export async function fetchGitHubPulse(curatedRepos) {
   const controller = new AbortController();
   const timer = window.setTimeout(() => controller.abort(), 8000);
   try {
-    const resp = await fetch(
-      "https://api.github.com/users/skupriienko/repos?per_page=100&sort=updated",
-      {
-        headers: { Accept: "application/vnd.github+json" },
-        credentials: "omit",
-        referrerPolicy: "no-referrer",
-        signal: controller.signal,
-      },
-    );
-    if (!resp.ok) {
-      throw new Error(`HTTP ${resp.status}`);
-    }
-    const rawBody = await resp.text();
-    const items = safeJsonParse(rawBody);
-    if (!Array.isArray(items)) {
-      throw new Error("Invalid API shape");
-    }
+    const fetchPage = async (page) => {
+      const resp = await fetch(
+        `https://api.github.com/users/skupriienko/repos?per_page=100&page=${page}&sort=updated`,
+        {
+          headers: { Accept: "application/vnd.github+json" },
+          credentials: "omit",
+          referrerPolicy: "no-referrer",
+          signal: controller.signal,
+        },
+      );
+      if (!resp.ok) {
+        throw new Error(`HTTP ${resp.status}`);
+      }
+      const rawBody = await resp.text();
+      const parsed = safeJsonParse(rawBody);
+      if (!Array.isArray(parsed)) {
+        throw new Error("Invalid API shape");
+      }
+      return parsed;
+    };
+
+    const page1 = await fetchPage(1);
+    const page2 = page1.length >= 100 ? await fetchPage(2) : [];
+    const items = [...page1, ...page2];
 
     const byName = new Map();
     let totalStars = 0;
@@ -156,7 +163,7 @@ export async function fetchGitHubPulse(curatedRepos) {
     return {
       repos: curatedRepos,
       totalStars: Math.max(fallbackStars, 145),
-      publicCount: 29,
+      publicCount: Math.max(curatedRepos.length, 93),
     };
   } finally {
     window.clearTimeout(timer);

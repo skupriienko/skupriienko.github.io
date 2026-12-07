@@ -3,7 +3,7 @@
  * interactive AI lab, idle-deferred GitHub telemetry, WebMCP, and command palette.
  */
 
-import { CURATED_REPOS, PRERELEASE_CARD } from "./catalog.js";
+import { CURATED_REPOS } from "./catalog.js";
 import { applyLanguage } from "./i18n.js";
 import { initPlayground, openRepoInLab } from "./playground.js";
 import { applyStarTelemetry, fetchGitHubPulse } from "./github-pulse.js";
@@ -15,12 +15,14 @@ const state = {
   lang: "en",
   theme: "light",
   lens: "all",
+  cluster: "all",
   track: "all",
   sort: "featured",
   query: "",
+  showAll: false,
   repos: [...CURATED_REPOS],
   totalStars: 145,
-  publicCount: 30,
+  publicCount: 93,
 };
 
 function sortRepos(list) {
@@ -35,15 +37,58 @@ function sortRepos(list) {
   return copy;
 }
 
+function buildMcpJson(repo) {
+  return JSON.stringify(
+    {
+      mcpServers: {
+        [repo.name]: {
+          command: "uvx",
+          args: ["--from", `git+https://github.com/skupriienko/${repo.name}.git`, `${repo.name}-mcp`],
+        },
+      },
+    },
+    null,
+    2,
+  );
+}
+
 function buildRepoCard(repo) {
   const isUk = state.lang === "uk";
   const desc = isUk && repo.summaryUk ? repo.summaryUk : repo.summary;
-  const actions = [
-    el("button", {
+  const pipBtn = el("button", {
+    type: "button",
+    className: "btn-mini",
+    textContent: isUk ? "Копіювати pip" : "Copy pip",
+  });
+  pipBtn.addEventListener("click", () => {
+    copyToClipboard(repo.installCmd, `${repo.name} pip command copied`);
+  });
+
+  const actions = [pipBtn];
+
+  if (repo.hasMcp) {
+    const mcpBtn = el("button", {
       type: "button",
       className: "btn-mini",
-      textContent: isUk ? "Копіювати pip/git" : "Copy Install",
-    }),
+      textContent: isUk ? "MCP JSON" : "Copy MCP JSON",
+    });
+    mcpBtn.addEventListener("click", () => {
+      copyToClipboard(buildMcpJson(repo), `${repo.name} MCP JSON copied`);
+    });
+    actions.push(mcpBtn);
+  }
+
+  if (openRepoInLab(repo.name, true)) {
+    const labBtn = el("button", {
+      type: "button",
+      className: "btn-mini btn-accent-outline",
+      textContent: isUk ? "В Lab ↑" : "Try in Lab ↑",
+    });
+    labBtn.addEventListener("click", () => openRepoInLab(repo.name, false));
+    actions.push(labBtn);
+  }
+
+  actions.push(
     el("a", {
       className: "btn-mini",
       href: repo.url,
@@ -51,21 +96,7 @@ function buildRepoCard(repo) {
       rel: "noopener noreferrer",
       textContent: `★ ${repo.stars} · Repo ↗`,
     }),
-  ];
-
-  actions[0].addEventListener("click", () => {
-    copyToClipboard(repo.installCmd, `${repo.name} install command copied`);
-  });
-
-  const labBtn = el("button", {
-    type: "button",
-    className: "btn-mini btn-accent-outline",
-    textContent: isUk ? "В Lab ↑" : "Try in Lab ↑",
-  });
-  if (openRepoInLab(repo.name, true)) {
-    labBtn.addEventListener("click", () => openRepoInLab(repo.name, false));
-    actions.splice(1, 0, labBtn);
-  }
+  );
 
   return el("article", { className: "repo-card" }, [
     el("div", { className: "repo-title-row" }, [
@@ -82,58 +113,50 @@ function buildRepoCard(repo) {
   ]);
 }
 
-function buildPrereleaseCard() {
-  const isUk = state.lang === "uk";
-  return el("article", { className: "repo-card repo-card-prerelease" }, [
-    el("div", { className: "repo-title-row" }, [
-      el("h3", {
-        className: "repo-title",
-        textContent: isUk ? PRERELEASE_CARD.nameUk : PRERELEASE_CARD.name,
-      }),
-      el("span", { className: "pill pill-amber", textContent: PRERELEASE_CARD.version }),
-    ]),
-    el("p", {
-      className: "repo-desc",
-      textContent: isUk ? PRERELEASE_CARD.summaryUk : PRERELEASE_CARD.summary,
-    }),
-    el(
-      "div",
-      { className: "tag-row" },
-      PRERELEASE_CARD.stack.map((tag) => el("span", { className: "tag-chip", textContent: tag })),
-    ),
-    el("div", { className: "card-actions" }, [
-      el("a", {
-        className: "btn-mini btn-accent-outline",
-        href: PRERELEASE_CARD.url,
-        target: "_blank",
-        rel: "noopener noreferrer",
-        textContent: isUk ? "Стежити за релізами @skupriienko ↗" : "Follow @skupriienko for Release Alerts ↗",
-      }),
-    ]),
-  ]);
-}
-
 function renderDirectory() {
   const grid = document.getElementById("repo-grid");
+  const statusEl = document.getElementById("repo-count-status");
+  const toggleBtn = document.getElementById("toggle-all-repos");
   if (!grid) return;
 
   const q = state.query.trim().toLowerCase();
   const filtered = sortRepos(state.repos).filter((repo) => {
-    const matchTrack = state.track === "all" || repo.track === state.track;
-    const matchLens = state.lens === "all" || repo.lenses.includes(state.lens);
-    const haystack = `${repo.name} ${repo.summary} ${repo.summaryUk || ""} ${repo.stack.join(" ")}`.toLowerCase();
+    const matchCluster = state.cluster === "all" || repo.cluster === state.cluster;
+    const matchTrack =
+      state.track === "all" ||
+      (state.track === "safe-rust" ? Boolean(repo.hasRust) : repo.track === state.track);
+    const matchLens = state.lens === "all" || (repo.lenses && repo.lenses.includes(state.lens));
+    const haystack = `${repo.name} ${repo.cluster || ""} ${repo.summary} ${repo.summaryUk || ""} ${repo.stack.join(" ")}`.toLowerCase();
     const matchQuery = !q || haystack.includes(q);
-    return matchTrack && matchLens && matchQuery;
+    return matchCluster && matchTrack && matchLens && matchQuery;
   });
 
-  const nodes = filtered.map(buildRepoCard);
-  const showPrerelease =
-    (state.track === "all" || state.track === "business") &&
-    (state.lens === "all" || PRERELEASE_CARD.lenses.includes(state.lens)) &&
-    (!q || PRERELEASE_CARD.summary.toLowerCase().includes(q) || "pre-release".includes(q));
+  const hasActiveFilter =
+    state.cluster !== "all" || state.track !== "all" || state.lens !== "all" || Boolean(q);
+  const expanded = hasActiveFilter || state.showAll;
+  const visible = expanded ? filtered : filtered.slice(0, 24);
+  const nodes = visible.map(buildRepoCard);
 
-  if (showPrerelease) {
-    nodes.push(buildPrereleaseCard());
+  if (statusEl) {
+    statusEl.textContent =
+      state.lang === "uk"
+        ? `Показано ${visible.length} з ${filtered.length} репозиторіїв (усього ${state.repos.length})`
+        : `Showing ${visible.length} of ${filtered.length} repositories (${state.repos.length} total)`;
+  }
+
+  if (toggleBtn) {
+    if (hasActiveFilter || filtered.length <= 24) {
+      toggleBtn.hidden = true;
+    } else {
+      toggleBtn.hidden = false;
+      toggleBtn.textContent = state.showAll
+        ? state.lang === "uk"
+          ? "Згорнути до Топ-24"
+          : "Show Top 24 Featured"
+        : state.lang === "uk"
+          ? `Показати всі ${filtered.length} репозиторіїв`
+          : `Show All ${filtered.length} Repositories`;
+    }
   }
 
   if (nodes.length === 0) {
@@ -185,6 +208,15 @@ function bindGlobalInteractions() {
     });
   }
 
+  for (const btn of document.querySelectorAll(".cluster-btn")) {
+    btn.addEventListener("click", () => {
+      for (const b of document.querySelectorAll(".cluster-btn")) b.classList.remove("is-active");
+      btn.classList.add("is-active");
+      state.cluster = btn.getAttribute("data-cluster") || "all";
+      renderDirectory();
+    });
+  }
+
   for (const btn of document.querySelectorAll(".track-btn")) {
     btn.addEventListener("click", () => {
       for (const b of document.querySelectorAll(".track-btn")) b.classList.remove("is-active");
@@ -193,6 +225,12 @@ function bindGlobalInteractions() {
       renderDirectory();
     });
   }
+
+  const toggleAllBtn = document.getElementById("toggle-all-repos");
+  toggleAllBtn?.addEventListener("click", () => {
+    state.showAll = !state.showAll;
+    renderDirectory();
+  });
 
   for (const jump of document.querySelectorAll("[data-track-jump]")) {
     jump.addEventListener("click", () => {
