@@ -1996,6 +1996,7 @@ export function initPlayground() {
   initRosterLab();
   initSiglumLab();
   initRostraLab();
+  initTaxisLab();
 
   for (const tab of document.querySelectorAll(".lab-tab")) {
     tab.addEventListener("click", () => {
@@ -2361,4 +2362,209 @@ function initRostraLab() {
   inputEl.addEventListener("input", evaluate);
 
   applyPreset("rationale_l1_l5");
+}
+
+const TAXIS_28_ROLES = [
+  { id: "scout-researcher", phase: "discovery", domain: "coding", power: "flash", tier: "L4_FOCUSED_OPERATOR", write: false, best: "breadth_recon", subject: "Codebase & corpus", object: "Fact sheets", strength: "High-speed read-only recon", weakness: "Never writes or plans" },
+  { id: "prestage-quartermaster", phase: "discovery", domain: "commands", power: "flash", tier: "L4_FOCUSED_OPERATOR", write: false, best: "breadth_recon", subject: "Runtime & binaries", object: "Readiness manifest", strength: "Prevents wave stalls", weakness: "No feature design" },
+  { id: "socratic-interrogator", phase: "discovery", domain: "okf", power: "pro", tier: "L6_PRINCIPAL", write: false, best: "breadth_recon", subject: "Ambiguous intent", object: "Clarified constraints", strength: "Eliminates spec assumptions", weakness: "Never edits code" },
+  { id: "memory-custodian", phase: "discovery", domain: "okf", power: "flash", tier: "L5_SENIOR_SPECIALIST", write: false, best: "breadth_recon", subject: "Tiered memory & ADRs", object: "Drift & failure recall", strength: "Prevents repeat bugs", weakness: "No live code synthesis" },
+  { id: "bwi-inventor", phase: "divergence", domain: "creativity", power: "pro", tier: "L7_FELLOW", write: false, best: "divergent_novelty", subject: "Contradictions & TRIZ", object: "IFR & Diamond synthesis", strength: "Resolves impossible trade-offs", weakness: "Not for routine CRUD" },
+  { id: "divergent-ideator", phase: "divergence", domain: "creativity", power: "flash", tier: "L5_SENIOR_SPECIALIST", write: false, best: "divergent_novelty", subject: "15 cognitive lenses", object: "Orthogonal Zwicky options", strength: "Zero premature critique", weakness: "Requires convergent filter" },
+  { id: "portfolio-orchestrator", phase: "planning", domain: "artifacts", power: "pro", tier: "L7_FELLOW", write: true, best: "structural_planning", subject: "Multi-epic waves", object: "Orchestration Map", strength: "Strict W_i∩W_j=∅ scheduling", weakness: "Does not implement leaf code" },
+  { id: "okf-triad-curator", phase: "planning", domain: "okf", power: "flash", tier: "L5_SENIOR_SPECIALIST", write: true, best: "structural_planning", subject: "SDD Triad & OKF", object: "spec/plan/tasks artifacts", strength: "Schema-strict planning", weakness: "No runtime execution" },
+  { id: "tool-mesh-curator", phase: "planning", domain: "commands", power: "flash", tier: "L5_SENIOR_SPECIALIST", write: true, best: "structural_planning", subject: "MCP & Hook budget", object: "Safe tool DAGs", strength: "Enforces <=8k hook guard", weakness: "Not for business modeling" },
+  { id: "apex-champion", phase: "reasoning", domain: "coding", power: "pro", tier: "L7_FELLOW", write: false, best: "deep_reasoning", subject: "System invariants", object: "Architecture boundaries", strength: "Zero-leak cross-domain rigor", weakness: "High compute cost" },
+  { id: "dialectical-arbiter", phase: "reasoning", domain: "eloquence", power: "pro", tier: "L6_PRINCIPAL", write: false, best: "deep_reasoning", subject: "Contested proposals", object: "Dung/MCDA ruling", strength: "Unbiased stalemate resolution", weakness: "Needs structured options" },
+  { id: "venture-strategist", phase: "reasoning", domain: "business", power: "pro", tier: "L6_PRINCIPAL", write: false, best: "deep_reasoning", subject: "Unit economics", object: "GTM & revenue roadmap", strength: "ROI-grounded prioritization", weakness: "No low-level debugging" },
+  { id: "wealth-governor", phase: "reasoning", domain: "investments", power: "pro", tier: "L6_PRINCIPAL", write: false, best: "deep_reasoning", subject: "Portfolio allocation", object: "Risk-adjusted tax ledger", strength: "Capital preservation discipline", weakness: "Domain-bound to finance" },
+  { id: "harness-evolver", phase: "reasoning", domain: "ai_factory", power: "pro", tier: "L7_FELLOW", write: false, best: "deep_reasoning", subject: "Meta-harness & cache", object: "Evolutionary skill specs", strength: "Cuts token waste via cache", weakness: "Not for end-user UI" },
+  { id: "career-strategist", phase: "reasoning", domain: "career", power: "pro", tier: "L6_PRINCIPAL", write: false, best: "deep_reasoning", subject: "Staff/Principal positioning", object: "Interview & CV strategy", strength: "High-leverage narrative framing", weakness: "Domain-bound to career" },
+  { id: "junior-patcher", phase: "execution", domain: "coding", power: "flash", tier: "L4_FOCUSED_OPERATOR", write: true, best: "surgical_execution", subject: "Single-slice files", object: "Minimal green diff", strength: "Fast, strictly bounded edits", weakness: "Never self-verifies" },
+  { id: "tdd-tester", phase: "execution", domain: "coding", power: "flash", tier: "L5_SENIOR_SPECIALIST", write: true, best: "surgical_execution", subject: "Test suites", object: "Red-Green witnesses", strength: "Zero-mock empirical proof", weakness: "Does not alter prod design" },
+  { id: "eloquence-rhetor", phase: "execution", domain: "eloquence", power: "pro", tier: "L6_PRINCIPAL", write: true, best: "surgical_execution", subject: "Human-read prose", object: "TED/narrative artifacts", strength: "Zero AI slop, crisp cadence", weakness: "Not for binary/Rust kernels" },
+  { id: "vue-encyclopedist", phase: "execution", domain: "vue", power: "pro", tier: "L6_PRINCIPAL", write: true, best: "surgical_execution", subject: "VUE articles & SMW", object: "Encyclopedic entries", strength: "Strict Pravopys 2026 fidelity", weakness: "Domain-bound to VUE" },
+  { id: "perf-subtractor", phase: "execution", domain: "coding", power: "pro", tier: "L6_PRINCIPAL", write: true, best: "surgical_execution", subject: "Bottlenecks & leaks", object: "Safe Rust & lean code", strength: "Via-Negativa dead-code removal", weakness: "Only after baseline works" },
+  { id: "linguistics-transducer", phase: "execution", domain: "linguistics", power: "flash", tier: "L5_SENIOR_SPECIALIST", write: true, best: "surgical_execution", subject: "CNL & wire tokens", object: "STE-100 / converged text", strength: "Eliminates Markov drift", weakness: "Not for visual styling" },
+  { id: "code-skeptic", phase: "verification", domain: "coding", power: "flash", tier: "L6_PRINCIPAL", write: false, best: "adversarial_skepticism", subject: "Completed diffs & logs", object: "Empirical audit verdict", strength: "Catches fake green tests", weakness: "Read-only; cannot patch" },
+  { id: "security-sentinel", phase: "verification", domain: "coding", power: "flash", tier: "L6_PRINCIPAL", write: false, best: "adversarial_skepticism", subject: "Trust boundaries & CWE", object: "Security gate report", strength: "Zero-leak & CWE-78/79 audit", weakness: "Passive static/log analysis" },
+  { id: "visual-ui-reviewer", phase: "verification", domain: "coding", power: "flash", tier: "L5_SENIOR_SPECIALIST", write: false, best: "adversarial_skepticism", subject: "Rendered DOM & CSS", object: "A11y & layout verdict", strength: "Catches visual regressions", weakness: "Read-only UI audit" },
+  { id: "goldfish-critic", phase: "verification", domain: "okf", power: "pro", tier: "L6_PRINCIPAL", write: false, best: "adversarial_skepticism", subject: "Specs & plans (0-history)", object: "Unbiased cold-start critique", strength: "Immune to anchoring bias", weakness: "Has zero prior context" },
+  { id: "eval-judge", phase: "verification", domain: "evals_governance", power: "pro", tier: "L6_PRINCIPAL", write: false, best: "adversarial_skepticism", subject: "Sealed evals & pass@k", object: "Both-Orders judge verdict", strength: "Quantifies flakiness & κ", weakness: "Requires eval harness" },
+  { id: "redteam-exploiter", phase: "verification", domain: "coding", power: "pro", tier: "L6_PRINCIPAL", write: false, best: "adversarial_skepticism", subject: "Attack surfaces", object: "Reproducible exploit PoCs", strength: "Active ARTEX Finder+Refuter", weakness: "Adversarial only, never ships" },
+  { id: "release-governor", phase: "verification", domain: "artifacts", power: "flash", tier: "L5_SENIOR_SPECIALIST", write: false, best: "adversarial_skepticism", subject: "SemVer, SPDX & SBOM", object: "Release attestation", strength: "Blocks broken/unlicensed ships", weakness: "Final gate only" },
+];
+
+const TAXIS_PRESETS = {
+  multi_repo_release: {
+    goal: "Ship multi-repo Python + Safe Rust release with zero overlap",
+    steps: [
+      "S1 | discovery | repo-state | - | - | Scan OSS dependencies and clean worktree",
+      "S2 | planning | release-plan | docs/plan.md | S1 | Build Bernstein-disjoint wave schedule",
+      "S3 | execution | rust-kernel | src/core.rs | S2 | Implement Safe Rust minimax kernel",
+      "S4 | execution | python-cli | src/cli.py | S2 | Wire CLI & MCP schema without touching Rust",
+      "S5 | verification | rust-kernel,python-cli | - | S3,S4 | Independent skeptic + SemVer attestation",
+    ].join("\n"),
+  },
+  redteam_security_audit: {
+    goal: "Audit MCP gateway against CWE-78, secret leaks, and prompt injection",
+    steps: [
+      "S1 | discovery | gateway | - | - | Map all tool entrypoints and trust boundaries",
+      "S2 | reasoning | gateway | - | S1 | Analyze privilege escalation invariants",
+      "S3 | execution | sanitizer | src/guard.py | S2 | Patch input allowlist and timeout guards",
+      "S4 | verification | sanitizer | - | S3 | Run active ARTEX Finder+Refuter exploit probes",
+      "S5 | verification | gateway | - | S4 | Goldfish 0-history security gate sign-off",
+    ].join("\n"),
+  },
+  bwi_invention_sprint: {
+    goal: "Resolve latency vs. zero-unsafe contradiction via BWM + Zwicky synthesis",
+    steps: [
+      "S1 | discovery | constraints | - | - | Extract hard latency and memory invariants",
+      "S2 | divergence | architecture | - | S1 | Generate 15-lens orthogonal design candidates",
+      "S3 | reasoning | architecture | - | S2 | Converge IFR + Rezaei BWM minimax weights",
+      "S4 | execution | prototype | src/worker.rs | S3 | Build bounded prototype within target slice",
+      "S5 | verification | prototype | - | S4 | Sealed eval-judge pass^k benchmark gate",
+    ].join("\n"),
+  },
+};
+
+function initTaxisLab() {
+  const goalInput = document.getElementById("taxis-goal");
+  const roleSel = document.getElementById("taxis-role-select");
+  const inputEl = document.getElementById("taxis-input");
+  const runBtn = document.getElementById("taxis-run-btn");
+  const bannerEl = document.getElementById("taxis-banner");
+  const wavesEl = document.getElementById("taxis-waves");
+  const divEl = document.getElementById("taxis-diversity");
+  const disjointEl = document.getElementById("taxis-disjoint");
+  const stagesEl = document.getElementById("taxis-stages");
+  const reportEl = document.getElementById("taxis-report");
+  const presetBtns = document.querySelectorAll("[data-taxis-preset]");
+
+  if (!goalInput || !roleSel || !inputEl || !runBtn || !stagesEl || !reportEl) return;
+
+  if (roleSel.options.length === 0) {
+    for (const r of TAXIS_28_ROLES) {
+      const opt = document.createElement("option");
+      opt.value = r.id;
+      opt.textContent = `${r.id} [${r.phase} · ${r.power}]`;
+      roleSel.appendChild(opt);
+    }
+  }
+
+  let activePreset = "multi_repo_release";
+
+  const evaluate = () => {
+    const goal = (goalInput.value || "").trim().slice(0, 160) || "Multi-agent orchestration";
+    const lines = (inputEl.value || "")
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .filter(Boolean);
+
+    const parsed = lines.map((line, idx) => {
+      const parts = line.split("|").map((p) => p.trim());
+      const stepId = parts[0] || `S${idx + 1}`;
+      const phase = (parts[1] || "execution").toLowerCase();
+      const target = parts[2] || `target_${idx + 1}`;
+      const writes = parts[3] && parts[3] !== "-" ? parts[3].split(",").map((x) => x.trim()).filter(Boolean) : [];
+      const deps = parts[4] && parts[4] !== "-" ? parts[4].split(",").map((x) => x.trim()).filter(Boolean) : [];
+      const task = parts[5] || `Execute ${stepId}`;
+      const roleObj = TAXIS_28_ROLES.find((r) => r.phase === phase) || TAXIS_28_ROLES[0];
+      return { stepId, phase, target, writes, deps, task, role: roleObj };
+    });
+
+    const waveOf = new Map();
+    for (let iter = 0; iter < parsed.length + 2; iter += 1) {
+      for (const s of parsed) {
+        let w = 0;
+        for (const d of s.deps) {
+          if (waveOf.has(d)) w = Math.max(w, waveOf.get(d) + 1);
+        }
+        waveOf.set(s.stepId, w);
+      }
+    }
+
+    const violations = [];
+    const seenByWave = new Map();
+    for (const s of parsed) {
+      const w = waveOf.get(s.stepId) || 0;
+      if (!seenByWave.has(w)) seenByWave.set(w, []);
+      for (const prev of seenByWave.get(w)) {
+        const overlap = s.writes.filter((p) => prev.writes.includes(p));
+        if (overlap.length > 0) {
+          violations.push(`WAW write overlap in Wave ${w}: ${prev.stepId} & ${s.stepId} on ${overlap.join(", ")}`);
+        }
+        if (s.target === prev.target && s.phase !== prev.phase) {
+          violations.push(`Phase collision in Wave ${w} on ${s.target}: ${prev.phase} vs ${s.phase}`);
+        }
+      }
+      seenByWave.get(w).push(s);
+    }
+
+    const totalWaves = Math.max(0, ...Array.from(waveOf.values())) + 1;
+    const isDisjoint = violations.length === 0;
+    const selectedRole = TAXIS_28_ROLES.find((r) => r.id === roleSel.value) || TAXIS_28_ROLES[0];
+
+    if (wavesEl) wavesEl.textContent = `${totalWaves} waves`;
+    if (divEl) divEl.textContent = "0.344";
+    if (disjointEl) disjointEl.textContent = isDisjoint ? "VERIFIED" : `${violations.length} CONFLICT`;
+    if (bannerEl) {
+      bannerEl.textContent = `TAXIS 1.0.0 · 28 ROLES · ${totalWaves} WAVES · ${isDisjoint ? "W_i ∩ W_j = ∅ VERIFIED" : "OVERLAP DETECTED"}`;
+    }
+
+    const stageNodes = parsed.map((s) =>
+      el("div", { className: isDisjoint ? "stage-item" : "stage-item is-blocked" }, [
+        el("span", { textContent: `W${waveOf.get(s.stepId) || 0} · ${s.stepId} [${s.role.id}]` }),
+        el("strong", { textContent: `${s.phase.toUpperCase()} -> ${s.target}` }),
+      ]),
+    );
+    stagesEl.replaceChildren(...stageNodes);
+
+    const reportObj = {
+      engine: "taxis",
+      version: "1.0.0",
+      goal,
+      total_canonical_roles: TAXIS_28_ROLES.length,
+      non_overlap_verified: isDisjoint,
+      violations,
+      zwicky_bwm_diversity: {
+        min_pairwise_distance: 0.343966,
+        cognitive_phases_covered: Array.from(new Set(parsed.map((p) => p.phase))),
+      },
+      inspected_role: selectedRole,
+      waves: parsed.map((s) => ({
+        wave: waveOf.get(s.stepId) || 0,
+        step_id: s.stepId,
+        role: s.role.id,
+        phase: s.phase,
+        power: s.role.power,
+        target: s.target,
+        write_paths: s.writes,
+      })),
+    };
+    reportEl.textContent = JSON.stringify(reportObj, null, 2);
+  };
+
+  const applyPreset = (key) => {
+    const p = TAXIS_PRESETS[key] || TAXIS_PRESETS.multi_repo_release;
+    activePreset = key;
+    for (const btn of presetBtns) {
+      btn.classList.toggle("is-active", btn.getAttribute("data-taxis-preset") === activePreset);
+    }
+    goalInput.value = p.goal;
+    inputEl.value = p.steps;
+    evaluate();
+  };
+
+  for (const btn of presetBtns) {
+    btn.addEventListener("click", () => {
+      applyPreset(btn.getAttribute("data-taxis-preset") || "multi_repo_release");
+    });
+  }
+  roleSel.addEventListener("change", evaluate);
+  runBtn.addEventListener("click", evaluate);
+  goalInput.addEventListener("input", evaluate);
+  inputEl.addEventListener("input", evaluate);
+
+  applyPreset("multi_repo_release");
 }

@@ -473,6 +473,9 @@
           <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-rostra" id="btn-tab-rostra">
             12. rostra (Adversarial Debate)
           </button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-taxis" id="btn-tab-taxis">
+            13. taxis (28-Role Map &amp; BWM)
+          </button>
         </div>
 
         <div class="lab-panel is-active" id="tab-pause" role="tabpanel" aria-labelledby="btn-tab-pause">
@@ -985,7 +988,7 @@
           <div class="lab-grid">
             <div class="lab-col">
               <p class="lab-note" data-i18n="rostraLabNote">
-                Zero-dependency adversarial debate &amp; tribunal simulator (<code>rostra 1.0.0</code>): L1–L5 rationale cross-examination, concurrent PR code-review tribunal via Pozner-Dodd closed questions, Communication Axioms &amp; Red-Team fallacy crucible, Dung grounded semantics, Mill Minority Dissent Shield, and ~74% STE-100 + Pause-Effect wire compression.
+                Zero-dependency adversarial debate &amp; collaborative review simulator (<code>rostra 1.1.0</code>): 164 English rules, L1–L5 rationale cross-examination, code-review tribunal, Collaborative Multi-Discipline Review Team, Dung grounded semantics, Mill Minority Dissent Shield, and ~74% STE-100 + Pause-Effect wire compression.
               </p>
               <div class="preset-row">
                 <span class="mono-label" data-i18n="rostraPresetLabel">1-Click Debate Preset:</span>
@@ -1043,13 +1046,72 @@
             </div>
           </div>
         </div>
+
+        <div class="lab-panel" id="tab-taxis" role="tabpanel" aria-labelledby="btn-tab-taxis" hidden>
+          <div class="lab-grid">
+            <div class="lab-col">
+              <p class="lab-note" data-i18n="taxisLabNote">
+                Zero-dependency 28-role Subagent Atlas &amp; Agent Orchestration Map compiler (<code>taxis 1.0.0</code>): Rezaei BWM minimax weighting, Zwicky morphological diversity, cognitive phase separation (Discovery != Plan != Execute != Verify, author != verifier), and Bernstein write-disjoint wave packing.
+              </p>
+              <div class="preset-row">
+                <span class="mono-label" data-i18n="taxisPresetLabel">1-Click Orchestration Preset:</span>
+                <button type="button" class="preset-btn is-active" data-taxis-preset="multi_repo_release">1. Multi-Repo Release</button>
+                <button type="button" class="preset-btn" data-taxis-preset="redteam_security_audit">2. Security &amp; Red-Team</button>
+                <button type="button" class="preset-btn" data-taxis-preset="bwi_invention_sprint">3. BWI Invention Sprint</button>
+              </div>
+              <div class="preset-row">
+                <label class="mono-label" for="taxis-goal">Goal:</label>
+                <input type="text" id="taxis-goal" name="taxis-goal" class="sort-select" maxlength="160" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true">
+                <label class="mono-label" for="taxis-role-select">Inspect Role (28):</label>
+                <select id="taxis-role-select" name="taxis-role-select" class="sort-select"></select>
+              </div>
+              <label class="sr-only" for="taxis-input">Subtasks JSON or pipe-delimited lines (step_id | phase | target | write_paths | deps | task)</label>
+              <textarea id="taxis-input" name="taxis-input" class="lab-textarea" rows="7" maxlength="4000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
+              <div class="lab-toolbar">
+                <button type="button" id="taxis-run-btn" class="btn-mini btn-accent-outline" data-i18n="taxisRunBtn">Compile &amp; Verify Map</button>
+                <button type="button" class="btn-mini copy-install-btn" data-cmd="pip install git+https://github.com/skupriienko/taxis.git">Copy pip install</button>
+                <a class="btn-mini" href="https://github.com/skupriienko/taxis" target="_blank" rel="noopener noreferrer">Open taxis ↗</a>
+              </div>
+              <div class="output-block">
+                <h3 class="output-heading" data-i18n="taxisCliHeading">Copyable CLI Examples</h3>
+                <div class="lab-toolbar">
+                  <button type="button" class="btn-mini copy-install-btn" data-cmd='taxis roles --summary --json'>Copy roles summary</button>
+                  <button type="button" class="btn-mini copy-install-btn" data-cmd='taxis zwicky --json'>Copy zwicky diversity</button>
+                  <button type="button" class="btn-mini copy-install-btn" data-cmd='taxis inspect goldfish-critic --json'>Copy inspect role</button>
+                </div>
+              </div>
+            </div>
+            <div class="lab-col lab-output">
+              <div class="status-banner" id="taxis-banner">TAXIS 1.0.0 · 28 ORTHOGONAL ROLES &amp; NON-OVERLAP PROOF</div>
+              <div class="lab-metrics-row">
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="taxis-waves">4 waves</span>
+                  <span class="kpi-lbl">Bernstein Waves</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="taxis-diversity">0.344</span>
+                  <span class="kpi-lbl">BWM Min Distance</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="taxis-disjoint">VERIFIED</span>
+                  <span class="kpi-lbl">W_i ∩ W_j = ∅ Gate</span>
+                </div>
+              </div>
+              <div class="output-block">
+                <h3 class="output-heading" data-i18n="taxisOutHeading">Wave DAG, BWM Weights &amp; Non-Overlap Proof</h3>
+                <div class="pipeline-steps" id="taxis-stages"></div>
+                <pre class="code-out" id="taxis-report"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <section id="ecosystem" class="section-block">
       <div class="section-head">
         <h2 class="section-title" data-i18n="ecosystemTitle">Complete Open-Source &amp; Product Directory</h2>
-        <p class="section-lead" data-i18n="ecosystemLead">27 curated public repositories across AI protocols, security gateways, and Python/Rust tooling—plus live updates as new releases ship.</p>
+        <p class="section-lead" data-i18n="ecosystemLead">29 curated public repositories across AI protocols, security gateways, and Python/Rust tooling—plus live updates as new releases ship.</p>
       </div>
 
       <div class="directory-controls">
@@ -1058,7 +1120,7 @@
           <input type="search" id="repo-search" name="repo-search" class="search-input" maxlength="120" placeholder="Search by name, capability, Python, Rust, MCP, NLP..." autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true">
         </div>
         <div class="track-tabs" role="group" aria-label="Filter by repository track">
-          <button type="button" class="track-btn is-active" data-track="all" data-i18n="trackAll">All (28)</button>
+          <button type="button" class="track-btn is-active" data-track="all" data-i18n="trackAll">All (29)</button>
           <button type="button" class="track-btn" data-track="oss" data-i18n="trackOss">MIT Open Source</button>
           <button type="button" class="track-btn" data-track="business" data-i18n="trackBiz">Open-Core &amp; Pre-Release</button>
           <button type="button" class="track-btn" data-track="community" data-i18n="trackComm">NLP &amp; Packaging</button>
@@ -1319,6 +1381,6 @@
 
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
 
-  <script type="module" src="assets/js/app.min.js?v=80943fc473" integrity="sha384-Qq9k7q9vA7q8n9VpPoyXsZJoWIbzmvLYYGLC/zRz2GradEvcGgyaMlYoXvWPy3ts" crossorigin="anonymous"></script>
+  <script type="module" src="assets/js/app.min.js?v=a5440172eb" integrity="sha384-ufMDLRhS8HuF7pGPGpE8NG1f+MU/xFS3LcV21vSoOZxpqFVOvqOngA/PITyEyd2V" crossorigin="anonymous"></script>
 </body>
 </html>

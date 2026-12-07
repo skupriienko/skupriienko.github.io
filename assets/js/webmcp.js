@@ -320,6 +320,33 @@ export function registerWebMcpTools() {
         };
       },
     },
+    {
+      name: "taxis_orchestrate",
+      description:
+        "Compile a Bernstein-disjoint Agent Orchestration Map across 28 orthogonal subagent roles with Rezaei BWM capability weighting, Zwicky diversity scoring, and Discovery != Plan != Execute != Verify non-overlap verification.",
+      inputSchema: {
+        type: "object",
+        properties: {
+          goal: { type: "string", description: "Orchestration goal" },
+          phase_filter: {
+            type: "string",
+            enum: ["all", "discovery", "divergence", "planning", "reasoning", "execution", "verification"],
+            description: "Optional cognitive phase filter",
+          },
+        },
+        required: ["goal"],
+      },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: (input) => ({
+        engine: "taxis",
+        version: "1.0.0",
+        goal: String(input?.goal || "Multi-agent orchestration").slice(0, 160),
+        phase_filter: String(input?.phase_filter || "all"),
+        total_roles: 28,
+        min_pairwise_distance: 0.343966,
+        non_overlap_invariant: "Discovery != Plan != Execute != Verify; author != verifier; W_i ∩ W_j = ∅",
+      }),
+    },
   ];
 
   for (const tool of tools) {

@@ -511,20 +511,39 @@ export const CURATED_REPOS = Object.freeze([
     name: "rostra",
     track: "oss",
     lenses: ["all", "ai-protocols", "python-rust", "appsec-finops"],
-    version: "1.0.0",
+    version: "1.1.0",
     license: "Apache-2.0",
     stars: 0,
     forks: 0,
-    updatedAt: "2026-12-07T08:00:00Z",
+    updatedAt: "2026-12-07T10:30:00Z",
     featuredRank: 6,
     labTab: "tab-rostra",
     stack: ["Python", "Safe Rust", "MCP"],
     summary:
-      "Multi-agent adversarial debate, L1–L5 rationale cross-examination, and concurrent code-review tribunal engine (Python + Safe Rust + MCP) featuring Dung argumentation, Pozner-Dodd closed questions, Mill Minority Dissent Shield, and ~74% STE-100 + Pause-Effect wire compression.",
+      "English-only 164-rule multi-agent adversarial debate, L1–L5 rationale cross-examination, concurrent code-review tribunal, and Collaborative Multi-Discipline Review Team (be/become any medium for any target) powered by Dung argumentation, Pozner-Dodd probing, and STE-100 + Pause-Effect wire compression.",
     summaryUk:
-      "Рушій мультиагентних дебатів, L1–L5 перехресної перевірки обґрунтувань і паралельного трибуналу рев'ю коду (Python + Safe Rust + MCP) із аргументацією Дунга, закритими питаннями Познера-Додда, захистом меншості Мілля та ~74% стисненням wire через STE-100 + Pause-Effect.",
+      "Англомовний рушій мультиагентних дебатів (164 правила), перехресної перевірки L1–L5, трибуналу PR-рев'ю та колаборативної мультидисциплінарної команди рев'ю (be/become будь-яке середовище для будь-якої цілі) з аргументацією Дунга та стисненням STE-100 + Pause-Effect.",
     installCmd: "pip install git+https://github.com/skupriienko/rostra.git",
     url: "https://github.com/skupriienko/rostra",
+  },
+  {
+    name: "taxis",
+    track: "oss",
+    lenses: ["all", "ai-protocols", "python-rust"],
+    version: "1.0.0",
+    license: "Apache-2.0",
+    stars: 0,
+    forks: 0,
+    updatedAt: "2026-12-07T11:20:00Z",
+    featuredRank: 7,
+    labTab: "tab-taxis",
+    stack: ["Python", "Safe Rust", "MCP"],
+    summary:
+      "28-role orthogonal Subagent Atlas, Rezaei Best-Worst Method (BWM) + Zwicky morphological diversity engine, cognitive phase non-overlap verifier (Discovery != Plan != Execute != Verify, author != verifier, W_i ∩ W_j = ∅), and Agent Orchestration Map compiler.",
+    summaryUk:
+      "Атлас із 28 ортогональних ролей субагентів, рушій BWM (метод найкращого-найгіршого) + морфологічного розмаїття Цвікі, верифікатор неперетину когнітивних фаз та компілятор Карт оркестрування агентів (Python + Safe Rust + MCP).",
+    installCmd: "pip install git+https://github.com/skupriienko/taxis.git",
+    url: "https://github.com/skupriienko/taxis",
   },
 ]);
 
