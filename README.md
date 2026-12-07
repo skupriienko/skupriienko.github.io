@@ -2,10 +2,10 @@
 
 **Live Site:** https://skupriienko.github.io/
 
-93 zero-dependency Python, Pure Safe Rust (`#![forbid(unsafe_code)]`), and native Stdio MCP repositories across 8 discovery clusters:
+96 zero-dependency Python, Pure Safe Rust (`#![forbid(unsafe_code)]`), and native Stdio MCP repositories across 8 discovery clusters:
 - **30 Core Protocols & Tooling** (`pause-effect`, `mcp-trust-spend-guard`, `qloom`, `quipu`, `eloquence-engine`, `rationale-engine`, `pravopys`, `roster-engine`, `siglum`, `rostra`, `taxis`, etc.)
 - **1 Release Gate** (`semver-gate`)
-- **62 BWI Open-Source & Open-Core Diamonds** (TOC/Vitruvius, Flake Chaos, Logos Argument Borrow-Checker, KREDO Constitutional Veto, `cogtop`, HabitOps, TRIZ 39x39 Crucible, etc.)
+- **65 BWI Open-Source & Open-Core Diamonds** (TOC/Vitruvius, Flake Chaos, Logos Argument Borrow-Checker, KREDO Constitutional Veto, `cogtop`, HabitOps, TRIZ 39x39 Crucible, EU CRA CSAF/OpenVEX, PCI DSS 6.4.3, WBCSD PACT v3, etc.)
 
 ## Architecture & Security Posture
 - Zero-framework Vanilla ES6+ + Semantic HTML5 + Self-hosted fonts

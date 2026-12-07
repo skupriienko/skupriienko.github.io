@@ -1,10 +1,10 @@
 /**
  * Curated public repository catalog for Serhii Kupriienko (@skupriienko).
- * 93 public repositories: 30 core protocols/tools + semver-gate + 62 BWI diamonds.
+ * 96 public repositories: 30 core protocols/tools + semver-gate + 65 BWI diamonds & commercial gateways.
  */
 
 export const DOMAIN_CLUSTERS = Object.freeze([
-  { id: "all", label: "All 93", labelUk: "Усі 93" },
+  { id: "all", label: "All 96", labelUk: "Усі 96" },
   { id: "agent-protocols", label: "Agent Protocols", labelUk: "Протоколи агентів" },
   { id: "code-ci-gates", label: "Code & CI Gates", labelUk: "Код і CI-гейти" },
   { id: "appsec-supply", label: "AppSec & Supply Chain", labelUk: "AppSec і безпека" },
@@ -2789,6 +2789,108 @@ export const CURATED_REPOS = Object.freeze(
     "summaryUk": "Риторика, NLP та лінгвістичний аналіз: Curator BM25 Information Sieve & Signal Deduplicator (MCDA 84.8, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
     "installCmd": "pip install \"git+https://github.com/skupriienko/curator-bm25-sieve.git\"",
     "url": "https://github.com/skupriienko/curator-bm25-sieve"
+  },
+  {
+    "name": "cra-csaf-openvex-linter",
+    "track": "open-core",
+    "cluster": "appsec-supply",
+    "lenses": [
+      "all",
+      "appsec-finops",
+      "appsec-supply",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v1.0.0",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-07T17:40:00Z",
+    "featuredRank": 102,
+    "stack": [
+      "Python 3.11+",
+      "Pure Safe Rust",
+      "EU CRA",
+      "CSAF 2.0",
+      "OpenVEX",
+      "MCP 2026-07-28"
+    ],
+    "summary": "Zero-dependency EU CRA (Regulation (EU) 2024/2847) CSAF 2.0, OpenVEX v0.2.0, CycloneDX/SPDX SBOM, live ENISA EUVD matching & 24h Art. 14 SRP pre-filled bundle linter.",
+    "summaryUk": "Детермінований CI/CD-лінтер EU CRA (CSAF 2.0, OpenVEX v0.2.0, CycloneDX/SPDX SBOM, ENISA EUVD та 24h Art. 14 SRP бандл, MCDA 92.0, Pure Safe Rust + Stdio MCP).",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/cra-csaf-openvex-linter.git\"",
+    "url": "https://github.com/skupriienko/cra-csaf-openvex-linter"
+  },
+  {
+    "name": "pci-643-script-sentinel",
+    "track": "open-core",
+    "cluster": "appsec-supply",
+    "lenses": [
+      "all",
+      "appsec-finops",
+      "appsec-supply",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 91.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v1.0.0",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-07T17:40:00Z",
+    "featuredRank": 103,
+    "stack": [
+      "Python 3.11+",
+      "Pure Safe Rust",
+      "PCI DSS 4.0.1",
+      "SRI / CSP",
+      "MCP 2026-07-28"
+    ],
+    "summary": "Automated PCI DSS 4.0.1 6.4.3 & 11.6.1 payment-page script authorization, SRI/CSP header integrity & tamper-evident QSA inventory ledger sentinel.",
+    "summaryUk": "Автоматизований вартовий PCI DSS 4.0.1 6.4.3 і 11.6.1 для авторизації скриптів оплати, перевірки SRI/CSP та незмінного реєстру QSA (MCDA 91.0, Pure Safe Rust + Stdio MCP).",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/pci-643-script-sentinel.git\"",
+    "url": "https://github.com/skupriienko/pci-643-script-sentinel"
+  },
+  {
+    "name": "wbcsd-pact-v3-pcf-gate",
+    "track": "open-core",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 93.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v1.0.0",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-07T17:40:00Z",
+    "featuredRank": 104,
+    "stack": [
+      "Python 3.11+",
+      "Pure Safe Rust",
+      "PACT v3.0.0",
+      "Decimal PCF",
+      "MCP 2026-07-28"
+    ],
+    "summary": "Deterministic WBCSD PACT v3.0.0 Product Carbon Footprint JSON Schema, Decimal biogenic/fossil mass-balance & OpenAPI OIDC/DataEvents pre-flight gate.",
+    "summaryUk": "Детермінований pre-flight гейт WBCSD PACT v3.0.0 для ProductFootprint JSON, Decimal-балансу викидів та OpenAPI OIDC/DataEvents (MCDA 93.0, Pure Safe Rust + Stdio MCP).",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/wbcsd-pact-v3-pcf-gate.git\"",
+    "url": "https://github.com/skupriienko/wbcsd-pact-v3-pcf-gate"
   }
 ]
 );

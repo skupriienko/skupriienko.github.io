@@ -1,6 +1,6 @@
-# Serhii Kupriienko (@skupriienko) — Full 93-Repository Catalog
+# Serhii Kupriienko (@skupriienko) — Full 96-Repository Catalog
 
-> 93 Public Repositories: 0 Runtime Dependencies, Pure Safe Rust Cores, Native Stdio MCP Servers.
+> 96 Public Repositories: 0 Runtime Dependencies, Pure Safe Rust Cores, Native Stdio MCP Servers.
 > Canonical Hub: https://skupriienko.github.io/
 
 ## Cluster: Agent Protocols (`agent-protocols`, 15 repos)
@@ -481,3 +481,18 @@
 - **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Pure Safe Rust | Stdio MCP | MCDA 84.8
 - **Install:** `pip install "git+https://github.com/skupriienko/curator-bm25-sieve.git"`
 - **Summary:** Zero-LLM Pure Safe Rust BM25 + Jaccard/MinHash information sieve filtering redundant feeds, notes, and duplicate research artifacts.
+
+### [cra-csaf-openvex-linter](https://github.com/skupriienko/cra-csaf-openvex-linter)
+- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 (<200 Free)` | Pure Safe Rust | Stdio MCP | MCDA 92.0
+- **Install:** `pip install "git+https://github.com/skupriienko/cra-csaf-openvex-linter.git"`
+- **Summary:** Zero-dependency EU CRA (Regulation (EU) 2024/2847) CSAF 2.0, OpenVEX v0.2.0, CycloneDX/SPDX SBOM, live ENISA EUVD matching & 24h Art. 14 SRP pre-filled bundle linter.
+
+### [pci-643-script-sentinel](https://github.com/skupriienko/pci-643-script-sentinel)
+- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 (<200 Free)` | Pure Safe Rust | Stdio MCP | MCDA 91.0
+- **Install:** `pip install "git+https://github.com/skupriienko/pci-643-script-sentinel.git"`
+- **Summary:** Automated PCI DSS 4.0.1 6.4.3 & 11.6.1 payment-page script authorization, SRI/CSP header integrity & tamper-evident QSA inventory ledger sentinel.
+
+### [wbcsd-pact-v3-pcf-gate](https://github.com/skupriienko/wbcsd-pact-v3-pcf-gate)
+- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 (<200 Free)` | Pure Safe Rust | Stdio MCP | MCDA 93.0
+- **Install:** `pip install "git+https://github.com/skupriienko/wbcsd-pact-v3-pcf-gate.git"`
+- **Summary:** Deterministic WBCSD PACT v3.0.0 Product Carbon Footprint JSON Schema, Decimal biogenic/fossil mass-balance & OpenAPI OIDC/DataEvents pre-flight gate.

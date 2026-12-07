@@ -20,7 +20,7 @@ export function registerWebMcpTools() {
   const tools = [
     {
       name: "search_repositories",
-      description: "Filter Serhii Kupriienko's 93 public GitHub repositories by keyword, cluster, or track.",
+      description: "Filter Serhii Kupriienko's 96 public GitHub repositories by keyword, cluster, or track.",
       inputSchema: {
         type: "object",
         properties: {

@@ -2660,6 +2660,18 @@ const DIAMOND_CLUSTER_PRESETS = {
   },
 };
 
+const DIAMOND_REPO_PRESETS = {
+  "cra-csaf-openvex-linter": {
+    sample: "sbom: CycloneDX 1.6 (pkg:pypi/requests@2.32.3, pkg:npm/lodash@4.17.21)\nvex: OpenVEX v0.2.0 status=not_affected justification=vulnerable_code_not_in_execute_path\neuvd: EUVD-2026-0142 (exploited=false)\nsrp_24h_bundle: CRA_ART14_EARLY_WARNING_READY",
+  },
+  "pci-643-script-sentinel": {
+    sample: "payment_page: https://shop.example.com/checkout\nscript: https://js.stripe.com/v3/ (integrity=sha384-ok, authorized=true, owner=payments-team)\ncsp: default-src 'none'; script-src 'self' https://js.stripe.com\ndrift_alert: none",
+  },
+  "wbcsd-pact-v3-pcf-gate": {
+    sample: "specVersion: 3.0.0\nproductIds: [urn:gtin:4006381333931]\npCfExcludingBiogenic: 12.4500\npCfIncludingBiogenic: 11.9500\nbiogenicCarbonWithdrawal: -0.5000\nprimaryDataShare: 62.50",
+  },
+};
+
 function initDiamondsWorkbench() {
   const selectEl = document.getElementById("diamond-select");
   const inputEl = document.getElementById("diamond-input");
@@ -2770,6 +2782,28 @@ function initDiamondsWorkbench() {
       input_stats: { lines: lines.length, tokens, chars: text.length },
       analysis: clusterFindings[repo.cluster] || {},
     };
+    if (repo.name === "cra-csaf-openvex-linter") {
+      output.analysis = {
+        ...output.analysis,
+        cra_art14_srp_ready: /CRA_ART14|srp_24h_bundle/i.test(text),
+        enisa_euvd_exploited: /exploited\s*=\s*true/i.test(text),
+        sbom_vex_parity: /OpenVEX|CSAF/i.test(text) && /CycloneDX|SPDX|pkg:/i.test(text),
+      };
+    } else if (repo.name === "pci-643-script-sentinel") {
+      output.analysis = {
+        ...output.analysis,
+        pci_643_authorized: /authorized\s*=\s*true/i.test(text),
+        pci_1161_csp_sri_intact: /integrity=sha384/i.test(text) && /script-src/i.test(text),
+        qsa_tamper_drift: /unauthorized|drift_alert:\s*(?!none)/i.test(text),
+      };
+    } else if (repo.name === "wbcsd-pact-v3-pcf-gate") {
+      output.analysis = {
+        ...output.analysis,
+        pact_v3_schema: /3\.0\.0/.test(text) && /pCfExcludingBiogenic/i.test(text),
+        decimal_mass_balance: /pCfIncludingBiogenic/i.test(text) && /biogenic/i.test(text),
+        primary_data_share_present: /primaryDataShare/i.test(text),
+      };
+    }
     reportEl.textContent = JSON.stringify(output, null, 2);
   };
 
@@ -2784,8 +2818,17 @@ function initDiamondsWorkbench() {
 
   selectEl.addEventListener("change", () => {
     const repo = diamonds.find((d) => d.name === selectEl.value);
-    if (repo) loadClusterPreset(repo.cluster);
-    else evaluate();
+    if (repo && DIAMOND_REPO_PRESETS[repo.name]) {
+      inputEl.value = DIAMOND_REPO_PRESETS[repo.name].sample;
+      for (const b of presetBtns) {
+        b.classList.toggle("is-active", b.getAttribute("data-diamond-preset") === repo.cluster);
+      }
+      evaluate();
+    } else if (repo) {
+      loadClusterPreset(repo.cluster);
+    } else {
+      evaluate();
+    }
   });
   for (const b of presetBtns) {
     b.addEventListener("click", () => {

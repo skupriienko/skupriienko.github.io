@@ -7,7 +7,7 @@ import { el } from "./security.js";
 const SECTIONS = [
   { label: "Flagship Architecture & Bento Showcase", href: "#flagships", meta: "Section" },
   { label: "Interactive Zero-Install AI Lab (17 Tabs · 88+ Repos)", href: "#ai-lab", meta: "Lab" },
-  { label: "Complete 93-Repo Open-Source & Product Directory", href: "#ecosystem", meta: "Directory" },
+  { label: "Complete 96-Repo Open-Source & Product Directory", href: "#ecosystem", meta: "Directory" },
   { label: "Technical Stack, Soft Skills & Polymathic Horizon", href: "#skills-mind", meta: "Skills" },
   { label: "For CTOs, VPs of Engineering & Recruiters", href: "#hire-me", meta: "Hiring" },
   { label: "Shareable Theses & Road to 10,000 Stars", href: "#theses-media", meta: "Growth" },

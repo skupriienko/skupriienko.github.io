@@ -95,3 +95,6 @@
 | `symbiotic-clinical-protocol-qa` | `appsec-supply` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/symbiotic-clinical-protocol-qa |
 | `mirror-emotions-eq-weather` | `rhetoric-nlp` | `open-core` | MIT | No | Yes | https://github.com/skupriienko/mirror-emotions-eq-weather |
 | `curator-bm25-sieve` | `rhetoric-nlp` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/curator-bm25-sieve |
+| `cra-csaf-openvex-linter` | `appsec-supply` | `open-core` | Apache-2.0 (<200 Free) | Yes | Yes | https://github.com/skupriienko/cra-csaf-openvex-linter |
+| `pci-643-script-sentinel` | `appsec-supply` | `open-core` | Apache-2.0 (<200 Free) | Yes | Yes | https://github.com/skupriienko/pci-643-script-sentinel |
+| `wbcsd-pact-v3-pcf-gate` | `code-ci-gates` | `open-core` | Apache-2.0 (<200 Free) | Yes | Yes | https://github.com/skupriienko/wbcsd-pact-v3-pcf-gate |
