@@ -110,6 +110,12 @@ export const TRANSLATIONS = {
     uknlpLabNote:
       "Test zero-dependency Ukrainian NLP directly on live Ukrainian prose: categorized stopword cleaning (ukrainian-stopwords, 66★) and lexicon polarity scoring with negation handling (ukrainian-sentiment, 15★).",
     uknlpOutHeading: "Cleaned Tokens & Polarity Breakdown",
+    rostraLabNote:
+      "Zero-dependency adversarial debate & tribunal simulator (rostra 1.0.0): L1–L5 rationale cross-examination, concurrent PR code-review tribunal via Pozner-Dodd closed questions, Communication Axioms & Red-Team fallacy crucible, Dung grounded semantics, Mill Minority Dissent Shield, and ~74% STE-100 + Pause-Effect wire compression.",
+    rostraPresetLabel: "1-Click Debate Preset:",
+    rostraRunBtn: "Run Rostra Tribunal",
+    rostraCliHeading: "Copyable CLI Examples",
+    rostraOutHeading: "Dung Argumentation Verdict, Fallacies & Wire Trace",
     ecosystemTitle: "Complete Open-Source & Product Directory",
     ecosystemLead:
       "27 curated public repositories across AI protocols, security gateways, and Python/Rust tooling—plus live updates as new releases ship.",
@@ -278,6 +284,12 @@ export const TRANSLATIONS = {
     uknlpLabNote:
       "Тестуйте українські NLP-пакети без залежностей на живому тексті: очищення стоп-слів (ukrainian-stopwords, 66★) та аналіз тональності з інверсією заперечень (ukrainian-sentiment, 15★).",
     uknlpOutHeading: "Очищені токени та розбір тональності",
+    rostraLabNote:
+      "Симулятор змагальних дебатів і трибуналів без залежностей (rostra 1.0.0): перехресна перевірка L1–L5 обґрунтувань, паралельний трибунал PR-рев'ю через закриті питання Познера-Додда, тигель аксіом комунікації та софізмів, семантика Дунга, захист меншості Мілля та ~74% стиснення wire через STE-100 + Pause-Effect.",
+    rostraPresetLabel: "1-клік пресет дебатів:",
+    rostraRunBtn: "Запустити трибунал Rostra",
+    rostraCliHeading: "CLI-приклади для копіювання",
+    rostraOutHeading: "Вердикт Дунга, софізми та трасування Wire",
     ecosystemTitle: "Повний каталог Open-Source та продуктів",
     ecosystemLead:
       "27 курованих публічних репозиторіїв у сферах ШІ-протоколів, безпеки та інструментів Python/Rust — плюс автоматичне оновлення при нових релізах.",

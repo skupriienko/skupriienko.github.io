@@ -470,6 +470,9 @@
           <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-siglum" id="btn-tab-siglum">
             11. siglum (OKF v0.3)
           </button>
+          <button type="button" class="lab-tab" role="tab" aria-selected="false" aria-controls="tab-rostra" id="btn-tab-rostra">
+            12. rostra (Adversarial Debate)
+          </button>
         </div>
 
         <div class="lab-panel is-active" id="tab-pause" role="tabpanel" aria-labelledby="btn-tab-pause">
@@ -977,6 +980,69 @@
             </div>
           </div>
         </div>
+
+        <div class="lab-panel" id="tab-rostra" role="tabpanel" aria-labelledby="btn-tab-rostra" hidden>
+          <div class="lab-grid">
+            <div class="lab-col">
+              <p class="lab-note" data-i18n="rostraLabNote">
+                Zero-dependency adversarial debate &amp; tribunal simulator (<code>rostra 1.0.0</code>): L1–L5 rationale cross-examination, concurrent PR code-review tribunal via Pozner-Dodd closed questions, Communication Axioms &amp; Red-Team fallacy crucible, Dung grounded semantics, Mill Minority Dissent Shield, and ~74% STE-100 + Pause-Effect wire compression.
+              </p>
+              <div class="preset-row">
+                <span class="mono-label" data-i18n="rostraPresetLabel">1-Click Debate Preset:</span>
+                <button type="button" class="preset-btn is-active" data-rostra-preset="rationale_l1_l5">1. Rationale L1–L5 Debate</button>
+                <button type="button" class="preset-btn" data-rostra-preset="code_tribunal">2. Code Review Tribunal</button>
+                <button type="button" class="preset-btn" data-rostra-preset="axioms_crucible">3. Axioms &amp; Fallacy Crucible</button>
+              </div>
+              <div class="preset-row">
+                <label class="mono-label" for="rostra-topic">Motion / PR / Claim:</label>
+                <input type="text" id="rostra-topic" name="rostra-topic" class="sort-select" maxlength="160" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true">
+                <label class="mono-label" for="rostra-mode">Tradition:</label>
+                <select id="rostra-mode" name="rostra-mode" class="sort-select">
+                  <option value="RATIONALE_L1_L5" selected>RATIONALE_L1_L5</option>
+                  <option value="CODE_REVIEW_TRIBUNAL">CODE_REVIEW_TRIBUNAL</option>
+                  <option value="COMMUNICATION_SCIENCE_AXIOMS">COMMUNICATION_SCIENCE_AXIOMS</option>
+                </select>
+              </div>
+              <label class="sr-only" for="rostra-input">Arguments, PR findings, or claims for Rostra debate cross-examination</label>
+              <textarea id="rostra-input" name="rostra-input" class="lab-textarea" rows="7" maxlength="4000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
+              <div class="lab-toolbar">
+                <button type="button" id="rostra-run-btn" class="btn-mini btn-accent-outline" data-i18n="rostraRunBtn">Run Rostra Tribunal</button>
+                <button type="button" class="btn-mini copy-install-btn" data-cmd="pip install git+https://github.com/skupriienko/rostra.git">Copy pip install</button>
+                <a class="btn-mini" href="https://github.com/skupriienko/rostra" target="_blank" rel="noopener noreferrer">Open rostra ↗</a>
+              </div>
+              <div class="output-block">
+                <h3 class="output-heading" data-i18n="rostraCliHeading">Copyable CLI Examples</h3>
+                <div class="lab-toolbar">
+                  <button type="button" class="btn-mini copy-install-btn" data-cmd='rostra debate-rationale --topic "Cache layer" --options "Redis,SQLite WAL,Memcached"'>Copy debate-rationale</button>
+                  <button type="button" class="btn-mini copy-install-btn" data-cmd='rostra review-code --diff pr.diff --panel "security,performance,lean"'>Copy review-code</button>
+                  <button type="button" class="btn-mini copy-install-btn" data-cmd="rostra rules --tradition COMMUNICATION_SCIENCE_AXIOMS">Copy rules CLI</button>
+                </div>
+              </div>
+            </div>
+            <div class="lab-col lab-output">
+              <div class="status-banner" id="rostra-banner">ROSTRA 1.0.0 · DUNG GROUNDED SEMANTICS &amp; DISSENT SHIELD</div>
+              <div class="lab-metrics-row">
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="rostra-winner">Option B</span>
+                  <span class="kpi-lbl">Dung Winner</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="rostra-wire">-74%</span>
+                  <span class="kpi-lbl">STE-100 + Pause Wire</span>
+                </div>
+                <div class="mini-kpi">
+                  <span class="kpi-val" id="rostra-struck">1 struck</span>
+                  <span class="kpi-lbl">Fallacies / FP Gate</span>
+                </div>
+              </div>
+              <div class="output-block">
+                <h3 class="output-heading" data-i18n="rostraOutHeading">Dung Argumentation Verdict, Fallacies &amp; Wire Trace</h3>
+                <div class="pipeline-steps" id="rostra-stages"></div>
+                <pre class="code-out" id="rostra-report"></pre>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -1253,6 +1319,6 @@
 
   <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
 
-  <script type="module" src="assets/js/app.min.js?v=1e06b745e8" integrity="sha384-DBwdjGztTrL9eI/civbgwxGWb8pD/hI4NXxWhRJhSEUNhOuaKMGeFmY59ytNv69M" crossorigin="anonymous"></script>
+  <script type="module" src="assets/js/app.min.js?v=80943fc473" integrity="sha384-Qq9k7q9vA7q8n9VpPoyXsZJoWIbzmvLYYGLC/zRz2GradEvcGgyaMlYoXvWPy3ts" crossorigin="anonymous"></script>
 </body>
 </html>

@@ -507,6 +507,25 @@ export const CURATED_REPOS = Object.freeze([
     installCmd: 'pip install "git+https://github.com/skupriienko/siglum.git"',
     url: "https://github.com/skupriienko/siglum",
   },
+  {
+    name: "rostra",
+    track: "oss",
+    lenses: ["all", "ai-protocols", "python-rust", "appsec-finops"],
+    version: "1.0.0",
+    license: "Apache-2.0",
+    stars: 0,
+    forks: 0,
+    updatedAt: "2026-12-07T08:00:00Z",
+    featuredRank: 6,
+    labTab: "tab-rostra",
+    stack: ["Python", "Safe Rust", "MCP"],
+    summary:
+      "Multi-agent adversarial debate, L1–L5 rationale cross-examination, and concurrent code-review tribunal engine (Python + Safe Rust + MCP) featuring Dung argumentation, Pozner-Dodd closed questions, Mill Minority Dissent Shield, and ~74% STE-100 + Pause-Effect wire compression.",
+    summaryUk:
+      "Рушій мультиагентних дебатів, L1–L5 перехресної перевірки обґрунтувань і паралельного трибуналу рев'ю коду (Python + Safe Rust + MCP) із аргументацією Дунга, закритими питаннями Познера-Додда, захистом меншості Мілля та ~74% стисненням wire через STE-100 + Pause-Effect.",
+    installCmd: "pip install git+https://github.com/skupriienko/rostra.git",
+    url: "https://github.com/skupriienko/rostra",
+  },
 ]);
 
 export const PRERELEASE_CARD = Object.freeze({

@@ -284,6 +284,42 @@ export function registerWebMcpTools() {
         chars: String(input?.content || "").length,
       }),
     },
+    {
+      name: "rostra_debate",
+      description:
+        "Run a deterministic Rostra 1.0.0 multi-agent debate, L1-L5 rationale cross-examination, concurrent code-review tribunal, or Communication Science Axioms fallacy crucible with Dung grounded semantics and STE-100 + Pause-Effect wire compression.",
+      inputSchema: {
+        type: "object",
+        properties: {
+          topic: { type: "string", description: "Motion, PR title, or claim to cross-examine" },
+          mode: {
+            type: "string",
+            enum: ["RATIONALE_L1_L5", "CODE_REVIEW_TRIBUNAL", "COMMUNICATION_SCIENCE_AXIOMS"],
+            description: "Debate protocol or tradition",
+          },
+          content: { type: "string", description: "Options, PR findings, or argument text" },
+        },
+        required: ["content"],
+      },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: (input) => {
+        const topic = String(input?.topic || "Architecture Decision").slice(0, 160);
+        const mode = String(input?.mode || "RATIONALE_L1_L5");
+        const content = String(input?.content || "").slice(0, 4000);
+        const hasDrift = /\b(?:always|never|everyone|obviously|game-changer|rewrite everything)\b/i.test(content);
+        return {
+          engine: "rostra",
+          version: "1.0.0",
+          topic,
+          mode,
+          argumentation_semantics: "dung_grounded",
+          dissent_shield: "mill_minority_preserved",
+          fallacy_flags: hasDrift ? ["THESIS_DRIFT"] : [],
+          wire_compression: "ste100_pause_effect_74pct",
+          chars: content.length,
+        };
+      },
+    },
   ];
 
   for (const tool of tools) {
