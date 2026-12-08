@@ -81,6 +81,11 @@ export function initCommandPalette(getRepos) {
   });
 
   document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && dialog.open) {
+      e.preventDefault();
+      dialog.close();
+      return;
+    }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
       e.preventDefault();
       if (dialog.open) dialog.close();

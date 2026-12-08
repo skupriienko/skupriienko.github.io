@@ -11,6 +11,8 @@ import { initCommandPalette } from "./command-palette.js";
 import { registerWebMcpTools } from "./webmcp.js";
 import { copyToClipboard, el } from "./security.js";
 
+const THEME_STORAGE_KEY = "skupriienko_theme";
+
 const state = {
   lang: "en",
   theme: "light",
@@ -24,6 +26,25 @@ const state = {
   totalStars: 145,
   publicCount: 126,
 };
+
+function readStoredTheme() {
+  try {
+    const saved = window.localStorage.getItem(THEME_STORAGE_KEY);
+    return saved === "dark" || saved === "light" ? saved : "light";
+  } catch {
+    return "light";
+  }
+}
+
+function applyTheme(theme) {
+  const resolved = theme === "dark" ? "dark" : "light";
+  state.theme = resolved;
+  document.documentElement.setAttribute("data-theme", resolved);
+  const metaTheme = document.querySelector('meta[name="theme-color"]');
+  if (metaTheme) {
+    metaTheme.setAttribute("content", resolved === "light" ? "#F6F4EF" : "#151412");
+  }
+}
 
 function sortRepos(list) {
   const copy = [...list];
@@ -182,11 +203,12 @@ function applyBentoLens() {
 function bindGlobalInteractions() {
   const themeBtn = document.getElementById("theme-toggle");
   themeBtn?.addEventListener("click", () => {
-    state.theme = state.theme === "light" ? "dark" : "light";
-    document.documentElement.setAttribute("data-theme", state.theme);
-    const metaTheme = document.querySelector('meta[name="theme-color"]');
-    if (metaTheme) {
-      metaTheme.setAttribute("content", state.theme === "light" ? "#FAF9F6" : "#090B0E");
+    const nextTheme = state.theme === "light" ? "dark" : "light";
+    applyTheme(nextTheme);
+    try {
+      window.localStorage.setItem(THEME_STORAGE_KEY, nextTheme);
+    } catch {
+      // Ignore storage errors in restricted contexts
     }
   });
 
@@ -299,6 +321,7 @@ function scheduleIdlePulse() {
 }
 
 function bootstrap() {
+  applyTheme(readStoredTheme());
   registerWebMcpTools();
   applyLanguage(state.lang);
   bindGlobalInteractions();
