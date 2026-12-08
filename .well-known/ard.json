@@ -13,7 +13,7 @@
       "representativeQueries": [
         "pause-effect zero-GPU sparse topic extractor benchmark",
         "QLOOM/2.0 Bernstein wave scheduler and SHA-256 seal",
-        "mcp-trust-spend-guard OWASP MCP03 L7 proxy"
+        "mcp-spendguard OWASP MCP03 L7 proxy"
       ]
     },
     {

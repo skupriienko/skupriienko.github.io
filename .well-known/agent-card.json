@@ -1,7 +1,7 @@
 {
   "$schema": "https://a2a-protocol.org/latest/schemas/agent-card.json",
   "name": "skupriienko-engineering-agent",
-  "description": "Discovery and verification agent for Serhii Kupriienko (@skupriienko) — zero-dependency AI protocols (pause-effect, QLOOM/2.0, QUIPU/2.0), sub-millisecond MCP security (mcp-trust-spend-guard), and 23+ Python/Rust open-source repositories.",
+  "description": "Discovery and verification agent for Serhii Kupriienko (@skupriienko) — zero-dependency AI protocols (pause-effect, QLOOM/2.0, QUIPU/2.0), sub-millisecond MCP security (mcp-spendguard), and 23+ Python/Rust open-source repositories.",
   "version": "1.0.0",
   "protocolVersion": "1.0",
   "provider": {

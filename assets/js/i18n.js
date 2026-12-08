@@ -7,13 +7,13 @@ export const TRANSLATIONS = {
     skipToContent: "Skip to main content",
     navFlagships: "Flagships",
     navLab: "Live AI Lab",
-    navEcosystem: "Ecosystem (96)",
+    navEcosystem: "Ecosystem (126)",
     navSkillsMind: "Skills & Mind",
     navTheses: "Theses & Media",
     navSearch: "Search",
-    heroKicker: "96 PUBLIC REPOSITORIES · 0 RUNTIME DEPENDENCIES · PURE SAFE RUST CORES · NATIVE STDIO MCP · LIVE BROWSER AI LAB",
+    heroKicker: "126 PUBLIC REPOSITORIES · 0 RUNTIME DEPENDENCIES · PURE SAFE RUST CORES · NATIVE STDIO MCP · LIVE BROWSER AI LAB",
     heroTitle:
-      "Global Open-Source & Cognitive AI Product Hub: 96 Zero-Dependency Python, Pure Safe Rust & MCP Diamonds.",
+      "Global Open-Source & Cognitive AI Product Hub: 126 Zero-Dependency Python, Pure Safe Rust & MCP Diamonds.",
     heroSubtitle:
       "Deterministic AI protocols, sub-millisecond L7 MCP security, CI/AST gates, epistemic borrow-checkers, and TRIZ/cognitive engines—built with 0 runtime dependencies, Pure Safe Rust cores, and native Stdio MCP servers.",
     heroCtaLab: "Launch Interactive AI Lab ↓",
@@ -68,10 +68,10 @@ export const TRANSLATIONS = {
       "concurrency-gate (Bernstein R/W scheduler), bounded-search (4-step token funnel), mcp-chaining (NetworkX DAG sub-loops), tool-chaining (10-class sliding window), and expel (SQLite FTS5 error memory).",
     bentoSuiteSafeTitle: "Security, Spec & Harness Gates",
     bentoSuiteSafeDesc:
-      "skill-scanner (static security audit), code-graph (AST blast radius), hook-guard (8k truncation defense), fuzz-state-machine (7-law fuzzer), ai-native-sdlc, l2-meta-harness, ste-writer, and skill-breed.",
+      "skill-scanner (static security audit), code-graph (AST blast radius), hook-guard (8k truncation defense), statefuzz (7-law fuzzer), agent-sdlc, metaharness, ste-writer, and skill-breed.",
     bentoSuiteNlpTitle: "NLP, Packaging & Data Hits",
     bentoSuiteNlpDesc:
-      "ukrainian-stopwords (66★), awesome-python-learning (47★), ukrainian-sentiment (15★), conda-world-cheatsheet (8★), python-colab-postgres, and pyxtract.",
+      "ukrainian-stopwords (66★), python-atlas (47★), ukrainian-sentiment (15★), conda-handbook (8★), colab-postgres, and pyxtract.",
     tryInLab: "Try in Lab",
     simulateAttack: "Simulate Attack",
     inspectPacket: "Inspect Packet",
@@ -105,7 +105,7 @@ export const TRANSLATIONS = {
       "Switch between all 5 orchestration & memory engines: bounded-search (4-step funnel), tool-chaining (10-class meta-orchestrator & filament thread), mcp-chaining (NetworkX DAG + FSM sub-loops), expel (SQLite FTS5 error memory), and concurrency-gate (Bernstein R/W waves).",
     orchOutHeading: "Orchestration, Funnel & Memory Trace",
     astLabNote:
-      "Run all 8 Safety, Spec & Harness packages live: code-graph, skill-scanner, hook-guard, fuzz-state-machine, ai-native-sdlc, ste-writer, l2-meta-harness, and skill-breed.",
+      "Run all 8 Safety, Spec & Harness packages live: code-graph, skill-scanner, hook-guard, statefuzz, agent-sdlc, ste-writer, metaharness, and skill-breed.",
     astOutHeading: "Static Graph, Harness & Security Findings",
     uknlpLabNote:
       "Test zero-dependency Ukrainian NLP directly on live Ukrainian prose: categorized stopword cleaning (ukrainian-stopwords, 66★) and lexicon polarity scoring with negation handling (ukrainian-sentiment, 15★).",
@@ -174,7 +174,7 @@ export const TRANSLATIONS = {
     bridgeRow3Src: "Prosodic philology & clause end-focus structure",
     bridgeRow3Dst: "pause-effect — Zero-GPU 2%–8% sparse topic extraction at 533.70 ops/sec",
     bridgeRow4Src: "Historical source criticism & provenance chains",
-    bridgeRow4Dst: "mcp-trust-spend-guard — OWASP MCP03 taint isolation & WORM audit vault",
+    bridgeRow4Dst: "mcp-spendguard — OWASP MCP03 taint isolation & WORM audit vault",
     thesesTitle: "Shareable Engineering Theses & Road to 10,000 ★",
     thesesLead:
       "Built for word-of-mouth adoption across engineering teams, newsletters, and technical media. Star the flagship repos and share the thesis.",
@@ -182,13 +182,13 @@ export const TRANSLATIONS = {
     shareStripLabel: "Spread the Discovery:",
     footerTagline:
       "Zero-dependency AI protocols, edge & supply-chain security, and reproducible Python + Rust engineering.",
-    ecosystemTitle: "8-Cluster Open-Source & Cognitive AI Directory (96 Repositories)",
+    ecosystemTitle: "8-Cluster Open-Source & Cognitive AI Directory (126 Repositories)",
     ecosystemLead:
-      "Explore all 96 public repositories across 8 discovery clusters and 4 engineering tracks—with 1-click pip install, MCP JSON configs, and live browser lab launch.",
-    trackAll: "All (96)",
-    trackCore: "Core Protocols (30)",
+      "Explore all 126 public repositories across 8 discovery clusters and 4 engineering tracks—with 1-click pip install, MCP JSON configs, and live browser lab launch.",
+    trackAll: "All (126)",
+    trackCore: "Core Protocols (36)",
     trackDiamonds: "OSS Diamonds (32)",
-    trackOpenCore: "Open-Core (31)",
+    trackOpenCore: "Open-Core (58)",
     trackRust: "Pure Safe Rust (38)",
     diamondsLabNote:
       "Universal 62-Diamond + SemVer-Gate Workbench: select any repository, load a cluster scenario, run the deterministic client-side analyzer, and copy ready-to-use CLI + MCP JSON-RPC 2026-07-28 payloads.",
@@ -203,13 +203,13 @@ export const TRANSLATIONS = {
     skipToContent: "Перейти до основного вмісту",
     navFlagships: "Флагмани",
     navLab: "Live AI Лабораторія",
-    navEcosystem: "Екосистема (96)",
+    navEcosystem: "Екосистема (126)",
     navSkillsMind: "Навички й масштаб",
     navTheses: "Тези й медіа",
     navSearch: "Пошук",
-    heroKicker: "96 ПУБЛІЧНІ РЕПОЗИТОРІЇ · 0 ЗАЛЕЖНОСТЕЙ · PURE SAFE RUST ЯДРА · НАТИВНИЙ STDIO MCP · LIVE БРАУЗЕРНА AI-ЛАБОРАТОРІЯ",
+    heroKicker: "126 ПУБЛІЧНІ РЕПОЗИТОРІЇ · 0 ЗАЛЕЖНОСТЕЙ · PURE SAFE RUST ЯДРА · НАТИВНИЙ STDIO MCP · LIVE БРАУЗЕРНА AI-ЛАБОРАТОРІЯ",
     heroTitle:
-      "Глобальний Open-Source та Cognitive AI Хаб: 96 продуктів на Python, Pure Safe Rust та MCP без залежностей.",
+      "Глобальний Open-Source та Cognitive AI Хаб: 126 продуктів на Python, Pure Safe Rust та MCP без залежностей.",
     heroSubtitle:
       "Детерміновані протоколи ШІ, субмілісекундний L7-захист MCP, CI/AST-гейти, borrow-checker аргументів та рушії ТРВЗ/когнітивного фокусу — з нулем залежностей, ядрами Pure Safe Rust і нативним Stdio MCP.",
     heroCtaLab: "Запустити AI Лабораторію ↓",
@@ -264,10 +264,10 @@ export const TRANSLATIONS = {
       "concurrency-gate (планувальник Бернштейна), bounded-search (4-крокова воронка токенів), mcp-chaining (DAG-підцикли), tool-chaining (10-класовий оркестратор) та expel (пам'ять помилок SQLite FTS5).",
     bentoSuiteSafeTitle: "Безпека, специфікації та AST-гейти",
     bentoSuiteSafeDesc:
-      "skill-scanner (аудит навичок), code-graph (радіус ураження AST), hook-guard (ліміт 8k символів), fuzz-state-machine (фазер 7 інваріантів), ai-native-sdlc, l2-meta-harness, ste-writer і skill-breed.",
+      "skill-scanner (аудит навичок), code-graph (радіус ураження AST), hook-guard (ліміт 8k символів), statefuzz (фазер 7 інваріантів), agent-sdlc, metaharness, ste-writer і skill-breed.",
     bentoSuiteNlpTitle: "Перевірені хіти NLP і пакування",
     bentoSuiteNlpDesc:
-      "ukrainian-stopwords (66★), awesome-python-learning (47★), ukrainian-sentiment (15★), conda-world-cheatsheet (8★), python-colab-postgres та pyxtract.",
+      "ukrainian-stopwords (66★), python-atlas (47★), ukrainian-sentiment (15★), conda-handbook (8★), colab-postgres та pyxtract.",
     tryInLab: "Спробувати в Lab",
     simulateAttack: "Симуляція атаки",
     inspectPacket: "Інспектор пакета",
@@ -301,7 +301,7 @@ export const TRANSLATIONS = {
       "Перемикайтеся між 5 рушіями оркестрації та пам'яті: bounded-search (4-крокова воронка), tool-chaining (10-класовий мета-оркестратор і filament-нитка), mcp-chaining (NetworkX DAG + FSM-підцикли), expel (пам'ять помилок SQLite FTS5) та concurrency-gate (хвилі Бернштейна).",
     orchOutHeading: "Трасування оркестрації, воронки та пам'яті",
     astLabNote:
-      "Тестуйте всі 8 пакетів безпеки та верифікації окремо: code-graph, skill-scanner, hook-guard, fuzz-state-machine, ai-native-sdlc, ste-writer, l2-meta-harness і skill-breed.",
+      "Тестуйте всі 8 пакетів безпеки та верифікації окремо: code-graph, skill-scanner, hook-guard, statefuzz, agent-sdlc, ste-writer, metaharness і skill-breed.",
     astOutHeading: "Статичний граф, гарнес і вердикт безпеки",
     uknlpLabNote:
       "Тестуйте українські NLP-пакети без залежностей на живому тексті: очищення стоп-слів (ukrainian-stopwords, 66★) та аналіз тональності з інверсією заперечень (ukrainian-sentiment, 15★).",
@@ -318,13 +318,13 @@ export const TRANSLATIONS = {
     taxisRunBtn: "Скомпілювати й перевірити карту",
     taxisCliHeading: "CLI-приклади для копіювання",
     taxisOutHeading: "Хвильовий DAG, ваги BWM та доказ неперетину",
-    ecosystemTitle: "8-кластерний каталог Open-Source та Cognitive AI (96 репозиторії)",
+    ecosystemTitle: "8-кластерний каталог Open-Source та Cognitive AI (126 репозиторії)",
     ecosystemLead:
-      "Досліджуйте всі 96 публічні репозиторії у 8 доменах та 4 інженерних треках — із копіюванням pip install, MCP JSON та запуском у браузерній лабораторії.",
-    trackAll: "Усі (96)",
-    trackCore: "Ядро протоколів (30)",
+      "Досліджуйте всі 126 публічні репозиторії у 8 доменах та 4 інженерних треках — із копіюванням pip install, MCP JSON та запуском у браузерній лабораторії.",
+    trackAll: "Усі (126)",
+    trackCore: "Ядро протоколів (36)",
     trackDiamonds: "OSS Діаманти (32)",
-    trackOpenCore: "Open-Core (31)",
+    trackOpenCore: "Open-Core (58)",
     trackRust: "Pure Safe Rust (38)",
     diamondsLabNote:
       "Універсальна майстерня 62 діамантів + SemVer-Gate: оберіть будь-який репозиторій, завантажте сценарій кластера, запустіть детермінований аналіз та скопіюйте CLI і MCP JSON-RPC 2026-07-28.",
@@ -379,7 +379,7 @@ export const TRANSLATIONS = {
     bridgeRow3Src: "Просодична філологія та фокус на межах фраз",
     bridgeRow3Dst: "pause-effect — Розріджена екстракція 2%–8% токенів без GPU (533.70 ops/sec)",
     bridgeRow4Src: "Історичне джерелознавство та верифікація походження",
-    bridgeRow4Dst: "mcp-trust-spend-guard — Ізоляція недовірених даних OWASP MCP03 і WORM-аудит",
+    bridgeRow4Dst: "mcp-spendguard — Ізоляція недовірених даних OWASP MCP03 і WORM-аудит",
     thesesTitle: "Тези для поширення та шлях до 10,000 ★",
     thesesLead:
       "Створено для органічного поширення серед інженерів, у дайджестах та технічних медіа. Поставте ★ флагманам і поділіться тезою.",

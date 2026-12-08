@@ -1,10 +1,10 @@
 /**
  * Curated public repository catalog for Serhii Kupriienko (@skupriienko).
- * 96 public repositories: 30 core protocols/tools + semver-gate + 65 BWI diamonds & commercial gateways.
+ * 126 public repositories: 24 OSS + 62 public prototypes + 28 business gateways + 12 heritage.
  */
 
 export const DOMAIN_CLUSTERS = Object.freeze([
-  { id: "all", label: "All 96", labelUk: "Усі 96" },
+  { id: "all", label: "All 126", labelUk: "Усі 126" },
   { id: "agent-protocols", label: "Agent Protocols", labelUk: "Протоколи агентів" },
   { id: "code-ci-gates", label: "Code & CI Gates", labelUk: "Код і CI-гейти" },
   { id: "appsec-supply", label: "AppSec & Supply Chain", labelUk: "AppSec і безпека" },
@@ -29,11 +29,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": true,
     "hasMcp": true,
     "isDiamond": false,
-    "version": "v2.0.0",
-    "license": "MIT",
+    "version": "v2.0.2",
+    "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-27T12:38:47Z",
+    "updatedAt": "2026-12-08T09:04:55Z",
     "featuredRank": 1,
     "stack": [
       "Python 3.10+",
@@ -47,7 +47,7 @@ export const CURATED_REPOS = Object.freeze(
     "url": "https://github.com/skupriienko/pause-effect"
   },
   {
-    "name": "mcp-trust-spend-guard",
+    "name": "mcp-spendguard",
     "track": "open-core",
     "cluster": "appsec-supply",
     "lenses": [
@@ -59,11 +59,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": true,
     "hasMcp": true,
     "isDiamond": false,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 (<200 Free)",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-26T23:54:40Z",
+    "updatedAt": "2026-12-08T08:29:22Z",
     "featuredRank": 2,
     "stack": [
       "Python",
@@ -73,8 +73,8 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Deterministic L7 MCP proxy (<0.11 ms overhead) enforcing SHA-256 mcp-lock.json pinning, OWASP MCP03:2025 anti-poisoning scans, STDIO sanitization, and a 3-strike token-loop circuit breaker.",
     "summaryUk": "Детермінований L7 MCP-проксі (<0.11 мс) із SHA-256 пінінгом схем mcp-lock.json, сканером OWASP MCP03:2025, очищенням STDIO та 3-кроковим запобіжником зациклень токенів.",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/mcp-trust-spend-guard.git\"",
-    "url": "https://github.com/skupriienko/mcp-trust-spend-guard"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/mcp-spendguard.git\"",
+    "url": "https://github.com/skupriienko/mcp-spendguard"
   },
   {
     "name": "qloom",
@@ -88,11 +88,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": true,
     "isDiamond": false,
-    "version": "v2.0.0",
-    "license": "MIT",
+    "version": "v2.0.2",
+    "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-25T16:57:01Z",
+    "updatedAt": "2026-12-08T09:04:55Z",
     "featuredRank": 3,
     "stack": [
       "Python 3.10+",
@@ -117,11 +117,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": true,
     "isDiamond": false,
-    "version": "v2.0.0",
-    "license": "MIT",
+    "version": "v2.0.2",
+    "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-25T16:56:43Z",
+    "updatedAt": "2026-12-08T09:04:54Z",
     "featuredRank": 4,
     "stack": [
       "Python 3.10+",
@@ -147,11 +147,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": true,
     "hasMcp": true,
     "isDiamond": false,
-    "version": "v2.2.0",
-    "license": "MIT",
+    "version": "v2.3.2",
+    "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-29T23:48:00Z",
+    "updatedAt": "2026-12-08T09:00:27Z",
     "featuredRank": 5,
     "stack": [
       "Python 3.10+",
@@ -177,11 +177,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": true,
     "hasMcp": true,
     "isDiamond": false,
-    "version": "v2.0.0",
-    "license": "MIT",
+    "version": "v2.0.2",
+    "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-01T14:00:00Z",
+    "updatedAt": "2026-12-08T09:03:24Z",
     "featuredRank": 6,
     "stack": [
       "Python 3.10+",
@@ -208,11 +208,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": true,
     "hasMcp": true,
     "isDiamond": false,
-    "version": "v1.0.0",
-    "license": "MIT",
+    "version": "v1.0.2",
+    "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-01T14:15:00Z",
+    "updatedAt": "2026-12-08T09:04:55Z",
     "featuredRank": 7,
     "stack": [
       "Python 3.10+",
@@ -239,11 +239,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": true,
     "hasMcp": true,
     "isDiamond": false,
-    "version": "v1.0.0",
+    "version": "v1.1.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-02T14:00:00Z",
+    "updatedAt": "2026-12-08T09:06:00Z",
     "featuredRank": 8,
     "stack": [
       "Python",
@@ -268,11 +268,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": true,
     "hasMcp": true,
     "isDiamond": false,
-    "version": "v0.1.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-01T00:00:00Z",
+    "updatedAt": "2026-12-08T09:04:55Z",
     "featuredRank": 9,
     "stack": [
       "Python",
@@ -298,11 +298,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": true,
     "hasMcp": true,
     "isDiamond": false,
-    "version": "1.1.0",
+    "version": "v1.1.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T10:30:00Z",
+    "updatedAt": "2026-12-08T09:11:02Z",
     "featuredRank": 10,
     "stack": [
       "Python",
@@ -311,7 +311,7 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "English-only 164-rule multi-agent adversarial debate, L1–L5 rationale cross-examination, concurrent code-review tribunal, and Collaborative Multi-Discipline Review Team (be/become any medium for any target) powered by Dung argumentation, Pozner-Dodd probing, and STE-100 + Pause-Effect wire compression.",
     "summaryUk": "Англомовний рушій мультиагентних дебатів (164 правила), перехресної перевірки L1–L5, трибуналу PR-рев'ю та колаборативної мультидисциплінарної команди рев'ю (be/become будь-яке середовище для будь-якої цілі) з аргументацією Дунга та стисненням STE-100 + Pause-Effect.",
-    "installCmd": "pip install git+https://github.com/skupriienko/rostra.git",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/rostra.git\"",
     "url": "https://github.com/skupriienko/rostra"
   },
   {
@@ -326,11 +326,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": true,
     "hasMcp": true,
     "isDiamond": false,
-    "version": "1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T11:20:00Z",
+    "updatedAt": "2026-12-08T09:13:42Z",
     "featuredRank": 11,
     "stack": [
       "Python",
@@ -339,7 +339,7 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "28-role orthogonal Subagent Atlas, Rezaei Best-Worst Method (BWM) + Zwicky morphological diversity engine, cognitive phase non-overlap verifier (Discovery != Plan != Execute != Verify, author != verifier, W_i ∩ W_j = ∅), and Agent Orchestration Map compiler.",
     "summaryUk": "Атлас із 28 ортогональних ролей субагентів, рушій BWM (метод найкращого-найгіршого) + морфологічного розмаїття Цвікі, верифікатор неперетину когнітивних фаз та компілятор Карт оркестрування агентів (Python + Safe Rust + MCP).",
-    "installCmd": "pip install git+https://github.com/skupriienko/taxis.git",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/taxis.git\"",
     "url": "https://github.com/skupriienko/taxis"
   },
   {
@@ -354,11 +354,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": true,
     "hasMcp": true,
     "isDiamond": false,
-    "version": "v1.0.0",
-    "license": "MIT",
+    "version": "v1.0.1",
+    "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-06T18:00:00Z",
+    "updatedAt": "2026-12-08T09:02:02Z",
     "featuredRank": 12,
     "stack": [
       "Python 3.11+",
@@ -384,11 +384,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": false,
     "isDiamond": false,
-    "version": "PyPI / MIT",
+    "version": "v2.0.1",
     "license": "MIT",
     "stars": 66,
     "forks": 17,
-    "updatedAt": "2026-11-16T21:12:47Z",
+    "updatedAt": "2026-12-08T09:26:07Z",
     "featuredRank": 13,
     "stack": [
       "Python",
@@ -412,11 +412,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": false,
     "isDiamond": false,
-    "version": "PyPI / MIT",
+    "version": "v2.0.1",
     "license": "MIT",
     "stars": 15,
     "forks": 5,
-    "updatedAt": "2026-11-16T20:31:45Z",
+    "updatedAt": "2026-12-08T09:26:19Z",
     "featuredRank": 14,
     "stack": [
       "Python",
@@ -429,7 +429,7 @@ export const CURATED_REPOS = Object.freeze(
     "url": "https://github.com/skupriienko/ukrainian-sentiment"
   },
   {
-    "name": "toc-flow-profiler",
+    "name": "flowtoc",
     "track": "open-core",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -442,11 +442,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 94.5,
     "detSharePct": 97,
     "wave": 1,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T12:47:00Z",
+    "updatedAt": "2026-12-08T09:25:44Z",
     "featuredRank": 15,
     "stack": [
       "Python 3.11+",
@@ -456,11 +456,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Pure Safe Rust git-log/blame/PR-timeline & Python AST analyzer measuring Goldratt Theory-of-Constraints wait-states (commit->review->merge muda), human bus-factor bottlenecks, orphaned critical modules, tectonic co-change fault lines, and Vitruvian (Firmitas/Utilitas/Venustas) structural health.",
     "summaryUk": "Інструмент аналізу коду та CI-гейт: Vitruvius & TOC Engineering Flow Profiler (MCDA 94.5, 97% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/toc-flow-profiler.git\"",
-    "url": "https://github.com/skupriienko/toc-flow-profiler"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/flowtoc.git\"",
+    "url": "https://github.com/skupriienko/flowtoc"
   },
   {
-    "name": "flake-chaos-gate",
+    "name": "flakegate",
     "track": "open-core",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -473,11 +473,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 93.2,
     "detSharePct": 98,
     "wave": 1,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T12:51:11Z",
+    "updatedAt": "2026-12-08T09:25:44Z",
     "featuredRank": 16,
     "stack": [
       "Python 3.11+",
@@ -487,8 +487,8 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Zero-overhead sys.monitoring post-mortem flight recorder for failing CI tests, Rust SplitMix64 deterministic clock/seed/order chaos injector reproducing flaky tests, adversarial boundary falsifier, cold-recovery canary runner, and sandboxed Markdown runbook code-block verifier.",
     "summaryUk": "Інструмент аналізу коду та CI-гейт: Adversarial Pytest, Doc-Test & Flake Chaos Gate (MCDA 93.2, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/flake-chaos-gate.git\"",
-    "url": "https://github.com/skupriienko/flake-chaos-gate"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/flakegate.git\"",
+    "url": "https://github.com/skupriienko/flakegate"
   },
   {
     "name": "conda-polyglot-lock",
@@ -504,11 +504,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 92.4,
     "detSharePct": 99,
     "wave": 1,
-    "version": "v1.0.0",
-    "license": "Apache-2.0 / Commercial",
+    "version": "v1.0.1",
+    "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:15:00Z",
+    "updatedAt": "2026-12-08T09:25:44Z",
     "featuredRank": 17,
     "stack": [
       "Python 3.11+",
@@ -522,7 +522,7 @@ export const CURATED_REPOS = Object.freeze(
     "url": "https://github.com/skupriienko/conda-polyglot-lock"
   },
   {
-    "name": "comm-nego-linter",
+    "name": "negolint",
     "track": "open-core",
     "cluster": "rhetoric-nlp",
     "lenses": [
@@ -535,11 +535,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 91.0,
     "detSharePct": 91,
     "wave": 2,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:19:24Z",
+    "updatedAt": "2026-12-08T09:25:44Z",
     "featuredRank": 18,
     "stack": [
       "Python 3.11+",
@@ -549,11 +549,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Local-first pre-flight communication & negotiation analyzer checking BATNA/anchor completeness, hedging/aggression triggers, Giles Communication Accommodation convergence, cognitive-dissonance stance shifts, and calendar meeting-entropy burn rate.",
     "summaryUk": "Риторика, NLP та лінгвістичний аналіз: Pre-Send Rhetorical, Negotiation & Accommodation Linter (MCDA 91.0, 91% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/comm-nego-linter.git\"",
-    "url": "https://github.com/skupriienko/comm-nego-linter"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/negolint.git\"",
+    "url": "https://github.com/skupriienko/negolint"
   },
   {
-    "name": "agent-ready-completion-gate",
+    "name": "donegate",
     "track": "oss-diamonds",
     "cluster": "agent-protocols",
     "lenses": [
@@ -566,11 +566,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 91.0,
     "detSharePct": 98,
     "wave": 1,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T08:33:37Z",
     "featuredRank": 19,
     "stack": [
       "Python 3.11+",
@@ -579,11 +579,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Consolidated 7-idea OSS agent readiness scorer, Proof-of-Done completion gate, AST-to-README drift detector, skill marketplace linter, dependency manifest hygiene, and coupling/complexity KPI tracker.",
     "summaryUk": "Протокол та оркестрація агентів: Agent Readiness & Proof-of-Done Completion Gate (MCDA 91.0, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/agent-ready-completion-gate.git\"",
-    "url": "https://github.com/skupriienko/agent-ready-completion-gate"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/donegate.git\"",
+    "url": "https://github.com/skupriienko/donegate"
   },
   {
-    "name": "arg-borrow-compiler",
+    "name": "argborrow",
     "track": "oss-diamonds",
     "cluster": "epistemic-logic",
     "lenses": [
@@ -596,11 +596,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 90.4,
     "detSharePct": 95,
     "wave": 2,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:20:33Z",
+    "updatedAt": "2026-12-08T09:25:44Z",
     "featuredRank": 20,
     "stack": [
       "Python 3.11+",
@@ -610,11 +610,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Applies Rust Borrow-Checker ownership, lifetime 'a, mutability, and dangling-reference semantics to formal argument/ADR/policy DAGs, plus deterministic DOI/citation verification and git-blame regulatory amendment diffing.",
     "summaryUk": "Епістемічна логіка та верифікація аргументів: Logos Minor: Rust Borrow-Checker for Arguments & Precedents (MCDA 90.4, 95% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/arg-borrow-compiler.git\"",
-    "url": "https://github.com/skupriienko/arg-borrow-compiler"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/argborrow.git\"",
+    "url": "https://github.com/skupriienko/argborrow"
   },
   {
-    "name": "agent-handoff-cascade",
+    "name": "handoff-pack",
     "track": "oss-diamonds",
     "cluster": "agent-protocols",
     "lenses": [
@@ -627,11 +627,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 90.2,
     "detSharePct": 98,
     "wave": 1,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:26:22Z",
     "featuredRank": 21,
     "stack": [
       "Python 3.11+",
@@ -640,11 +640,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Cryptographically signed HMAC-SHA256 handoff packets, L0-L4 hierarchical token-budget packer with greedy knapsack pruning, deterministic repo-context bundler with secret redaction, and inter-agent state continuity.",
     "summaryUk": "Протокол та оркестрація агентів: Agent Handoff & Context Cascade Suite (MCDA 90.2, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/agent-handoff-cascade.git\"",
-    "url": "https://github.com/skupriienko/agent-handoff-cascade"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/handoff-pack.git\"",
+    "url": "https://github.com/skupriienko/handoff-pack"
   },
   {
-    "name": "thermo-wavelet-chronos-cache",
+    "name": "wavecache",
     "track": "oss-diamonds",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -657,11 +657,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 89.8,
     "detSharePct": 98,
     "wave": 1,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:05:08Z",
     "featuredRank": 22,
     "stack": [
       "Python 3.11+",
@@ -671,11 +671,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Pure Safe Rust + Python Boltzmann free-energy KV/context eviction policy, proactive CLI-output TTL memoizer with hazard decay, Haar discrete wavelet telemetry compressor, and SNR task/prompt filter.",
     "summaryUk": "Інструмент аналізу коду та CI-гейт: Thermodynamic Boltzmann, Wavelet & Chronos Cache (MCDA 89.8, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/thermo-wavelet-chronos-cache.git\"",
-    "url": "https://github.com/skupriienko/thermo-wavelet-chronos-cache"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/wavecache.git\"",
+    "url": "https://github.com/skupriienko/wavecache"
   },
   {
-    "name": "shoshin-pr-gate",
+    "name": "shoshin-gate",
     "track": "oss-diamonds",
     "cluster": "appsec-supply",
     "lenses": [
@@ -688,11 +688,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 89.6,
     "detSharePct": 96,
     "wave": 2,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:23:11Z",
+    "updatedAt": "2026-12-08T09:25:44Z",
     "featuredRank": 23,
     "stack": [
       "Python 3.11+",
@@ -702,11 +702,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Anonymizes and normalizes an author's own PR diff to defeat self-review blindness, scores Aristotelian Matter-vs-Form type/data bloat, identifies Python AST hot loops ready for Pure Safe Rust worker extraction, and enforces commit-rationale gates.",
     "summaryUk": "Гейт безпеки AppSec і ланцюга постачання: Solomon's PR Anonymizer, Hyle AST Linter & Rustport Advisor (MCDA 89.6, 96% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/shoshin-pr-gate.git\"",
-    "url": "https://github.com/skupriienko/shoshin-pr-gate"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/shoshin-gate.git\"",
+    "url": "https://github.com/skupriienko/shoshin-gate"
   },
   {
-    "name": "triz-contradiction-metis-crucible",
+    "name": "triz-crucible",
     "track": "oss-diamonds",
     "cluster": "strategy-triz",
     "lenses": [
@@ -719,11 +719,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 89.5,
     "detSharePct": 98,
     "wave": 4,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:01:50Z",
     "featuredRank": 24,
     "stack": [
       "Python 3.11+",
@@ -732,11 +732,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "39x39 Altshuller Technical Contradiction Matrix, 40 Inventive Principles & Physical Contradiction separation solver + Ideal Final Result compiler, Metis protocol driver, MVE vertical-slice reducer, and principle linker.",
     "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: TRIZ 39x39 Contradiction, Metis & IFR Crucible (MCDA 89.5, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/triz-contradiction-metis-crucible.git\"",
-    "url": "https://github.com/skupriienko/triz-contradiction-metis-crucible"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/triz-crucible.git\"",
+    "url": "https://github.com/skupriienko/triz-crucible"
   },
   {
-    "name": "awesome-python-learning",
+    "name": "python-atlas",
     "track": "core-protocols",
     "cluster": "cognitive-focus",
     "lenses": [
@@ -750,7 +750,7 @@ export const CURATED_REPOS = Object.freeze(
     "license": "MIT",
     "stars": 47,
     "forks": 20,
-    "updatedAt": "2024-06-26T11:04:12Z",
+    "updatedAt": "2026-12-08T09:02:47Z",
     "featuredRank": 31,
     "stack": [
       "Python",
@@ -759,11 +759,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Structured Python engineering learning library covering books, courses, roadmaps, and tooling across fundamentals to production software development.",
     "summaryUk": "Структурована бібліотека ресурсів для вивчення Python: книги, курси, дорожні карти та інструменти від основ до продакшн-розробки.",
-    "installCmd": "git clone https://github.com/skupriienko/awesome-python-learning.git",
-    "url": "https://github.com/skupriienko/awesome-python-learning"
+    "installCmd": "git clone https://github.com/skupriienko/python-atlas.git",
+    "url": "https://github.com/skupriienko/python-atlas"
   },
   {
-    "name": "conda-world-cheatsheet",
+    "name": "conda-handbook",
     "track": "core-protocols",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -777,7 +777,7 @@ export const CURATED_REPOS = Object.freeze(
     "license": "CC-BY-SA-4.0",
     "stars": 8,
     "forks": 6,
-    "updatedAt": "2022-07-13T17:35:53Z",
+    "updatedAt": "2026-12-08T09:02:53Z",
     "featuredRank": 33,
     "stack": [
       "Conda",
@@ -786,8 +786,8 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Practical field guide for managing Conda environments, dependency resolution, configuration (.condarc), and reproducible package builds.",
     "summaryUk": "Практичний довідник із керування середовищами Conda, розв'язання залежностей, налаштування .condarc і відтворюваного збирання пакетів.",
-    "installCmd": "git clone https://github.com/skupriienko/conda-world-cheatsheet.git",
-    "url": "https://github.com/skupriienko/conda-world-cheatsheet"
+    "installCmd": "git clone https://github.com/skupriienko/conda-handbook.git",
+    "url": "https://github.com/skupriienko/conda-handbook"
   },
   {
     "name": "concurrency-gate",
@@ -801,11 +801,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": false,
     "isDiamond": false,
-    "version": "v1.1.0",
+    "version": "v1.1.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-03T22:55:31Z",
+    "updatedAt": "2026-12-08T09:03:27Z",
     "featuredRank": 34,
     "stack": [
       "Python",
@@ -829,11 +829,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": false,
     "isDiamond": false,
-    "version": "v1.1.0",
+    "version": "v1.1.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-03T22:55:27Z",
+    "updatedAt": "2026-12-08T09:02:00Z",
     "featuredRank": 35,
     "stack": [
       "Python",
@@ -857,11 +857,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": false,
     "isDiamond": false,
-    "version": "v1.1.0",
+    "version": "v1.1.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-03T22:55:44Z",
+    "updatedAt": "2026-12-08T09:03:28Z",
     "featuredRank": 36,
     "stack": [
       "Python",
@@ -885,11 +885,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": false,
     "isDiamond": false,
-    "version": "v1.1.0",
+    "version": "v1.1.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-03T22:55:29Z",
+    "updatedAt": "2026-12-08T09:00:48Z",
     "featuredRank": 37,
     "stack": [
       "Python",
@@ -913,11 +913,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": true,
     "isDiamond": false,
-    "version": "v1.1.0",
-    "license": "MIT",
+    "version": "v1.2.1",
+    "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-05T20:22:06Z",
+    "updatedAt": "2026-12-08T09:05:25Z",
     "featuredRank": 38,
     "stack": [
       "Python",
@@ -942,11 +942,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": false,
     "isDiamond": false,
-    "version": "v1.0.0",
-    "license": "MIT",
+    "version": "v1.0.1",
+    "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-05T20:22:42Z",
+    "updatedAt": "2026-12-08T09:04:27Z",
     "featuredRank": 39,
     "stack": [
       "Python",
@@ -959,7 +959,7 @@ export const CURATED_REPOS = Object.freeze(
     "url": "https://github.com/skupriienko/tool-chaining"
   },
   {
-    "name": "fuzz-state-machine",
+    "name": "statefuzz",
     "track": "core-protocols",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -970,11 +970,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": false,
     "isDiamond": false,
-    "version": "v1.1.0",
+    "version": "v1.1.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-03T22:55:35Z",
+    "updatedAt": "2026-12-08T08:55:42Z",
     "featuredRank": 40,
     "stack": [
       "Python",
@@ -983,8 +983,8 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Deterministic 7-law invariant fuzzer and planning state machine engine verifying AI agent workflows before execution.",
     "summaryUk": "Детермінований фазер 7 інваріантів та рушій скінченних автоматів для верифікації планів ШІ-агентів до виконання.",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/fuzz-state-machine.git\"",
-    "url": "https://github.com/skupriienko/fuzz-state-machine"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/statefuzz.git\"",
+    "url": "https://github.com/skupriienko/statefuzz"
   },
   {
     "name": "expel",
@@ -998,11 +998,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": false,
     "isDiamond": false,
-    "version": "v1.1.0",
+    "version": "v1.1.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-03T22:55:33Z",
+    "updatedAt": "2026-12-08T09:04:55Z",
     "featuredRank": 41,
     "stack": [
       "Python",
@@ -1026,11 +1026,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": false,
     "isDiamond": false,
-    "version": "v1.1.0",
+    "version": "v1.1.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-03T22:55:37Z",
+    "updatedAt": "2026-12-08T08:59:21Z",
     "featuredRank": 42,
     "stack": [
       "Python",
@@ -1043,7 +1043,7 @@ export const CURATED_REPOS = Object.freeze(
     "url": "https://github.com/skupriienko/hook-guard"
   },
   {
-    "name": "ai-native-sdlc",
+    "name": "agent-sdlc",
     "track": "core-protocols",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -1054,11 +1054,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": false,
     "isDiamond": false,
-    "version": "v1.1.0",
+    "version": "v1.1.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-03T22:55:25Z",
+    "updatedAt": "2026-12-08T08:33:38Z",
     "featuredRank": 43,
     "stack": [
       "Python",
@@ -1067,11 +1067,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "6-phase artifact loop engine (intent → spec → plan → tasks → tests → gated release) for spec-driven AI engineering.",
     "summaryUk": "6-фазний рушій циклу артефактів (intent → spec → plan → tasks → tests → gated release) для специфікаційної розробки.",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/ai-native-sdlc.git\"",
-    "url": "https://github.com/skupriienko/ai-native-sdlc"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/agent-sdlc.git\"",
+    "url": "https://github.com/skupriienko/agent-sdlc"
   },
   {
-    "name": "l2-meta-harness",
+    "name": "metaharness",
     "track": "core-protocols",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -1082,11 +1082,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": false,
     "isDiamond": false,
-    "version": "v1.1.0",
+    "version": "v1.1.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-03T22:55:40Z",
+    "updatedAt": "2026-12-08T08:57:26Z",
     "featuredRank": 44,
     "stack": [
       "Python",
@@ -1095,8 +1095,8 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Level-2 recursive meta-harness auditing agent skills, token budgets (<20k tokens), invariants, and hook ceilings.",
     "summaryUk": "Рекурсивний мета-гарнес рівня L2 для аудиту навичок агентів, бюджетів токенів та інваріантів.",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/l2-meta-harness.git\"",
-    "url": "https://github.com/skupriienko/l2-meta-harness"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/metaharness.git\"",
+    "url": "https://github.com/skupriienko/metaharness"
   },
   {
     "name": "ste-writer",
@@ -1110,11 +1110,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": false,
     "isDiamond": false,
-    "version": "v1.1.0",
+    "version": "v1.1.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-03T22:55:46Z",
+    "updatedAt": "2026-12-08T09:02:21Z",
     "featuredRank": 45,
     "stack": [
       "Python",
@@ -1137,11 +1137,11 @@ export const CURATED_REPOS = Object.freeze(
     "hasRust": false,
     "hasMcp": false,
     "isDiamond": false,
-    "version": "v1.0.0",
-    "license": "MIT",
+    "version": "v1.0.1",
+    "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-11-03T23:37:28Z",
+    "updatedAt": "2026-12-08T09:01:46Z",
     "featuredRank": 46,
     "stack": [
       "Python",
@@ -1154,7 +1154,7 @@ export const CURATED_REPOS = Object.freeze(
     "url": "https://github.com/skupriienko/skill-breed"
   },
   {
-    "name": "python-colab-postgres",
+    "name": "colab-postgres",
     "track": "core-protocols",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -1169,7 +1169,7 @@ export const CURATED_REPOS = Object.freeze(
     "license": "GPL-3.0",
     "stars": 4,
     "forks": 8,
-    "updatedAt": "2021-05-20T06:41:21Z",
+    "updatedAt": "2026-12-08T09:01:08Z",
     "featuredRank": 47,
     "stack": [
       "Python",
@@ -1178,8 +1178,8 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Practical Python, Pandas, SQLAlchemy, and PostgreSQL notebook utilities for rapid data analysis workflows.",
     "summaryUk": "Практичні утиліти на Python, Pandas, SQLAlchemy та PostgreSQL для швидкої аналітики даних.",
-    "installCmd": "git clone https://github.com/skupriienko/python-colab-postgres.git",
-    "url": "https://github.com/skupriienko/python-colab-postgres"
+    "installCmd": "git clone https://github.com/skupriienko/colab-postgres.git",
+    "url": "https://github.com/skupriienko/colab-postgres"
   },
   {
     "name": "pyxtract",
@@ -1197,7 +1197,7 @@ export const CURATED_REPOS = Object.freeze(
     "license": "MIT",
     "stars": 1,
     "forks": 1,
-    "updatedAt": "2021-05-20T06:38:09Z",
+    "updatedAt": "2026-12-08T08:58:56Z",
     "featuredRank": 48,
     "stack": [
       "Python",
@@ -1210,7 +1210,7 @@ export const CURATED_REPOS = Object.freeze(
     "url": "https://github.com/skupriienko/pyxtract"
   },
   {
-    "name": "lats-bft-consensus-engine",
+    "name": "lats-bft",
     "track": "oss-diamonds",
     "cluster": "agent-protocols",
     "lenses": [
@@ -1223,11 +1223,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 89.4,
     "detSharePct": 98,
     "wave": 1,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T08:48:38Z",
     "featuredRank": 50,
     "stack": [
       "Python 3.11+",
@@ -1236,11 +1236,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "UCT Monte-Carlo Language Agent Tree Search, dialectical self-debate engine, decentralized 3f+1 BFT consensus, stigmergic pheromone quorum, and PageRank epistemic reputation weighting.",
     "summaryUk": "Протокол та оркестрація агентів: LATS UCT Tree Search & BFT Multi-Agent Consensus Engine (MCDA 89.4, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/lats-bft-consensus-engine.git\"",
-    "url": "https://github.com/skupriienko/lats-bft-consensus-engine"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/lats-bft.git\"",
+    "url": "https://github.com/skupriienko/lats-bft"
   },
   {
-    "name": "rustport-ffi-architect",
+    "name": "rustport",
     "track": "open-core",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -1253,11 +1253,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 89.2,
     "detSharePct": 97,
     "wave": 5,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:35:33Z",
+    "updatedAt": "2026-12-08T09:25:44Z",
     "featuredRank": 51,
     "stack": [
       "Python 3.11+",
@@ -1267,11 +1267,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Detects Python AST hot loops and CPU-bound bottlenecks suitable for Pure Safe Rust worker extraction and generates zero-copy FFI boundary scaffolds.",
     "summaryUk": "Інструмент аналізу коду та CI-гейт: Rustport AST Hot-Loop & FFI Boundary Architect (MCDA 89.2, 97% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/rustport-ffi-architect.git\"",
-    "url": "https://github.com/skupriienko/rustport-ffi-architect"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/rustport.git\"",
+    "url": "https://github.com/skupriienko/rustport"
   },
   {
-    "name": "code-stratigraph-tectonics",
+    "name": "stratigraph",
     "track": "open-core",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -1284,11 +1284,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 89.1,
     "detSharePct": 98,
     "wave": 1,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T08:53:12Z",
     "featuredRank": 52,
     "stack": [
       "Python 3.11+",
@@ -1298,11 +1298,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Pure Safe Rust + Python geological git-history sedimentary layer & fossil-API analyzer, cyclic churn S-N material-fatigue defect predictor, co-change shear-stress detector, and coupling topography.",
     "summaryUk": "Інструмент аналізу коду та CI-гейт: Code Stratigraph & Tectonic Fault-Line Analyzer (MCDA 89.1, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/code-stratigraph-tectonics.git\"",
-    "url": "https://github.com/skupriienko/code-stratigraph-tectonics"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/stratigraph.git\"",
+    "url": "https://github.com/skupriienko/stratigraph"
   },
   {
-    "name": "pyrisk-evopip-kantian-audit",
+    "name": "evopip",
     "track": "open-core",
     "cluster": "appsec-supply",
     "lenses": [
@@ -1315,11 +1315,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 89.0,
     "detSharePct": 98,
     "wave": 1,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T08:57:20Z",
     "featuredRank": 53,
     "stack": [
       "Python 3.11+",
@@ -1328,11 +1328,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Python dependency abandonment & maintainer bus-factor blast-radius scorer, Pareto-minimal safe SemVer upgrade sequence solver, and Kantian license reciprocity/copyleft taint prover.",
     "summaryUk": "Гейт безпеки AppSec і ланцюга постачання: PyRisk, Evopip & Kantian Supply-Chain Audit (MCDA 89.0, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/pyrisk-evopip-kantian-audit.git\"",
-    "url": "https://github.com/skupriienko/pyrisk-evopip-kantian-audit"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/evopip.git\"",
+    "url": "https://github.com/skupriienko/evopip"
   },
   {
-    "name": "thymus-api-immune-waf",
+    "name": "thymus-waf",
     "track": "open-core",
     "cluster": "appsec-supply",
     "lenses": [
@@ -1345,11 +1345,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 88.9,
     "detSharePct": 97,
     "wave": 5,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:48:07Z",
+    "updatedAt": "2026-12-08T09:25:45Z",
     "featuredRank": 54,
     "stack": [
       "Python 3.11+",
@@ -1359,11 +1359,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Artificial immune system negative-selection detector whitelisting Self API/MCP payload schemas and flagging anomalous non-self mutations.",
     "summaryUk": "Гейт безпеки AppSec і ланцюга постачання: Thymus Negative-Selection API & MCP Immune WAF (MCDA 88.9, 97% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/thymus-api-immune-waf.git\"",
-    "url": "https://github.com/skupriienko/thymus-api-immune-waf"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/thymus-waf.git\"",
+    "url": "https://github.com/skupriienko/thymus-waf"
   },
   {
-    "name": "epistemic-redteam-anomaly-sentry",
+    "name": "episentry",
     "track": "open-core",
     "cluster": "appsec-supply",
     "lenses": [
@@ -1376,11 +1376,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 88.9,
     "detSharePct": 98,
     "wave": 2,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:05:40Z",
     "featuredRank": 55,
     "stack": [
       "Python 3.11+",
@@ -1389,11 +1389,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Primary-source credibility & citation Geiger counter, deterministic Black-Mirror abuse-case matrix compiler, dormant trigger/backdoor AST scanner, Kuhn paradigm-shift anomaly ledger, and minimax sensitivity scorer.",
     "summaryUk": "Гейт безпеки AppSec і ланцюга постачання: Epistemic Sentry, Red-Team Matrix & Anomaly Archivist (MCDA 88.9, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/epistemic-redteam-anomaly-sentry.git\"",
-    "url": "https://github.com/skupriienko/epistemic-redteam-anomaly-sentry"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/episentry.git\"",
+    "url": "https://github.com/skupriienko/episentry"
   },
   {
-    "name": "decision-stack-debugger",
+    "name": "decidestack",
     "track": "oss-diamonds",
     "cluster": "epistemic-logic",
     "lenses": [
@@ -1406,11 +1406,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 88.8,
     "detSharePct": 94,
     "wave": 3,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:20:58Z",
+    "updatedAt": "2026-12-08T09:25:44Z",
     "featuredRank": 56,
     "stack": [
       "Python 3.11+",
@@ -1420,11 +1420,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "gdb + git-commit for high-stakes decisions: records assumptions as stack frames, enforces Popperian 3-falsifier pre-mortem, runs Kahneman bias & Catuskoti 4-quadrant tetralemma checks, updates Bayesian Brier scores, and prints root-cause traces.",
     "summaryUk": "Епістемічна логіка та верифікація аргументів: Decision Stack Trace, Popper Falsifier & Bayesian Ledger (MCDA 88.8, 94% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/decision-stack-debugger.git\"",
-    "url": "https://github.com/skupriienko/decision-stack-debugger"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/decidestack.git\"",
+    "url": "https://github.com/skupriienko/decidestack"
   },
   {
-    "name": "pypod-scriptforge-autopilot",
+    "name": "scriptforge",
     "track": "open-core",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -1437,11 +1437,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 88.7,
     "detSharePct": 98,
     "wave": 1,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T08:54:38Z",
     "featuredRank": 57,
     "stack": [
       "Python 3.11+",
@@ -1450,11 +1450,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Deterministic Python/Rust dev-environment and reproducible manifest security auditor, micro-CLI scaffold/quality gate, and README+AST deterministic launch pack compiler.",
     "summaryUk": "Інструмент аналізу коду та CI-гейт: PyPod Guardian, ScriptForge & Launch Autopilot (MCDA 88.7, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/pypod-scriptforge-autopilot.git\"",
-    "url": "https://github.com/skupriienko/pypod-scriptforge-autopilot"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/scriptforge.git\"",
+    "url": "https://github.com/skupriienko/scriptforge"
   },
   {
-    "name": "lex-blame-citations",
+    "name": "lexblame",
     "track": "open-core",
     "cluster": "appsec-supply",
     "lenses": [
@@ -1467,11 +1467,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 88.6,
     "detSharePct": 96,
     "wave": 5,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:48:07Z",
+    "updatedAt": "2026-12-08T09:25:44Z",
     "featuredRank": 58,
     "stack": [
       "Python 3.11+",
@@ -1481,11 +1481,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Deterministic DOI/URL/statute citation verifier paired with git-blame semantic diffing for regulatory, legal, and compliance amendments.",
     "summaryUk": "Гейт безпеки AppSec і ланцюга постачання: Lex-Blame Regulatory Diff & Citation Verifier (MCDA 88.6, 96% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/lex-blame-citations.git\"",
-    "url": "https://github.com/skupriienko/lex-blame-citations"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/lexblame.git\"",
+    "url": "https://github.com/skupriienko/lexblame"
   },
   {
-    "name": "pytest-blackbox-memento-ci",
+    "name": "memento-ci",
     "track": "open-core",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -1498,11 +1498,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 88.5,
     "detSharePct": 98,
     "wave": 1,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T08:56:53Z",
     "featuredRank": 59,
     "stack": [
       "Python 3.11+",
@@ -1511,11 +1511,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Crash flight-recorder causal log slicer & minimal repro reducer, fenced README code/CLI contract verifier, stoic pre-mortem CI failure-mode injector, and adversarial boundary input synthesizer.",
     "summaryUk": "Інструмент аналізу коду та CI-гейт: Pytest Blackbox Flight-Recorder & Memento-Mori CI (MCDA 88.5, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/pytest-blackbox-memento-ci.git\"",
-    "url": "https://github.com/skupriienko/pytest-blackbox-memento-ci"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/memento-ci.git\"",
+    "url": "https://github.com/skupriienko/memento-ci"
   },
   {
-    "name": "predictive-cohort-funnel-autopilot",
+    "name": "cohortpulse",
     "track": "open-core",
     "cluster": "strategy-triz",
     "lenses": [
@@ -1528,11 +1528,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 88.4,
     "detSharePct": 98,
     "wave": 2,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:07:19Z",
     "featuredRank": 60,
     "stack": [
       "Python 3.11+",
@@ -1541,11 +1541,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Zero-dep deterministic RFM, survival/churn & LTV cohort modeling on CSV/JSON, multi-hop stakeholder persuasion path planner, and audience objection & framing simulator.",
     "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: Predictive RFM/Churn/LTV Cohort & Influence Autopilot (MCDA 88.4, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/predictive-cohort-funnel-autopilot.git\"",
-    "url": "https://github.com/skupriienko/predictive-cohort-funnel-autopilot"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/cohortpulse.git\"",
+    "url": "https://github.com/skupriienko/cohortpulse"
   },
   {
-    "name": "pkm-myelin-gc",
+    "name": "myelingc",
     "track": "open-core",
     "cluster": "cognitive-focus",
     "lenses": [
@@ -1558,11 +1558,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 88.2,
     "detSharePct": 95,
     "wave": 3,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:29:31Z",
+    "updatedAt": "2026-12-08T09:25:44Z",
     "featuredRank": 61,
     "stack": [
       "Python 3.11+",
@@ -1572,11 +1572,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Sub-50ms Pure Safe Rust Markdown/OKF vault engine implementing mark-and-sweep GC from active root goals, Ebbinghaus decay linting, Hebbian edge myelination, Echo-Chamber active-recall gating, and distant-concept Agudeza bisociation collisions.",
     "summaryUk": "Когнітивне навантаження, фокус і PKM: PKM Decay Linter, Myelin Graph & Mark-and-Sweep Knowledge GC (MCDA 88.2, 95% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/pkm-myelin-gc.git\"",
-    "url": "https://github.com/skupriienko/pkm-myelin-gc"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/myelingc.git\"",
+    "url": "https://github.com/skupriienko/myelingc"
   },
   {
-    "name": "kredo-constitution-veto-gate",
+    "name": "kredo-gate",
     "track": "oss-diamonds",
     "cluster": "epistemic-logic",
     "lenses": [
@@ -1589,11 +1589,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 88.2,
     "detSharePct": 98,
     "wave": 2,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:05:27Z",
     "featuredRank": 62,
     "stack": [
       "Python 3.11+",
@@ -1602,11 +1602,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Value-alignment rule linter, social-contract project invariant charter verifier, bicameral separation-of-powers veto gate, Gettier/Gawande anti-lucky-pass preflight prover, and Step-0 principle check.",
     "summaryUk": "Епістемічна логіка та верифікація аргументів: KREDO-LINTER Constitutional Governance & Veto Gate (MCDA 88.2, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/kredo-constitution-veto-gate.git\"",
-    "url": "https://github.com/skupriienko/kredo-constitution-veto-gate"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/kredo-gate.git\"",
+    "url": "https://github.com/skupriienko/kredo-gate"
   },
   {
-    "name": "strategos-sun-tzu-lencioni",
+    "name": "strategos",
     "track": "open-core",
     "cluster": "strategy-triz",
     "lenses": [
@@ -1619,11 +1619,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 88.0,
     "detSharePct": 98,
     "wave": 2,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:06:17Z",
     "featuredRank": 63,
     "stack": [
       "Python 3.11+",
@@ -1632,11 +1632,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Sun Tzu force-concentration & bottleneck terrain allocator, 5-Dysfunctions team interaction & PR-review health scorer, Conway's-Law communication-to-architecture auditor, and asymmetric counter-positioning solver.",
     "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: Strategos Force-Concentration, Lencioni & Lumen Suite (MCDA 88.0, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/strategos-sun-tzu-lencioni.git\"",
-    "url": "https://github.com/skupriienko/strategos-sun-tzu-lencioni"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/strategos.git\"",
+    "url": "https://github.com/skupriienko/strategos"
   },
   {
-    "name": "cicero-flamegraph-advisor",
+    "name": "cicerograph",
     "track": "open-core",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -1649,11 +1649,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 87.9,
     "detSharePct": 96,
     "wave": 6,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:48:07Z",
+    "updatedAt": "2026-12-08T08:58:41Z",
     "featuredRank": 64,
     "stack": [
       "Python 3.11+",
@@ -1663,11 +1663,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Differential folded-stack flamegraph comparator turning CPU/latency regressions into ranked Ciceronian optimization narratives.",
     "summaryUk": "Інструмент аналізу коду та CI-гейт: Cicero Flamegraph Diff & Performance Narrator (MCDA 87.9, 96% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/cicero-flamegraph-advisor.git\"",
-    "url": "https://github.com/skupriienko/cicero-flamegraph-advisor"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/cicerograph.git\"",
+    "url": "https://github.com/skupriienko/cicerograph"
   },
   {
-    "name": "codeorphan-deadcode-apoptosis",
+    "name": "apoptosis",
     "track": "open-core",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -1680,11 +1680,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 87.9,
     "detSharePct": 98,
     "wave": 1,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T08:55:41Z",
     "featuredRank": 65,
     "stack": [
       "Python 3.11+",
@@ -1693,11 +1693,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Cross-module dead AST symbol, zombie CLI flag & unreferenced env-var hunter, Shannon structural architecture drift delta, dormant repo archival tombstoner, and programmed TTL deprecation marker gate.",
     "summaryUk": "Інструмент аналізу коду та CI-гейт: CodeOrphan Dead-AST, Entropy & Apoptosis Gate (MCDA 87.9, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/codeorphan-deadcode-apoptosis.git\"",
-    "url": "https://github.com/skupriienko/codeorphan-deadcode-apoptosis"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/apoptosis.git\"",
+    "url": "https://github.com/skupriienko/apoptosis"
   },
   {
-    "name": "veteran-api-mdd-archeology",
+    "name": "api-archeology",
     "track": "open-core",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -1710,11 +1710,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 87.8,
     "detSharePct": 98,
     "wave": 4,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:02:10Z",
     "featuredRank": 66,
     "stack": [
       "Python 3.11+",
@@ -1723,11 +1723,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Battle-scarred legacy endpoint stability scorer, deprecation sunset header validator & breaking-schema diff guard, Manifesto-Driven Development spec->plan->test->code bijective gate, and cross-language schema parity lock.",
     "summaryUk": "Інструмент аналізу коду та CI-гейт: Veteran-API Stability, MDD Bijection & Polyglot Lock (MCDA 87.8, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/veteran-api-mdd-archeology.git\"",
-    "url": "https://github.com/skupriienko/veteran-api-mdd-archeology"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/api-archeology.git\"",
+    "url": "https://github.com/skupriienko/api-archeology"
   },
   {
-    "name": "cogload-chronos-htop",
+    "name": "cogtop",
     "track": "oss-diamonds",
     "cluster": "cognitive-focus",
     "lenses": [
@@ -1740,11 +1740,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 87.6,
     "detSharePct": 98,
     "wave": 3,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:27:45Z",
+    "updatedAt": "2026-12-08T08:54:42Z",
     "featuredRank": 67,
     "stack": [
       "Python 3.11+",
@@ -1754,11 +1754,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Single-binary Rust TUI/CLI + Python MCP uniting cognitive-load profiling, Stoic dichotomy-of-control intake filtering (Aurelius Filter), FOCUS-3 working-memory cap, emotional stressor circuit breaker, chronotype allocation, and 2-min Zeigarnik start.",
     "summaryUk": "Когнітивне навантаження, фокус і PKM: cogtop: Cognitive Load Profiler, Stoic Gate & Circuit Breaker (MCDA 87.6, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/cogload-chronos-htop.git\"",
-    "url": "https://github.com/skupriienko/cogload-chronos-htop"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/cogtop.git\"",
+    "url": "https://github.com/skupriienko/cogtop"
   },
   {
-    "name": "kintsugi-chaos-neznaiko-resilience",
+    "name": "kintsugi-chaos",
     "track": "oss-diamonds",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -1771,11 +1771,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 87.6,
     "detSharePct": 98,
     "wave": 3,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:01:10Z",
     "featuredRank": 68,
     "stack": [
       "Python 3.11+",
@@ -1784,11 +1784,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Incident post-mortem Golden Seam verifier proving every historical failure maps to an active invariant test, naive-agent workflow chaos tester, and Via-Negativa destructive shell & idempotency linter.",
     "summaryUk": "Інструмент аналізу коду та CI-гейт: Kintsugi Golden-Seam, Neznaiko Chaos & Bash Negativa (MCDA 87.6, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/kintsugi-chaos-neznaiko-resilience.git\"",
-    "url": "https://github.com/skupriienko/kintsugi-chaos-neznaiko-resilience"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/kintsugi-chaos.git\"",
+    "url": "https://github.com/skupriienko/kintsugi-chaos"
   },
   {
-    "name": "meeting-entropy-pulse",
+    "name": "meetpulse",
     "track": "open-core",
     "cluster": "cognitive-focus",
     "lenses": [
@@ -1801,11 +1801,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 87.4,
     "detSharePct": 94,
     "wave": 5,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:48:07Z",
+    "updatedAt": "2026-12-08T09:25:44Z",
     "featuredRank": 69,
     "stack": [
       "Python 3.11+",
@@ -1815,11 +1815,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Computes calendar meeting-entropy burn rate, blind pre-meeting stance dispersion, and async-first agenda readiness gates.",
     "summaryUk": "Когнітивне навантаження, фокус і PKM: Meeting Entropy Burn-Rate & Blind Pre-Meeting Pulse (MCDA 87.4, 94% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/meeting-entropy-pulse.git\"",
-    "url": "https://github.com/skupriienko/meeting-entropy-pulse"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/meetpulse.git\"",
+    "url": "https://github.com/skupriienko/meetpulse"
   },
   {
-    "name": "dialectica-kahneman-solomon",
+    "name": "dialectica",
     "track": "oss-diamonds",
     "cluster": "epistemic-logic",
     "lenses": [
@@ -1832,11 +1832,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 87.4,
     "detSharePct": 98,
     "wave": 2,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:05:53Z",
     "featuredRank": 70,
     "stack": [
       "Python 3.11+",
@@ -1845,11 +1845,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Hegelian Thesis-Antithesis-Synthesis & CBT cognitive distortion deconstructor, System-1 anchoring/framing/sunk-cost text scanner, 3rd-person Illeism self-distancing advisor, and falsifiability criterion compiler.",
     "summaryUk": "Епістемічна логіка та верифікація аргументів: Dialectica, Kahneman Filter & Solomon Mirror (MCDA 87.4, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/dialectica-kahneman-solomon.git\"",
-    "url": "https://github.com/skupriienko/dialectica-kahneman-solomon"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/dialectica.git\"",
+    "url": "https://github.com/skupriienko/dialectica"
   },
   {
-    "name": "mycelium-desirepath-gestalt-graph",
+    "name": "desirepath",
     "track": "oss-diamonds",
     "cluster": "agent-protocols",
     "lenses": [
@@ -1862,11 +1862,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 87.3,
     "detSharePct": 98,
     "wave": 3,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:01:25Z",
     "featuredRank": 71,
     "stack": [
       "Python 3.11+",
@@ -1875,11 +1875,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Slime-mold pheromone-decay multi-path resilient graph router & knowledge link strengthener, CLI/tool-call Desire Paths sequence miner recommending macro shortcuts, and Gestalt missing-component detector.",
     "summaryUk": "Протокол та оркестрація агентів: Mycelium Pheromone Router, Desire-Path & Gestalt Graph (MCDA 87.3, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/mycelium-desirepath-gestalt-graph.git\"",
-    "url": "https://github.com/skupriienko/mycelium-desirepath-gestalt-graph"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/desirepath.git\"",
+    "url": "https://github.com/skupriienko/desirepath"
   },
   {
-    "name": "antifragile-barbell-pascal-ev",
+    "name": "barbell-ev",
     "track": "open-core",
     "cluster": "strategy-triz",
     "lenses": [
@@ -1892,11 +1892,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 87.2,
     "detSharePct": 98,
     "wave": 2,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:06:38Z",
     "featuredRank": 72,
     "stack": [
       "Python 3.11+",
@@ -1905,11 +1905,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Taleb 90/10 barbell capital/time allocator & hormetic stress test, real life-hour opportunity-cost & Pascal expected-value wager gate, loss-aversion milestone escrow verifier, and scarcity constraint solver.",
     "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: Antifragile Barbell, Pascal Clock & Scarcity Solver (MCDA 87.2, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/antifragile-barbell-pascal-ev.git\"",
-    "url": "https://github.com/skupriienko/antifragile-barbell-pascal-ev"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/barbell-ev.git\"",
+    "url": "https://github.com/skupriienko/barbell-ev"
   },
   {
-    "name": "fat-tail-crisis-sim",
+    "name": "fattail-sim",
     "track": "open-core",
     "cluster": "strategy-triz",
     "lenses": [
@@ -1922,11 +1922,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 87.1,
     "detSharePct": 97,
     "wave": 6,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:48:08Z",
+    "updatedAt": "2026-12-08T08:58:27Z",
     "featuredRank": 73,
     "stack": [
       "Python 3.11+",
@@ -1936,11 +1936,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Deterministic Pareto/Cauchy fat-tail stress-test engine and cascading-failure simulator for SRE budgets and portfolio resilience.",
     "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: Fat-Tail Antifragile Crisis & Black-Swan Simulator (MCDA 87.1, 97% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/fat-tail-crisis-sim.git\"",
-    "url": "https://github.com/skupriienko/fat-tail-crisis-sim"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/fattail-sim.git\"",
+    "url": "https://github.com/skupriienko/fattail-sim"
   },
   {
-    "name": "miller-guillotine-paradox-focus",
+    "name": "focusblade",
     "track": "oss-diamonds",
     "cluster": "cognitive-focus",
     "lenses": [
@@ -1953,11 +1953,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 87.1,
     "detSharePct": 98,
     "wave": 3,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:00:53Z",
     "featuredRank": 74,
     "stack": [
       "Python 3.11+",
@@ -1967,11 +1967,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Pure Safe Rust + Python strict 7+/-2 / FOCUS-3 working-memory WIP gate, hard deadline scope-amputation solver, Pareto frontier top-2 reducer, goal-to-spectra optical prism, and Peak-End retrospective scorer.",
     "summaryUk": "Когнітивне навантаження, фокус і PKM: Miller WIP Limiter, Guillotine & Attention Optics Suite (MCDA 87.1, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/miller-guillotine-paradox-focus.git\"",
-    "url": "https://github.com/skupriienko/miller-guillotine-paradox-focus"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/focusblade.git\"",
+    "url": "https://github.com/skupriienko/focusblade"
   },
   {
-    "name": "prometheus-doppelganger-stylometry",
+    "name": "stylometry",
     "track": "oss-diamonds",
     "cluster": "rhetoric-nlp",
     "lenses": [
@@ -1984,11 +1984,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 87.0,
     "detSharePct": 98,
     "wave": 4,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:04:33Z",
     "featuredRank": 75,
     "stack": [
       "Python 3.11+",
@@ -1997,11 +1997,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Authorial stylometric fingerprint (sentence-length variance, function-word n-grams, lexical richness & AI-slop divergence verifier), 2nd/3rd-order consequence foresight tree builder, and corporate-jargon purifier.",
     "summaryUk": "Риторика, NLP та лінгвістичний аналіз: Prometheus Foresight & Digital Doppelganger Stylometry (MCDA 87.0, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/prometheus-doppelganger-stylometry.git\"",
-    "url": "https://github.com/skupriienko/prometheus-doppelganger-stylometry"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/stylometry.git\"",
+    "url": "https://github.com/skupriienko/stylometry"
   },
   {
-    "name": "praemissa-kuleshov-logos-graph",
+    "name": "praemissa",
     "track": "open-core",
     "cluster": "epistemic-logic",
     "lenses": [
@@ -2014,11 +2014,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 86.9,
     "detSharePct": 98,
     "wave": 2,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:06:05Z",
     "featuredRank": 76,
     "stack": [
       "Python 3.11+",
@@ -2027,8 +2027,8 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Assumption-backed project task DAG with automatic invalidation cascade, Kuleshov rhetorical montage transition analyzer, cross-paragraph contradiction detector, and enthymeme hidden-premise extractor.",
     "summaryUk": "Епістемічна логіка та верифікація аргументів: Praemissa Assumption DAG, Kuleshov Montage & Logos Linter (MCDA 86.9, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/praemissa-kuleshov-logos-graph.git\"",
-    "url": "https://github.com/skupriienko/praemissa-kuleshov-logos-graph"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/praemissa.git\"",
+    "url": "https://github.com/skupriienko/praemissa"
   },
   {
     "name": "habitops-diff",
@@ -2044,11 +2044,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 86.8,
     "detSharePct": 99,
     "wave": 4,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:31:27Z",
+    "updatedAt": "2026-12-08T08:54:42Z",
     "featuredRank": 77,
     "stack": [
       "Python 3.11+",
@@ -2062,7 +2062,7 @@ export const CURATED_REPOS = Object.freeze(
     "url": "https://github.com/skupriienko/habitops-diff"
   },
   {
-    "name": "hyle-historia-commit-rhetor",
+    "name": "commit-rhetor",
     "track": "oss-diamonds",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -2075,11 +2075,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 86.8,
     "detSharePct": 98,
     "wave": 1,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T08:57:28Z",
     "featuredRank": 78,
     "stack": [
       "Python 3.11+",
@@ -2088,11 +2088,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Matter-vs-form ceremonial boilerplate-to-essence AST ratio linter, causal architectural narrative changelog synthesizer, commit/ADR rationale triad linter, and fail-fast CI stage cost ordering solver.",
     "summaryUk": "Інструмент аналізу коду та CI-гейт: Hyle AST Boilerplate, Historia Changelog & Commit Rhetor (MCDA 86.8, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/hyle-historia-commit-rhetor.git\"",
-    "url": "https://github.com/skupriienko/hyle-historia-commit-rhetor"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/commit-rhetor.git\"",
+    "url": "https://github.com/skupriienko/commit-rhetor"
   },
   {
-    "name": "chronos-ultradian-metabolic-scheduler",
+    "name": "ultradian",
     "track": "oss-diamonds",
     "cluster": "cognitive-focus",
     "lenses": [
@@ -2105,11 +2105,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 86.7,
     "detSharePct": 98,
     "wave": 3,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:07:51Z",
     "featuredRank": 79,
     "stack": [
       "Python 3.11+",
@@ -2119,11 +2119,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Pure Safe Rust + Python chronotype peak/trough task-type matcher, cognitive ATP budget & 90/20 ultradian block packer, progressive stress-recovery calibrator, burnout homeostasis controller, and circadian defect-risk scorer.",
     "summaryUk": "Когнітивне навантаження, фокус і PKM: Chronos Ultradian, Metabolic ATP & Hormesis Scheduler (MCDA 86.7, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/chronos-ultradian-metabolic-scheduler.git\"",
-    "url": "https://github.com/skupriienko/chronos-ultradian-metabolic-scheduler"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/ultradian.git\"",
+    "url": "https://github.com/skupriienko/ultradian"
   },
   {
-    "name": "aurelius-stoic-gate",
+    "name": "stoic-gate",
     "track": "oss-diamonds",
     "cluster": "cognitive-focus",
     "lenses": [
@@ -2136,11 +2136,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 86.6,
     "detSharePct": 97,
     "wave": 6,
-    "version": "v1.0.0",
-    "license": "Apache-2.0",
+    "version": "v1.0.1",
+    "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:48:08Z",
+    "updatedAt": "2026-12-08T08:55:10Z",
     "featuredRank": 80,
     "stack": [
       "Python 3.11+",
@@ -2150,11 +2150,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Deterministic Stoic dichotomy-of-control intake classifier separating controllable actions from external noise with emotional stressor circuit breakers.",
     "summaryUk": "Когнітивне навантаження, фокус і PKM: Aurelius Dichotomy-of-Control & Stressor Circuit Breaker (MCDA 86.6, 97% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/aurelius-stoic-gate.git\"",
-    "url": "https://github.com/skupriienko/aurelius-stoic-gate"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/stoic-gate.git\"",
+    "url": "https://github.com/skupriienko/stoic-gate"
   },
   {
-    "name": "neural-intent-dere-codec",
+    "name": "intentcodec",
     "track": "oss-diamonds",
     "cluster": "epistemic-logic",
     "lenses": [
@@ -2167,11 +2167,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 86.6,
     "detSharePct": 98,
     "wave": 4,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:01:58Z",
     "featuredRank": 81,
     "stack": [
       "Python 3.11+",
@@ -2180,11 +2180,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Compact Fillmore case-grammar semantic-frame codec compressing natural-language agent directives into unambiguous typed slots, plus de re vs de dicto entity/URI binding verifier preventing hallucinated ID substitution.",
     "summaryUk": "Епістемічна логіка та верифікація аргументів: Neural Intent Case-Grammar & De-Re Binding Codec (MCDA 86.6, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/neural-intent-dere-codec.git\"",
-    "url": "https://github.com/skupriienko/neural-intent-dere-codec"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/intentcodec.git\"",
+    "url": "https://github.com/skupriienko/intentcodec"
   },
   {
-    "name": "echo-inverse-luhmann-shoshin",
+    "name": "zettellink",
     "track": "oss-diamonds",
     "cluster": "epistemic-logic",
     "lenses": [
@@ -2197,11 +2197,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 86.5,
     "detSharePct": 98,
     "wave": 2,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:06:59Z",
     "featuredRank": 82,
     "stack": [
       "Python 3.11+",
@@ -2210,11 +2210,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Steelman counter-hypothesis & disconfirming query builder, 2nd-order observation blind-spot & isolated-note detector across Zettelkasten/OKF vaults, prior-free anomaly scanner, and coupling drift monitor.",
     "summaryUk": "Епістемічна логіка та верифікація аргументів: Echo Chamber Inverse, Luhmann Mirror & Shoshin Scanner (MCDA 86.5, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/echo-inverse-luhmann-shoshin.git\"",
-    "url": "https://github.com/skupriienko/echo-inverse-luhmann-shoshin"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/zettellink.git\"",
+    "url": "https://github.com/skupriienko/zettellink"
   },
   {
-    "name": "stigmergy-immunoreactive-guard",
+    "name": "stigmergy-guard",
     "track": "open-core",
     "cluster": "agent-protocols",
     "lenses": [
@@ -2227,11 +2227,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 86.4,
     "detSharePct": 96,
     "wave": 4,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:32:12Z",
+    "updatedAt": "2026-12-08T08:54:42Z",
     "featuredRank": 83,
     "stack": [
       "Python 3.11+",
@@ -2241,11 +2241,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "SRE & multi-agent runtime guard detecting silent deadlocks via stigmergic trace decay, negative-selection immune whitelisting of Self API/MCP payloads, programmed TTL apoptosis for stale flags/tokens, Via-Negativa shell traps, and flamegraph diffs.",
     "summaryUk": "Протокол та оркестрація агентів: Stigmergy Deadlock Watchdog, Flamegraph Narrator & API Guard (MCDA 86.4, 96% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/stigmergy-immunoreactive-guard.git\"",
-    "url": "https://github.com/skupriienko/stigmergy-immunoreactive-guard"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/stigmergy-guard.git\"",
+    "url": "https://github.com/skupriienko/stigmergy-guard"
   },
   {
-    "name": "quantum-hypothesis-state-bisector",
+    "name": "hypobisect",
     "track": "oss-diamonds",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -2258,11 +2258,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 86.4,
     "detSharePct": 98,
     "wave": 3,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:01:18Z",
     "featuredRank": 84,
     "stack": [
       "Python 3.11+",
@@ -2271,11 +2271,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Parallel hypothesis state-superposition evaluator, logarithmic invariant divergence bisector, and hidden cyclomatic/dataflow contour complexity radar.",
     "summaryUk": "Інструмент аналізу коду та CI-гейт: Quantum Hypothesis State-Bisector & Contour Radar (MCDA 86.4, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/quantum-hypothesis-state-bisector.git\"",
-    "url": "https://github.com/skupriienko/quantum-hypothesis-state-bisector"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/hypobisect.git\"",
+    "url": "https://github.com/skupriienko/hypobisect"
   },
   {
-    "name": "agudeza-bisociation-engine",
+    "name": "agudeza",
     "track": "oss-diamonds",
     "cluster": "strategy-triz",
     "lenses": [
@@ -2288,11 +2288,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 86.2,
     "detSharePct": 95,
     "wave": 6,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:48:08Z",
+    "updatedAt": "2026-12-08T08:58:39Z",
     "featuredRank": 85,
     "stack": [
       "Python 3.11+",
@@ -2302,11 +2302,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Koestler bisociation and Baltasar Gracian Agudeza engine colliding orthogonal domains across knowledge graphs to surface non-obvious syntheses.",
     "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: Agudeza Distant-Concept Bisociation & Collision Engine (MCDA 86.2, 95% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/agudeza-bisociation-engine.git\"",
-    "url": "https://github.com/skupriienko/agudeza-bisociation-engine"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/agudeza.git\"",
+    "url": "https://github.com/skupriienko/agudeza"
   },
   {
-    "name": "spotcom-tacit-skill-marketplace",
+    "name": "tacitmarket",
     "track": "open-core",
     "cluster": "strategy-triz",
     "lenses": [
@@ -2319,11 +2319,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 86.2,
     "detSharePct": 98,
     "wave": 4,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:04:20Z",
     "featuredRank": 86,
     "stack": [
       "Python 3.11+",
@@ -2332,11 +2332,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Veteran-to-operator tacit-competency & crisis-playbook matching engine paired with SKILL.md security/token-budget/frontmatter scorer, capability-vector indexer, and duplicate detector.",
     "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: SpotCom Tacit-Skill Transfer & Marketplace Linter (MCDA 86.2, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/spotcom-tacit-skill-marketplace.git\"",
-    "url": "https://github.com/skupriienko/spotcom-tacit-skill-marketplace"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/tacitmarket.git\"",
+    "url": "https://github.com/skupriienko/tacitmarket"
   },
   {
-    "name": "pals-protege-mnemosyne-pacer",
+    "name": "mnemosyne",
     "track": "open-core",
     "cluster": "cognitive-focus",
     "lenses": [
@@ -2349,11 +2349,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 86.1,
     "detSharePct": 98,
     "wave": 3,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:08:17Z",
     "featuredRank": 87,
     "stack": [
       "Python 3.11+",
@@ -2362,11 +2362,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Personalized skill-DAG curriculum synthesizer, Protege-Effect Feynman explanation completeness evaluator, Cloze active-recall generator, ZPD difficulty PID controller, and chat/ADR FSRS retention scheduler.",
     "summaryUk": "Когнітивне навантаження, фокус і PKM: PALS Skill-DAG, Protege-Effect & Mnemosyne FSRS Pacer (MCDA 86.1, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/pals-protege-mnemosyne-pacer.git\"",
-    "url": "https://github.com/skupriienko/pals-protege-mnemosyne-pacer"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/mnemosyne.git\"",
+    "url": "https://github.com/skupriienko/mnemosyne"
   },
   {
-    "name": "blue-ocean-org-radar",
+    "name": "oceanradar",
     "track": "open-core",
     "cluster": "strategy-triz",
     "lenses": [
@@ -2379,11 +2379,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 86.0,
     "detSharePct": 95,
     "wave": 4,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:48:07Z",
+    "updatedAt": "2026-12-08T08:54:43Z",
     "featuredRank": 88,
     "stack": [
       "Python 3.11+",
@@ -2393,11 +2393,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Quantitative Blue-Ocean ERRC feature-overlap & Red-Ocean scanner, Shoshin anti-summarizer surfacing 1% negative outliers erased by LLM averages, Roche-limit org split calculator, blind pre-meeting dispersion pulse, and Rust fat-tail crisis simulator.",
     "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: Blue Ocean ERRC Navigator, Shoshin Outlier & Crisis Simulator (MCDA 86.0, 95% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/blue-ocean-org-radar.git\"",
-    "url": "https://github.com/skupriienko/blue-ocean-org-radar"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/oceanradar.git\"",
+    "url": "https://github.com/skupriienko/oceanradar"
   },
   {
-    "name": "zeigarnik-phoenix-scent-ignite",
+    "name": "zeigarnik",
     "track": "oss-diamonds",
     "cluster": "cognitive-focus",
     "lenses": [
@@ -2410,11 +2410,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 86.0,
     "detSharePct": 98,
     "wave": 3,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:09:52Z",
     "featuredRank": 89,
     "stack": [
       "Python 3.11+",
@@ -2423,11 +2423,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Zeigarnik open-loop 2-minute frictionless starter, Arrhenius activation-energy barrier decomposer, abandoned-idea & stashed-branch salvage scorer, cognitive breadcrumb snapshotter, and shutdown offload externalizer.",
     "summaryUk": "Когнітивне навантаження, фокус і PKM: Zeigarnik Inertia, Phoenix Salvage & Scent Trail Engine (MCDA 86.0, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/zeigarnik-phoenix-scent-ignite.git\"",
-    "url": "https://github.com/skupriienko/zeigarnik-phoenix-scent-ignite"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/zeigarnik.git\"",
+    "url": "https://github.com/skupriienko/zeigarnik"
   },
   {
-    "name": "entelechy-imago-arete-compass",
+    "name": "entelechy",
     "track": "oss-diamonds",
     "cluster": "cognitive-focus",
     "lenses": [
@@ -2440,11 +2440,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 85.9,
     "detSharePct": 98,
     "wave": 2,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:06:49Z",
     "featuredRank": 90,
     "stack": [
       "Python 3.11+",
@@ -2453,11 +2453,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Personal Atlas of Principles compiler & values-aligned decision scorer, declared priorities vs calendar/git-log behavior drift auditor, Aristotelian virtue micro-choice ledger, and North-Star milestone graph.",
     "summaryUk": "Когнітивне навантаження, фокус і PKM: Entelechy Principles Atlas, Imago Drift & Arete Compass (MCDA 85.9, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/entelechy-imago-arete-compass.git\"",
-    "url": "https://github.com/skupriienko/entelechy-imago-arete-compass"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/entelechy.git\"",
+    "url": "https://github.com/skupriienko/entelechy"
   },
   {
-    "name": "tetralemma-sunkcost-gate",
+    "name": "tetralemma",
     "track": "oss-diamonds",
     "cluster": "epistemic-logic",
     "lenses": [
@@ -2470,11 +2470,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 85.8,
     "detSharePct": 96,
     "wave": 7,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:48:08Z",
+    "updatedAt": "2026-12-08T09:00:35Z",
     "featuredRank": 91,
     "stack": [
       "Python 3.11+",
@@ -2484,11 +2484,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Catuskoti 4-quadrant tetralemma reframer and zero-based sunk-cost eviction gate for projects, features, and commitments.",
     "summaryUk": "Епістемічна логіка та верифікація аргументів: Tetralemma 4-Quadrant & Sunk-Cost Eviction Gate (MCDA 85.8, 96% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/tetralemma-sunkcost-gate.git\"",
-    "url": "https://github.com/skupriienko/tetralemma-sunkcost-gate"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/tetralemma.git\"",
+    "url": "https://github.com/skupriienko/tetralemma"
   },
   {
-    "name": "sq3r-sapir-gardenpath-syntax",
+    "name": "gardenpath",
     "track": "oss-diamonds",
     "cluster": "rhetoric-nlp",
     "lenses": [
@@ -2501,11 +2501,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 85.8,
     "detSharePct": 98,
     "wave": 3,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:01:02Z",
     "featuredRank": 92,
     "stack": [
       "Python 3.11+",
@@ -2514,11 +2514,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "SQ3R structural pre-reading map & question extractor, Sapir-Whorf agency/precision lexical frame analyzer, Garden-Path syntactic ambiguity detector, and isomorphic mental-model analogy generator.",
     "summaryUk": "Риторика, NLP та лінгвістичний аналіз: SQ3R Map, Sapir-Whorf Lexicon & Garden-Path Syntax Linter (MCDA 85.8, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/sq3r-sapir-gardenpath-syntax.git\"",
-    "url": "https://github.com/skupriienko/sq3r-sapir-gardenpath-syntax"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/gardenpath.git\"",
+    "url": "https://github.com/skupriienko/gardenpath"
   },
   {
-    "name": "kairos-gracian-strategem-oracle",
+    "name": "kairos-oracle",
     "track": "open-core",
     "cluster": "strategy-triz",
     "lenses": [
@@ -2531,11 +2531,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 85.7,
     "detSharePct": 98,
     "wave": 4,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:01:41Z",
     "featuredRank": 93,
     "stack": [
       "Python 3.11+",
@@ -2544,11 +2544,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Opportune-window & irreversibility timing simulator paired with structured 300-maxim Balthasar Gracian, Sun Tzu & Machiavelli situational decision matrix CLI/MCP.",
     "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: Kairos Opportune-Window & Gracian Decision Matrix (MCDA 85.7, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/kairos-gracian-strategem-oracle.git\"",
-    "url": "https://github.com/skupriienko/kairos-gracian-strategem-oracle"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/kairos-oracle.git\"",
+    "url": "https://github.com/skupriienko/kairos-oracle"
   },
   {
-    "name": "bwi-shadow-dialectic-cards",
+    "name": "shadowcards",
     "track": "open-core",
     "cluster": "epistemic-logic",
     "lenses": [
@@ -2561,11 +2561,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 85.6,
     "detSharePct": 98,
     "wave": 2,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:06:28Z",
     "featuredRank": 94,
     "stack": [
       "Python 3.11+",
@@ -2574,11 +2574,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Consolidated BWI Card Decks engine: adversarial Jungian shadow-assumption challenger, structured card-collision synthesis, controlled stochastic perturbation draw, and stakeholder role-inversion deck.",
     "summaryUk": "Епістемічна логіка та верифікація аргументів: BWI Shadow Twin, Dialectical & Perspective Card Decks (MCDA 85.6, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/bwi-shadow-dialectic-cards.git\"",
-    "url": "https://github.com/skupriienko/bwi-shadow-dialectic-cards"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/shadowcards.git\"",
+    "url": "https://github.com/skupriienko/shadowcards"
   },
   {
-    "name": "life-entropy-fractal-plasticity",
+    "name": "neuroflux",
     "track": "oss-diamonds",
     "cluster": "cognitive-focus",
     "lenses": [
@@ -2591,11 +2591,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 85.5,
     "detSharePct": 98,
     "wave": 3,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:09:24Z",
     "featuredRank": 95,
     "stack": [
       "Python 3.11+",
@@ -2605,11 +2605,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Pure Safe Rust + Python Shannon/Boltzmann multi-domain disorder & neglect alerts, self-similar micro/meso/macro habit tree, deliberate-practice myelination curve detector, and Kaizen-Orbit review scheduler.",
     "summaryUk": "Когнітивне навантаження, фокус і PKM: Life Entropy Monitor, Fractal Habit & Neuroplasticity Suite (MCDA 85.5, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/life-entropy-fractal-plasticity.git\"",
-    "url": "https://github.com/skupriienko/life-entropy-fractal-plasticity"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/neuroflux.git\"",
+    "url": "https://github.com/skupriienko/neuroflux"
   },
   {
-    "name": "dehabit-scarcity-focus-firewall",
+    "name": "focuswall",
     "track": "oss-diamonds",
     "cluster": "cognitive-focus",
     "lenses": [
@@ -2622,11 +2622,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 85.4,
     "detSharePct": 98,
     "wave": 4,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:04:27Z",
     "featuredRank": 96,
     "stack": [
       "Python 3.11+",
@@ -2635,11 +2635,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Zen dopamine-loop breaker with declarative distraction-domain blocklist, hosts/DNS-zone policy generator & context-switch cooldown timer, plus deterministic bidirectional Markdown vault & frontmatter hash synchronizer.",
     "summaryUk": "Когнітивне навантаження, фокус і PKM: De-Habit Attention Firewall & PKM Vault Syncer (MCDA 85.4, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/dehabit-scarcity-focus-firewall.git\"",
-    "url": "https://github.com/skupriienko/dehabit-scarcity-focus-firewall"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/focuswall.git\"",
+    "url": "https://github.com/skupriienko/focuswall"
   },
   {
-    "name": "bwi-council-compass-alchemy",
+    "name": "bwi-council",
     "track": "open-core",
     "cluster": "cognitive-focus",
     "lenses": [
@@ -2652,11 +2652,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 85.3,
     "detSharePct": 98,
     "wave": 4,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0 / Commercial",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:01:33Z",
     "featuredRank": 97,
     "stack": [
       "Python 3.11+",
@@ -2665,11 +2665,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Consolidated BWI Card Decks Part 2: multi-archetype internal boardroom debate simulator, trade-off cardinal vector resolver, hero/obstacle story-arc transformer, geodesic path finder, and combinatorial card spark.",
     "summaryUk": "Когнітивне навантаження, фокус і PKM: Inner Council, Values Compass & Narrative Alchemy Decks (MCDA 85.3, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/bwi-council-compass-alchemy.git\"",
-    "url": "https://github.com/skupriienko/bwi-council-compass-alchemy"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/bwi-council.git\"",
+    "url": "https://github.com/skupriienko/bwi-council"
   },
   {
-    "name": "aporia-competency-dag",
+    "name": "aporia",
     "track": "oss-diamonds",
     "cluster": "cognitive-focus",
     "lenses": [
@@ -2682,11 +2682,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 85.2,
     "detSharePct": 96,
     "wave": 7,
-    "version": "v1.0.0",
-    "license": "Apache-2.0",
+    "version": "v1.0.1",
+    "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:48:08Z",
+    "updatedAt": "2026-12-08T08:54:59Z",
     "featuredRank": 98,
     "stack": [
       "Python 3.11+",
@@ -2696,11 +2696,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Models skill and competency prerequisites as a DAG, pinpointing Socratic aporia gaps and computing minimal learning paths.",
     "summaryUk": "Когнітивне навантаження, фокус і PKM: Aporia Competency DAG & Socratic Prerequisite Gate (MCDA 85.2, 96% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/aporia-competency-dag.git\"",
-    "url": "https://github.com/skupriienko/aporia-competency-dag"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/aporia.git\"",
+    "url": "https://github.com/skupriienko/aporia"
   },
   {
-    "name": "symbiotic-clinical-protocol-qa",
+    "name": "clinproto-qa",
     "track": "oss-diamonds",
     "cluster": "appsec-supply",
     "lenses": [
@@ -2713,11 +2713,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 85.1,
     "detSharePct": 98,
     "wave": 4,
-    "version": "v1.0.0",
+    "version": "v0.1.1",
     "license": "Apache-2.0",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:04:39Z",
     "featuredRank": 99,
     "stack": [
       "Python 3.11+",
@@ -2726,11 +2726,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Strictly non-diagnostic software-QA rule-table verifier for HL7 FHIR PlanDefinition/DetectedIssue contraindication matrices, dosage range boundary checks, and longitudinal recovery milestone FSM consistency.",
     "summaryUk": "Гейт безпеки AppSec і ланцюга постачання: Symbiotic Non-Diagnostic Protocol & Milestone QA Gate (MCDA 85.1, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/symbiotic-clinical-protocol-qa.git\"",
-    "url": "https://github.com/skupriienko/symbiotic-clinical-protocol-qa"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/clinproto-qa.git\"",
+    "url": "https://github.com/skupriienko/clinproto-qa"
   },
   {
-    "name": "mirror-emotions-eq-weather",
+    "name": "eqmirror",
     "track": "open-core",
     "cluster": "rhetoric-nlp",
     "lenses": [
@@ -2743,11 +2743,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 84.9,
     "detSharePct": 98,
     "wave": 3,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T15:45:49Z",
+    "updatedAt": "2026-12-08T09:08:48Z",
     "featuredRank": 100,
     "stack": [
       "Python 3.11+",
@@ -2756,11 +2756,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "2-4 player conflict-deescalation & NVC card state machine, continuous valence-arousal wave fronts & barometric stress drop monitor, and Communication Accommodation Theory convergence meter.",
     "summaryUk": "Риторика, NLP та лінгвістичний аналіз: Mirror of Emotions NVC & Emotional Weather Station (MCDA 84.9, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/mirror-emotions-eq-weather.git\"",
-    "url": "https://github.com/skupriienko/mirror-emotions-eq-weather"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/eqmirror.git\"",
+    "url": "https://github.com/skupriienko/eqmirror"
   },
   {
-    "name": "curator-bm25-sieve",
+    "name": "bm25-sieve",
     "track": "oss-diamonds",
     "cluster": "rhetoric-nlp",
     "lenses": [
@@ -2773,11 +2773,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 84.8,
     "detSharePct": 98,
     "wave": 7,
-    "version": "v1.0.0",
-    "license": "Apache-2.0",
+    "version": "v1.0.1",
+    "license": "MIT",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T13:48:08Z",
+    "updatedAt": "2026-12-08T08:54:14Z",
     "featuredRank": 101,
     "stack": [
       "Python 3.11+",
@@ -2787,11 +2787,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Zero-LLM Pure Safe Rust BM25 + Jaccard/MinHash information sieve filtering redundant feeds, notes, and duplicate research artifacts.",
     "summaryUk": "Риторика, NLP та лінгвістичний аналіз: Curator BM25 Information Sieve & Signal Deduplicator (MCDA 84.8, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/curator-bm25-sieve.git\"",
-    "url": "https://github.com/skupriienko/curator-bm25-sieve"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/bm25-sieve.git\"",
+    "url": "https://github.com/skupriienko/bm25-sieve"
   },
   {
-    "name": "cra-csaf-openvex-linter",
+    "name": "openvex-gate",
     "track": "open-core",
     "cluster": "appsec-supply",
     "lenses": [
@@ -2806,11 +2806,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 92.0,
     "detSharePct": 100,
     "wave": 8,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 (<200 Free)",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T17:40:00Z",
+    "updatedAt": "2026-12-08T09:07:58Z",
     "featuredRank": 102,
     "stack": [
       "Python 3.11+",
@@ -2822,11 +2822,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Zero-dependency EU CRA (Regulation (EU) 2024/2847) CSAF 2.0, OpenVEX v0.2.0, CycloneDX/SPDX SBOM, live ENISA EUVD matching & 24h Art. 14 SRP pre-filled bundle linter.",
     "summaryUk": "Детермінований CI/CD-лінтер EU CRA (CSAF 2.0, OpenVEX v0.2.0, CycloneDX/SPDX SBOM, ENISA EUVD та 24h Art. 14 SRP бандл, MCDA 92.0, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/cra-csaf-openvex-linter.git\"",
-    "url": "https://github.com/skupriienko/cra-csaf-openvex-linter"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/openvex-gate.git\"",
+    "url": "https://github.com/skupriienko/openvex-gate"
   },
   {
-    "name": "pci-643-script-sentinel",
+    "name": "pciscript-guard",
     "track": "open-core",
     "cluster": "appsec-supply",
     "lenses": [
@@ -2841,11 +2841,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 91.0,
     "detSharePct": 100,
     "wave": 8,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 (<200 Free)",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T17:40:00Z",
+    "updatedAt": "2026-12-08T08:21:09Z",
     "featuredRank": 103,
     "stack": [
       "Python 3.11+",
@@ -2856,11 +2856,11 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Automated PCI DSS 4.0.1 6.4.3 & 11.6.1 payment-page script authorization, SRI/CSP header integrity & tamper-evident QSA inventory ledger sentinel.",
     "summaryUk": "Автоматизований вартовий PCI DSS 4.0.1 6.4.3 і 11.6.1 для авторизації скриптів оплати, перевірки SRI/CSP та незмінного реєстру QSA (MCDA 91.0, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/pci-643-script-sentinel.git\"",
-    "url": "https://github.com/skupriienko/pci-643-script-sentinel"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/pciscript-guard.git\"",
+    "url": "https://github.com/skupriienko/pciscript-guard"
   },
   {
-    "name": "wbcsd-pact-v3-pcf-gate",
+    "name": "pact-pcf",
     "track": "open-core",
     "cluster": "code-ci-gates",
     "lenses": [
@@ -2874,11 +2874,11 @@ export const CURATED_REPOS = Object.freeze(
     "mcda": 93.0,
     "detSharePct": 100,
     "wave": 8,
-    "version": "v1.0.0",
+    "version": "v1.0.1",
     "license": "Apache-2.0 (<200 Free)",
     "stars": 0,
     "forks": 0,
-    "updatedAt": "2026-12-07T17:40:00Z",
+    "updatedAt": "2026-12-08T08:26:47Z",
     "featuredRank": 104,
     "stack": [
       "Python 3.11+",
@@ -2889,8 +2889,929 @@ export const CURATED_REPOS = Object.freeze(
     ],
     "summary": "Deterministic WBCSD PACT v3.0.0 Product Carbon Footprint JSON Schema, Decimal biogenic/fossil mass-balance & OpenAPI OIDC/DataEvents pre-flight gate.",
     "summaryUk": "Детермінований pre-flight гейт WBCSD PACT v3.0.0 для ProductFootprint JSON, Decimal-балансу викидів та OpenAPI OIDC/DataEvents (MCDA 93.0, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/wbcsd-pact-v3-pcf-gate.git\"",
-    "url": "https://github.com/skupriienko/wbcsd-pact-v3-pcf-gate"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/pact-pcf.git\"",
+    "url": "https://github.com/skupriienko/pact-pcf"
+  },
+  {
+    "name": "wh347-guard",
+    "track": "open-core",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "appsec-finops",
+      "code-ci-gates"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v0.1.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T08:43:18Z",
+    "featuredRank": 105,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Stop US DOL WH-347 certified payroll rejections and Davis-Bacon back-wage penalties before submission: prevailing wage, fringe benefit credit, CWHSSA overtime, and apprentice ratio guard.",
+    "summaryUk": "Зупиняє відхилення сертифікованої звітності US DOL WH-347 та штрафи Davis-Bacon: детермінована перевірка ставок, надурочних, учнівських квот і XML/PDF-атестації до подання.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/wh347-guard.git\"",
+    "url": "https://github.com/skupriienko/wh347-guard"
+  },
+  {
+    "name": "vies-vault",
+    "track": "open-core",
+    "cluster": "appsec-supply",
+    "lenses": [
+      "all",
+      "appsec-finops",
+      "appsec-supply"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v0.1.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T08:18:12Z",
+    "featuredRank": 106,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Stop VAT audit clawbacks on zero-rated EU B2B invoices: deterministic VIES receipt verification, fuzzy trader-address matching, and tamper-evident WORM audit vault.",
+    "summaryUk": "Захищає від донарахувань ПДВ за нульовою ставкою ЄС B2B: детермінована фіксація квитанцій VIES, перевірка VAT-номерів та незмінний аудит-слід перед перевіркою.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/vies-vault.git\"",
+    "url": "https://github.com/skupriienko/vies-vault"
+  },
+  {
+    "name": "verifactu-gate",
+    "track": "open-core",
+    "cluster": "appsec-supply",
+    "lenses": [
+      "all",
+      "appsec-finops",
+      "appsec-supply",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v0.1.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T08:49:44Z",
+    "featuredRank": 107,
+    "stack": [
+      "Python 3.11+",
+      "Pure Safe Rust",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Prevent Spain AEAT Veri*factu rejections and broken invoice hash chains—deterministic Alta/Anulacion SHA-256 Huella, NIF/CIF/NIE, and QR XML gate.",
+    "summaryUk": "Запобігає відхиленням іспанської AEAT Veri*factu та розривам хеш-ланцюгів інвойсів: детермінована валідація XML Alta/Anulacion, SHA-256 ланцюга та QR-пейлоаду.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/verifactu-gate.git\"",
+    "url": "https://github.com/skupriienko/verifactu-gate"
+  },
+  {
+    "name": "ooxml-scrub",
+    "track": "open-core",
+    "cluster": "appsec-supply",
+    "lenses": [
+      "all",
+      "appsec-supply",
+      "appsec-finops",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v1.0.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T08:49:44Z",
+    "featuredRank": 108,
+    "stack": [
+      "Python 3.11+",
+      "Pure Safe Rust",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Stop hidden Excel sheets, tracked Word changes, speaker notes, and author metadata from leaking into Virtual Data Rooms—deterministic ECMA-376 / ISO-29500 OOXML sanitizer.",
+    "summaryUk": "Блокує витік прихованих аркушів Excel, правок Word, нотаток доповідача та метаданих автора перед VDR-угодами: детермінована санітизація OOXML із криптографічним чеком.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/ooxml-scrub.git\"",
+    "url": "https://github.com/skupriienko/ooxml-scrub"
+  },
+  {
+    "name": "mismo-gate",
+    "track": "open-core",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "appsec-finops"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v0.1.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T08:49:43Z",
+    "featuredRank": 109,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Reject bad Fannie Mae / Freddie Mac UAD 3.6 & UCD MISMO v3.6 appraisal XML before GSE submission—deterministic C1-C6/Q1-Q6, comp adjustment, and cardinality gate.",
+    "summaryUk": "Відсіює помилкові XML-звіти оцінки нерухомості Fannie Mae / Freddie Mac UAD 3.6 та UCD MISMO v3.6 до подання в GSE: строга перевірка бізнес-правил, геометрії та XSD.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/mismo-gate.git\"",
+    "url": "https://github.com/skupriienko/mismo-gate"
+  },
+  {
+    "name": "eforms-gate",
+    "track": "open-core",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "appsec-finops"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v0.1.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T08:51:33Z",
+    "featuredRank": 110,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Stop EU TED eForms UBL 2.3 notices from failing portal submission over missing BT-fields, bad CPV check digits, or invalid NUTS codes — zero-dependency Schematron gate.",
+    "summaryUk": "Зупиняє відхилення закупівельних повідомлень EU TED eForms UBL 2.3 через відсутні BT-поля чи правила Schematron до публікації на порталі.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/eforms-gate.git\"",
+    "url": "https://github.com/skupriienko/eforms-gate"
+  },
+  {
+    "name": "subproc-sync",
+    "track": "open-core",
+    "cluster": "appsec-supply",
+    "lenses": [
+      "all",
+      "appsec-supply",
+      "appsec-finops"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v0.1.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T08:34:20Z",
+    "featuredRank": 111,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Catch undeclared shadow subprocessors in Terraform/OpenTofu plans before deploy — GDPR Art. 28 DPA notice-window timer and Trust-Center diff sync.",
+    "summaryUk": "Виявляє незадекларованих тіньових субпроцесорів у планах Terraform/OpenTofu до деплою — автоматична звірка реєстру GDPR ст. 28 із IaC-графом.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/subproc-sync.git\"",
+    "url": "https://github.com/skupriienko/subproc-sync"
+  },
+  {
+    "name": "peppol-guard",
+    "track": "open-core",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "appsec-finops",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v0.1.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T08:50:40Z",
+    "featuredRank": 112,
+    "stack": [
+      "Python 3.11+",
+      "Pure Safe Rust",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Stop failing Peppol, EN 16931, and LHDN MyInvois gateways on silent XML/VAT/IBAN errors: deterministic UBL 2.1 & CII compliance guard with Safe Rust parity core and MCP server",
+    "summaryUk": "Усуває тихі відмови шлюзів Peppol BIS 3.0, EN 16931 та LHDN MyInvois через помилки XML/VAT/IBAN: детермінована перевірка сум, кодів податків і Schematron.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/peppol-guard.git\"",
+    "url": "https://github.com/skupriienko/peppol-guard"
+  },
+  {
+    "name": "ksef-gate",
+    "track": "open-core",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "appsec-finops"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v1.0.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T08:19:20Z",
+    "featuredRank": 113,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Stop Polish KSeF 2.0 FA(3) e-invoice rejections before submission — zero-dependency XML schema, NIP mod-11, P_13..P_15 VAT arithmetic, and Offline24 QR gate",
+    "summaryUk": "Зупиняє відхилення польських е-інвойсів KSeF 2.0 FA(3) до відправки: валідація XML-схеми без зовнішніх залежностей, NIP/PESEL та податкових підсумків.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/ksef-gate.git\"",
+    "url": "https://github.com/skupriienko/ksef-gate"
+  },
+  {
+    "name": "cbpr-gate",
+    "track": "open-core",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "appsec-finops"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v1.0.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T09:09:59Z",
+    "featuredRank": 114,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Stop cross-border wire repairs and SEPA Verification-of-Payee failures before settlement. Validates CBPR+ pacs.008/pain.001 structured addresses, UETR UUIDv4, IBAN mod-97, and EPC VoP matching.",
+    "summaryUk": "Зупиняє затримки міжнародних переказів ISO 20022 CBPR+ та збої SEPA Verification-of-Payee до розрахунків: перевірка pacs.008/009, LEI, BIC та структурованих адрес.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/cbpr-gate.git\"",
+    "url": "https://github.com/skupriienko/cbpr-gate"
+  },
+  {
+    "name": "iris-1099da",
+    "track": "open-core",
+    "cluster": "appsec-supply",
+    "lenses": [
+      "all",
+      "appsec-finops",
+      "code-ci-gates"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v0.1.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T09:09:52Z",
+    "featuredRank": 115,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Eliminate IRS IRIS Form 1099-DA schema rejections and TIN penalties before tax filing. Validates Pub 5719 XML, TIN/CUSIP/DTI check digits, and cost-basis/gross-proceeds reconciliation.",
+    "summaryUk": "Усуває відхилення схем IRS IRIS Form 1099-DA та штрафи за TIN-розбіжності до податкової звітності: валідація цифрових активів, бази вартості та формату подання.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/iris-1099da.git\"",
+    "url": "https://github.com/skupriienko/iris-1099da"
+  },
+  {
+    "name": "openbim-gate",
+    "track": "open-core",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "appsec-finops"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v1.0.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T09:09:42Z",
+    "featuredRank": 116,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Stop BIM handover rejections before site coordination. Verifies IFC 4.3 STEP/XML models against buildingSMART IDS 1.0 Entity, PropertySet, Classification, and Material facets offline.",
+    "summaryUk": "Зупиняє відмови при здачі BIM-моделей до координації на майданчику: перевіряє моделі IFC 4.3 STEP/XML на відповідність специфікаціям buildingSMART IDS.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/openbim-gate.git\"",
+    "url": "https://github.com/skupriienko/openbim-gate"
+  },
+  {
+    "name": "ics2-gate",
+    "track": "open-core",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "appsec-finops"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v1.0.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T09:09:34Z",
+    "featuredRank": 117,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Prevent EU ICS2 Release 3 customs holds before cargo loads. Validates ENS XML, EU EORI identifiers, 6-digit WCO HS codes, consignee completeness, and prohibited stop-word descriptions.",
+    "summaryUk": "Запобігає митним затримкам EU ICS2 Release 3 до завантаження вантажу: валідація ENS XML, ідентифікаторів EORI, HS-кодів та повноти вантажних описів.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/ics2-gate.git\"",
+    "url": "https://github.com/skupriienko/ics2-gate"
+  },
+  {
+    "name": "iata-dgd",
+    "track": "open-core",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "appsec-finops"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v0.1.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T09:09:30Z",
+    "featuredRank": 118,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Stop air-cargo holds and IATA DGR fines before tendering freight. Validates IATA e-DGD XML, UN 3480/3481/3090 lithium battery <=30% SoC limits, PI 965-970 rules, and Q-value overpacks.",
+    "summaryUk": "Зупиняє затримки авіавантажів і штрафи IATA DGR до передачі фрахту: перевіряє декларації IATA e-DGD XML на сумісність небезпечних вантажів і літієвих батарей.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/iata-dgd.git\"",
+    "url": "https://github.com/skupriienko/iata-dgd"
+  },
+  {
+    "name": "ferc881-gate",
+    "track": "open-core",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "appsec-finops"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v1.0.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T09:09:27Z",
+    "featuredRank": 119,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Prevent FERC eForms XBRL rejections and Order 881 transmission-rating compliance gaps. Validates Form 1/2/6/60/714 filings and TROLIE Ambient-Adjusted Rating (AAR) 240-hour horizon curves.",
+    "summaryUk": "Запобігає відхиленням FERC eForms XBRL та прогалинам виконання Order 881 щодо рейтингів ліній електропередач: перевіряє таксономію, одиниці та часові ряди.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/ferc881-gate.git\"",
+    "url": "https://github.com/skupriienko/ferc881-gate"
+  },
+  {
+    "name": "stirshaken-gate",
+    "track": "open-core",
+    "cluster": "appsec-supply",
+    "lenses": [
+      "all",
+      "appsec-supply",
+      "appsec-finops"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v0.1.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T09:09:21Z",
+    "featuredRank": 120,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Stop carrier call-blocking and FCC RMD enforcement actions before deployment. Validates FCC Robocall Mitigation filings, RFC 8225 PASSporT JWS attestations (A/B/C), and NENA NG911 PIDF-LO XML.",
+    "summaryUk": "Зупиняє блокування дзвінків операторами та санкції FCC RMD до релізу: валідація декларацій Robocall Mitigation Database і ланцюгів сертифікатів STIR/SHAKEN.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/stirshaken-gate.git\"",
+    "url": "https://github.com/skupriienko/stirshaken-gate"
+  },
+  {
+    "name": "eudr-geojson",
+    "track": "open-core",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "nlp-data"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v0.1.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T09:09:10Z",
+    "featuredRank": 121,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Eliminate EU TRACES NT polygon rejections before due-diligence filing. Validates WGS84 GeoJSON ring closure, anti-self-intersection, and the 4-hectare polygon vs. point threshold.",
+    "summaryUk": "Усуває відхилення полігонів у EU TRACES NT до подання due diligence: перевіряє GeoJSON WGS84 на самоперетини, замикання кілець і відповідність площі вирубки.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/eudr-geojson.git\"",
+    "url": "https://github.com/skupriienko/eudr-geojson"
+  },
+  {
+    "name": "battery-dpp",
+    "track": "open-core",
+    "cluster": "appsec-supply",
+    "lenses": [
+      "all",
+      "appsec-supply",
+      "appsec-finops"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v0.1.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T09:09:05Z",
+    "featuredRank": 122,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Prevent EU Battery Regulation (2023/1542) market-access blocks. Validates Digital Product Passport JSON-LD, GS1 Digital Link QR payloads, carbon footprint classes, and recycled-content thresholds.",
+    "summaryUk": "Запобігає блокуванню доступу на ринок ЄС за Регламентом батарей (2023/1542): валідує цифрові паспорти продуктів (DPP), вуглецевий слід і частки перероблених матеріалів.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/battery-dpp.git\"",
+    "url": "https://github.com/skupriienko/battery-dpp"
+  },
+  {
+    "name": "emir-upi",
+    "track": "open-core",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "appsec-finops"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v0.1.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T09:08:58Z",
+    "featuredRank": 123,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Stop ESMA/FCA EMIR Refit trade repository rejections before T+1 deadlines. Validates ISO 20022 auth.030 XML, UTI/LEI mod-97, ANNA DSB UPI check digits, and ISDA CDM reconciliation.",
+    "summaryUk": "Зупиняє відхилення торгових репозиторіїв ESMA/FCA EMIR Refit до дедлайну T+1: перевіряє звіти ISO 20022 auth.030/099, коди UPI/UTI та правила узгодження полів.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/emir-upi.git\"",
+    "url": "https://github.com/skupriienko/emir-upi"
+  },
+  {
+    "name": "edi856-guard",
+    "track": "open-core",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "appsec-finops",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": false,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v1.0.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T09:08:46Z",
+    "featuredRank": 124,
+    "stack": [
+      "Python 3.11+",
+      "Pure Safe Rust",
+      "0 Deps"
+    ],
+    "summary": "Prevent costly retail chargebacks from broken ASC X12 856 ASNs. Enforces GS1 Mod-10 SSCC-18/GTIN check digits, 3-way PO/ASN/Invoice matching, and 824/997 advice parsing.",
+    "summaryUk": "Запобігає ритейл-штрафам через пошкоджені ASC X12 856 ASN: забезпечує перевірку контрольної суми GS1 Mod-10 SSCC-18, ієрархії HL та пакувальної структури.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/edi856-guard.git\"",
+    "url": "https://github.com/skupriienko/edi856-guard"
+  },
+  {
+    "name": "dora-xbrl",
+    "track": "open-core",
+    "cluster": "appsec-supply",
+    "lenses": [
+      "all",
+      "appsec-supply",
+      "appsec-finops",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v1.0.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T09:08:26Z",
+    "featuredRank": 125,
+    "stack": [
+      "Python 3.11+",
+      "Pure Safe Rust",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Catch EU DORA (ITS 2024/2956) 15-table Register of Information failures before NCA submission. Validates xBRL-CSV foreign keys, EUIDs, and ISO 17442 LEI checksums offline.",
+    "summaryUk": "Виявляє помилки в 15-табличному Реєстрі інформації EU DORA (ITS 2024/2956) до подання регулятору: валідує xBRL-CSV, ключі LEI та зв'язки критичних ІКТ-провайдерів.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/dora-xbrl.git\"",
+    "url": "https://github.com/skupriienko/dora-xbrl"
+  },
+  {
+    "name": "dispute-autopsy",
+    "track": "open-core",
+    "cluster": "appsec-supply",
+    "lenses": [
+      "all",
+      "appsec-finops",
+      "code-ci-gates"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v0.1.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T09:08:17Z",
+    "featuredRank": 126,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Stop losing winnable Visa CE 3.0 chargebacks and silent subscription revenue leaks. Assembles deterministic CE 3.0 evidence bundles and audits Stripe/Adyen ledger leakage.",
+    "summaryUk": "Зупиняє втрати виграшних чарджбеків Visa CE 3.0 і тихі витоки підписок: автоматично збирає пакети доказів, виявляє розбіжності білінгу та формує звіт оскарження.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/dispute-autopsy.git\"",
+    "url": "https://github.com/skupriienko/dispute-autopsy"
+  },
+  {
+    "name": "ddex-gate",
+    "track": "open-core",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "appsec-finops",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": false,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v1.0.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T09:08:12Z",
+    "featuredRank": 127,
+    "stack": [
+      "Python 3.11+",
+      "Pure Safe Rust",
+      "0 Deps"
+    ],
+    "summary": "Eliminate DSP ingest rejections and royalty-split disputes before delivery. Validates DDEX ERN 4.3/4.3.2 XML, CISAC CWR v2.1/v2.2, publisher shares, and ACK/MSG explanations.",
+    "summaryUk": "Усуває відхилення дистрибуції DSP та спори щодо роялті до доставки: валідує релізи DDEX ERN 4.3 та реєстрації творів CWR на цілісність часток і метаданих.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/ddex-gate.git\"",
+    "url": "https://github.com/skupriienko/ddex-gate"
+  },
+  {
+    "name": "cdisc-gate",
+    "track": "open-core",
+    "cluster": "epistemic-logic",
+    "lenses": [
+      "all",
+      "epistemic-logic",
+      "code-ci-gates"
+    ],
+    "hasRust": false,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.0,
+    "detSharePct": 100,
+    "wave": 8,
+    "version": "v1.0.1",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T09:07:38Z",
+    "featuredRank": 128,
+    "stack": [
+      "Python 3.11+",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Stop FDA eCTD Technical Rejection Criteria (TRC) refusals before submission. Validates CDISC Define-XML 2.1, SDTM/ADaM OID cross-references, and Controlled Terminology offline.",
+    "summaryUk": "Зупиняє відмови FDA eCTD за Technical Rejection Criteria (TRC) до подання досьє: перевіряє CDISC Define-XML v2.1, перехресні посилання та повноту наборів даних.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/cdisc-gate.git\"",
+    "url": "https://github.com/skupriienko/cdisc-gate"
+  },
+  {
+    "name": "kyiv-weather",
+    "track": "core-protocols",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "nlp-data",
+      "python-rust"
+    ],
+    "hasRust": false,
+    "hasMcp": false,
+    "isDiamond": false,
+    "version": "MIT",
+    "license": "MIT",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T08:49:42Z",
+    "featuredRank": 129,
+    "stack": [
+      "Python 3.10+",
+      "Heritage",
+      "MIT"
+    ],
+    "summary": "Manually checking weather portals or relying on fragile scripts that execute on import makes scheduled data collection brittle. `kyiv-weather` is a lightweight Python scraper that fetches Kyiv's current temperature from the Ukrainian Hydrometeorological Center",
+    "summaryUk": "Автоматизований збирач метеоданих для Києва без крихкого ручного парсингу чи побічних ефектів при імпорті — чистий CLI-інструмент для локальних погодних знімків.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/kyiv-weather.git\"",
+    "url": "https://github.com/skupriienko/kyiv-weather"
+  },
+  {
+    "name": "docurl-parser",
+    "track": "core-protocols",
+    "cluster": "rhetoric-nlp",
+    "lenses": [
+      "all",
+      "nlp-data",
+      "python-rust"
+    ],
+    "hasRust": false,
+    "hasMcp": false,
+    "isDiamond": false,
+    "version": "MIT",
+    "license": "MIT",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T08:50:12Z",
+    "featuredRank": 130,
+    "stack": [
+      "Python 3.10+",
+      "Heritage",
+      "MIT"
+    ],
+    "summary": "Extracting clean training or analytics text from mixed PDFs and web articles usually requires juggling brittle regexes, Java-backed parsers, and top-level scripts that fail on import. `docurl-parser` provides a clean Python 3.11+ pipeline that extracts text fr",
+    "summaryUk": "Єдиний Python-парсер для витягування чистого тексту з PDF-документів та веб-статей замість розрізнених скриптів для підготовки навчальних і аналітичних датасетів.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/docurl-parser.git\"",
+    "url": "https://github.com/skupriienko/docurl-parser"
+  },
+  {
+    "name": "serp-links",
+    "track": "core-protocols",
+    "cluster": "rhetoric-nlp",
+    "lenses": [
+      "all",
+      "nlp-data",
+      "python-rust"
+    ],
+    "hasRust": false,
+    "hasMcp": false,
+    "isDiamond": false,
+    "version": "MIT",
+    "license": "MIT",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T08:49:53Z",
+    "featuredRank": 131,
+    "stack": [
+      "Python 3.10+",
+      "Heritage",
+      "MIT"
+    ],
+    "summary": "Copying SERP URLs manually or parsing raw `/url?q=...` redirect parameters by hand is tedious and error-prone. `serp-links` extracts clean, deduplicated first-page domain URLs from Google SERP HTML and exports them to CSV.",
+    "summaryUk": "Детермінований екстрактор чистих URL із результатів пошуку без ручного копіювання та розбору сирих редирект-параметрів /url?q=.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/serp-links.git\"",
+    "url": "https://github.com/skupriienko/serp-links"
+  },
+  {
+    "name": "python-reading",
+    "track": "core-protocols",
+    "cluster": "cognitive-focus",
+    "lenses": [
+      "all",
+      "python-rust"
+    ],
+    "hasRust": false,
+    "hasMcp": false,
+    "isDiamond": false,
+    "version": "MIT",
+    "license": "MIT",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T09:01:02Z",
+    "featuredRank": 132,
+    "stack": [
+      "Python 3.10+",
+      "Heritage",
+      "MIT"
+    ],
+    "summary": "Finding high-signal Python and data-science reading across years of scattered email digests is noisy and time-consuming. `python-reading` packages a curated, searchable catalog of 2,769 Medium Python articles (`Title`, `Author`, `URL`) in a clean semicolon-del",
+    "summaryUk": "Курована база статей про Python і Data Science з багаторічних дайджестів, очищена й структурована для швидкого пошуку без інформаційного шуму.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/python-reading.git\"",
+    "url": "https://github.com/skupriienko/python-reading"
+  },
+  {
+    "name": "jobscraper",
+    "track": "core-protocols",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "nlp-data",
+      "python-rust"
+    ],
+    "hasRust": false,
+    "hasMcp": false,
+    "isDiamond": false,
+    "version": "MIT",
+    "license": "MIT",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T08:56:36Z",
+    "featuredRank": 133,
+    "stack": [
+      "Python 3.10+",
+      "Heritage",
+      "MIT"
+    ],
+    "summary": "Tracking Python job openings across Ukrainian tech boards manually makes salary, skill, and demand analysis slow and inconsistent. `jobscraper` parses vacancy cards from `jobs.dou.ua` (and optionally `ua.indeed.com`), normalizes descriptions with Ukrainian sto",
+    "summaryUk": "Автоматизований моніторинг вакансій Python на українських техбордах із систематизацією вимог, навичок і вилок зарплат.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/jobscraper.git\"",
+    "url": "https://github.com/skupriienko/jobscraper"
+  },
+  {
+    "name": "gmail-reader",
+    "track": "core-protocols",
+    "cluster": "rhetoric-nlp",
+    "lenses": [
+      "all",
+      "nlp-data",
+      "python-rust"
+    ],
+    "hasRust": false,
+    "hasMcp": false,
+    "isDiamond": false,
+    "version": "MIT",
+    "license": "MIT",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-08T08:52:45Z",
+    "featuredRank": 134,
+    "stack": [
+      "Python 3.10+",
+      "Heritage",
+      "MIT"
+    ],
+    "summary": "Digging through hundreds of HTML email digests to copy article links and clean body text by hand wastes hours. `gmail-reader` connects to Gmail via IMAP, parses multipart HTML messages, extracts clean article URLs (Medium, Towards Data Science), and exports st",
+    "summaryUk": "Пакетний парсер HTML-дайджестів із поштових скриньок, що автоматично витягує посилання на статті та очищений текст без ручного копіювання.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/gmail-reader.git\"",
+    "url": "https://github.com/skupriienko/gmail-reader"
   }
 ]
 );

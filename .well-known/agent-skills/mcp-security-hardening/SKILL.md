@@ -1,14 +1,14 @@
 ---
 name: mcp-security-hardening
-description: Harden Model Context Protocol (MCP) servers against OWASP MCP03:2025 tool poisoning, schema rug-pulls, STDIO corruption, and runaway 40M-token retry loops using mcp-trust-spend-guard.
+description: Harden Model Context Protocol (MCP) servers against OWASP MCP03:2025 tool poisoning, schema rug-pulls, STDIO corruption, and runaway 40M-token retry loops using mcp-spendguard.
 version: 1.0.0
 ---
 
-# MCP Security Hardening (`mcp-trust-spend-guard`)
+# MCP Security Hardening (`mcp-spendguard`)
 
 ## Installation
 ```bash
-pip install "git+https://github.com/skupriienko/mcp-trust-spend-guard.git"
+pip install "git+https://github.com/skupriienko/mcp-spendguard.git"
 ```
 
 ## Capabilities

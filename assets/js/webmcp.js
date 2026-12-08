@@ -20,7 +20,7 @@ export function registerWebMcpTools() {
   const tools = [
     {
       name: "search_repositories",
-      description: "Filter Serhii Kupriienko's 96 public GitHub repositories by keyword, cluster, or track.",
+      description: "Filter Serhii Kupriienko's 126 public GitHub repositories by keyword, cluster, or track.",
       inputSchema: {
         type: "object",
         properties: {
@@ -373,14 +373,14 @@ export function registerWebMcpTools() {
       inputSchema: {
         type: "object",
         properties: {
-          repo: { type: "string", description: "Repository slug (e.g. toc-flow-profiler, arg-borrow-compiler, cogload-chronos-htop)" },
+          repo: { type: "string", description: "Repository slug (e.g. flowtoc, argborrow, cogtop)" },
           text: { type: "string", description: "Input payload to evaluate" },
         },
         required: ["repo"],
       },
       annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
       execute: (input) => {
-        const slug = String(input?.repo || "toc-flow-profiler").slice(0, 80);
+        const slug = String(input?.repo || "flowtoc").slice(0, 80);
         const found = CURATED_REPOS.find((r) => r.name === slug) || CURATED_REPOS[0];
         return {
           repository: found.name,

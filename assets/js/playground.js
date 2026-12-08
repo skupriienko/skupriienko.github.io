@@ -2,7 +2,7 @@
  * Interactive 3-Engine Zero-Install Browser Lab:
  * 1. pause-effect: Prosodic & orthographic pause-boundary sparse topic extractor + 8k skeletonizer
  * 2. QLOOM/2.0: Bernstein R/W race-free wave planner + WebCrypto SHA-256 knot seal
- * 3. mcp-trust-spend-guard: Deterministic L7 OWASP MCP03 & 3-strike loop firewall simulator
+ * 3. mcp-spendguard: Deterministic L7 OWASP MCP03 & 3-strike loop firewall simulator
  */
 
 import { copyToClipboard, el } from "./security.js";
@@ -22,7 +22,7 @@ At 14:22 UTC, an autonomous coding agent entered a 40M-token retry loop against 
 Initial monitoring dashboards missed the spike because each individual HTTP health check returned status 200.
 Root Cause: the upstream tool returned malformed JSON on stdout mixed with npm debug warnings, triggering unbounded retries.
 Repeated identical error signatures accumulated across 4,100 iterations within twelve minutes of deployment.
-Remediation: deploy mcp-trust-spend-guard as an L7 STDIO sanitizer; pin schemas in mcp-lock.json; enable the 3-strike no-progress circuit breaker.
+Remediation: deploy mcp-spendguard as an L7 STDIO sanitizer; pin schemas in mcp-lock.json; enable the 3-strike no-progress circuit breaker.
 After rolling out the deterministic proxy, malformed stdout frames were stripped before reaching the model context.
 Outcome: latency overhead stayed at 0.08 ms/call while saving $1,840 in runaway token spend.`,
   uk: `# Детермінована архітектура систем ШІ
@@ -380,7 +380,7 @@ function initQloomLab() {
   renderQloom();
 }
 
-/* --- Tab 3: mcp-trust-spend-guard L7 Firewall Simulator --- */
+/* --- Tab 3: mcp-spendguard L7 Firewall Simulator --- */
 const GUARD_SCENARIOS = {
   valid: {
     allowed: true,
@@ -937,14 +937,14 @@ const AST_PKG_META = {
     url: "https://github.com/skupriienko/hook-guard",
   },
   fuzz_fsm: {
-    pkg: "fuzz-state-machine",
-    cmd: 'pip install "git+https://github.com/skupriienko/fuzz-state-machine.git"',
-    url: "https://github.com/skupriienko/fuzz-state-machine",
+    pkg: "statefuzz",
+    cmd: 'pip install "git+https://github.com/skupriienko/statefuzz.git"',
+    url: "https://github.com/skupriienko/statefuzz",
   },
   ai_sdlc: {
-    pkg: "ai-native-sdlc",
-    cmd: 'pip install "git+https://github.com/skupriienko/ai-native-sdlc.git"',
-    url: "https://github.com/skupriienko/ai-native-sdlc",
+    pkg: "agent-sdlc",
+    cmd: 'pip install "git+https://github.com/skupriienko/agent-sdlc.git"',
+    url: "https://github.com/skupriienko/agent-sdlc",
   },
   ste_writer: {
     pkg: "ste-writer",
@@ -952,9 +952,9 @@ const AST_PKG_META = {
     url: "https://github.com/skupriienko/ste-writer",
   },
   l2_meta: {
-    pkg: "l2-meta-harness",
-    cmd: 'pip install "git+https://github.com/skupriienko/l2-meta-harness.git"',
-    url: "https://github.com/skupriienko/l2-meta-harness",
+    pkg: "metaharness",
+    cmd: 'pip install "git+https://github.com/skupriienko/metaharness.git"',
+    url: "https://github.com/skupriienko/metaharness",
   },
   skill_breed: {
     pkg: "skill-breed",
@@ -1142,7 +1142,7 @@ async function analyzeGatePreset(mode, raw) {
     const ok = violations.length === 0 && edges.length > 0;
     return {
       ok,
-      engine: "fuzz-state-machine",
+      engine: "statefuzz",
       score: `7/7 laws`,
       status: ok ? "INVARIANT OK" : "VIOLATION",
       banner: ok
@@ -1161,7 +1161,7 @@ async function analyzeGatePreset(mode, raw) {
     const ok = missing.length === 0;
     return {
       ok,
-      engine: "ai-native-sdlc",
+      engine: "agent-sdlc",
       score: `${found.length}/6 phases`,
       status: ok ? "GATED PASS" : "INCOMPLETE",
       banner: ok
@@ -1201,7 +1201,7 @@ async function analyzeGatePreset(mode, raw) {
     const ok = tok <= 20000 && hook <= 8000 && !drift;
     return {
       ok,
-      engine: "l2-meta-harness",
+      engine: "metaharness",
       score: `${tok} / 20k`,
       status: ok ? "AUDITED" : "DRIFT",
       banner: ok
@@ -1414,7 +1414,7 @@ function initUkNlpLab() {
 const REPO_LAB_MAP = {
   "pause-effect": { tabId: "tab-pause" },
   qloom: { tabId: "tab-qloom" },
-  "mcp-trust-spend-guard": { tabId: "tab-guard" },
+  "mcp-spendguard": { tabId: "tab-guard" },
   quipu: { tabId: "tab-quipu" },
   "bounded-search": { tabId: "tab-orch", attr: "data-orch-preset", val: "bounded_search" },
   "tool-chaining": { tabId: "tab-orch", attr: "data-orch-preset", val: "tool_chaining" },
@@ -1424,10 +1424,10 @@ const REPO_LAB_MAP = {
   "code-graph": { tabId: "tab-astsec", attr: "data-ast-preset", val: "code_graph" },
   "skill-scanner": { tabId: "tab-astsec", attr: "data-ast-preset", val: "skill_scanner" },
   "hook-guard": { tabId: "tab-astsec", attr: "data-ast-preset", val: "hook_guard" },
-  "fuzz-state-machine": { tabId: "tab-astsec", attr: "data-ast-preset", val: "fuzz_fsm" },
-  "ai-native-sdlc": { tabId: "tab-astsec", attr: "data-ast-preset", val: "ai_sdlc" },
+  "statefuzz": { tabId: "tab-astsec", attr: "data-ast-preset", val: "fuzz_fsm" },
+  "agent-sdlc": { tabId: "tab-astsec", attr: "data-ast-preset", val: "ai_sdlc" },
   "ste-writer": { tabId: "tab-astsec", attr: "data-ast-preset", val: "ste_writer" },
-  "l2-meta-harness": { tabId: "tab-astsec", attr: "data-ast-preset", val: "l2_meta" },
+  "metaharness": { tabId: "tab-astsec", attr: "data-ast-preset", val: "l2_meta" },
   "skill-breed": { tabId: "tab-astsec", attr: "data-ast-preset", val: "skill_breed" },
   "ukrainian-stopwords": { tabId: "tab-uknlp", attr: "data-uknlp-preset", val: "uk_stopwords" },
   "ukrainian-sentiment": { tabId: "tab-uknlp", attr: "data-uknlp-preset", val: "uk_sentiment" },
@@ -1439,18 +1439,18 @@ const REPO_LAB_MAP = {
   taxis: { tabId: "tab-taxis" },
   pravopys: { tabId: "tab-uknlp", attr: "data-uknlp-preset", val: "uk_stopwords" },
   "semver-gate": { tabId: "tab-toc-flow", attr: "data-toc-preset", val: "semver_diff" },
-  "toc-flow-profiler": { tabId: "tab-toc-flow", attr: "data-toc-preset", val: "toc_muda" },
-  "flake-chaos-gate": { tabId: "tab-toc-flow", attr: "data-toc-preset", val: "flake_chaos" },
+  "flowtoc": { tabId: "tab-toc-flow", attr: "data-toc-preset", val: "toc_muda" },
+  "flakegate": { tabId: "tab-toc-flow", attr: "data-toc-preset", val: "flake_chaos" },
   "conda-polyglot-lock": { tabId: "tab-toc-flow", attr: "data-toc-preset", val: "conda_lock" },
-  "arg-borrow-compiler": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "borrow_check" },
-  "kredo-constitution-veto-gate": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "kredo_veto" },
-  "decision-stack-debugger": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "popper_ledger" },
-  "shoshin-pr-gate": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "shoshin_pr" },
-  "lex-blame-citations": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "lex_blame" },
-  "cogload-chronos-htop": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "cogtop_load" },
+  "argborrow": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "borrow_check" },
+  "kredo-gate": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "kredo_veto" },
+  "decidestack": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "popper_ledger" },
+  "shoshin-gate": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "shoshin_pr" },
+  "lexblame": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "lex_blame" },
+  "cogtop": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "cogtop_load" },
   "habitops-diff": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "habitops_diff" },
-  "triz-contradiction-metis-crucible": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "triz_crucible" },
-  "pkm-myelin-gc": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "myelin_gc" },
+  "triz-crucible": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "triz_crucible" },
+  "myelingc": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "myelin_gc" },
 };
 
 const ELOQ_PRESETS = {
@@ -1973,9 +1973,9 @@ function initRosterLab() {
 }
 
 const NON_LAB_REPOS = new Set([
-  "awesome-python-learning",
-  "conda-world-cheatsheet",
-  "python-colab-postgres",
+  "python-atlas",
+  "conda-handbook",
+  "colab-postgres",
   "pyxtract",
 ]);
 
@@ -2661,13 +2661,13 @@ const DIAMOND_CLUSTER_PRESETS = {
 };
 
 const DIAMOND_REPO_PRESETS = {
-  "cra-csaf-openvex-linter": {
+  "openvex-gate": {
     sample: "sbom: CycloneDX 1.6 (pkg:pypi/requests@2.32.3, pkg:npm/lodash@4.17.21)\nvex: OpenVEX v0.2.0 status=not_affected justification=vulnerable_code_not_in_execute_path\neuvd: EUVD-2026-0142 (exploited=false)\nsrp_24h_bundle: CRA_ART14_EARLY_WARNING_READY",
   },
-  "pci-643-script-sentinel": {
+  "pciscript-guard": {
     sample: "payment_page: https://shop.example.com/checkout\nscript: https://js.stripe.com/v3/ (integrity=sha384-ok, authorized=true, owner=payments-team)\ncsp: default-src 'none'; script-src 'self' https://js.stripe.com\ndrift_alert: none",
   },
-  "wbcsd-pact-v3-pcf-gate": {
+  "pact-pcf": {
     sample: "specVersion: 3.0.0\nproductIds: [urn:gtin:4006381333931]\npCfExcludingBiogenic: 12.4500\npCfIncludingBiogenic: 11.9500\nbiogenicCarbonWithdrawal: -0.5000\nprimaryDataShare: 62.50",
   },
 };
@@ -2707,7 +2707,7 @@ function initDiamondsWorkbench() {
     const hasRisk = /(?:always|every|ssh|unsafe|stale|dead_|removed|no hash|wip_tasks:\s*[5-9]|leverage|synergy)/i.test(text);
     const hasRust = Boolean(repo.hasRust);
     const mcda = repo.mcda || 90.0;
-    const detShare = repo.detSharePct || 96;
+    const detShare = repo.detSharePct || 126;
 
     if (kpiScoreEl) kpiScoreEl.textContent = `${mcda.toFixed(1)}`;
     if (kpiDetEl) kpiDetEl.textContent = `${detShare}%`;
@@ -2782,21 +2782,21 @@ function initDiamondsWorkbench() {
       input_stats: { lines: lines.length, tokens, chars: text.length },
       analysis: clusterFindings[repo.cluster] || {},
     };
-    if (repo.name === "cra-csaf-openvex-linter") {
+    if (repo.name === "openvex-gate") {
       output.analysis = {
         ...output.analysis,
         cra_art14_srp_ready: /CRA_ART14|srp_24h_bundle/i.test(text),
         enisa_euvd_exploited: /exploited\s*=\s*true/i.test(text),
         sbom_vex_parity: /OpenVEX|CSAF/i.test(text) && /CycloneDX|SPDX|pkg:/i.test(text),
       };
-    } else if (repo.name === "pci-643-script-sentinel") {
+    } else if (repo.name === "pciscript-guard") {
       output.analysis = {
         ...output.analysis,
         pci_643_authorized: /authorized\s*=\s*true/i.test(text),
         pci_1161_csp_sri_intact: /integrity=sha384/i.test(text) && /script-src/i.test(text),
         qsa_tamper_drift: /unauthorized|drift_alert:\s*(?!none)/i.test(text),
       };
-    } else if (repo.name === "wbcsd-pact-v3-pcf-gate") {
+    } else if (repo.name === "pact-pcf") {
       output.analysis = {
         ...output.analysis,
         pact_v3_schema: /3\.0\.0/.test(text) && /pCfExcludingBiogenic/i.test(text),
@@ -2899,12 +2899,12 @@ function initTocFlowLab() {
 
     reportEl.textContent = JSON.stringify(
       {
-        engine: "toc-flow-profiler + flake-chaos-gate + semver-gate",
+        engine: "flowtoc + flakegate + semver-gate",
         goldratt_wait_muda_pct: mudaPct,
         bus_factor_1_modules: busOne,
         chaos_and_breaking_alerts: flakeRisks,
         vitruvian_health: {
-          firmitas: flakeRisks === 0 ? 0.96 : 0.62,
+          firmitas: flakeRisks === 0 ? 0.126 : 0.62,
           utilitas: 0.91,
           venustas: 0.88,
         },
@@ -2980,7 +2980,7 @@ function initLogosArgLab() {
 
     reportEl.textContent = JSON.stringify(
       {
-        engine: "arg-borrow-compiler + kredo-constitution-veto-gate + decision-stack-debugger",
+        engine: "argborrow + kredo-gate + decidestack",
         borrow_checker_status: errors.length === 0 ? "OK" : "COMPILE_ERROR",
         diagnostics: errors,
         popper_falsifiability: hasFalsifier ? "PASS" : "WARN_ADD_FALSIFIER",
@@ -3053,7 +3053,7 @@ function initCogtopTrizLab() {
 
     reportEl.textContent = JSON.stringify(
       {
-        engine: "cogload-chronos-htop + habitops-diff + triz-contradiction-metis-crucible",
+        engine: "cogtop + habitops-diff + triz-crucible",
         cognitive_load_pct: loadPct,
         miller_wip_gate: wip > 4 ? "CIRCUIT_BREAKER_TRIPPED (limit=4)" : "WITHIN_WORKING_MEMORY",
         triz_inventive_principles: [

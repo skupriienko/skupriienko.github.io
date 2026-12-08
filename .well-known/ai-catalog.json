@@ -1,7 +1,7 @@
 {
   "specVersion": "1.0",
   "host": {
-    "displayName": "Serhii Kupriienko (@skupriienko) \u2014 96-Repo AI Protocols & Cognitive Systems Hub",
+    "displayName": "Serhii Kupriienko (@skupriienko) \u2014 126-Repo AI Protocols & Cognitive Systems Hub",
     "identifier": "did:web:skupriienko.github.io"
   },
   "entries": [
@@ -13,9 +13,9 @@
       "representativeQueries": [
         "pause-effect zero-GPU sparse topic extractor benchmark",
         "QLOOM/2.0 Bernstein wave scheduler and SHA-256 seal",
-        "mcp-trust-spend-guard OWASP MCP03 L7 proxy",
-        "toc-flow-profiler flake-chaos-gate semver-gate CI gates",
-        "arg-borrow-compiler cogload-chronos-htop triz-contradiction-metis-crucible"
+        "mcp-spendguard OWASP MCP03 L7 proxy",
+        "flowtoc flakegate semver-gate CI gates",
+        "argborrow cogtop triz-crucible"
       ]
     },
     {

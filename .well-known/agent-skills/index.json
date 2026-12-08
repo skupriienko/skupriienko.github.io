@@ -11,9 +11,9 @@
     {
       "name": "mcp-security-hardening",
       "type": "skill-md",
-      "description": "Harden Model Context Protocol servers against OWASP MCP03:2025 tool poisoning, schema rug-pulls, and runaway token loops using mcp-trust-spend-guard.",
+      "description": "Harden Model Context Protocol servers against OWASP MCP03:2025 tool poisoning, schema rug-pulls, and runaway token loops using mcp-spendguard.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/mcp-security-hardening/SKILL.md",
-      "digest": "sha256:aa7bc2fe6b09a24659e22c15d9d2c1be2f4fbbc006bec8cdd4fd4ca5dff927c1"
+      "digest": "sha256:6e3833b18482b001eb4b57a74e3c75eb03d04821ba27d298a9fc462bb5918f36"
     },
     {
       "name": "skupriienko-portfolio-lookup",
@@ -39,7 +39,7 @@
     {
       "name": "ukrainian-pravopys",
       "type": "skill-md",
-      "description": "Use pravopys v1.0.0 (Python + Pure Safe Rust #![forbid(unsafe_code)], 0 deps) for Ruff-style Ukrainian Orthography 2026 (\u00a7\u00a7 1-168 + 8,942 \u041f\u043e\u043a\u0430\u0436\u0447\u0438\u043a) linting, idempotent formatting, Stdio LSP, and 12-tool MCP.",
+      "description": "Use pravopys v1.0.0 (Python + Pure Safe Rust #![forbid(unsafe_code)], 0 deps) for Ruff-style Ukrainian Orthography 2026 (§§ 1-168 + 8,942 Покажчик) linting, idempotent formatting, Stdio LSP, and 12-tool MCP.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/ukrainian-pravopys/SKILL.md",
       "digest": "sha256:8e1a8ecac8cf9309823c4a0cc9f75dbce899f6767fcc4ed8db097ff6e276f072"
     },

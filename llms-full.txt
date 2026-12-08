@@ -1,498 +1,767 @@
-# Serhii Kupriienko (@skupriienko) — Full 96-Repository Catalog
-
-> 96 Public Repositories: 0 Runtime Dependencies, Pure Safe Rust Cores, Native Stdio MCP Servers.
-> Canonical Hub: https://skupriienko.github.io/
-
-## Cluster: Agent Protocols (`agent-protocols`, 15 repos)
-
-### [qloom](https://github.com/skupriienko/qloom)
-- **Track:** `core-protocols` | **Version:** `v2.0.0` | **License:** `MIT` | Stdio MCP
-- **Install:** `pip install "git+https://github.com/skupriienko/qloom.git"`
-- **Summary:** 6-plane algebraic agent state and handoff dialect (@charter..@pulse) with lossless L4→L0 context compaction, Bernstein R/W parallel wave scheduling, and SHA-256 knot seals.
-
-### [quipu](https://github.com/skupriienko/quipu)
-- **Track:** `core-protocols` | **Version:** `v2.0.0` | **License:** `MIT` | Stdio MCP
-- **Install:** `pip install "git+https://github.com/skupriienko/quipu.git"`
-- **Summary:** Zero-dependency structured data standard with 100% JSON bijection, typed @table grids without key repetition, inline double-entry math (^sum, ^net), T0–T3 taint tiers, and SHA-256 seals.
-
-### [roster-engine](https://github.com/skupriienko/roster-engine)
-- **Track:** `core-protocols` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Pure Safe Rust | Stdio MCP
-- **Install:** `pip install "git+https://github.com/skupriienko/roster-engine.git"`
-- **Summary:** Multi-agent orchestration & governance runtime (Python + Pure Safe Rust, 0 deps) featuring 10 canonical echelons, lexical BM25 routing, Bernstein R/W wave planning, ScoutDownshift & ConductorBloat guards, Risk-Door dialectical arbitration, and a 12-tool Stdio MCP server.
-
-### [taxis](https://github.com/skupriienko/taxis)
-- **Track:** `core-protocols` | **Version:** `1.0.0` | **License:** `Apache-2.0` | Pure Safe Rust | Stdio MCP
-- **Install:** `pip install git+https://github.com/skupriienko/taxis.git`
-- **Summary:** 28-role orthogonal Subagent Atlas, Rezaei Best-Worst Method (BWM) + Zwicky morphological diversity engine, cognitive phase non-overlap verifier (Discovery != Plan != Execute != Verify, author != verifier, W_i ∩ W_j = ∅), and Agent Orchestration Map compiler.
-
-### [agent-ready-completion-gate](https://github.com/skupriienko/agent-ready-completion-gate)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Stdio MCP | MCDA 91
-- **Install:** `pip install "git+https://github.com/skupriienko/agent-ready-completion-gate.git"`
-- **Summary:** Consolidated 7-idea OSS agent readiness scorer, Proof-of-Done completion gate, AST-to-README drift detector, skill marketplace linter, dependency manifest hygiene, and coupling/complexity KPI tracker.
-
-### [agent-handoff-cascade](https://github.com/skupriienko/agent-handoff-cascade)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Stdio MCP | MCDA 90.2
-- **Install:** `pip install "git+https://github.com/skupriienko/agent-handoff-cascade.git"`
-- **Summary:** Cryptographically signed HMAC-SHA256 handoff packets, L0-L4 hierarchical token-budget packer with greedy knapsack pruning, deterministic repo-context bundler with secret redaction, and inter-agent state continuity.
-
-### [concurrency-gate](https://github.com/skupriienko/concurrency-gate)
-- **Track:** `core-protocols` | **Version:** `v1.1.0` | **License:** `MIT`
-- **Install:** `pip install "git+https://github.com/skupriienko/concurrency-gate.git"`
-- **Summary:** Bernstein condition validator and conflict-free wave scheduler preventing parallel AI coding workers from mutating overlapping files.
-
-### [bounded-search](https://github.com/skupriienko/bounded-search)
-- **Track:** `core-protocols` | **Version:** `v1.1.0` | **License:** `MIT`
-- **Install:** `pip install "git+https://github.com/skupriienko/bounded-search.git"`
-- **Summary:** Token-capped 4-step search funnel (exists → count → locate → window) and attention protection eliminating context rot in coding agents.
-
-### [mcp-chaining](https://github.com/skupriienko/mcp-chaining)
-- **Track:** `core-protocols` | **Version:** `v1.1.0` | **License:** `MIT` | Stdio MCP
-- **Install:** `pip install "git+https://github.com/skupriienko/mcp-chaining.git"`
-- **Summary:** Autonomous tool chaining and sandboxed sub-loop pipelining using NetworkX topological DAGs and finite-state machine sequences.
-
-### [tool-chaining](https://github.com/skupriienko/tool-chaining)
-- **Track:** `core-protocols` | **Version:** `v1.0.0` | **License:** `MIT`
-- **Install:** `pip install "git+https://github.com/skupriienko/tool-chaining.git"`
-- **Summary:** Universal meta-orchestrator coordinating 10 fundamental agentic tool classes with sliding-window backward/forward telemetry.
-
-### [expel](https://github.com/skupriienko/expel)
-- **Track:** `core-protocols` | **Version:** `v1.1.0` | **License:** `MIT`
-- **Install:** `pip install "git+https://github.com/skupriienko/expel.git"`
-- **Summary:** SQLite FTS5 experiential error distillation and self-correction memory persisting verified fixes across agent sessions.
-
-### [skill-breed](https://github.com/skupriienko/skill-breed)
-- **Track:** `core-protocols` | **Version:** `v1.0.0` | **License:** `MIT`
-- **Install:** `pip install "git+https://github.com/skupriienko/skill-breed.git"`
-- **Summary:** Biomimetic 4-allele interspecific cross-breeding and genetic synthesis engine for evolving robust AI Agent Skills.
-
-### [lats-bft-consensus-engine](https://github.com/skupriienko/lats-bft-consensus-engine)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Stdio MCP | MCDA 89.4
-- **Install:** `pip install "git+https://github.com/skupriienko/lats-bft-consensus-engine.git"`
-- **Summary:** UCT Monte-Carlo Language Agent Tree Search, dialectical self-debate engine, decentralized 3f+1 BFT consensus, stigmergic pheromone quorum, and PageRank epistemic reputation weighting.
-
-### [mycelium-desirepath-gestalt-graph](https://github.com/skupriienko/mycelium-desirepath-gestalt-graph)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Stdio MCP | MCDA 87.3
-- **Install:** `pip install "git+https://github.com/skupriienko/mycelium-desirepath-gestalt-graph.git"`
-- **Summary:** Slime-mold pheromone-decay multi-path resilient graph router & knowledge link strengthener, CLI/tool-call Desire Paths sequence miner recommending macro shortcuts, and Gestalt missing-component detector.
-
-### [stigmergy-immunoreactive-guard](https://github.com/skupriienko/stigmergy-immunoreactive-guard)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Pure Safe Rust | Stdio MCP | MCDA 86.4
-- **Install:** `pip install "git+https://github.com/skupriienko/stigmergy-immunoreactive-guard.git"`
-- **Summary:** SRE & multi-agent runtime guard detecting silent deadlocks via stigmergic trace decay, negative-selection immune whitelisting of Self API/MCP payloads, programmed TTL apoptosis for stale flags/tokens, Via-Negativa shell traps, and flamegraph diffs.
-
-## Cluster: Code & CI Gates (`code-ci-gates`, 22 repos)
-
-### [semver-gate](https://github.com/skupriienko/semver-gate)
-- **Track:** `core-protocols` | **Version:** `v1.0.0` | **License:** `MIT` | Pure Safe Rust | Stdio MCP
-- **Install:** `pip install "git+https://github.com/skupriienko/semver-gate.git"`
-- **Summary:** Deterministic Python & Pure Safe Rust SemVer breaking-change gate, public AST API signature differ, and automated release-bump verifier with Stdio MCP server.
-
-### [toc-flow-profiler](https://github.com/skupriienko/toc-flow-profiler)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Pure Safe Rust | Stdio MCP | MCDA 94.5
-- **Install:** `pip install "git+https://github.com/skupriienko/toc-flow-profiler.git"`
-- **Summary:** Pure Safe Rust git-log/blame/PR-timeline & Python AST analyzer measuring Goldratt Theory-of-Constraints wait-states (commit->review->merge muda), human bus-factor bottlenecks, orphaned critical modules, tectonic co-change fault lines, and Vitruvian (Firmitas/Utilitas/Venustas) structural health.
-
-### [flake-chaos-gate](https://github.com/skupriienko/flake-chaos-gate)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Pure Safe Rust | Stdio MCP | MCDA 93.2
-- **Install:** `pip install "git+https://github.com/skupriienko/flake-chaos-gate.git"`
-- **Summary:** Zero-overhead sys.monitoring post-mortem flight recorder for failing CI tests, Rust SplitMix64 deterministic clock/seed/order chaos injector reproducing flaky tests, adversarial boundary falsifier, cold-recovery canary runner, and sandboxed Markdown runbook code-block verifier.
-
-### [conda-polyglot-lock](https://github.com/skupriienko/conda-polyglot-lock)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Pure Safe Rust | Stdio MCP | MCDA 92.4
-- **Install:** `pip install "git+https://github.com/skupriienko/conda-polyglot-lock.git"`
-- **Summary:** Bidirectional lockfile translator & drift gate across conda-forge, pyproject.toml, uv/poetry/pdm.lock, and Cargo.lock, paired with Rust transitive license contamination proving (AGPL/SSPL/EU CRA), maintainer bus-factor risk scoring, and safe upgrade pathing.
-
-### [thermo-wavelet-chronos-cache](https://github.com/skupriienko/thermo-wavelet-chronos-cache)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Pure Safe Rust | Stdio MCP | MCDA 89.8
-- **Install:** `pip install "git+https://github.com/skupriienko/thermo-wavelet-chronos-cache.git"`
-- **Summary:** Pure Safe Rust + Python Boltzmann free-energy KV/context eviction policy, proactive CLI-output TTL memoizer with hazard decay, Haar discrete wavelet telemetry compressor, and SNR task/prompt filter.
-
-### [conda-world-cheatsheet](https://github.com/skupriienko/conda-world-cheatsheet)
-- **Track:** `core-protocols` | **Version:** `CC-BY-SA-4.0` | **License:** `CC-BY-SA-4.0`
-- **Install:** `git clone https://github.com/skupriienko/conda-world-cheatsheet.git`
-- **Summary:** Practical field guide for managing Conda environments, dependency resolution, configuration (.condarc), and reproducible package builds.
-
-### [code-graph](https://github.com/skupriienko/code-graph)
-- **Track:** `core-protocols` | **Version:** `v1.1.0` | **License:** `MIT`
-- **Install:** `pip install "git+https://github.com/skupriienko/code-graph.git"`
-- **Summary:** Zero-dependency AST call-graph and blast-radius analyzer answering 'What breaks if I modify function X?' before refactoring.
-
-### [fuzz-state-machine](https://github.com/skupriienko/fuzz-state-machine)
-- **Track:** `core-protocols` | **Version:** `v1.1.0` | **License:** `MIT`
-- **Install:** `pip install "git+https://github.com/skupriienko/fuzz-state-machine.git"`
-- **Summary:** Deterministic 7-law invariant fuzzer and planning state machine engine verifying AI agent workflows before execution.
-
-### [ai-native-sdlc](https://github.com/skupriienko/ai-native-sdlc)
-- **Track:** `core-protocols` | **Version:** `v1.1.0` | **License:** `MIT`
-- **Install:** `pip install "git+https://github.com/skupriienko/ai-native-sdlc.git"`
-- **Summary:** 6-phase artifact loop engine (intent → spec → plan → tasks → tests → gated release) for spec-driven AI engineering.
-
-### [l2-meta-harness](https://github.com/skupriienko/l2-meta-harness)
-- **Track:** `core-protocols` | **Version:** `v1.1.0` | **License:** `MIT`
-- **Install:** `pip install "git+https://github.com/skupriienko/l2-meta-harness.git"`
-- **Summary:** Level-2 recursive meta-harness auditing agent skills, token budgets (<20k tokens), invariants, and hook ceilings.
-
-### [python-colab-postgres](https://github.com/skupriienko/python-colab-postgres)
-- **Track:** `core-protocols` | **Version:** `GPL-3.0` | **License:** `GPL-3.0`
-- **Install:** `git clone https://github.com/skupriienko/python-colab-postgres.git`
-- **Summary:** Practical Python, Pandas, SQLAlchemy, and PostgreSQL notebook utilities for rapid data analysis workflows.
-
-### [pyxtract](https://github.com/skupriienko/pyxtract)
-- **Track:** `core-protocols` | **Version:** `MIT` | **License:** `MIT`
-- **Install:** `git clone https://github.com/skupriienko/pyxtract.git`
-- **Summary:** Python module for deterministic text extraction from web URLs and PDF documents for downstream NLP pipelines.
-
-### [rustport-ffi-architect](https://github.com/skupriienko/rustport-ffi-architect)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Pure Safe Rust | Stdio MCP | MCDA 89.2
-- **Install:** `pip install "git+https://github.com/skupriienko/rustport-ffi-architect.git"`
-- **Summary:** Detects Python AST hot loops and CPU-bound bottlenecks suitable for Pure Safe Rust worker extraction and generates zero-copy FFI boundary scaffolds.
-
-### [code-stratigraph-tectonics](https://github.com/skupriienko/code-stratigraph-tectonics)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Pure Safe Rust | Stdio MCP | MCDA 89.1
-- **Install:** `pip install "git+https://github.com/skupriienko/code-stratigraph-tectonics.git"`
-- **Summary:** Pure Safe Rust + Python geological git-history sedimentary layer & fossil-API analyzer, cyclic churn S-N material-fatigue defect predictor, co-change shear-stress detector, and coupling topography.
-
-### [pypod-scriptforge-autopilot](https://github.com/skupriienko/pypod-scriptforge-autopilot)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Stdio MCP | MCDA 88.7
-- **Install:** `pip install "git+https://github.com/skupriienko/pypod-scriptforge-autopilot.git"`
-- **Summary:** Deterministic Python/Rust dev-environment and reproducible manifest security auditor, micro-CLI scaffold/quality gate, and README+AST deterministic launch pack compiler.
-
-### [pytest-blackbox-memento-ci](https://github.com/skupriienko/pytest-blackbox-memento-ci)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Stdio MCP | MCDA 88.5
-- **Install:** `pip install "git+https://github.com/skupriienko/pytest-blackbox-memento-ci.git"`
-- **Summary:** Crash flight-recorder causal log slicer & minimal repro reducer, fenced README code/CLI contract verifier, stoic pre-mortem CI failure-mode injector, and adversarial boundary input synthesizer.
-
-### [cicero-flamegraph-advisor](https://github.com/skupriienko/cicero-flamegraph-advisor)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Pure Safe Rust | Stdio MCP | MCDA 87.9
-- **Install:** `pip install "git+https://github.com/skupriienko/cicero-flamegraph-advisor.git"`
-- **Summary:** Differential folded-stack flamegraph comparator turning CPU/latency regressions into ranked Ciceronian optimization narratives.
-
-### [codeorphan-deadcode-apoptosis](https://github.com/skupriienko/codeorphan-deadcode-apoptosis)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Stdio MCP | MCDA 87.9
-- **Install:** `pip install "git+https://github.com/skupriienko/codeorphan-deadcode-apoptosis.git"`
-- **Summary:** Cross-module dead AST symbol, zombie CLI flag & unreferenced env-var hunter, Shannon structural architecture drift delta, dormant repo archival tombstoner, and programmed TTL deprecation marker gate.
-
-### [veteran-api-mdd-archeology](https://github.com/skupriienko/veteran-api-mdd-archeology)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Stdio MCP | MCDA 87.8
-- **Install:** `pip install "git+https://github.com/skupriienko/veteran-api-mdd-archeology.git"`
-- **Summary:** Battle-scarred legacy endpoint stability scorer, deprecation sunset header validator & breaking-schema diff guard, Manifesto-Driven Development spec->plan->test->code bijective gate, and cross-language schema parity lock.
-
-### [kintsugi-chaos-neznaiko-resilience](https://github.com/skupriienko/kintsugi-chaos-neznaiko-resilience)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Stdio MCP | MCDA 87.6
-- **Install:** `pip install "git+https://github.com/skupriienko/kintsugi-chaos-neznaiko-resilience.git"`
-- **Summary:** Incident post-mortem Golden Seam verifier proving every historical failure maps to an active invariant test, naive-agent workflow chaos tester, and Via-Negativa destructive shell & idempotency linter.
-
-### [hyle-historia-commit-rhetor](https://github.com/skupriienko/hyle-historia-commit-rhetor)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Stdio MCP | MCDA 86.8
-- **Install:** `pip install "git+https://github.com/skupriienko/hyle-historia-commit-rhetor.git"`
-- **Summary:** Matter-vs-form ceremonial boilerplate-to-essence AST ratio linter, causal architectural narrative changelog synthesizer, commit/ADR rationale triad linter, and fail-fast CI stage cost ordering solver.
-
-### [quantum-hypothesis-state-bisector](https://github.com/skupriienko/quantum-hypothesis-state-bisector)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Stdio MCP | MCDA 86.4
-- **Install:** `pip install "git+https://github.com/skupriienko/quantum-hypothesis-state-bisector.git"`
-- **Summary:** Parallel hypothesis state-superposition evaluator, logarithmic invariant divergence bisector, and hidden cyclomatic/dataflow contour complexity radar.
-
-## Cluster: AppSec & Supply Chain (`appsec-supply`, 9 repos)
-
-### [mcp-trust-spend-guard](https://github.com/skupriienko/mcp-trust-spend-guard)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 (<200 Free)` | Pure Safe Rust | Stdio MCP
-- **Install:** `pip install "git+https://github.com/skupriienko/mcp-trust-spend-guard.git"`
-- **Summary:** Deterministic L7 MCP proxy (<0.11 ms overhead) enforcing SHA-256 mcp-lock.json pinning, OWASP MCP03:2025 anti-poisoning scans, STDIO sanitization, and a 3-strike token-loop circuit breaker.
-
-### [shoshin-pr-gate](https://github.com/skupriienko/shoshin-pr-gate)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Pure Safe Rust | Stdio MCP | MCDA 89.6
-- **Install:** `pip install "git+https://github.com/skupriienko/shoshin-pr-gate.git"`
-- **Summary:** Anonymizes and normalizes an author's own PR diff to defeat self-review blindness, scores Aristotelian Matter-vs-Form type/data bloat, identifies Python AST hot loops ready for Pure Safe Rust worker extraction, and enforces commit-rationale gates.
-
-### [skill-scanner](https://github.com/skupriienko/skill-scanner)
-- **Track:** `core-protocols` | **Version:** `v1.1.0` | **License:** `MIT`
-- **Install:** `pip install "git+https://github.com/skupriienko/skill-scanner.git"`
-- **Summary:** Static security analyzer and prompt-injection vulnerability guard for Agent Skills specifications (agentskills.io).
-
-### [hook-guard](https://github.com/skupriienko/hook-guard)
-- **Track:** `core-protocols` | **Version:** `v1.1.0` | **License:** `MIT`
-- **Install:** `pip install "git+https://github.com/skupriienko/hook-guard.git"`
-- **Summary:** Streaming output guard and 8,000-character ceiling enforcer preventing silent hook truncation with cryptographic receipts.
-
-### [pyrisk-evopip-kantian-audit](https://github.com/skupriienko/pyrisk-evopip-kantian-audit)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Stdio MCP | MCDA 89
-- **Install:** `pip install "git+https://github.com/skupriienko/pyrisk-evopip-kantian-audit.git"`
-- **Summary:** Python dependency abandonment & maintainer bus-factor blast-radius scorer, Pareto-minimal safe SemVer upgrade sequence solver, and Kantian license reciprocity/copyleft taint prover.
-
-### [thymus-api-immune-waf](https://github.com/skupriienko/thymus-api-immune-waf)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Pure Safe Rust | Stdio MCP | MCDA 88.9
-- **Install:** `pip install "git+https://github.com/skupriienko/thymus-api-immune-waf.git"`
-- **Summary:** Artificial immune system negative-selection detector whitelisting Self API/MCP payload schemas and flagging anomalous non-self mutations.
-
-### [epistemic-redteam-anomaly-sentry](https://github.com/skupriienko/epistemic-redteam-anomaly-sentry)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Stdio MCP | MCDA 88.9
-- **Install:** `pip install "git+https://github.com/skupriienko/epistemic-redteam-anomaly-sentry.git"`
-- **Summary:** Primary-source credibility & citation Geiger counter, deterministic Black-Mirror abuse-case matrix compiler, dormant trigger/backdoor AST scanner, Kuhn paradigm-shift anomaly ledger, and minimax sensitivity scorer.
-
-### [lex-blame-citations](https://github.com/skupriienko/lex-blame-citations)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Pure Safe Rust | Stdio MCP | MCDA 88.6
-- **Install:** `pip install "git+https://github.com/skupriienko/lex-blame-citations.git"`
-- **Summary:** Deterministic DOI/URL/statute citation verifier paired with git-blame semantic diffing for regulatory, legal, and compliance amendments.
-
-### [symbiotic-clinical-protocol-qa](https://github.com/skupriienko/symbiotic-clinical-protocol-qa)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Stdio MCP | MCDA 85.1
-- **Install:** `pip install "git+https://github.com/skupriienko/symbiotic-clinical-protocol-qa.git"`
-- **Summary:** Strictly non-diagnostic software-QA rule-table verifier for HL7 FHIR PlanDefinition/DetectedIssue contraindication matrices, dosage range boundary checks, and longitudinal recovery milestone FSM consistency.
-
-## Cluster: Epistemic Logic (`epistemic-logic`, 12 repos)
-
-### [rationale-engine](https://github.com/skupriienko/rationale-engine)
-- **Track:** `core-protocols` | **Version:** `v2.0.0` | **License:** `MIT` | Pure Safe Rust | Stdio MCP
-- **Install:** `pip install "git+https://github.com/skupriienko/rationale-engine.git"`
-- **Summary:** First-Principles 5-Layer Proposal Rationale engine (Python + Pure Safe Rust, 0 deps) for Generic Strategy, Software Engineering & AI/ML systems, with 8-audience rigor advisor, 42 epistemic rules (anti-sycophancy & ML baseline gates), MCDA +/-15% sensitivity, 7 export formats, 7-Law FSM, and a 12-tool Stdio MCP server.
-
-### [siglum](https://github.com/skupriienko/siglum)
-- **Track:** `core-protocols` | **Version:** `v0.1.0` | **License:** `Apache-2.0` | Pure Safe Rust | Stdio MCP
-- **Install:** `pip install "git+https://github.com/skupriienko/siglum.git"`
-- **Summary:** Zero-dependency Open Knowledge Format (OKF) v0.3 engine with Pure Safe Rust core, CLI, and Stdio MCP server.
-
-### [rostra](https://github.com/skupriienko/rostra)
-- **Track:** `core-protocols` | **Version:** `1.1.0` | **License:** `Apache-2.0` | Pure Safe Rust | Stdio MCP
-- **Install:** `pip install git+https://github.com/skupriienko/rostra.git`
-- **Summary:** English-only 164-rule multi-agent adversarial debate, L1–L5 rationale cross-examination, concurrent code-review tribunal, and Collaborative Multi-Discipline Review Team (be/become any medium for any target) powered by Dung argumentation, Pozner-Dodd probing, and STE-100 + Pause-Effect wire compression.
-
-### [arg-borrow-compiler](https://github.com/skupriienko/arg-borrow-compiler)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Pure Safe Rust | Stdio MCP | MCDA 90.4
-- **Install:** `pip install "git+https://github.com/skupriienko/arg-borrow-compiler.git"`
-- **Summary:** Applies Rust Borrow-Checker ownership, lifetime 'a, mutability, and dangling-reference semantics to formal argument/ADR/policy DAGs, plus deterministic DOI/citation verification and git-blame regulatory amendment diffing.
-
-### [decision-stack-debugger](https://github.com/skupriienko/decision-stack-debugger)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Pure Safe Rust | Stdio MCP | MCDA 88.8
-- **Install:** `pip install "git+https://github.com/skupriienko/decision-stack-debugger.git"`
-- **Summary:** gdb + git-commit for high-stakes decisions: records assumptions as stack frames, enforces Popperian 3-falsifier pre-mortem, runs Kahneman bias & Catuskoti 4-quadrant tetralemma checks, updates Bayesian Brier scores, and prints root-cause traces.
-
-### [kredo-constitution-veto-gate](https://github.com/skupriienko/kredo-constitution-veto-gate)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Stdio MCP | MCDA 88.2
-- **Install:** `pip install "git+https://github.com/skupriienko/kredo-constitution-veto-gate.git"`
-- **Summary:** Value-alignment rule linter, social-contract project invariant charter verifier, bicameral separation-of-powers veto gate, Gettier/Gawande anti-lucky-pass preflight prover, and Step-0 principle check.
-
-### [dialectica-kahneman-solomon](https://github.com/skupriienko/dialectica-kahneman-solomon)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Stdio MCP | MCDA 87.4
-- **Install:** `pip install "git+https://github.com/skupriienko/dialectica-kahneman-solomon.git"`
-- **Summary:** Hegelian Thesis-Antithesis-Synthesis & CBT cognitive distortion deconstructor, System-1 anchoring/framing/sunk-cost text scanner, 3rd-person Illeism self-distancing advisor, and falsifiability criterion compiler.
-
-### [praemissa-kuleshov-logos-graph](https://github.com/skupriienko/praemissa-kuleshov-logos-graph)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Stdio MCP | MCDA 86.9
-- **Install:** `pip install "git+https://github.com/skupriienko/praemissa-kuleshov-logos-graph.git"`
-- **Summary:** Assumption-backed project task DAG with automatic invalidation cascade, Kuleshov rhetorical montage transition analyzer, cross-paragraph contradiction detector, and enthymeme hidden-premise extractor.
-
-### [neural-intent-dere-codec](https://github.com/skupriienko/neural-intent-dere-codec)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Stdio MCP | MCDA 86.6
-- **Install:** `pip install "git+https://github.com/skupriienko/neural-intent-dere-codec.git"`
-- **Summary:** Compact Fillmore case-grammar semantic-frame codec compressing natural-language agent directives into unambiguous typed slots, plus de re vs de dicto entity/URI binding verifier preventing hallucinated ID substitution.
-
-### [echo-inverse-luhmann-shoshin](https://github.com/skupriienko/echo-inverse-luhmann-shoshin)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Stdio MCP | MCDA 86.5
-- **Install:** `pip install "git+https://github.com/skupriienko/echo-inverse-luhmann-shoshin.git"`
-- **Summary:** Steelman counter-hypothesis & disconfirming query builder, 2nd-order observation blind-spot & isolated-note detector across Zettelkasten/OKF vaults, prior-free anomaly scanner, and coupling drift monitor.
-
-### [tetralemma-sunkcost-gate](https://github.com/skupriienko/tetralemma-sunkcost-gate)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Pure Safe Rust | Stdio MCP | MCDA 85.8
-- **Install:** `pip install "git+https://github.com/skupriienko/tetralemma-sunkcost-gate.git"`
-- **Summary:** Catuskoti 4-quadrant tetralemma reframer and zero-based sunk-cost eviction gate for projects, features, and commitments.
-
-### [bwi-shadow-dialectic-cards](https://github.com/skupriienko/bwi-shadow-dialectic-cards)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Stdio MCP | MCDA 85.6
-- **Install:** `pip install "git+https://github.com/skupriienko/bwi-shadow-dialectic-cards.git"`
-- **Summary:** Consolidated BWI Card Decks engine: adversarial Jungian shadow-assumption challenger, structured card-collision synthesis, controlled stochastic perturbation draw, and stakeholder role-inversion deck.
-
-## Cluster: Strategy & TRIZ (`strategy-triz`, 9 repos)
-
-### [triz-contradiction-metis-crucible](https://github.com/skupriienko/triz-contradiction-metis-crucible)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Stdio MCP | MCDA 89.5
-- **Install:** `pip install "git+https://github.com/skupriienko/triz-contradiction-metis-crucible.git"`
-- **Summary:** 39x39 Altshuller Technical Contradiction Matrix, 40 Inventive Principles & Physical Contradiction separation solver + Ideal Final Result compiler, Metis protocol driver, MVE vertical-slice reducer, and principle linker.
-
-### [predictive-cohort-funnel-autopilot](https://github.com/skupriienko/predictive-cohort-funnel-autopilot)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Stdio MCP | MCDA 88.4
-- **Install:** `pip install "git+https://github.com/skupriienko/predictive-cohort-funnel-autopilot.git"`
-- **Summary:** Zero-dep deterministic RFM, survival/churn & LTV cohort modeling on CSV/JSON, multi-hop stakeholder persuasion path planner, and audience objection & framing simulator.
-
-### [strategos-sun-tzu-lencioni](https://github.com/skupriienko/strategos-sun-tzu-lencioni)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Stdio MCP | MCDA 88
-- **Install:** `pip install "git+https://github.com/skupriienko/strategos-sun-tzu-lencioni.git"`
-- **Summary:** Sun Tzu force-concentration & bottleneck terrain allocator, 5-Dysfunctions team interaction & PR-review health scorer, Conway's-Law communication-to-architecture auditor, and asymmetric counter-positioning solver.
-
-### [antifragile-barbell-pascal-ev](https://github.com/skupriienko/antifragile-barbell-pascal-ev)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Stdio MCP | MCDA 87.2
-- **Install:** `pip install "git+https://github.com/skupriienko/antifragile-barbell-pascal-ev.git"`
-- **Summary:** Taleb 90/10 barbell capital/time allocator & hormetic stress test, real life-hour opportunity-cost & Pascal expected-value wager gate, loss-aversion milestone escrow verifier, and scarcity constraint solver.
-
-### [fat-tail-crisis-sim](https://github.com/skupriienko/fat-tail-crisis-sim)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Pure Safe Rust | Stdio MCP | MCDA 87.1
-- **Install:** `pip install "git+https://github.com/skupriienko/fat-tail-crisis-sim.git"`
-- **Summary:** Deterministic Pareto/Cauchy fat-tail stress-test engine and cascading-failure simulator for SRE budgets and portfolio resilience.
-
-### [agudeza-bisociation-engine](https://github.com/skupriienko/agudeza-bisociation-engine)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Pure Safe Rust | Stdio MCP | MCDA 86.2
-- **Install:** `pip install "git+https://github.com/skupriienko/agudeza-bisociation-engine.git"`
-- **Summary:** Koestler bisociation and Baltasar Gracian Agudeza engine colliding orthogonal domains across knowledge graphs to surface non-obvious syntheses.
-
-### [spotcom-tacit-skill-marketplace](https://github.com/skupriienko/spotcom-tacit-skill-marketplace)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Stdio MCP | MCDA 86.2
-- **Install:** `pip install "git+https://github.com/skupriienko/spotcom-tacit-skill-marketplace.git"`
-- **Summary:** Veteran-to-operator tacit-competency & crisis-playbook matching engine paired with SKILL.md security/token-budget/frontmatter scorer, capability-vector indexer, and duplicate detector.
-
-### [blue-ocean-org-radar](https://github.com/skupriienko/blue-ocean-org-radar)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Pure Safe Rust | Stdio MCP | MCDA 86
-- **Install:** `pip install "git+https://github.com/skupriienko/blue-ocean-org-radar.git"`
-- **Summary:** Quantitative Blue-Ocean ERRC feature-overlap & Red-Ocean scanner, Shoshin anti-summarizer surfacing 1% negative outliers erased by LLM averages, Roche-limit org split calculator, blind pre-meeting dispersion pulse, and Rust fat-tail crisis simulator.
-
-### [kairos-gracian-strategem-oracle](https://github.com/skupriienko/kairos-gracian-strategem-oracle)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Stdio MCP | MCDA 85.7
-- **Install:** `pip install "git+https://github.com/skupriienko/kairos-gracian-strategem-oracle.git"`
-- **Summary:** Opportune-window & irreversibility timing simulator paired with structured 300-maxim Balthasar Gracian, Sun Tzu & Machiavelli situational decision matrix CLI/MCP.
-
-## Cluster: Cognitive & Focus (`cognitive-focus`, 15 repos)
-
-### [awesome-python-learning](https://github.com/skupriienko/awesome-python-learning)
-- **Track:** `core-protocols` | **Version:** `Curated` | **License:** `MIT`
-- **Install:** `git clone https://github.com/skupriienko/awesome-python-learning.git`
-- **Summary:** Structured Python engineering learning library covering books, courses, roadmaps, and tooling across fundamentals to production software development.
-
-### [pkm-myelin-gc](https://github.com/skupriienko/pkm-myelin-gc)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `MIT` | Pure Safe Rust | Stdio MCP | MCDA 88.2
-- **Install:** `pip install "git+https://github.com/skupriienko/pkm-myelin-gc.git"`
-- **Summary:** Sub-50ms Pure Safe Rust Markdown/OKF vault engine implementing mark-and-sweep GC from active root goals, Ebbinghaus decay linting, Hebbian edge myelination, Echo-Chamber active-recall gating, and distant-concept Agudeza bisociation collisions.
-
-### [cogload-chronos-htop](https://github.com/skupriienko/cogload-chronos-htop)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `MIT` | Pure Safe Rust | Stdio MCP | MCDA 87.6
-- **Install:** `pip install "git+https://github.com/skupriienko/cogload-chronos-htop.git"`
-- **Summary:** Single-binary Rust TUI/CLI + Python MCP uniting cognitive-load profiling, Stoic dichotomy-of-control intake filtering (Aurelius Filter), FOCUS-3 working-memory cap, emotional stressor circuit breaker, chronotype allocation, and 2-min Zeigarnik start.
-
-### [meeting-entropy-pulse](https://github.com/skupriienko/meeting-entropy-pulse)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Pure Safe Rust | Stdio MCP | MCDA 87.4
-- **Install:** `pip install "git+https://github.com/skupriienko/meeting-entropy-pulse.git"`
-- **Summary:** Computes calendar meeting-entropy burn rate, blind pre-meeting stance dispersion, and async-first agenda readiness gates.
-
-### [miller-guillotine-paradox-focus](https://github.com/skupriienko/miller-guillotine-paradox-focus)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `MIT` | Pure Safe Rust | Stdio MCP | MCDA 87.1
-- **Install:** `pip install "git+https://github.com/skupriienko/miller-guillotine-paradox-focus.git"`
-- **Summary:** Pure Safe Rust + Python strict 7+/-2 / FOCUS-3 working-memory WIP gate, hard deadline scope-amputation solver, Pareto frontier top-2 reducer, goal-to-spectra optical prism, and Peak-End retrospective scorer.
-
-### [habitops-diff](https://github.com/skupriienko/habitops-diff)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `MIT` | Pure Safe Rust | Stdio MCP | MCDA 86.8
-- **Install:** `pip install "git+https://github.com/skupriienko/habitops-diff.git"`
-- **Summary:** Treats routines as declarative YAML Infrastructure-as-Code (habitops plan/apply/diff): computes streak-shame-free git-diff ideal vs actual behavioral patches, Higuchi fractal stability, domain entropy, and Git/CLI action-vs-identity alignment.
-
-### [chronos-ultradian-metabolic-scheduler](https://github.com/skupriienko/chronos-ultradian-metabolic-scheduler)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `MIT` | Pure Safe Rust | Stdio MCP | MCDA 86.7
-- **Install:** `pip install "git+https://github.com/skupriienko/chronos-ultradian-metabolic-scheduler.git"`
-- **Summary:** Pure Safe Rust + Python chronotype peak/trough task-type matcher, cognitive ATP budget & 90/20 ultradian block packer, progressive stress-recovery calibrator, burnout homeostasis controller, and circadian defect-risk scorer.
-
-### [aurelius-stoic-gate](https://github.com/skupriienko/aurelius-stoic-gate)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Pure Safe Rust | Stdio MCP | MCDA 86.6
-- **Install:** `pip install "git+https://github.com/skupriienko/aurelius-stoic-gate.git"`
-- **Summary:** Deterministic Stoic dichotomy-of-control intake classifier separating controllable actions from external noise with emotional stressor circuit breakers.
-
-### [pals-protege-mnemosyne-pacer](https://github.com/skupriienko/pals-protege-mnemosyne-pacer)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Stdio MCP | MCDA 86.1
-- **Install:** `pip install "git+https://github.com/skupriienko/pals-protege-mnemosyne-pacer.git"`
-- **Summary:** Personalized skill-DAG curriculum synthesizer, Protege-Effect Feynman explanation completeness evaluator, Cloze active-recall generator, ZPD difficulty PID controller, and chat/ADR FSRS retention scheduler.
-
-### [zeigarnik-phoenix-scent-ignite](https://github.com/skupriienko/zeigarnik-phoenix-scent-ignite)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `MIT` | Stdio MCP | MCDA 86
-- **Install:** `pip install "git+https://github.com/skupriienko/zeigarnik-phoenix-scent-ignite.git"`
-- **Summary:** Zeigarnik open-loop 2-minute frictionless starter, Arrhenius activation-energy barrier decomposer, abandoned-idea & stashed-branch salvage scorer, cognitive breadcrumb snapshotter, and shutdown offload externalizer.
-
-### [entelechy-imago-arete-compass](https://github.com/skupriienko/entelechy-imago-arete-compass)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `MIT` | Stdio MCP | MCDA 85.9
-- **Install:** `pip install "git+https://github.com/skupriienko/entelechy-imago-arete-compass.git"`
-- **Summary:** Personal Atlas of Principles compiler & values-aligned decision scorer, declared priorities vs calendar/git-log behavior drift auditor, Aristotelian virtue micro-choice ledger, and North-Star milestone graph.
-
-### [life-entropy-fractal-plasticity](https://github.com/skupriienko/life-entropy-fractal-plasticity)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `MIT` | Pure Safe Rust | Stdio MCP | MCDA 85.5
-- **Install:** `pip install "git+https://github.com/skupriienko/life-entropy-fractal-plasticity.git"`
-- **Summary:** Pure Safe Rust + Python Shannon/Boltzmann multi-domain disorder & neglect alerts, self-similar micro/meso/macro habit tree, deliberate-practice myelination curve detector, and Kaizen-Orbit review scheduler.
-
-### [dehabit-scarcity-focus-firewall](https://github.com/skupriienko/dehabit-scarcity-focus-firewall)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `MIT` | Stdio MCP | MCDA 85.4
-- **Install:** `pip install "git+https://github.com/skupriienko/dehabit-scarcity-focus-firewall.git"`
-- **Summary:** Zen dopamine-loop breaker with declarative distraction-domain blocklist, hosts/DNS-zone policy generator & context-switch cooldown timer, plus deterministic bidirectional Markdown vault & frontmatter hash synchronizer.
-
-### [bwi-council-compass-alchemy](https://github.com/skupriienko/bwi-council-compass-alchemy)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Stdio MCP | MCDA 85.3
-- **Install:** `pip install "git+https://github.com/skupriienko/bwi-council-compass-alchemy.git"`
-- **Summary:** Consolidated BWI Card Decks Part 2: multi-archetype internal boardroom debate simulator, trade-off cardinal vector resolver, hero/obstacle story-arc transformer, geodesic path finder, and combinatorial card spark.
-
-### [aporia-competency-dag](https://github.com/skupriienko/aporia-competency-dag)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Pure Safe Rust | Stdio MCP | MCDA 85.2
-- **Install:** `pip install "git+https://github.com/skupriienko/aporia-competency-dag.git"`
-- **Summary:** Models skill and competency prerequisites as a DAG, pinpointing Socratic aporia gaps and computing minimal learning paths.
-
-## Cluster: Rhetoric & NLP (`rhetoric-nlp`, 11 repos)
-
-### [pause-effect](https://github.com/skupriienko/pause-effect)
-- **Track:** `core-protocols` | **Version:** `v2.0.0` | **License:** `MIT` | Pure Safe Rust | Stdio MCP
-- **Install:** `pip install "git+https://github.com/skupriienko/pause-effect.git"`
-- **Summary:** Prosodic pause-boundary sparse topic extractor (1/15–1/50 tokens), zero-GPU 8k context skeletonizer, and cadence profiler running at 533.70 ops/sec (3.74x Rust C-ABI speedup).
-
-### [eloquence-engine](https://github.com/skupriienko/eloquence-engine)
-- **Track:** `core-protocols` | **Version:** `v2.2.0` | **License:** `MIT` | Pure Safe Rust | Stdio MCP
-- **Install:** `pip install "git+https://github.com/skupriienko/eloquence-engine.git"`
-- **Summary:** Universal Python + Rust C-ABI human-presentation, classical rhetoric, cadence, euphony & anti-slop engine (v2.2.0) featuring context-gated ASD-STE100 Issue 9, a 7-Law Rhetorical FSM + fuzzer, 6-stage deterministic pipeline, 10+ locales, and a 11-tool Stdio MCP server.
-
-### [pravopys](https://github.com/skupriienko/pravopys)
-- **Track:** `core-protocols` | **Version:** `v1.0.0` | **License:** `MIT` | Pure Safe Rust | Stdio MCP
-- **Install:** `pip install "git+https://github.com/skupriienko/pravopys.git"`
-- **Summary:** Ruff-inspired Ukrainian Orthography 2026 (§§ 1–168 + 8,942 Покажчик entries) linter, idempotent formatter, Stdio LSP server, 7-Law FSM, DOCX adapter, and 12-tool Stdio MCP server with optional Pure Safe Rust (#![forbid(unsafe_code)]) scanner.
-
-### [ukrainian-stopwords](https://github.com/skupriienko/ukrainian-stopwords)
-- **Track:** `core-protocols` | **Version:** `PyPI / MIT` | **License:** `MIT`
-- **Install:** `pip install ukrainian-stopwords`
-- **Summary:** Curated, categorized Ukrainian stopwords dictionary (~2,000 entries) and zero-dependency Python package widely adopted in NLP and text-cleaning pipelines.
-
-### [ukrainian-sentiment](https://github.com/skupriienko/ukrainian-sentiment)
-- **Track:** `core-protocols` | **Version:** `PyPI / MIT` | **License:** `MIT`
-- **Install:** `pip install ukrainian-sentiment`
-- **Summary:** Curated, categorized Ukrainian sentiment lexicon and zero-dependency Python sentiment analyzer for rapid text polarity scoring.
-
-### [comm-nego-linter](https://github.com/skupriienko/comm-nego-linter)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 / Commercial` | Pure Safe Rust | Stdio MCP | MCDA 91
-- **Install:** `pip install "git+https://github.com/skupriienko/comm-nego-linter.git"`
-- **Summary:** Local-first pre-flight communication & negotiation analyzer checking BATNA/anchor completeness, hedging/aggression triggers, Giles Communication Accommodation convergence, cognitive-dissonance stance shifts, and calendar meeting-entropy burn rate.
-
-### [ste-writer](https://github.com/skupriienko/ste-writer)
-- **Track:** `core-protocols` | **Version:** `v1.1.0` | **License:** `MIT`
-- **Install:** `pip install "git+https://github.com/skupriienko/ste-writer.git"`
-- **Summary:** ASD-STE100 Issue 9 and anti-AI fluff writing linter keeping technical specifications and prompts crisp and unambiguous.
-
-### [prometheus-doppelganger-stylometry](https://github.com/skupriienko/prometheus-doppelganger-stylometry)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Stdio MCP | MCDA 87
-- **Install:** `pip install "git+https://github.com/skupriienko/prometheus-doppelganger-stylometry.git"`
-- **Summary:** Authorial stylometric fingerprint (sentence-length variance, function-word n-grams, lexical richness & AI-slop divergence verifier), 2nd/3rd-order consequence foresight tree builder, and corporate-jargon purifier.
-
-### [sq3r-sapir-gardenpath-syntax](https://github.com/skupriienko/sq3r-sapir-gardenpath-syntax)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Stdio MCP | MCDA 85.8
-- **Install:** `pip install "git+https://github.com/skupriienko/sq3r-sapir-gardenpath-syntax.git"`
-- **Summary:** SQ3R structural pre-reading map & question extractor, Sapir-Whorf agency/precision lexical frame analyzer, Garden-Path syntactic ambiguity detector, and isomorphic mental-model analogy generator.
-
-### [mirror-emotions-eq-weather](https://github.com/skupriienko/mirror-emotions-eq-weather)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `MIT` | Stdio MCP | MCDA 84.9
-- **Install:** `pip install "git+https://github.com/skupriienko/mirror-emotions-eq-weather.git"`
-- **Summary:** 2-4 player conflict-deescalation & NVC card state machine, continuous valence-arousal wave fronts & barometric stress drop monitor, and Communication Accommodation Theory convergence meter.
-
-### [curator-bm25-sieve](https://github.com/skupriienko/curator-bm25-sieve)
-- **Track:** `oss-diamonds` | **Version:** `v1.0.0` | **License:** `Apache-2.0` | Pure Safe Rust | Stdio MCP | MCDA 84.8
-- **Install:** `pip install "git+https://github.com/skupriienko/curator-bm25-sieve.git"`
-- **Summary:** Zero-LLM Pure Safe Rust BM25 + Jaccard/MinHash information sieve filtering redundant feeds, notes, and duplicate research artifacts.
-
-### [cra-csaf-openvex-linter](https://github.com/skupriienko/cra-csaf-openvex-linter)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 (<200 Free)` | Pure Safe Rust | Stdio MCP | MCDA 92.0
-- **Install:** `pip install "git+https://github.com/skupriienko/cra-csaf-openvex-linter.git"`
-- **Summary:** Zero-dependency EU CRA (Regulation (EU) 2024/2847) CSAF 2.0, OpenVEX v0.2.0, CycloneDX/SPDX SBOM, live ENISA EUVD matching & 24h Art. 14 SRP pre-filled bundle linter.
-
-### [pci-643-script-sentinel](https://github.com/skupriienko/pci-643-script-sentinel)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 (<200 Free)` | Pure Safe Rust | Stdio MCP | MCDA 91.0
-- **Install:** `pip install "git+https://github.com/skupriienko/pci-643-script-sentinel.git"`
-- **Summary:** Automated PCI DSS 4.0.1 6.4.3 & 11.6.1 payment-page script authorization, SRI/CSP header integrity & tamper-evident QSA inventory ledger sentinel.
-
-### [wbcsd-pact-v3-pcf-gate](https://github.com/skupriienko/wbcsd-pact-v3-pcf-gate)
-- **Track:** `open-core` | **Version:** `v1.0.0` | **License:** `Apache-2.0 (<200 Free)` | Pure Safe Rust | Stdio MCP | MCDA 93.0
-- **Install:** `pip install "git+https://github.com/skupriienko/wbcsd-pact-v3-pcf-gate.git"`
-- **Summary:** Deterministic WBCSD PACT v3.0.0 Product Carbon Footprint JSON Schema, Decimal biogenic/fossil mass-balance & OpenAPI OIDC/DataEvents pre-flight gate.
+# Serhii Kupriienko — Full 126-Repository Technical Catalog
+
+> Canonical Machine-Readable Index for AI Agents, Coding Assistants, and Search Crawlers.
+> Author: Serhii Kupriienko (@skupriienko) | Contact: 61395455+skupriienko@users.noreply.github.com
+> Hub: https://skupriienko.github.io/ | WebMCP: https://skupriienko.github.io/.well-known/mcp.json
+
+## Summary
+- Total Public Repositories: 126 (Core Protocols: 36 · OSS Diamonds: 32 · Open-Core Gateways: 58)
+- Runtime Dependencies: 0 (Python Stdlib + Pure Safe Rust `forbid(unsafe_code)`)
+
+## Repositories (126)
+
+### 1. pause-effect (v2.0.2)
+- **Track**: `core-protocols` | **Cluster**: `rhetoric-nlp` | **License**: `Apache-2.0`
+- **Summary**: Prosodic pause-boundary sparse topic extractor (1/15–1/50 tokens), zero-GPU 8k context skeletonizer, and cadence profiler running at 533.70 ops/sec (3.74x Rust C-ABI speedup).
+- **Install**: `pip install "git+https://github.com/skupriienko/pause-effect.git"`
+- **URL**: https://github.com/skupriienko/pause-effect
+
+### 2. mcp-spendguard (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Deterministic L7 MCP proxy (<0.11 ms overhead) enforcing SHA-256 mcp-lock.json pinning, OWASP MCP03:2025 anti-poisoning scans, STDIO sanitization, and a 3-strike token-loop circuit breaker.
+- **Install**: `pip install "git+https://github.com/skupriienko/mcp-spendguard.git"`
+- **URL**: https://github.com/skupriienko/mcp-spendguard
+
+### 3. qloom (v2.0.2)
+- **Track**: `core-protocols` | **Cluster**: `agent-protocols` | **License**: `Apache-2.0`
+- **Summary**: 6-plane algebraic agent state and handoff dialect (@charter..@pulse) with lossless L4→L0 context compaction, Bernstein R/W parallel wave scheduling, and SHA-256 knot seals.
+- **Install**: `pip install "git+https://github.com/skupriienko/qloom.git"`
+- **URL**: https://github.com/skupriienko/qloom
+
+### 4. quipu (v2.0.2)
+- **Track**: `core-protocols` | **Cluster**: `agent-protocols` | **License**: `Apache-2.0`
+- **Summary**: Zero-dependency structured data standard with 100% JSON bijection, typed @table grids without key repetition, inline double-entry math (^sum, ^net), T0–T3 taint tiers, and SHA-256 seals.
+- **Install**: `pip install "git+https://github.com/skupriienko/quipu.git"`
+- **URL**: https://github.com/skupriienko/quipu
+
+### 5. eloquence-engine (v2.3.2)
+- **Track**: `core-protocols` | **Cluster**: `rhetoric-nlp` | **License**: `Apache-2.0`
+- **Summary**: Universal Python + Rust C-ABI human-presentation, classical rhetoric, cadence, euphony & anti-slop engine (v2.2.0) featuring context-gated ASD-STE100 Issue 9, a 7-Law Rhetorical FSM + fuzzer, 6-stage deterministic pipeline, 10+ locales, and a 11-tool Stdio MCP server.
+- **Install**: `pip install "git+https://github.com/skupriienko/eloquence-engine.git"`
+- **URL**: https://github.com/skupriienko/eloquence-engine
+
+### 6. rationale-engine (v2.0.2)
+- **Track**: `core-protocols` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0`
+- **Summary**: First-Principles 5-Layer Proposal Rationale engine (Python + Pure Safe Rust, 0 deps) for Generic Strategy, Software Engineering & AI/ML systems, with 8-audience rigor advisor, 42 epistemic rules (anti-sycophancy & ML baseline gates), MCDA +/-15% sensitivity, 7 export formats, 7-Law FSM, and a 12-tool Stdio MCP server.
+- **Install**: `pip install "git+https://github.com/skupriienko/rationale-engine.git"`
+- **URL**: https://github.com/skupriienko/rationale-engine
+
+### 7. pravopys (v1.0.2)
+- **Track**: `core-protocols` | **Cluster**: `rhetoric-nlp` | **License**: `Apache-2.0`
+- **Summary**: Ruff-inspired Ukrainian Orthography 2026 (§§ 1–168 + 8,942 Покажчик entries) linter, idempotent formatter, Stdio LSP server, 7-Law FSM, DOCX adapter, and 12-tool Stdio MCP server with optional Pure Safe Rust (#![forbid(unsafe_code)]) scanner.
+- **Install**: `pip install "git+https://github.com/skupriienko/pravopys.git"`
+- **URL**: https://github.com/skupriienko/pravopys
+
+### 8. roster-engine (v1.1.1)
+- **Track**: `core-protocols` | **Cluster**: `agent-protocols` | **License**: `Apache-2.0`
+- **Summary**: Multi-agent orchestration & governance runtime (Python + Pure Safe Rust, 0 deps) featuring 10 canonical echelons, lexical BM25 routing, Bernstein R/W wave planning, ScoutDownshift & ConductorBloat guards, Risk-Door dialectical arbitration, and a 12-tool Stdio MCP server.
+- **Install**: `pip install "git+https://github.com/skupriienko/roster-engine.git"`
+- **URL**: https://github.com/skupriienko/roster-engine
+
+### 9. siglum (v0.1.1)
+- **Track**: `core-protocols` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0`
+- **Summary**: Zero-dependency Open Knowledge Format (OKF) v0.3 engine with Pure Safe Rust core, CLI, and Stdio MCP server.
+- **Install**: `pip install "git+https://github.com/skupriienko/siglum.git"`
+- **URL**: https://github.com/skupriienko/siglum
+
+### 10. rostra (v1.1.1)
+- **Track**: `core-protocols` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0`
+- **Summary**: English-only 164-rule multi-agent adversarial debate, L1–L5 rationale cross-examination, concurrent code-review tribunal, and Collaborative Multi-Discipline Review Team (be/become any medium for any target) powered by Dung argumentation, Pozner-Dodd probing, and STE-100 + Pause-Effect wire compression.
+- **Install**: `pip install "git+https://github.com/skupriienko/rostra.git"`
+- **URL**: https://github.com/skupriienko/rostra
+
+### 11. taxis (v1.0.1)
+- **Track**: `core-protocols` | **Cluster**: `agent-protocols` | **License**: `Apache-2.0`
+- **Summary**: 28-role orthogonal Subagent Atlas, Rezaei Best-Worst Method (BWM) + Zwicky morphological diversity engine, cognitive phase non-overlap verifier (Discovery != Plan != Execute != Verify, author != verifier, W_i ∩ W_j = ∅), and Agent Orchestration Map compiler.
+- **Install**: `pip install "git+https://github.com/skupriienko/taxis.git"`
+- **URL**: https://github.com/skupriienko/taxis
+
+### 12. semver-gate (v1.0.1)
+- **Track**: `core-protocols` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0`
+- **Summary**: Deterministic Python & Pure Safe Rust SemVer breaking-change gate, public AST API signature differ, and automated release-bump verifier with Stdio MCP server.
+- **Install**: `pip install "git+https://github.com/skupriienko/semver-gate.git"`
+- **URL**: https://github.com/skupriienko/semver-gate
+
+### 13. ukrainian-stopwords (v2.0.1)
+- **Track**: `core-protocols` | **Cluster**: `rhetoric-nlp` | **License**: `MIT`
+- **Summary**: Curated, categorized Ukrainian stopwords dictionary (~2,000 entries) and zero-dependency Python package widely adopted in NLP and text-cleaning pipelines.
+- **Install**: `pip install ukrainian-stopwords`
+- **URL**: https://github.com/skupriienko/ukrainian-stopwords
+
+### 14. ukrainian-sentiment (v2.0.1)
+- **Track**: `core-protocols` | **Cluster**: `rhetoric-nlp` | **License**: `MIT`
+- **Summary**: Curated, categorized Ukrainian sentiment lexicon and zero-dependency Python sentiment analyzer for rapid text polarity scoring.
+- **Install**: `pip install ukrainian-sentiment`
+- **URL**: https://github.com/skupriienko/ukrainian-sentiment
+
+### 15. flowtoc (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Pure Safe Rust git-log/blame/PR-timeline & Python AST analyzer measuring Goldratt Theory-of-Constraints wait-states (commit->review->merge muda), human bus-factor bottlenecks, orphaned critical modules, tectonic co-change fault lines, and Vitruvian (Firmitas/Utilitas/Venustas) structural health.
+- **Install**: `pip install "git+https://github.com/skupriienko/flowtoc.git"`
+- **URL**: https://github.com/skupriienko/flowtoc
+
+### 16. flakegate (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Zero-overhead sys.monitoring post-mortem flight recorder for failing CI tests, Rust SplitMix64 deterministic clock/seed/order chaos injector reproducing flaky tests, adversarial boundary falsifier, cold-recovery canary runner, and sandboxed Markdown runbook code-block verifier.
+- **Install**: `pip install "git+https://github.com/skupriienko/flakegate.git"`
+- **URL**: https://github.com/skupriienko/flakegate
+
+### 17. conda-polyglot-lock (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0`
+- **Summary**: Bidirectional lockfile translator & drift gate across conda-forge, pyproject.toml, uv/poetry/pdm.lock, and Cargo.lock, paired with Rust transitive license contamination proving (AGPL/SSPL/EU CRA), maintainer bus-factor risk scoring, and safe upgrade pathing.
+- **Install**: `pip install "git+https://github.com/skupriienko/conda-polyglot-lock.git"`
+- **URL**: https://github.com/skupriienko/conda-polyglot-lock
+
+### 18. negolint (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `rhetoric-nlp` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Local-first pre-flight communication & negotiation analyzer checking BATNA/anchor completeness, hedging/aggression triggers, Giles Communication Accommodation convergence, cognitive-dissonance stance shifts, and calendar meeting-entropy burn rate.
+- **Install**: `pip install "git+https://github.com/skupriienko/negolint.git"`
+- **URL**: https://github.com/skupriienko/negolint
+
+### 19. donegate (v0.1.1)
+- **Track**: `oss-diamonds` | **Cluster**: `agent-protocols` | **License**: `Apache-2.0`
+- **Summary**: Consolidated 7-idea OSS agent readiness scorer, Proof-of-Done completion gate, AST-to-README drift detector, skill marketplace linter, dependency manifest hygiene, and coupling/complexity KPI tracker.
+- **Install**: `pip install "git+https://github.com/skupriienko/donegate.git"`
+- **URL**: https://github.com/skupriienko/donegate
+
+### 20. argborrow (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0`
+- **Summary**: Applies Rust Borrow-Checker ownership, lifetime 'a, mutability, and dangling-reference semantics to formal argument/ADR/policy DAGs, plus deterministic DOI/citation verification and git-blame regulatory amendment diffing.
+- **Install**: `pip install "git+https://github.com/skupriienko/argborrow.git"`
+- **URL**: https://github.com/skupriienko/argborrow
+
+### 21. handoff-pack (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `agent-protocols` | **License**: `Apache-2.0`
+- **Summary**: Cryptographically signed HMAC-SHA256 handoff packets, L0-L4 hierarchical token-budget packer with greedy knapsack pruning, deterministic repo-context bundler with secret redaction, and inter-agent state continuity.
+- **Install**: `pip install "git+https://github.com/skupriienko/handoff-pack.git"`
+- **URL**: https://github.com/skupriienko/handoff-pack
+
+### 22. wavecache (v0.1.1)
+- **Track**: `oss-diamonds` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0`
+- **Summary**: Pure Safe Rust + Python Boltzmann free-energy KV/context eviction policy, proactive CLI-output TTL memoizer with hazard decay, Haar discrete wavelet telemetry compressor, and SNR task/prompt filter.
+- **Install**: `pip install "git+https://github.com/skupriienko/wavecache.git"`
+- **URL**: https://github.com/skupriienko/wavecache
+
+### 23. shoshin-gate (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0`
+- **Summary**: Anonymizes and normalizes an author's own PR diff to defeat self-review blindness, scores Aristotelian Matter-vs-Form type/data bloat, identifies Python AST hot loops ready for Pure Safe Rust worker extraction, and enforces commit-rationale gates.
+- **Install**: `pip install "git+https://github.com/skupriienko/shoshin-gate.git"`
+- **URL**: https://github.com/skupriienko/shoshin-gate
+
+### 24. triz-crucible (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0`
+- **Summary**: 39x39 Altshuller Technical Contradiction Matrix, 40 Inventive Principles & Physical Contradiction separation solver + Ideal Final Result compiler, Metis protocol driver, MVE vertical-slice reducer, and principle linker.
+- **Install**: `pip install "git+https://github.com/skupriienko/triz-crucible.git"`
+- **URL**: https://github.com/skupriienko/triz-crucible
+
+### 25. python-atlas (Curated)
+- **Track**: `core-protocols` | **Cluster**: `cognitive-focus` | **License**: `MIT`
+- **Summary**: Structured Python engineering learning library covering books, courses, roadmaps, and tooling across fundamentals to production software development.
+- **Install**: `git clone https://github.com/skupriienko/python-atlas.git`
+- **URL**: https://github.com/skupriienko/python-atlas
+
+### 26. conda-handbook (CC-BY-SA-4.0)
+- **Track**: `core-protocols` | **Cluster**: `code-ci-gates` | **License**: `CC-BY-SA-4.0`
+- **Summary**: Practical field guide for managing Conda environments, dependency resolution, configuration (.condarc), and reproducible package builds.
+- **Install**: `git clone https://github.com/skupriienko/conda-handbook.git`
+- **URL**: https://github.com/skupriienko/conda-handbook
+
+### 27. concurrency-gate (v1.1.1)
+- **Track**: `core-protocols` | **Cluster**: `agent-protocols` | **License**: `MIT`
+- **Summary**: Bernstein condition validator and conflict-free wave scheduler preventing parallel AI coding workers from mutating overlapping files.
+- **Install**: `pip install "git+https://github.com/skupriienko/concurrency-gate.git"`
+- **URL**: https://github.com/skupriienko/concurrency-gate
+
+### 28. bounded-search (v1.1.1)
+- **Track**: `core-protocols` | **Cluster**: `agent-protocols` | **License**: `MIT`
+- **Summary**: Token-capped 4-step search funnel (exists → count → locate → window) and attention protection eliminating context rot in coding agents.
+- **Install**: `pip install "git+https://github.com/skupriienko/bounded-search.git"`
+- **URL**: https://github.com/skupriienko/bounded-search
+
+### 29. skill-scanner (v1.1.1)
+- **Track**: `core-protocols` | **Cluster**: `appsec-supply` | **License**: `MIT`
+- **Summary**: Static security analyzer and prompt-injection vulnerability guard for Agent Skills specifications (agentskills.io).
+- **Install**: `pip install "git+https://github.com/skupriienko/skill-scanner.git"`
+- **URL**: https://github.com/skupriienko/skill-scanner
+
+### 30. code-graph (v1.1.1)
+- **Track**: `core-protocols` | **Cluster**: `code-ci-gates` | **License**: `MIT`
+- **Summary**: Zero-dependency AST call-graph and blast-radius analyzer answering 'What breaks if I modify function X?' before refactoring.
+- **Install**: `pip install "git+https://github.com/skupriienko/code-graph.git"`
+- **URL**: https://github.com/skupriienko/code-graph
+
+### 31. mcp-chaining (v1.2.1)
+- **Track**: `core-protocols` | **Cluster**: `agent-protocols` | **License**: `Apache-2.0`
+- **Summary**: Autonomous tool chaining and sandboxed sub-loop pipelining using NetworkX topological DAGs and finite-state machine sequences.
+- **Install**: `pip install "git+https://github.com/skupriienko/mcp-chaining.git"`
+- **URL**: https://github.com/skupriienko/mcp-chaining
+
+### 32. tool-chaining (v1.0.1)
+- **Track**: `core-protocols` | **Cluster**: `agent-protocols` | **License**: `Apache-2.0`
+- **Summary**: Universal meta-orchestrator coordinating 10 fundamental agentic tool classes with sliding-window backward/forward telemetry.
+- **Install**: `pip install "git+https://github.com/skupriienko/tool-chaining.git"`
+- **URL**: https://github.com/skupriienko/tool-chaining
+
+### 33. statefuzz (v1.1.1)
+- **Track**: `core-protocols` | **Cluster**: `code-ci-gates` | **License**: `MIT`
+- **Summary**: Deterministic 7-law invariant fuzzer and planning state machine engine verifying AI agent workflows before execution.
+- **Install**: `pip install "git+https://github.com/skupriienko/statefuzz.git"`
+- **URL**: https://github.com/skupriienko/statefuzz
+
+### 34. expel (v1.1.1)
+- **Track**: `core-protocols` | **Cluster**: `agent-protocols` | **License**: `MIT`
+- **Summary**: SQLite FTS5 experiential error distillation and self-correction memory persisting verified fixes across agent sessions.
+- **Install**: `pip install "git+https://github.com/skupriienko/expel.git"`
+- **URL**: https://github.com/skupriienko/expel
+
+### 35. hook-guard (v1.1.1)
+- **Track**: `core-protocols` | **Cluster**: `appsec-supply` | **License**: `MIT`
+- **Summary**: Streaming output guard and 8,000-character ceiling enforcer preventing silent hook truncation with cryptographic receipts.
+- **Install**: `pip install "git+https://github.com/skupriienko/hook-guard.git"`
+- **URL**: https://github.com/skupriienko/hook-guard
+
+### 36. agent-sdlc (v1.1.1)
+- **Track**: `core-protocols` | **Cluster**: `code-ci-gates` | **License**: `MIT`
+- **Summary**: 6-phase artifact loop engine (intent → spec → plan → tasks → tests → gated release) for spec-driven AI engineering.
+- **Install**: `pip install "git+https://github.com/skupriienko/agent-sdlc.git"`
+- **URL**: https://github.com/skupriienko/agent-sdlc
+
+### 37. metaharness (v1.1.1)
+- **Track**: `core-protocols` | **Cluster**: `code-ci-gates` | **License**: `MIT`
+- **Summary**: Level-2 recursive meta-harness auditing agent skills, token budgets (<20k tokens), invariants, and hook ceilings.
+- **Install**: `pip install "git+https://github.com/skupriienko/metaharness.git"`
+- **URL**: https://github.com/skupriienko/metaharness
+
+### 38. ste-writer (v1.1.1)
+- **Track**: `core-protocols` | **Cluster**: `rhetoric-nlp` | **License**: `MIT`
+- **Summary**: ASD-STE100 Issue 9 and anti-AI fluff writing linter keeping technical specifications and prompts crisp and unambiguous.
+- **Install**: `pip install "git+https://github.com/skupriienko/ste-writer.git"`
+- **URL**: https://github.com/skupriienko/ste-writer
+
+### 39. skill-breed (v1.0.1)
+- **Track**: `core-protocols` | **Cluster**: `agent-protocols` | **License**: `Apache-2.0`
+- **Summary**: Biomimetic 4-allele interspecific cross-breeding and genetic synthesis engine for evolving robust AI Agent Skills.
+- **Install**: `pip install "git+https://github.com/skupriienko/skill-breed.git"`
+- **URL**: https://github.com/skupriienko/skill-breed
+
+### 40. colab-postgres (GPL-3.0)
+- **Track**: `core-protocols` | **Cluster**: `code-ci-gates` | **License**: `GPL-3.0`
+- **Summary**: Practical Python, Pandas, SQLAlchemy, and PostgreSQL notebook utilities for rapid data analysis workflows.
+- **Install**: `git clone https://github.com/skupriienko/colab-postgres.git`
+- **URL**: https://github.com/skupriienko/colab-postgres
+
+### 41. pyxtract (MIT)
+- **Track**: `core-protocols` | **Cluster**: `code-ci-gates` | **License**: `MIT`
+- **Summary**: Python module for deterministic text extraction from web URLs and PDF documents for downstream NLP pipelines.
+- **Install**: `git clone https://github.com/skupriienko/pyxtract.git`
+- **URL**: https://github.com/skupriienko/pyxtract
+
+### 42. lats-bft (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `agent-protocols` | **License**: `Apache-2.0`
+- **Summary**: UCT Monte-Carlo Language Agent Tree Search, dialectical self-debate engine, decentralized 3f+1 BFT consensus, stigmergic pheromone quorum, and PageRank epistemic reputation weighting.
+- **Install**: `pip install "git+https://github.com/skupriienko/lats-bft.git"`
+- **URL**: https://github.com/skupriienko/lats-bft
+
+### 43. rustport (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Detects Python AST hot loops and CPU-bound bottlenecks suitable for Pure Safe Rust worker extraction and generates zero-copy FFI boundary scaffolds.
+- **Install**: `pip install "git+https://github.com/skupriienko/rustport.git"`
+- **URL**: https://github.com/skupriienko/rustport
+
+### 44. stratigraph (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Pure Safe Rust + Python geological git-history sedimentary layer & fossil-API analyzer, cyclic churn S-N material-fatigue defect predictor, co-change shear-stress detector, and coupling topography.
+- **Install**: `pip install "git+https://github.com/skupriienko/stratigraph.git"`
+- **URL**: https://github.com/skupriienko/stratigraph
+
+### 45. evopip (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Python dependency abandonment & maintainer bus-factor blast-radius scorer, Pareto-minimal safe SemVer upgrade sequence solver, and Kantian license reciprocity/copyleft taint prover.
+- **Install**: `pip install "git+https://github.com/skupriienko/evopip.git"`
+- **URL**: https://github.com/skupriienko/evopip
+
+### 46. thymus-waf (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Artificial immune system negative-selection detector whitelisting Self API/MCP payload schemas and flagging anomalous non-self mutations.
+- **Install**: `pip install "git+https://github.com/skupriienko/thymus-waf.git"`
+- **URL**: https://github.com/skupriienko/thymus-waf
+
+### 47. episentry (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Primary-source credibility & citation Geiger counter, deterministic Black-Mirror abuse-case matrix compiler, dormant trigger/backdoor AST scanner, Kuhn paradigm-shift anomaly ledger, and minimax sensitivity scorer.
+- **Install**: `pip install "git+https://github.com/skupriienko/episentry.git"`
+- **URL**: https://github.com/skupriienko/episentry
+
+### 48. decidestack (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0`
+- **Summary**: gdb + git-commit for high-stakes decisions: records assumptions as stack frames, enforces Popperian 3-falsifier pre-mortem, runs Kahneman bias & Catuskoti 4-quadrant tetralemma checks, updates Bayesian Brier scores, and prints root-cause traces.
+- **Install**: `pip install "git+https://github.com/skupriienko/decidestack.git"`
+- **URL**: https://github.com/skupriienko/decidestack
+
+### 49. scriptforge (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Deterministic Python/Rust dev-environment and reproducible manifest security auditor, micro-CLI scaffold/quality gate, and README+AST deterministic launch pack compiler.
+- **Install**: `pip install "git+https://github.com/skupriienko/scriptforge.git"`
+- **URL**: https://github.com/skupriienko/scriptforge
+
+### 50. lexblame (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Deterministic DOI/URL/statute citation verifier paired with git-blame semantic diffing for regulatory, legal, and compliance amendments.
+- **Install**: `pip install "git+https://github.com/skupriienko/lexblame.git"`
+- **URL**: https://github.com/skupriienko/lexblame
+
+### 51. memento-ci (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Crash flight-recorder causal log slicer & minimal repro reducer, fenced README code/CLI contract verifier, stoic pre-mortem CI failure-mode injector, and adversarial boundary input synthesizer.
+- **Install**: `pip install "git+https://github.com/skupriienko/memento-ci.git"`
+- **URL**: https://github.com/skupriienko/memento-ci
+
+### 52. cohortpulse (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Zero-dep deterministic RFM, survival/churn & LTV cohort modeling on CSV/JSON, multi-hop stakeholder persuasion path planner, and audience objection & framing simulator.
+- **Install**: `pip install "git+https://github.com/skupriienko/cohortpulse.git"`
+- **URL**: https://github.com/skupriienko/cohortpulse
+
+### 53. myelingc (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `cognitive-focus` | **License**: `MIT`
+- **Summary**: Sub-50ms Pure Safe Rust Markdown/OKF vault engine implementing mark-and-sweep GC from active root goals, Ebbinghaus decay linting, Hebbian edge myelination, Echo-Chamber active-recall gating, and distant-concept Agudeza bisociation collisions.
+- **Install**: `pip install "git+https://github.com/skupriienko/myelingc.git"`
+- **URL**: https://github.com/skupriienko/myelingc
+
+### 54. kredo-gate (v0.1.1)
+- **Track**: `oss-diamonds` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0`
+- **Summary**: Value-alignment rule linter, social-contract project invariant charter verifier, bicameral separation-of-powers veto gate, Gettier/Gawande anti-lucky-pass preflight prover, and Step-0 principle check.
+- **Install**: `pip install "git+https://github.com/skupriienko/kredo-gate.git"`
+- **URL**: https://github.com/skupriienko/kredo-gate
+
+### 55. strategos (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Sun Tzu force-concentration & bottleneck terrain allocator, 5-Dysfunctions team interaction & PR-review health scorer, Conway's-Law communication-to-architecture auditor, and asymmetric counter-positioning solver.
+- **Install**: `pip install "git+https://github.com/skupriienko/strategos.git"`
+- **URL**: https://github.com/skupriienko/strategos
+
+### 56. cicerograph (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Differential folded-stack flamegraph comparator turning CPU/latency regressions into ranked Ciceronian optimization narratives.
+- **Install**: `pip install "git+https://github.com/skupriienko/cicerograph.git"`
+- **URL**: https://github.com/skupriienko/cicerograph
+
+### 57. apoptosis (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Cross-module dead AST symbol, zombie CLI flag & unreferenced env-var hunter, Shannon structural architecture drift delta, dormant repo archival tombstoner, and programmed TTL deprecation marker gate.
+- **Install**: `pip install "git+https://github.com/skupriienko/apoptosis.git"`
+- **URL**: https://github.com/skupriienko/apoptosis
+
+### 58. api-archeology (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Battle-scarred legacy endpoint stability scorer, deprecation sunset header validator & breaking-schema diff guard, Manifesto-Driven Development spec->plan->test->code bijective gate, and cross-language schema parity lock.
+- **Install**: `pip install "git+https://github.com/skupriienko/api-archeology.git"`
+- **URL**: https://github.com/skupriienko/api-archeology
+
+### 59. cogtop (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `cognitive-focus` | **License**: `MIT`
+- **Summary**: Single-binary Rust TUI/CLI + Python MCP uniting cognitive-load profiling, Stoic dichotomy-of-control intake filtering (Aurelius Filter), FOCUS-3 working-memory cap, emotional stressor circuit breaker, chronotype allocation, and 2-min Zeigarnik start.
+- **Install**: `pip install "git+https://github.com/skupriienko/cogtop.git"`
+- **URL**: https://github.com/skupriienko/cogtop
+
+### 60. kintsugi-chaos (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0`
+- **Summary**: Incident post-mortem Golden Seam verifier proving every historical failure maps to an active invariant test, naive-agent workflow chaos tester, and Via-Negativa destructive shell & idempotency linter.
+- **Install**: `pip install "git+https://github.com/skupriienko/kintsugi-chaos.git"`
+- **URL**: https://github.com/skupriienko/kintsugi-chaos
+
+### 61. meetpulse (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `cognitive-focus` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Computes calendar meeting-entropy burn rate, blind pre-meeting stance dispersion, and async-first agenda readiness gates.
+- **Install**: `pip install "git+https://github.com/skupriienko/meetpulse.git"`
+- **URL**: https://github.com/skupriienko/meetpulse
+
+### 62. dialectica (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0`
+- **Summary**: Hegelian Thesis-Antithesis-Synthesis & CBT cognitive distortion deconstructor, System-1 anchoring/framing/sunk-cost text scanner, 3rd-person Illeism self-distancing advisor, and falsifiability criterion compiler.
+- **Install**: `pip install "git+https://github.com/skupriienko/dialectica.git"`
+- **URL**: https://github.com/skupriienko/dialectica
+
+### 63. desirepath (v0.1.1)
+- **Track**: `oss-diamonds` | **Cluster**: `agent-protocols` | **License**: `Apache-2.0`
+- **Summary**: Slime-mold pheromone-decay multi-path resilient graph router & knowledge link strengthener, CLI/tool-call Desire Paths sequence miner recommending macro shortcuts, and Gestalt missing-component detector.
+- **Install**: `pip install "git+https://github.com/skupriienko/desirepath.git"`
+- **URL**: https://github.com/skupriienko/desirepath
+
+### 64. barbell-ev (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Taleb 90/10 barbell capital/time allocator & hormetic stress test, real life-hour opportunity-cost & Pascal expected-value wager gate, loss-aversion milestone escrow verifier, and scarcity constraint solver.
+- **Install**: `pip install "git+https://github.com/skupriienko/barbell-ev.git"`
+- **URL**: https://github.com/skupriienko/barbell-ev
+
+### 65. fattail-sim (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Deterministic Pareto/Cauchy fat-tail stress-test engine and cascading-failure simulator for SRE budgets and portfolio resilience.
+- **Install**: `pip install "git+https://github.com/skupriienko/fattail-sim.git"`
+- **URL**: https://github.com/skupriienko/fattail-sim
+
+### 66. focusblade (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `cognitive-focus` | **License**: `MIT`
+- **Summary**: Pure Safe Rust + Python strict 7+/-2 / FOCUS-3 working-memory WIP gate, hard deadline scope-amputation solver, Pareto frontier top-2 reducer, goal-to-spectra optical prism, and Peak-End retrospective scorer.
+- **Install**: `pip install "git+https://github.com/skupriienko/focusblade.git"`
+- **URL**: https://github.com/skupriienko/focusblade
+
+### 67. stylometry (v0.1.1)
+- **Track**: `oss-diamonds` | **Cluster**: `rhetoric-nlp` | **License**: `Apache-2.0`
+- **Summary**: Authorial stylometric fingerprint (sentence-length variance, function-word n-grams, lexical richness & AI-slop divergence verifier), 2nd/3rd-order consequence foresight tree builder, and corporate-jargon purifier.
+- **Install**: `pip install "git+https://github.com/skupriienko/stylometry.git"`
+- **URL**: https://github.com/skupriienko/stylometry
+
+### 68. praemissa (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Assumption-backed project task DAG with automatic invalidation cascade, Kuleshov rhetorical montage transition analyzer, cross-paragraph contradiction detector, and enthymeme hidden-premise extractor.
+- **Install**: `pip install "git+https://github.com/skupriienko/praemissa.git"`
+- **URL**: https://github.com/skupriienko/praemissa
+
+### 69. habitops-diff (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `cognitive-focus` | **License**: `MIT`
+- **Summary**: Treats routines as declarative YAML Infrastructure-as-Code (habitops plan/apply/diff): computes streak-shame-free git-diff ideal vs actual behavioral patches, Higuchi fractal stability, domain entropy, and Git/CLI action-vs-identity alignment.
+- **Install**: `pip install "git+https://github.com/skupriienko/habitops-diff.git"`
+- **URL**: https://github.com/skupriienko/habitops-diff
+
+### 70. commit-rhetor (v0.1.1)
+- **Track**: `oss-diamonds` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0`
+- **Summary**: Matter-vs-form ceremonial boilerplate-to-essence AST ratio linter, causal architectural narrative changelog synthesizer, commit/ADR rationale triad linter, and fail-fast CI stage cost ordering solver.
+- **Install**: `pip install "git+https://github.com/skupriienko/commit-rhetor.git"`
+- **URL**: https://github.com/skupriienko/commit-rhetor
+
+### 71. ultradian (v0.1.1)
+- **Track**: `oss-diamonds` | **Cluster**: `cognitive-focus` | **License**: `MIT`
+- **Summary**: Pure Safe Rust + Python chronotype peak/trough task-type matcher, cognitive ATP budget & 90/20 ultradian block packer, progressive stress-recovery calibrator, burnout homeostasis controller, and circadian defect-risk scorer.
+- **Install**: `pip install "git+https://github.com/skupriienko/ultradian.git"`
+- **URL**: https://github.com/skupriienko/ultradian
+
+### 72. stoic-gate (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `cognitive-focus` | **License**: `MIT`
+- **Summary**: Deterministic Stoic dichotomy-of-control intake classifier separating controllable actions from external noise with emotional stressor circuit breakers.
+- **Install**: `pip install "git+https://github.com/skupriienko/stoic-gate.git"`
+- **URL**: https://github.com/skupriienko/stoic-gate
+
+### 73. intentcodec (v0.1.1)
+- **Track**: `oss-diamonds` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0`
+- **Summary**: Compact Fillmore case-grammar semantic-frame codec compressing natural-language agent directives into unambiguous typed slots, plus de re vs de dicto entity/URI binding verifier preventing hallucinated ID substitution.
+- **Install**: `pip install "git+https://github.com/skupriienko/intentcodec.git"`
+- **URL**: https://github.com/skupriienko/intentcodec
+
+### 74. zettellink (v0.1.1)
+- **Track**: `oss-diamonds` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0`
+- **Summary**: Steelman counter-hypothesis & disconfirming query builder, 2nd-order observation blind-spot & isolated-note detector across Zettelkasten/OKF vaults, prior-free anomaly scanner, and coupling drift monitor.
+- **Install**: `pip install "git+https://github.com/skupriienko/zettellink.git"`
+- **URL**: https://github.com/skupriienko/zettellink
+
+### 75. stigmergy-guard (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `agent-protocols` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: SRE & multi-agent runtime guard detecting silent deadlocks via stigmergic trace decay, negative-selection immune whitelisting of Self API/MCP payloads, programmed TTL apoptosis for stale flags/tokens, Via-Negativa shell traps, and flamegraph diffs.
+- **Install**: `pip install "git+https://github.com/skupriienko/stigmergy-guard.git"`
+- **URL**: https://github.com/skupriienko/stigmergy-guard
+
+### 76. hypobisect (v0.1.1)
+- **Track**: `oss-diamonds` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0`
+- **Summary**: Parallel hypothesis state-superposition evaluator, logarithmic invariant divergence bisector, and hidden cyclomatic/dataflow contour complexity radar.
+- **Install**: `pip install "git+https://github.com/skupriienko/hypobisect.git"`
+- **URL**: https://github.com/skupriienko/hypobisect
+
+### 77. agudeza (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0`
+- **Summary**: Koestler bisociation and Baltasar Gracian Agudeza engine colliding orthogonal domains across knowledge graphs to surface non-obvious syntheses.
+- **Install**: `pip install "git+https://github.com/skupriienko/agudeza.git"`
+- **URL**: https://github.com/skupriienko/agudeza
+
+### 78. tacitmarket (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Veteran-to-operator tacit-competency & crisis-playbook matching engine paired with SKILL.md security/token-budget/frontmatter scorer, capability-vector indexer, and duplicate detector.
+- **Install**: `pip install "git+https://github.com/skupriienko/tacitmarket.git"`
+- **URL**: https://github.com/skupriienko/tacitmarket
+
+### 79. mnemosyne (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `cognitive-focus` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Personalized skill-DAG curriculum synthesizer, Protege-Effect Feynman explanation completeness evaluator, Cloze active-recall generator, ZPD difficulty PID controller, and chat/ADR FSRS retention scheduler.
+- **Install**: `pip install "git+https://github.com/skupriienko/mnemosyne.git"`
+- **URL**: https://github.com/skupriienko/mnemosyne
+
+### 80. oceanradar (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Quantitative Blue-Ocean ERRC feature-overlap & Red-Ocean scanner, Shoshin anti-summarizer surfacing 1% negative outliers erased by LLM averages, Roche-limit org split calculator, blind pre-meeting dispersion pulse, and Rust fat-tail crisis simulator.
+- **Install**: `pip install "git+https://github.com/skupriienko/oceanradar.git"`
+- **URL**: https://github.com/skupriienko/oceanradar
+
+### 81. zeigarnik (v0.1.1)
+- **Track**: `oss-diamonds` | **Cluster**: `cognitive-focus` | **License**: `MIT`
+- **Summary**: Zeigarnik open-loop 2-minute frictionless starter, Arrhenius activation-energy barrier decomposer, abandoned-idea & stashed-branch salvage scorer, cognitive breadcrumb snapshotter, and shutdown offload externalizer.
+- **Install**: `pip install "git+https://github.com/skupriienko/zeigarnik.git"`
+- **URL**: https://github.com/skupriienko/zeigarnik
+
+### 82. entelechy (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `cognitive-focus` | **License**: `MIT`
+- **Summary**: Personal Atlas of Principles compiler & values-aligned decision scorer, declared priorities vs calendar/git-log behavior drift auditor, Aristotelian virtue micro-choice ledger, and North-Star milestone graph.
+- **Install**: `pip install "git+https://github.com/skupriienko/entelechy.git"`
+- **URL**: https://github.com/skupriienko/entelechy
+
+### 83. tetralemma (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0`
+- **Summary**: Catuskoti 4-quadrant tetralemma reframer and zero-based sunk-cost eviction gate for projects, features, and commitments.
+- **Install**: `pip install "git+https://github.com/skupriienko/tetralemma.git"`
+- **URL**: https://github.com/skupriienko/tetralemma
+
+### 84. gardenpath (v0.1.1)
+- **Track**: `oss-diamonds` | **Cluster**: `rhetoric-nlp` | **License**: `Apache-2.0`
+- **Summary**: SQ3R structural pre-reading map & question extractor, Sapir-Whorf agency/precision lexical frame analyzer, Garden-Path syntactic ambiguity detector, and isomorphic mental-model analogy generator.
+- **Install**: `pip install "git+https://github.com/skupriienko/gardenpath.git"`
+- **URL**: https://github.com/skupriienko/gardenpath
+
+### 85. kairos-oracle (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Opportune-window & irreversibility timing simulator paired with structured 300-maxim Balthasar Gracian, Sun Tzu & Machiavelli situational decision matrix CLI/MCP.
+- **Install**: `pip install "git+https://github.com/skupriienko/kairos-oracle.git"`
+- **URL**: https://github.com/skupriienko/kairos-oracle
+
+### 86. shadowcards (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Consolidated BWI Card Decks engine: adversarial Jungian shadow-assumption challenger, structured card-collision synthesis, controlled stochastic perturbation draw, and stakeholder role-inversion deck.
+- **Install**: `pip install "git+https://github.com/skupriienko/shadowcards.git"`
+- **URL**: https://github.com/skupriienko/shadowcards
+
+### 87. neuroflux (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `cognitive-focus` | **License**: `MIT`
+- **Summary**: Pure Safe Rust + Python Shannon/Boltzmann multi-domain disorder & neglect alerts, self-similar micro/meso/macro habit tree, deliberate-practice myelination curve detector, and Kaizen-Orbit review scheduler.
+- **Install**: `pip install "git+https://github.com/skupriienko/neuroflux.git"`
+- **URL**: https://github.com/skupriienko/neuroflux
+
+### 88. focuswall (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `cognitive-focus` | **License**: `MIT`
+- **Summary**: Zen dopamine-loop breaker with declarative distraction-domain blocklist, hosts/DNS-zone policy generator & context-switch cooldown timer, plus deterministic bidirectional Markdown vault & frontmatter hash synchronizer.
+- **Install**: `pip install "git+https://github.com/skupriienko/focuswall.git"`
+- **URL**: https://github.com/skupriienko/focuswall
+
+### 89. bwi-council (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `cognitive-focus` | **License**: `Apache-2.0 / Commercial`
+- **Summary**: Consolidated BWI Card Decks Part 2: multi-archetype internal boardroom debate simulator, trade-off cardinal vector resolver, hero/obstacle story-arc transformer, geodesic path finder, and combinatorial card spark.
+- **Install**: `pip install "git+https://github.com/skupriienko/bwi-council.git"`
+- **URL**: https://github.com/skupriienko/bwi-council
+
+### 90. aporia (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `cognitive-focus` | **License**: `MIT`
+- **Summary**: Models skill and competency prerequisites as a DAG, pinpointing Socratic aporia gaps and computing minimal learning paths.
+- **Install**: `pip install "git+https://github.com/skupriienko/aporia.git"`
+- **URL**: https://github.com/skupriienko/aporia
+
+### 91. clinproto-qa (v0.1.1)
+- **Track**: `oss-diamonds` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0`
+- **Summary**: Strictly non-diagnostic software-QA rule-table verifier for HL7 FHIR PlanDefinition/DetectedIssue contraindication matrices, dosage range boundary checks, and longitudinal recovery milestone FSM consistency.
+- **Install**: `pip install "git+https://github.com/skupriienko/clinproto-qa.git"`
+- **URL**: https://github.com/skupriienko/clinproto-qa
+
+### 92. eqmirror (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `rhetoric-nlp` | **License**: `MIT`
+- **Summary**: 2-4 player conflict-deescalation & NVC card state machine, continuous valence-arousal wave fronts & barometric stress drop monitor, and Communication Accommodation Theory convergence meter.
+- **Install**: `pip install "git+https://github.com/skupriienko/eqmirror.git"`
+- **URL**: https://github.com/skupriienko/eqmirror
+
+### 93. bm25-sieve (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `rhetoric-nlp` | **License**: `MIT`
+- **Summary**: Zero-LLM Pure Safe Rust BM25 + Jaccard/MinHash information sieve filtering redundant feeds, notes, and duplicate research artifacts.
+- **Install**: `pip install "git+https://github.com/skupriienko/bm25-sieve.git"`
+- **URL**: https://github.com/skupriienko/bm25-sieve
+
+### 94. openvex-gate (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Zero-dependency EU CRA (Regulation (EU) 2024/2847) CSAF 2.0, OpenVEX v0.2.0, CycloneDX/SPDX SBOM, live ENISA EUVD matching & 24h Art. 14 SRP pre-filled bundle linter.
+- **Install**: `pip install "git+https://github.com/skupriienko/openvex-gate.git"`
+- **URL**: https://github.com/skupriienko/openvex-gate
+
+### 95. pciscript-guard (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Automated PCI DSS 4.0.1 6.4.3 & 11.6.1 payment-page script authorization, SRI/CSP header integrity & tamper-evident QSA inventory ledger sentinel.
+- **Install**: `pip install "git+https://github.com/skupriienko/pciscript-guard.git"`
+- **URL**: https://github.com/skupriienko/pciscript-guard
+
+### 96. pact-pcf (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Deterministic WBCSD PACT v3.0.0 Product Carbon Footprint JSON Schema, Decimal biogenic/fossil mass-balance & OpenAPI OIDC/DataEvents pre-flight gate.
+- **Install**: `pip install "git+https://github.com/skupriienko/pact-pcf.git"`
+- **URL**: https://github.com/skupriienko/pact-pcf
+
+### 97. wh347-guard (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Stop US DOL WH-347 certified payroll rejections and Davis-Bacon back-wage penalties before submission: prevailing wage, fringe benefit credit, CWHSSA overtime, and apprentice ratio guard.
+- **Install**: `pip install "git+https://github.com/skupriienko/wh347-guard.git"`
+- **URL**: https://github.com/skupriienko/wh347-guard
+
+### 98. vies-vault (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Stop VAT audit clawbacks on zero-rated EU B2B invoices: deterministic VIES receipt verification, fuzzy trader-address matching, and tamper-evident WORM audit vault.
+- **Install**: `pip install "git+https://github.com/skupriienko/vies-vault.git"`
+- **URL**: https://github.com/skupriienko/vies-vault
+
+### 99. verifactu-gate (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Prevent Spain AEAT Veri*factu rejections and broken invoice hash chains—deterministic Alta/Anulacion SHA-256 Huella, NIF/CIF/NIE, and QR XML gate.
+- **Install**: `pip install "git+https://github.com/skupriienko/verifactu-gate.git"`
+- **URL**: https://github.com/skupriienko/verifactu-gate
+
+### 100. ooxml-scrub (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Stop hidden Excel sheets, tracked Word changes, speaker notes, and author metadata from leaking into Virtual Data Rooms—deterministic ECMA-376 / ISO-29500 OOXML sanitizer.
+- **Install**: `pip install "git+https://github.com/skupriienko/ooxml-scrub.git"`
+- **URL**: https://github.com/skupriienko/ooxml-scrub
+
+### 101. mismo-gate (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Reject bad Fannie Mae / Freddie Mac UAD 3.6 & UCD MISMO v3.6 appraisal XML before GSE submission—deterministic C1-C6/Q1-Q6, comp adjustment, and cardinality gate.
+- **Install**: `pip install "git+https://github.com/skupriienko/mismo-gate.git"`
+- **URL**: https://github.com/skupriienko/mismo-gate
+
+### 102. eforms-gate (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Stop EU TED eForms UBL 2.3 notices from failing portal submission over missing BT-fields, bad CPV check digits, or invalid NUTS codes — zero-dependency Schematron gate.
+- **Install**: `pip install "git+https://github.com/skupriienko/eforms-gate.git"`
+- **URL**: https://github.com/skupriienko/eforms-gate
+
+### 103. subproc-sync (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Catch undeclared shadow subprocessors in Terraform/OpenTofu plans before deploy — GDPR Art. 28 DPA notice-window timer and Trust-Center diff sync.
+- **Install**: `pip install "git+https://github.com/skupriienko/subproc-sync.git"`
+- **URL**: https://github.com/skupriienko/subproc-sync
+
+### 104. peppol-guard (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Stop failing Peppol, EN 16931, and LHDN MyInvois gateways on silent XML/VAT/IBAN errors: deterministic UBL 2.1 & CII compliance guard with Safe Rust parity core and MCP server
+- **Install**: `pip install "git+https://github.com/skupriienko/peppol-guard.git"`
+- **URL**: https://github.com/skupriienko/peppol-guard
+
+### 105. ksef-gate (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Stop Polish KSeF 2.0 FA(3) e-invoice rejections before submission — zero-dependency XML schema, NIP mod-11, P_13..P_15 VAT arithmetic, and Offline24 QR gate
+- **Install**: `pip install "git+https://github.com/skupriienko/ksef-gate.git"`
+- **URL**: https://github.com/skupriienko/ksef-gate
+
+### 106. cbpr-gate (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Stop cross-border wire repairs and SEPA Verification-of-Payee failures before settlement. Validates CBPR+ pacs.008/pain.001 structured addresses, UETR UUIDv4, IBAN mod-97, and EPC VoP matching.
+- **Install**: `pip install "git+https://github.com/skupriienko/cbpr-gate.git"`
+- **URL**: https://github.com/skupriienko/cbpr-gate
+
+### 107. iris-1099da (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Eliminate IRS IRIS Form 1099-DA schema rejections and TIN penalties before tax filing. Validates Pub 5719 XML, TIN/CUSIP/DTI check digits, and cost-basis/gross-proceeds reconciliation.
+- **Install**: `pip install "git+https://github.com/skupriienko/iris-1099da.git"`
+- **URL**: https://github.com/skupriienko/iris-1099da
+
+### 108. openbim-gate (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Stop BIM handover rejections before site coordination. Verifies IFC 4.3 STEP/XML models against buildingSMART IDS 1.0 Entity, PropertySet, Classification, and Material facets offline.
+- **Install**: `pip install "git+https://github.com/skupriienko/openbim-gate.git"`
+- **URL**: https://github.com/skupriienko/openbim-gate
+
+### 109. ics2-gate (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Prevent EU ICS2 Release 3 customs holds before cargo loads. Validates ENS XML, EU EORI identifiers, 6-digit WCO HS codes, consignee completeness, and prohibited stop-word descriptions.
+- **Install**: `pip install "git+https://github.com/skupriienko/ics2-gate.git"`
+- **URL**: https://github.com/skupriienko/ics2-gate
+
+### 110. iata-dgd (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Stop air-cargo holds and IATA DGR fines before tendering freight. Validates IATA e-DGD XML, UN 3480/3481/3090 lithium battery <=30% SoC limits, PI 965-970 rules, and Q-value overpacks.
+- **Install**: `pip install "git+https://github.com/skupriienko/iata-dgd.git"`
+- **URL**: https://github.com/skupriienko/iata-dgd
+
+### 111. ferc881-gate (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Prevent FERC eForms XBRL rejections and Order 881 transmission-rating compliance gaps. Validates Form 1/2/6/60/714 filings and TROLIE Ambient-Adjusted Rating (AAR) 240-hour horizon curves.
+- **Install**: `pip install "git+https://github.com/skupriienko/ferc881-gate.git"`
+- **URL**: https://github.com/skupriienko/ferc881-gate
+
+### 112. stirshaken-gate (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Stop carrier call-blocking and FCC RMD enforcement actions before deployment. Validates FCC Robocall Mitigation filings, RFC 8225 PASSporT JWS attestations (A/B/C), and NENA NG911 PIDF-LO XML.
+- **Install**: `pip install "git+https://github.com/skupriienko/stirshaken-gate.git"`
+- **URL**: https://github.com/skupriienko/stirshaken-gate
+
+### 113. eudr-geojson (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Eliminate EU TRACES NT polygon rejections before due-diligence filing. Validates WGS84 GeoJSON ring closure, anti-self-intersection, and the 4-hectare polygon vs. point threshold.
+- **Install**: `pip install "git+https://github.com/skupriienko/eudr-geojson.git"`
+- **URL**: https://github.com/skupriienko/eudr-geojson
+
+### 114. battery-dpp (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Prevent EU Battery Regulation (2023/1542) market-access blocks. Validates Digital Product Passport JSON-LD, GS1 Digital Link QR payloads, carbon footprint classes, and recycled-content thresholds.
+- **Install**: `pip install "git+https://github.com/skupriienko/battery-dpp.git"`
+- **URL**: https://github.com/skupriienko/battery-dpp
+
+### 115. emir-upi (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Stop ESMA/FCA EMIR Refit trade repository rejections before T+1 deadlines. Validates ISO 20022 auth.030 XML, UTI/LEI mod-97, ANNA DSB UPI check digits, and ISDA CDM reconciliation.
+- **Install**: `pip install "git+https://github.com/skupriienko/emir-upi.git"`
+- **URL**: https://github.com/skupriienko/emir-upi
+
+### 116. edi856-guard (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Prevent costly retail chargebacks from broken ASC X12 856 ASNs. Enforces GS1 Mod-10 SSCC-18/GTIN check digits, 3-way PO/ASN/Invoice matching, and 824/997 advice parsing.
+- **Install**: `pip install "git+https://github.com/skupriienko/edi856-guard.git"`
+- **URL**: https://github.com/skupriienko/edi856-guard
+
+### 117. dora-xbrl (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Catch EU DORA (ITS 2024/2956) 15-table Register of Information failures before NCA submission. Validates xBRL-CSV foreign keys, EUIDs, and ISO 17442 LEI checksums offline.
+- **Install**: `pip install "git+https://github.com/skupriienko/dora-xbrl.git"`
+- **URL**: https://github.com/skupriienko/dora-xbrl
+
+### 118. dispute-autopsy (v0.1.1)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Stop losing winnable Visa CE 3.0 chargebacks and silent subscription revenue leaks. Assembles deterministic CE 3.0 evidence bundles and audits Stripe/Adyen ledger leakage.
+- **Install**: `pip install "git+https://github.com/skupriienko/dispute-autopsy.git"`
+- **URL**: https://github.com/skupriienko/dispute-autopsy
+
+### 119. ddex-gate (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Eliminate DSP ingest rejections and royalty-split disputes before delivery. Validates DDEX ERN 4.3/4.3.2 XML, CISAC CWR v2.1/v2.2, publisher shares, and ACK/MSG explanations.
+- **Install**: `pip install "git+https://github.com/skupriienko/ddex-gate.git"`
+- **URL**: https://github.com/skupriienko/ddex-gate
+
+### 120. cdisc-gate (v1.0.1)
+- **Track**: `open-core` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Stop FDA eCTD Technical Rejection Criteria (TRC) refusals before submission. Validates CDISC Define-XML 2.1, SDTM/ADaM OID cross-references, and Controlled Terminology offline.
+- **Install**: `pip install "git+https://github.com/skupriienko/cdisc-gate.git"`
+- **URL**: https://github.com/skupriienko/cdisc-gate
+
+### 121. kyiv-weather (MIT)
+- **Track**: `core-protocols` | **Cluster**: `code-ci-gates` | **License**: `MIT`
+- **Summary**: Manually checking weather portals or relying on fragile scripts that execute on import makes scheduled data collection brittle. `kyiv-weather` is a lightweight Python scraper that fetches Kyiv's current temperature from the Ukrainian Hydrometeorological Center
+- **Install**: `pip install "git+https://github.com/skupriienko/kyiv-weather.git"`
+- **URL**: https://github.com/skupriienko/kyiv-weather
+
+### 122. docurl-parser (MIT)
+- **Track**: `core-protocols` | **Cluster**: `rhetoric-nlp` | **License**: `MIT`
+- **Summary**: Extracting clean training or analytics text from mixed PDFs and web articles usually requires juggling brittle regexes, Java-backed parsers, and top-level scripts that fail on import. `docurl-parser` provides a clean Python 3.11+ pipeline that extracts text fr
+- **Install**: `pip install "git+https://github.com/skupriienko/docurl-parser.git"`
+- **URL**: https://github.com/skupriienko/docurl-parser
+
+### 123. serp-links (MIT)
+- **Track**: `core-protocols` | **Cluster**: `rhetoric-nlp` | **License**: `MIT`
+- **Summary**: Copying SERP URLs manually or parsing raw `/url?q=...` redirect parameters by hand is tedious and error-prone. `serp-links` extracts clean, deduplicated first-page domain URLs from Google SERP HTML and exports them to CSV.
+- **Install**: `pip install "git+https://github.com/skupriienko/serp-links.git"`
+- **URL**: https://github.com/skupriienko/serp-links
+
+### 124. python-reading (MIT)
+- **Track**: `core-protocols` | **Cluster**: `cognitive-focus` | **License**: `MIT`
+- **Summary**: Finding high-signal Python and data-science reading across years of scattered email digests is noisy and time-consuming. `python-reading` packages a curated, searchable catalog of 2,769 Medium Python articles (`Title`, `Author`, `URL`) in a clean semicolon-del
+- **Install**: `pip install "git+https://github.com/skupriienko/python-reading.git"`
+- **URL**: https://github.com/skupriienko/python-reading
+
+### 125. jobscraper (MIT)
+- **Track**: `core-protocols` | **Cluster**: `code-ci-gates` | **License**: `MIT`
+- **Summary**: Tracking Python job openings across Ukrainian tech boards manually makes salary, skill, and demand analysis slow and inconsistent. `jobscraper` parses vacancy cards from `jobs.dou.ua` (and optionally `ua.indeed.com`), normalizes descriptions with Ukrainian sto
+- **Install**: `pip install "git+https://github.com/skupriienko/jobscraper.git"`
+- **URL**: https://github.com/skupriienko/jobscraper
+
+### 126. gmail-reader (MIT)
+- **Track**: `core-protocols` | **Cluster**: `rhetoric-nlp` | **License**: `MIT`
+- **Summary**: Digging through hundreds of HTML email digests to copy article links and clean body text by hand wastes hours. `gmail-reader` connects to Gmail via IMAP, parses multipart HTML messages, extracts clean article URLs (Medium, Towards Data Science), and exports st
+- **Install**: `pip install "git+https://github.com/skupriienko/gmail-reader.git"`
+- **URL**: https://github.com/skupriienko/gmail-reader

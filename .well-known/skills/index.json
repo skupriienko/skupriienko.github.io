@@ -11,7 +11,7 @@
     {
       "name": "mcp-security-hardening",
       "type": "skill-md",
-      "description": "Harden Model Context Protocol servers against OWASP MCP03:2025 tool poisoning, schema rug-pulls, and runaway token loops using mcp-trust-spend-guard.",
+      "description": "Harden Model Context Protocol servers against OWASP MCP03:2025 tool poisoning, schema rug-pulls, and runaway token loops using mcp-spendguard.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/mcp-security-hardening/SKILL.md",
       "digest": "sha256:aa7bc2fe6b09a24659e22c15d9d2c1be2f4fbbc006bec8cdd4fd4ca5dff927c1"
     },
