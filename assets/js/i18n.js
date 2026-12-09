@@ -7,13 +7,13 @@ export const TRANSLATIONS = {
     skipToContent: "Skip to main content",
     navFlagships: "Flagships",
     navLab: "Live AI Lab",
-    navEcosystem: "Ecosystem (126)",
+    navEcosystem: "Ecosystem (132)",
     navSkillsMind: "Skills & Mind",
     navTheses: "Theses & Media",
     navSearch: "Search",
-    heroKicker: "126 PUBLIC REPOSITORIES · 0 RUNTIME DEPENDENCIES · PURE SAFE RUST CORES · NATIVE STDIO MCP · LIVE BROWSER AI LAB",
+    heroKicker: "132 PUBLIC REPOSITORIES · 0 RUNTIME DEPENDENCIES · PURE SAFE RUST CORES · NATIVE STDIO MCP · LIVE BROWSER AI LAB",
     heroTitle:
-      "Global Open-Source & Cognitive AI Product Hub: 126 Zero-Dependency Python, Pure Safe Rust & MCP Diamonds.",
+      "Global Open-Source & Cognitive AI Product Hub: 132 Zero-Dependency Python, Pure Safe Rust & MCP Diamonds.",
     heroSubtitle:
       "Deterministic AI protocols, sub-millisecond L7 MCP security, CI/AST gates, epistemic borrow-checkers, and TRIZ/cognitive engines—built with 0 runtime dependencies, Pure Safe Rust cores, and native Stdio MCP servers.",
     heroCtaLab: "Launch Interactive AI Lab ↓",
@@ -81,7 +81,7 @@ export const TRANSLATIONS = {
     tryUkNlp: "Try Ukrainian NLP Lab",
     browseSuite: "Browse Suite ↓",
     browseCommunity: "Explore Community ↓",
-    labTitle: "Interactive Zero-Install AI & Cognitive Lab (17 Engines · 88+ Repos Live)",
+    labTitle: "Interactive Zero-Install AI & Cognitive Lab (18 Engines · 94+ Repos Live)",
     labLead:
       "Test flagship protocols, the Universal 62-Diamond Workbench, TOC/Flake Chaos, Logos Argument Borrow-Checker, and cogtop/TRIZ directly in your browser—no API keys, zero tracking.",
     presetLabel: "Load Sample:",
@@ -182,10 +182,10 @@ export const TRANSLATIONS = {
     shareStripLabel: "Spread the Discovery:",
     footerTagline:
       "Zero-dependency AI protocols, edge & supply-chain security, and reproducible Python + Rust engineering.",
-    ecosystemTitle: "8-Cluster Open-Source & Cognitive AI Directory (126 Repositories)",
+    ecosystemTitle: "8-Cluster Open-Source & Cognitive AI Directory (132 Repositories)",
     ecosystemLead:
-      "Explore all 126 public repositories across 8 discovery clusters and 4 engineering tracks—with 1-click pip install, MCP JSON configs, and live browser lab launch.",
-    trackAll: "All (126)",
+      "Explore all 132 public repositories across 8 discovery clusters and 4 engineering tracks—with 1-click pip install, MCP JSON configs, and live browser lab launch.",
+    trackAll: "All (132)",
     trackCore: "Core Protocols (36)",
     trackDiamonds: "OSS Diamonds (32)",
     trackOpenCore: "Open-Core (58)",
@@ -196,6 +196,8 @@ export const TRANSLATIONS = {
       "TOC/Vitruvius & Flake Chaos Gate: measure Goldratt commit->review wait-state muda, bus-factor=1 hotspots, SplitMix64 flake chaos, and SemVer breaking AST diffs.",
     logosLabNote:
       "Logos Argument Borrow-Checker & Constitutional Veto: detect double-moved evidence, unbounded quantifiers, Popper falsifiability gaps, and KREDO one-way-door violations.",
+    bwiPhysicsLabNote:
+      "BWI Physics & Agent Readiness Workbench: test agent-ready 12-pillar scans, context-cascade L0-L4 budgets, percolate-sre cascades, amdahl-liebig USL scaling, contra-lex contract asymmetry, and keystone-org trophic cascades.",
     cogtopLabNote:
       "cogtop Cognitive Load, HabitOps Diff & TRIZ Contradiction Crucible: enforce Miller WIP=4 limits, Stoic dichotomy gates, and TRIZ 39x39 Ideal Final Result (IFR) synthesis.",
   },
@@ -203,13 +205,13 @@ export const TRANSLATIONS = {
     skipToContent: "Перейти до основного вмісту",
     navFlagships: "Флагмани",
     navLab: "Live AI Лабораторія",
-    navEcosystem: "Екосистема (126)",
+    navEcosystem: "Екосистема (132)",
     navSkillsMind: "Навички й масштаб",
     navTheses: "Тези й медіа",
     navSearch: "Пошук",
-    heroKicker: "126 ПУБЛІЧНІ РЕПОЗИТОРІЇ · 0 ЗАЛЕЖНОСТЕЙ · PURE SAFE RUST ЯДРА · НАТИВНИЙ STDIO MCP · LIVE БРАУЗЕРНА AI-ЛАБОРАТОРІЯ",
+    heroKicker: "132 ПУБЛІЧНІ РЕПОЗИТОРІЇ · 0 ЗАЛЕЖНОСТЕЙ · PURE SAFE RUST ЯДРА · НАТИВНИЙ STDIO MCP · LIVE БРАУЗЕРНА AI-ЛАБОРАТОРІЯ",
     heroTitle:
-      "Глобальний Open-Source та Cognitive AI Хаб: 126 продуктів на Python, Pure Safe Rust та MCP без залежностей.",
+      "Глобальний Open-Source та Cognitive AI Хаб: 132 продукти на Python, Pure Safe Rust та MCP без залежностей.",
     heroSubtitle:
       "Детерміновані протоколи ШІ, субмілісекундний L7-захист MCP, CI/AST-гейти, borrow-checker аргументів та рушії ТРВЗ/когнітивного фокусу — з нулем залежностей, ядрами Pure Safe Rust і нативним Stdio MCP.",
     heroCtaLab: "Запустити AI Лабораторію ↓",
@@ -277,7 +279,7 @@ export const TRANSLATIONS = {
     tryUkNlp: "Український NLP Lab",
     browseSuite: "До каталогу ↓",
     browseCommunity: "Дивитися ком'юніті ↓",
-    labTitle: "Інтерактивна AI та когнітивна лабораторія (17 рушіїв · 88+ репо наживо)",
+    labTitle: "Інтерактивна AI та когнітивна лабораторія (18 рушіїв · 94+ репо наживо)",
     labLead:
       "Тестуйте флагманські протоколи, універсальну майстерню 62 діамантів, TOC/Flake Chaos, Logos Borrow-Checker та cogtop/ТРВЗ прямо у браузері — без API-ключів і трекінгу.",
     presetLabel: "Приклад тексту:",
@@ -318,10 +320,10 @@ export const TRANSLATIONS = {
     taxisRunBtn: "Скомпілювати й перевірити карту",
     taxisCliHeading: "CLI-приклади для копіювання",
     taxisOutHeading: "Хвильовий DAG, ваги BWM та доказ неперетину",
-    ecosystemTitle: "8-кластерний каталог Open-Source та Cognitive AI (126 репозиторії)",
+    ecosystemTitle: "8-кластерний каталог Open-Source та Cognitive AI (132 репозиторії)",
     ecosystemLead:
-      "Досліджуйте всі 126 публічні репозиторії у 8 доменах та 4 інженерних треках — із копіюванням pip install, MCP JSON та запуском у браузерній лабораторії.",
-    trackAll: "Усі (126)",
+      "Досліджуйте всі 132 публічні репозиторії у 8 доменах та 4 інженерних треках — із копіюванням pip install, MCP JSON та запуском у браузерній лабораторії.",
+    trackAll: "Усі (132)",
     trackCore: "Ядро протоколів (36)",
     trackDiamonds: "OSS Діаманти (32)",
     trackOpenCore: "Open-Core (58)",
@@ -332,6 +334,8 @@ export const TRANSLATIONS = {
       "TOC/Vitruvius та Flake Chaos Gate: вимірюйте втрати очікування Голдратта, вузли з bus-factor=1, SplitMix64 хаос-тести та несумісні AST-зміни SemVer.",
     logosLabNote:
       "Logos Borrow-Checker аргументів та конституційне вето: виявляйте повторно переміщені докази, необмежені квантори, прогалини фальсифікованості Поппера та порушення KREDO.",
+    bwiPhysicsLabNote:
+      "Лабораторія BWI Physics & Agent Readiness: перевіряйте 12-компонентну готовність сайтів (agent-ready), бюджети L0-L4 (context-cascade), каскади перколяції (percolate-sre), USL-масштабування (amdahl-liebig), асиметрію контрактів (contra-lex) та трофічні каскади (keystone-org).",
     cogtopLabNote:
       "cogtop Когнітивне навантаження, HabitOps Diff та ТРВЗ-тигель: контролюйте ліміт Miller WIP=4, стоїчні фільтри та синтез ІКР за матрицею ТРВЗ 39×39.",
     skillsMindTitle: "Технічний стек, Soft Skills та масштаб мислення",

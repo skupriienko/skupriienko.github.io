@@ -1,10 +1,10 @@
 /**
  * Curated public repository catalog for Serhii Kupriienko (@skupriienko).
- * 126 public repositories: 24 OSS + 62 public prototypes + 28 business gateways + 12 heritage.
+ * 132 public repositories: 26 OSS + 66 public prototypes + 28 business gateways + 12 heritage.
  */
 
 export const DOMAIN_CLUSTERS = Object.freeze([
-  { id: "all", label: "All 126", labelUk: "Усі 126" },
+  { id: "all", label: "All 132", labelUk: "Усі 132" },
   { id: "agent-protocols", label: "Agent Protocols", labelUk: "Протоколи агентів" },
   { id: "code-ci-gates", label: "Code & CI Gates", labelUk: "Код і CI-гейти" },
   { id: "appsec-supply", label: "AppSec & Supply Chain", labelUk: "AppSec і безпека" },
@@ -3812,6 +3812,196 @@ export const CURATED_REPOS = Object.freeze(
     "summaryUk": "Пакетний парсер HTML-дайджестів із поштових скриньок, що автоматично витягує посилання на статті та очищений текст без ручного копіювання.",
     "installCmd": "pip install \"git+https://github.com/skupriienko/gmail-reader.git\"",
     "url": "https://github.com/skupriienko/gmail-reader"
+  },
+  {
+    "name": "agent-ready",
+    "track": "core-protocols",
+    "cluster": "agent-protocols",
+    "lenses": [
+      "all",
+      "ai-protocols",
+      "code-ci-gates",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": false,
+    "version": "v1.0.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-09T22:20:00Z",
+    "featuredRank": 135,
+    "stack": [
+      "Python 3.11+",
+      "Pure Safe Rust",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "12-pillar static CI/CD and live-URL scanner for AI agent web readiness, llms.txt, RFC 9727/9728, MCP server cards, A2A, WebMCP, and Bot Auth.",
+    "summaryUk": "12-компонентний статичний CI/CD та live-URL сканер готовності вебсайтів для AI-агентів: llms.txt, RFC 9727/9728, MCP-картки, A2A, WebMCP та Bot Auth.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/agent-ready.git\"",
+    "url": "https://github.com/skupriienko/agent-ready"
+  },
+  {
+    "name": "context-cascade",
+    "track": "core-protocols",
+    "cluster": "agent-protocols",
+    "lenses": [
+      "all",
+      "ai-protocols",
+      "code-ci-gates",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": false,
+    "version": "v1.0.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-09T22:20:00Z",
+    "featuredRank": 136,
+    "stack": [
+      "Python 3.11+",
+      "Pure Safe Rust",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "5-layer Cascade Context Mapping (L0-L4) token budget linter, KV-cache prefix stability auditor, directive polarity conflict detector, and progressive-disclosure optimizer for AGENTS.md.",
+    "summaryUk": "5-шаровий лінтер бюджету токенів Cascade Context Mapping (L0-L4), аудитор стабільності префікса KV-кешу та детектор конфліктів директив у AGENTS.md.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/context-cascade.git\"",
+    "url": "https://github.com/skupriienko/context-cascade"
+  },
+  {
+    "name": "percolate-sre",
+    "track": "open-core",
+    "cluster": "appsec-supply",
+    "lenses": [
+      "all",
+      "appsec-finops",
+      "code-ci-gates",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 91.2,
+    "detSharePct": 100,
+    "wave": 9,
+    "version": "v1.0.0",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-09T22:20:00Z",
+    "featuredRank": 137,
+    "stack": [
+      "Python 3.11+",
+      "Pure Safe Rust",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Deterministic SplitMix64 percolation cascade simulator, Patient-Zero root-cause ranker, Weber-Fechner alert adapter, and Le Chatelier load-shedder for distributed SRE reliability.",
+    "summaryUk": "Детермінований симулятор каскадної перколяції SplitMix64, ранжувальник першопричин Patient-Zero, адаптер сповіщень Вебера-Фехнера та балансувальник навантаження Ле Шательє.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/percolate-sre.git\"",
+    "url": "https://github.com/skupriienko/percolate-sre"
+  },
+  {
+    "name": "amdahl-liebig",
+    "track": "oss-diamonds",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 89.8,
+    "detSharePct": 100,
+    "wave": 9,
+    "version": "v1.0.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-09T22:20:00Z",
+    "featuredRank": 138,
+    "stack": [
+      "Python 3.11+",
+      "Pure Safe Rust",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Deterministic concurrency scalability and codebase contention profiler combining Amdahl/Gunther USL, Liebig's Barrel bottleneck solver, S-curve plateau, Debye heat, and Critical-Period lock-in.",
+    "summaryUk": "Детермінований профайлер масштабованості конкурентності та вузьких місць кодової бази: закон Амдала/Гантера USL, бочка Лібіха, теплота Дебая та аудит раннього блокування.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/amdahl-liebig.git\"",
+    "url": "https://github.com/skupriienko/amdahl-liebig"
+  },
+  {
+    "name": "contra-lex",
+    "track": "open-core",
+    "cluster": "rhetoric-nlp",
+    "lenses": [
+      "all",
+      "epistemic-logic",
+      "nlp-data",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 88.9,
+    "detSharePct": 100,
+    "wave": 9,
+    "version": "v1.0.0",
+    "license": "Apache-2.0 (<200 Free)",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-09T22:20:00Z",
+    "featuredRank": 139,
+    "stack": [
+      "Python 3.11+",
+      "Pure Safe Rust",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Deterministic auditor for Contra Proferentem unilateral contract asymmetry, cross-team Semantic Chirality, Zipf-Mandelbrot token profiling, and RFC Abilene-paradox consensus.",
+    "summaryUk": "Детермінований аудитор односторонньої асиметрії контрактів Contra Proferentem, міжкомандної семантичної хіральності, профілювання Ципфа та консенсусу RFC.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/contra-lex.git\"",
+    "url": "https://github.com/skupriienko/contra-lex"
+  },
+  {
+    "name": "keystone-org",
+    "track": "oss-diamonds",
+    "cluster": "cognitive-focus",
+    "lenses": [
+      "all",
+      "strategy-triz",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 87.4,
+    "detSharePct": 100,
+    "wave": 9,
+    "version": "v1.0.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-09T22:20:00Z",
+    "featuredRank": 140,
+    "stack": [
+      "Python 3.11+",
+      "Pure Safe Rust",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Ecological keystone trophic-cascade simulator, Granovetter weak-tie bridge finder, Shannon/KL entropy delegation router, Ricardo opportunity-cost allocator, and axiomatic org analyzer.",
+    "summaryUk": "Симулятор трофічного каскаду ключових вузлів Пейна, пошук слабких зв'язків Грановеттера, ентропійний маршрутизатор делегування та аксіоматичний аналізатор команд.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/keystone-org.git\"",
+    "url": "https://github.com/skupriienko/keystone-org"
   }
 ]
 );

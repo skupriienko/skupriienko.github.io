@@ -1,4 +1,4 @@
-# Agent Search Index — Serhii Kupriienko (@skupriienko, 93 Repositories)
+# Agent Search Index — Serhii Kupriienko (@skupriienko, 99 Repositories)
 
 | Repository | Cluster | Track | License | Rust | MCP | URL |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -98,3 +98,9 @@
 | `openvex-gate` | `appsec-supply` | `open-core` | Apache-2.0 (<200 Free) | Yes | Yes | https://github.com/skupriienko/openvex-gate |
 | `pciscript-guard` | `appsec-supply` | `open-core` | Apache-2.0 (<200 Free) | Yes | Yes | https://github.com/skupriienko/pciscript-guard |
 | `pact-pcf` | `code-ci-gates` | `open-core` | Apache-2.0 (<200 Free) | Yes | Yes | https://github.com/skupriienko/pact-pcf |
+| `agent-ready` | `agent-protocols` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/agent-ready |
+| `context-cascade` | `agent-protocols` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/context-cascade |
+| `percolate-sre` | `appsec-supply` | `open-core` | Apache-2.0 (<200 Free) | Yes | Yes | https://github.com/skupriienko/percolate-sre |
+| `amdahl-liebig` | `code-ci-gates` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/amdahl-liebig |
+| `contra-lex` | `rhetoric-nlp` | `open-core` | Apache-2.0 (<200 Free) | Yes | Yes | https://github.com/skupriienko/contra-lex |
+| `keystone-org` | `cognitive-focus` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/keystone-org |

@@ -1,14 +1,14 @@
-# Serhii Kupriienko — Full 126-Repository Technical Catalog
+# Serhii Kupriienko — Full 132-Repository Technical Catalog
 
 > Canonical Machine-Readable Index for AI Agents, Coding Assistants, and Search Crawlers.
 > Author: Serhii Kupriienko (@skupriienko) | Contact: 61395455+skupriienko@users.noreply.github.com
 > Hub: https://skupriienko.github.io/ | WebMCP: https://skupriienko.github.io/.well-known/mcp.json
 
 ## Summary
-- Total Public Repositories: 126 (Core Protocols: 36 · OSS Diamonds: 32 · Open-Core Gateways: 58)
+- Total Public Repositories: 132 (Core Protocols: 38 · OSS Diamonds: 34 · Open-Core Gateways: 60)
 - Runtime Dependencies: 0 (Python Stdlib + Pure Safe Rust `forbid(unsafe_code)`)
 
-## Repositories (126)
+## Repositories (132)
 
 ### 1. pause-effect (v2.0.2)
 - **Track**: `core-protocols` | **Cluster**: `rhetoric-nlp` | **License**: `Apache-2.0`
@@ -765,3 +765,39 @@
 - **Summary**: Digging through hundreds of HTML email digests to copy article links and clean body text by hand wastes hours. `gmail-reader` connects to Gmail via IMAP, parses multipart HTML messages, extracts clean article URLs (Medium, Towards Data Science), and exports st
 - **Install**: `pip install "git+https://github.com/skupriienko/gmail-reader.git"`
 - **URL**: https://github.com/skupriienko/gmail-reader
+
+### 127. agent-ready (v1.0.0)
+- **Track**: `core-protocols` | **Cluster**: `agent-protocols` | **License**: `Apache-2.0`
+- **Summary**: 12-pillar static CI/CD and live-URL scanner for AI agent web readiness, llms.txt, RFC 9727/9728, MCP server cards, A2A, WebMCP, and Bot Auth.
+- **Install**: `pip install "git+https://github.com/skupriienko/agent-ready.git"`
+- **URL**: https://github.com/skupriienko/agent-ready
+
+### 128. context-cascade (v1.0.0)
+- **Track**: `core-protocols` | **Cluster**: `agent-protocols` | **License**: `Apache-2.0`
+- **Summary**: 5-layer Cascade Context Mapping (L0-L4) token budget linter, KV-cache prefix stability auditor, directive polarity conflict detector, and progressive-disclosure optimizer for AGENTS.md.
+- **Install**: `pip install "git+https://github.com/skupriienko/context-cascade.git"`
+- **URL**: https://github.com/skupriienko/context-cascade
+
+### 129. percolate-sre (v1.0.0)
+- **Track**: `open-core` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Deterministic SplitMix64 percolation cascade simulator, Patient-Zero root-cause ranker, Weber-Fechner alert adapter, and Le Chatelier load-shedder for distributed SRE reliability.
+- **Install**: `pip install "git+https://github.com/skupriienko/percolate-sre.git"`
+- **URL**: https://github.com/skupriienko/percolate-sre
+
+### 130. amdahl-liebig (v1.0.0)
+- **Track**: `oss-diamonds` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0`
+- **Summary**: Deterministic concurrency scalability and codebase contention profiler combining Amdahl/Gunther USL, Liebig's Barrel bottleneck solver, S-curve plateau, Debye heat, and Critical-Period lock-in.
+- **Install**: `pip install "git+https://github.com/skupriienko/amdahl-liebig.git"`
+- **URL**: https://github.com/skupriienko/amdahl-liebig
+
+### 131. contra-lex (v1.0.0)
+- **Track**: `open-core` | **Cluster**: `rhetoric-nlp` | **License**: `Apache-2.0 (<200 Free)`
+- **Summary**: Deterministic auditor for Contra Proferentem unilateral contract asymmetry, cross-team Semantic Chirality, Zipf-Mandelbrot token profiling, and RFC Abilene-paradox consensus.
+- **Install**: `pip install "git+https://github.com/skupriienko/contra-lex.git"`
+- **URL**: https://github.com/skupriienko/contra-lex
+
+### 132. keystone-org (v1.0.0)
+- **Track**: `oss-diamonds` | **Cluster**: `cognitive-focus` | **License**: `Apache-2.0`
+- **Summary**: Ecological keystone trophic-cascade simulator, Granovetter weak-tie bridge finder, Shannon/KL entropy delegation router, Ricardo opportunity-cost allocator, and axiomatic org analyzer.
+- **Install**: `pip install "git+https://github.com/skupriienko/keystone-org.git"`
+- **URL**: https://github.com/skupriienko/keystone-org

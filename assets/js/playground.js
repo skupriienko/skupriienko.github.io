@@ -1451,6 +1451,12 @@ const REPO_LAB_MAP = {
   "habitops-diff": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "habitops_diff" },
   "triz-crucible": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "triz_crucible" },
   "myelingc": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "myelin_gc" },
+  "agent-ready": { tabId: "tab-bwi-physics", attr: "data-bwi-physics-preset", val: "agent_ready" },
+  "context-cascade": { tabId: "tab-bwi-physics", attr: "data-bwi-physics-preset", val: "context_cascade" },
+  "percolate-sre": { tabId: "tab-bwi-physics", attr: "data-bwi-physics-preset", val: "percolate_sre" },
+  "amdahl-liebig": { tabId: "tab-bwi-physics", attr: "data-bwi-physics-preset", val: "amdahl_liebig" },
+  "contra-lex": { tabId: "tab-bwi-physics", attr: "data-bwi-physics-preset", val: "contra_lex" },
+  "keystone-org": { tabId: "tab-bwi-physics", attr: "data-bwi-physics-preset", val: "keystone_org" },
 };
 
 const ELOQ_PRESETS = {
@@ -2036,6 +2042,7 @@ export function initPlayground() {
   initTocFlowLab();
   initLogosArgLab();
   initCogtopTrizLab();
+  initBwiPhysicsLab();
 
   for (const cbtn of document.querySelectorAll(".lab-cluster-btn")) {
     cbtn.addEventListener("click", () => {
@@ -3082,4 +3089,186 @@ function initCogtopTrizLab() {
   runBtn?.addEventListener("click", evaluate);
   inputEl.addEventListener("input", evaluate);
   applyPreset("cogtop_load");
+}
+
+const BWI_PHYSICS_PRESETS = {
+  agent_ready: `# agent-ready: 12-Pillar Web Readiness Scan
+llms_txt: true
+llms_full_txt: true
+rfc_9727_api_catalog: true
+rfc_9728_oauth: true
+mcp_server_card: true
+a2a_agent_card: true
+webmcp_tools: 5
+spa_try_files_trap: false
+ssrf_private_ip_blocked: true`,
+  context_cascade: `# context-cascade: L0-L4 CCM Budget & KV-Cache Stability
+l0_router_tokens: 950
+l1_domain_tokens: 1400
+l2_skill_tokens: 2100
+polarity_conflicts: 0
+jaccard_duplication_max: 0.24
+kv_prefix_pinned: true`,
+  percolate_sre: `# percolate-sre: Bond/Site Percolation & Patient-Zero
+edges: auth->gateway, gateway->billing, billing->ledger, gateway->cache
+p_fail: 0.35
+p_c_threshold: 0.50
+patient_zero: billing
+alert_rate_hz: 120`,
+  amdahl_liebig: `# amdahl-liebig: Gunther USL & Liebig Barrel
+alpha_contention: 0.045
+beta_coherency: 0.0025
+concurrency_n: 16
+cpu_headroom_pct: 68
+io_headroom_pct: 42
+token_quota_pct: 19`,
+  contra_lex: `# contra-lex: Contra Proferentem & Semantic Chirality
+provider_shall_count: 1
+customer_shall_count: 11
+unilateral_discretion_clauses: 4
+chirality_terms: ["rollback", "final", "atomic"]
+abilene_hedge_ratio: 0.31`,
+  keystone_org: `# keystone-org: Paine Trophic Cascade & Weak-Tie Bridges
+nodes: 14
+keystone_node: core-router
+downstream_collapse_pct: 71.4
+node_footprint_pct: 7.1
+weak_tie_bridges: 2
+entropy_delegation_bits: 2.84`,
+};
+
+function initBwiPhysicsLab() {
+  const inputEl = document.getElementById("bwi-physics-input");
+  const runBtn = document.getElementById("bwi-physics-run-btn");
+  const kpiPrimary = document.getElementById("bwi-kpi-primary");
+  const kpiSecondary = document.getElementById("bwi-kpi-secondary");
+  const kpiPrimaryLbl = document.getElementById("bwi-kpi-primary-lbl");
+  const kpiSecondaryLbl = document.getElementById("bwi-kpi-secondary-lbl");
+  const kpiGate = document.getElementById("bwi-kpi-gate");
+  const reportEl = document.getElementById("bwi-physics-report");
+  const presetBtns = document.querySelectorAll("[data-bwi-physics-preset]");
+  if (!inputEl || !reportEl) return;
+
+  let activeKey = "agent_ready";
+
+  const num = (txt, key, fallback) => {
+    const m = txt.match(new RegExp(`${key}:\\s*([0-9.]+)`, "i"));
+    return m ? Number(m[1]) : fallback;
+  };
+  const flag = (txt, key, fallback) => {
+    const m = txt.match(new RegExp(`${key}:\\s*(true|false)`, "i"));
+    return m ? m[1].toLowerCase() === "true" : fallback;
+  };
+
+  const evaluate = () => {
+    const txt = inputEl.value;
+    let payload = {};
+    let pVal = "0";
+    let sVal = "0";
+    let pLbl = "Primary Metric";
+    let sLbl = "Secondary Metric";
+    let gate = "PASS";
+
+    if (activeKey === "agent_ready" || /llms_txt|mcp_server_card/i.test(txt)) {
+      const checks = [
+        flag(txt, "llms_txt", true),
+        flag(txt, "llms_full_txt", true),
+        flag(txt, "rfc_9727_api_catalog", true),
+        flag(txt, "rfc_9728_oauth", true),
+        flag(txt, "mcp_server_card", true),
+        flag(txt, "a2a_agent_card", true),
+        !flag(txt, "spa_try_files_trap", false),
+        flag(txt, "ssrf_private_ip_blocked", true),
+      ];
+      const passed = checks.filter(Boolean).length;
+      const score = Math.round((passed / checks.length) * 100);
+      pVal = `${score}/100`;
+      sVal = `${passed}/${checks.length}`;
+      pLbl = "Readiness Score";
+      sLbl = "Pillars Passed";
+      gate = score >= 90 ? "AGENT_READY" : "NEEDS_FIX";
+      payload = { engine: "agent-ready", score, pillars_passed: passed, total_pillars: checks.length, gate };
+    } else if (activeKey === "context_cascade" || /l0_router_tokens|kv_prefix_pinned/i.test(txt)) {
+      const l0 = num(txt, "l0_router_tokens", 950);
+      const l1 = num(txt, "l1_domain_tokens", 1400);
+      const conflicts = num(txt, "polarity_conflicts", 0);
+      const jaccard = num(txt, "jaccard_duplication_max", 0.24);
+      const kvPinned = flag(txt, "kv_prefix_pinned", true);
+      pVal = `${l0 + l1} tok`;
+      sVal = `${conflicts} conflicts`;
+      pLbl = "L0+L1 Budget";
+      sLbl = "Polarity Conflicts";
+      gate = conflicts === 0 && jaccard < 0.65 && kvPinned ? "KV_STABLE" : "DRIFT_WARN";
+      payload = { engine: "context-cascade", l0_tokens: l0, l1_tokens: l1, conflicts, jaccard_max: jaccard, kv_prefix_pinned: kvPinned, gate };
+    } else if (activeKey === "percolate_sre" || /p_fail|patient_zero/i.test(txt)) {
+      const pFail = num(txt, "p_fail", 0.35);
+      const pc = num(txt, "p_c_threshold", 0.5);
+      const blast = Math.min(100, Math.round((pFail / Math.max(0.05, pc)) * 48));
+      const shedPct = pFail >= pc ? Math.round((pFail - pc) * 100 + 25) : 0;
+      pVal = `${blast}%`;
+      sVal = `p_c=${pc.toFixed(2)}`;
+      pLbl = "Blast Radius";
+      sLbl = "Critical Threshold";
+      gate = pFail < pc ? "SUBCRITICAL" : `SHED_${shedPct}%`;
+      payload = { engine: "percolate-sre", p_fail: pFail, p_c_threshold: pc, blast_radius_pct: blast, le_chatelier_shed_pct: shedPct, gate };
+    } else if (activeKey === "amdahl_liebig" || /alpha_contention|beta_coherency/i.test(txt)) {
+      const alpha = num(txt, "alpha_contention", 0.045);
+      const beta = num(txt, "beta_coherency", 0.0025);
+      const n = num(txt, "concurrency_n", 16);
+      const usl = n / (1 + alpha * (n - 1) + beta * n * (n - 1));
+      const nMax = beta > 0 ? Math.round(Math.sqrt((1 - alpha) / beta)) : 999;
+      const minStave = Math.min(num(txt, "cpu_headroom_pct", 68), num(txt, "io_headroom_pct", 42), num(txt, "token_quota_pct", 19));
+      pVal = `${usl.toFixed(2)}x`;
+      sVal = `N_max=${nMax}`;
+      pLbl = "Gunther USL C(N)";
+      sLbl = "Retrograde Ceiling";
+      gate = minStave < 25 ? "LIEBIG_BOTTLENECK" : "SCALING_OK";
+      payload = { engine: "amdahl-liebig", usl_throughput: Number(usl.toFixed(3)), n_max_ceiling: nMax, liebig_min_headroom_pct: minStave, gate };
+    } else if (activeKey === "contra_lex" || /provider_shall_count|chirality_terms/i.test(txt)) {
+      const prov = num(txt, "provider_shall_count", 1);
+      const cust = num(txt, "customer_shall_count", 11);
+      const asym = Number(((cust - prov) / Math.max(1, cust + prov)).toFixed(2));
+      const unilateral = num(txt, "unilateral_discretion_clauses", 4);
+      pVal = `${asym}`;
+      sVal = `${unilateral} clauses`;
+      pLbl = "Asymmetry Index";
+      sLbl = "Unilateral Clauses";
+      gate = asym > 0.5 || unilateral > 2 ? "HIGH_RISK" : "BALANCED";
+      payload = { engine: "contra-lex", asymmetry_index: asym, unilateral_discretion_clauses: unilateral, gate };
+    } else {
+      const collapse = num(txt, "downstream_collapse_pct", 71.4);
+      const footprint = Math.max(0.1, num(txt, "node_footprint_pct", 7.1));
+      const keystoneRatio = Number((collapse / footprint).toFixed(2));
+      const bridges = num(txt, "weak_tie_bridges", 2);
+      pVal = `${keystoneRatio}x`;
+      sVal = `${bridges} bridges`;
+      pLbl = "Keystone Ratio";
+      sLbl = "Weak-Tie Bridges";
+      gate = keystoneRatio >= 5 ? "KEYSTONE_SPOF" : "RESILIENT";
+      payload = { engine: "keystone-org", keystone_impact_ratio: keystoneRatio, weak_tie_bridges: bridges, gate };
+    }
+
+    if (kpiPrimary) kpiPrimary.textContent = pVal;
+    if (kpiSecondary) kpiSecondary.textContent = sVal;
+    if (kpiPrimaryLbl) kpiPrimaryLbl.textContent = pLbl;
+    if (kpiSecondaryLbl) kpiSecondaryLbl.textContent = sLbl;
+    if (kpiGate) kpiGate.textContent = gate;
+    reportEl.textContent = JSON.stringify(payload, null, 2);
+  };
+
+  const applyPreset = (key) => {
+    activeKey = BWI_PHYSICS_PRESETS[key] ? key : "agent_ready";
+    inputEl.value = BWI_PHYSICS_PRESETS[activeKey];
+    for (const b of presetBtns) {
+      b.classList.toggle("is-active", b.getAttribute("data-bwi-physics-preset") === activeKey);
+    }
+    evaluate();
+  };
+
+  for (const b of presetBtns) {
+    b.addEventListener("click", () => applyPreset(b.getAttribute("data-bwi-physics-preset") || "agent_ready"));
+  }
+  runBtn?.addEventListener("click", evaluate);
+  inputEl.addEventListener("input", evaluate);
+  applyPreset("agent_ready");
 }

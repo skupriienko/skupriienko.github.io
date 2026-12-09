@@ -1,0 +1,17 @@
+{
+  "spec": "DNS-AID",
+  "domain": "skupriienko.github.io",
+  "records": [
+    {
+      "name": "_agents.skupriienko.github.io",
+      "type": "HTTPS",
+      "priority": 1,
+      "target": "skupriienko.github.io",
+      "params": {
+        "alpn": "h2,h3",
+        "cap": "https://skupriienko.github.io/.well-known/agent-card.json",
+        "mcp": "https://skupriienko.github.io/.well-known/mcp/server-card.json"
+      }
+    }
+  ]
+}

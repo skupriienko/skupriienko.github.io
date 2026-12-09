@@ -20,7 +20,7 @@ export function registerWebMcpTools() {
   const tools = [
     {
       name: "search_repositories",
-      description: "Filter Serhii Kupriienko's 126 public GitHub repositories by keyword, cluster, or track.",
+      description: "Filter Serhii Kupriienko's 132 public GitHub repositories by keyword, cluster, or track.",
       inputSchema: {
         type: "object",
         properties: {
@@ -369,7 +369,7 @@ export function registerWebMcpTools() {
     {
       name: "run_diamond_workbench",
       description:
-        "Inspect and deterministically evaluate any of the 62 BWI Python/Pure-Safe-Rust/MCP diamonds or semver-gate with MCP JSON-RPC 2026-07-28 output.",
+        "Inspect and deterministically evaluate any of the 66 BWI Python/Pure-Safe-Rust/MCP diamonds, agent-ready, context-cascade, or semver-gate with MCP JSON-RPC 2026-07-28 output.",
       inputSchema: {
         type: "object",
         properties: {

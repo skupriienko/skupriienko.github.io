@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schema/2025-07-09/server-card.json",
+  "name": "skupriienko-ai-lab-webmcp",
+  "version": "1.0.0",
+  "url": "https://skupriienko.github.io/.well-known/webmcp.json",
+  "transport": "webmcp",
+  "tools": [
+    {
+      "name": "search_repositories",
+      "description": "Filter Serhii Kupriienko's 132 public GitHub repositories by keyword, cluster, or track."
+    },
+    {
+      "name": "get_engineer_profile",
+      "description": "Retrieve Serhii Kupriienko's quantified metrics, 6-cluster tech stack, and LinkedIn link."
+    },
+    {
+      "name": "run_pause_effect",
+      "description": "Run pause-boundary sparse topic extraction and 8k skeletonization on input text."
+    },
+    {
+      "name": "verify_qloom_waves",
+      "description": "Validate Bernstein R/W disjointness across parallel agent nodes."
+    },
+    {
+      "name": "run_diamond_workbench",
+      "description": "Inspect and deterministically evaluate any of the 66 BWI diamonds, agent-ready, context-cascade, or semver-gate."
+    }
+  ]
+}
