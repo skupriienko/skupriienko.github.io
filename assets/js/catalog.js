@@ -1,10 +1,10 @@
 /**
  * Curated public repository catalog for Serhii Kupriienko (@skupriienko).
- * 132 public repositories: 26 OSS + 66 public prototypes + 28 business gateways + 12 heritage.
+ * 137 public repositories: 26 OSS + 66 public prototypes + 28 business gateways + 12 heritage.
  */
 
 export const DOMAIN_CLUSTERS = Object.freeze([
-  { id: "all", label: "All 132", labelUk: "Усі 132" },
+  { id: "all", label: "All 137", labelUk: "Усі 137" },
   { id: "agent-protocols", label: "Agent Protocols", labelUk: "Протоколи агентів" },
   { id: "code-ci-gates", label: "Code & CI Gates", labelUk: "Код і CI-гейти" },
   { id: "appsec-supply", label: "AppSec & Supply Chain", labelUk: "AppSec і безпека" },
@@ -3746,7 +3746,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-08T09:01:02Z",
-    "featuredRank": 132,
+    "featuredRank": 137,
     "stack": [
       "Python 3.10+",
       "Heritage",
@@ -4002,6 +4002,166 @@ export const CURATED_REPOS = Object.freeze(
     "summaryUk": "Симулятор трофічного каскаду ключових вузлів Пейна, пошук слабких зв'язків Грановеттера, ентропійний маршрутизатор делегування та аксіоматичний аналізатор команд.",
     "installCmd": "pip install \"git+https://github.com/skupriienko/keystone-org.git\"",
     "url": "https://github.com/skupriienko/keystone-org"
+  },
+  {
+    "name": "causal-do",
+    "track": "oss",
+    "cluster": "epistemic-logic",
+    "lenses": [
+      "all",
+      "epistemic-logic",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.4,
+    "detSharePct": 100,
+    "wave": 10,
+    "version": "v0.1.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-10T12:00:00Z",
+    "featuredRank": 141,
+    "stack": [
+      "Python 3.10+",
+      "Pure Safe Rust",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Interventional Causal Twin and Counterfactual Incident Attribution Engine with Pure Safe Rust graph core, do-calculus, d-separation, and Shapley attribution.",
+    "summaryUk": "Інтервенційний каузальний двійник і рушій контрафактичної атрибуції інцидентів із графовим ядром на Pure Safe Rust, do-численням, d-розділенням та Шеплі-атрибуцією.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/causal-do.git\"",
+    "url": "https://github.com/skupriienko/causal-do"
+  },
+  {
+    "name": "smt-cad",
+    "track": "oss",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 91.8,
+    "detSharePct": 100,
+    "wave": 10,
+    "version": "v0.1.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-10T12:00:00Z",
+    "featuredRank": 142,
+    "stack": [
+      "Python 3.10+",
+      "Pure Safe Rust",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Deterministic SMT parametric geometry, compliant flexure synthesis, G-code envelope verification, and Kalman digital-twin residual calibration.",
+    "summaryUk": "Детермінована SMT параметрична геометрія, синтез гнучких механізмів, верифікація G-code та калібрування цифрового двійника фільтром Калмана.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/smt-cad.git\"",
+    "url": "https://github.com/skupriienko/smt-cad"
+  },
+  {
+    "name": "monosteer",
+    "track": "oss",
+    "cluster": "epistemic-logic",
+    "lenses": [
+      "all",
+      "epistemic-logic",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 91.5,
+    "detSharePct": 100,
+    "wave": 10,
+    "version": "v0.1.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-10T12:00:00Z",
+    "featuredRank": 143,
+    "stack": [
+      "Python 3.10+",
+      "Pure Safe Rust",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Deterministic sparse-feature concept steering, polarity-inversion sycophancy suppressor, MDL via-negativa diff gate, and Gram-Schmidt multi-agent orthogonalizer.",
+    "summaryUk": "Детерміноване керування концептами через розріджені ознаки, пригнічувач сикофантії, MDL via-negativa гейт та ортогоналізатор Грама-Шмідта.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/monosteer.git\"",
+    "url": "https://github.com/skupriienko/monosteer"
+  },
+  {
+    "name": "operad-capsule",
+    "track": "oss",
+    "cluster": "appsec-supply",
+    "lenses": [
+      "all",
+      "appsec-supply",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 92.1,
+    "detSharePct": 100,
+    "wave": 10,
+    "version": "v0.1.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-10T12:00:00Z",
+    "featuredRank": 144,
+    "stack": [
+      "Python 3.10+",
+      "Pure Safe Rust",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Cryptographic operadic pipeline composition, salted-leaf Merkle redaction capsules, Winternitz post-quantum hash signatures, and monotone capability attenuation.",
+    "summaryUk": "Криптографічна операдна композиція конвеєрів, капсули Меркла із сіллю, постквантові підписи Вінтерніца та монотонна атенюація прав.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/operad-capsule.git\"",
+    "url": "https://github.com/skupriienko/operad-capsule"
+  },
+  {
+    "name": "zpd-forge",
+    "track": "oss",
+    "cluster": "strategy-triz",
+    "lenses": [
+      "all",
+      "strategy-triz",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": true,
+    "mcda": 91.9,
+    "detSharePct": 100,
+    "wave": 10,
+    "version": "v0.1.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-10T12:00:00Z",
+    "featuredRank": 145,
+    "stack": [
+      "Python 3.10+",
+      "Pure Safe Rust",
+      "MCP 2026-07-28",
+      "0 Deps"
+    ],
+    "summary": "Open-ended ZPD curriculum generator, MAP-Elites quality-diversity explorer, bounded Kripke invariant checker, and Gittins-index R&D compute allocator.",
+    "summaryUk": "Відкритий генератор навчальних траєкторій ZPD, дослідник MAP-Elites, обмежений перевіряльник інваріантів Кріпке та алокатор Гіттінса.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/zpd-forge.git\"",
+    "url": "https://github.com/skupriienko/zpd-forge"
   }
 ]
 );

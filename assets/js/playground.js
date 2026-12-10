@@ -1457,6 +1457,11 @@ const REPO_LAB_MAP = {
   "amdahl-liebig": { tabId: "tab-bwi-physics", attr: "data-bwi-physics-preset", val: "amdahl_liebig" },
   "contra-lex": { tabId: "tab-bwi-physics", attr: "data-bwi-physics-preset", val: "contra_lex" },
   "keystone-org": { tabId: "tab-bwi-physics", attr: "data-bwi-physics-preset", val: "keystone_org" },
+  "causal-do": { tabId: "tab-penta-v49", attr: "data-penta-v49-preset", val: "causal_do" },
+  "smt-cad": { tabId: "tab-penta-v49", attr: "data-penta-v49-preset", val: "smt_cad" },
+  "monosteer": { tabId: "tab-penta-v49", attr: "data-penta-v49-preset", val: "monosteer" },
+  "operad-capsule": { tabId: "tab-penta-v49", attr: "data-penta-v49-preset", val: "operad_capsule" },
+  "zpd-forge": { tabId: "tab-penta-v49", attr: "data-penta-v49-preset", val: "zpd_forge" },
 };
 
 const ELOQ_PRESETS = {
@@ -2043,6 +2048,7 @@ export function initPlayground() {
   initLogosArgLab();
   initCogtopTrizLab();
   initBwiPhysicsLab();
+  initPentaV49Lab();
 
   for (const cbtn of document.querySelectorAll(".lab-cluster-btn")) {
     cbtn.addEventListener("click", () => {
@@ -3271,4 +3277,152 @@ function initBwiPhysicsLab() {
   runBtn?.addEventListener("click", evaluate);
   inputEl.addEventListener("input", evaluate);
   applyPreset("agent_ready");
+}
+
+const PENTA_V49_PRESETS = {
+  causal_do: `# causal-do: Interventional Causal Twin & Shapley Attribution
+nodes: 6
+edges: 7
+treatment: cache_eviction
+outcome: p99_latency_ms
+backdoor_paths_blocked: 2
+ate_estimate: 0.42
+shapley_top_share: 0.61`,
+  smt_cad: `# smt-cad: Parametric Geometry & Kalman Digital-Twin Residual
+constraints: 12
+dof_remaining: 0
+flexure_safety_factor: 2.35
+gcode_envelope_violations: 0
+kalman_residual_mm: 0.014
+tolerance_mm: 0.050`,
+  monosteer: `# monosteer: Sparse-Feature Steering & Sycophancy Suppressor
+features_active: 8
+sycophancy_polarity_flip: true
+mdl_bits_saved: 41.6
+gram_schmidt_orthogonality: 0.994
+drift_sigma: 0.72`,
+  operad_capsule: `# operad-capsule: Merkle Redaction & Winternitz PQ Attestation
+pipeline_arities: 4
+merkle_leaves: 16
+redacted_leaves: 3
+wots_signature_valid: true
+capability_monotone: true`,
+  zpd_forge: `# zpd-forge: ZPD Curriculum, MAP-Elites & Gittins Allocator
+zpd_success_rate: 0.68
+elites_coverage_pct: 84.0
+kripke_invariants_ok: true
+gittins_top_arm_index: 0.873
+compute_budget_units: 120`,
+};
+
+function initPentaV49Lab() {
+  const inputEl = document.getElementById("penta-v49-input");
+  const runBtn = document.getElementById("penta-v49-run-btn");
+  const kpiPrimary = document.getElementById("penta-kpi-primary");
+  const kpiSecondary = document.getElementById("penta-kpi-secondary");
+  const kpiPrimaryLbl = document.getElementById("penta-kpi-primary-lbl");
+  const kpiSecondaryLbl = document.getElementById("penta-kpi-secondary-lbl");
+  const kpiGate = document.getElementById("penta-kpi-gate");
+  const reportEl = document.getElementById("penta-v49-report");
+  const presetBtns = document.querySelectorAll("[data-penta-v49-preset]");
+  if (!inputEl || !reportEl) return;
+
+  let activeKey = "causal_do";
+
+  const num = (txt, key, fallback) => {
+    const m = txt.match(new RegExp(`${key}:\\s*([0-9.]+)`, "i"));
+    return m ? Number(m[1]) : fallback;
+  };
+  const flag = (txt, key, fallback) => {
+    const m = txt.match(new RegExp(`${key}:\\s*(true|false)`, "i"));
+    return m ? m[1].toLowerCase() === "true" : fallback;
+  };
+
+  const evaluate = () => {
+    const txt = inputEl.value;
+    let payload = {};
+    let pVal = "0";
+    let sVal = "0";
+    let pLbl = "Primary Metric";
+    let sLbl = "Secondary Metric";
+    let gate = "PASS";
+
+    if (activeKey === "causal_do" || /ate_estimate|backdoor_paths_blocked/i.test(txt)) {
+      const ate = num(txt, "ate_estimate", 0.42);
+      const blocked = num(txt, "backdoor_paths_blocked", 2);
+      const shapley = num(txt, "shapley_top_share", 0.61);
+      pVal = `${ate.toFixed(2)}`;
+      sVal = `${Math.round(shapley * 100)}%`;
+      pLbl = "Causal ATE";
+      sLbl = "Top Shapley Share";
+      gate = blocked >= 1 ? "DO_IDENTIFIED" : "CONFOUNDED";
+      payload = { engine: "causal-do", ate_estimate: ate, backdoor_paths_blocked: blocked, shapley_top_share: shapley, gate };
+    } else if (activeKey === "smt_cad" || /flexure_safety_factor|kalman_residual_mm/i.test(txt)) {
+      const sf = num(txt, "flexure_safety_factor", 2.35);
+      const res = num(txt, "kalman_residual_mm", 0.014);
+      const tol = num(txt, "tolerance_mm", 0.05);
+      const viol = num(txt, "gcode_envelope_violations", 0);
+      pVal = `${sf.toFixed(2)}x`;
+      sVal = `${res.toFixed(3)} mm`;
+      pLbl = "Safety Factor";
+      sLbl = "Kalman Residual";
+      gate = viol === 0 && res <= tol && sf >= 1.5 ? "SAT_ENVELOPE_OK" : "TWIN_DRIFT";
+      payload = { engine: "smt-cad", flexure_safety_factor: sf, kalman_residual_mm: res, tolerance_mm: tol, gcode_envelope_violations: viol, gate };
+    } else if (activeKey === "monosteer" || /mdl_bits_saved|gram_schmidt_orthogonality/i.test(txt)) {
+      const mdl = num(txt, "mdl_bits_saved", 41.6);
+      const ortho = num(txt, "gram_schmidt_orthogonality", 0.994);
+      const flip = flag(txt, "sycophancy_polarity_flip", true);
+      pVal = `${mdl.toFixed(1)} b`;
+      sVal = `${ortho.toFixed(3)}`;
+      pLbl = "MDL Bits Saved";
+      sLbl = "Orthogonality";
+      gate = flip && ortho >= 0.95 ? "ORTHO_STEERED" : "SYCOPHANCY_RISK";
+      payload = { engine: "monosteer", mdl_bits_saved: mdl, gram_schmidt_orthogonality: ortho, sycophancy_polarity_flip: flip, gate };
+    } else if (activeKey === "operad_capsule" || /merkle_leaves|wots_signature_valid/i.test(txt)) {
+      const leaves = num(txt, "merkle_leaves", 16);
+      const redacted = num(txt, "redacted_leaves", 3);
+      const wots = flag(txt, "wots_signature_valid", true);
+      const mono = flag(txt, "capability_monotone", true);
+      pVal = `${leaves - redacted}/${leaves}`;
+      sVal = wots ? "WOTS+ OK" : "INVALID";
+      pLbl = "Disclosed Leaves";
+      sLbl = "PQ Signature";
+      gate = wots && mono ? "CAPSULE_SEALED" : "ATTENUATION_FAIL";
+      payload = { engine: "operad-capsule", merkle_leaves: leaves, redacted_leaves: redacted, wots_signature_valid: wots, capability_monotone: mono, gate };
+    } else {
+      const zpd = num(txt, "zpd_success_rate", 0.68);
+      const cov = num(txt, "elites_coverage_pct", 84.0);
+      const kripke = flag(txt, "kripke_invariants_ok", true);
+      const gittins = num(txt, "gittins_top_arm_index", 0.873);
+      pVal = `${cov.toFixed(0)}%`;
+      sVal = `${gittins.toFixed(3)}`;
+      pLbl = "MAP-Elites Cov";
+      sLbl = "Gittins Index";
+      gate = kripke && zpd >= 0.3 && zpd <= 0.85 ? "ZPD_OPTIMAL" : "RECALIBRATE";
+      payload = { engine: "zpd-forge", zpd_success_rate: zpd, elites_coverage_pct: cov, kripke_invariants_ok: kripke, gittins_top_arm_index: gittins, gate };
+    }
+
+    if (kpiPrimary) kpiPrimary.textContent = pVal;
+    if (kpiSecondary) kpiSecondary.textContent = sVal;
+    if (kpiPrimaryLbl) kpiPrimaryLbl.textContent = pLbl;
+    if (kpiSecondaryLbl) kpiSecondaryLbl.textContent = sLbl;
+    if (kpiGate) kpiGate.textContent = gate;
+    reportEl.textContent = JSON.stringify(payload, null, 2);
+  };
+
+  const applyPreset = (key) => {
+    activeKey = PENTA_V49_PRESETS[key] ? key : "causal_do";
+    inputEl.value = PENTA_V49_PRESETS[activeKey];
+    for (const b of presetBtns) {
+      b.classList.toggle("is-active", b.getAttribute("data-penta-v49-preset") === activeKey);
+    }
+    evaluate();
+  };
+
+  for (const b of presetBtns) {
+    b.addEventListener("click", () => applyPreset(b.getAttribute("data-penta-v49-preset") || "causal_do"));
+  }
+  runBtn?.addEventListener("click", evaluate);
+  inputEl.addEventListener("input", evaluate);
+  applyPreset("causal_do");
 }

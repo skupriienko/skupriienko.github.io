@@ -1,14 +1,14 @@
-# Serhii Kupriienko — Full 132-Repository Technical Catalog
+# Serhii Kupriienko — Full 137-Repository Technical Catalog
 
 > Canonical Machine-Readable Index for AI Agents, Coding Assistants, and Search Crawlers.
 > Author: Serhii Kupriienko (@skupriienko) | Contact: 61395455+skupriienko@users.noreply.github.com
 > Hub: https://skupriienko.github.io/ | WebMCP: https://skupriienko.github.io/.well-known/mcp.json
 
 ## Summary
-- Total Public Repositories: 132 (Core Protocols: 38 · OSS Diamonds: 34 · Open-Core Gateways: 60)
+- Total Public Repositories: 137 (Core Protocols: 38 · OSS Diamonds: 34 · Open-Core Gateways: 60)
 - Runtime Dependencies: 0 (Python Stdlib + Pure Safe Rust `forbid(unsafe_code)`)
 
-## Repositories (132)
+## Repositories (137)
 
 ### 1. pause-effect (v2.0.2)
 - **Track**: `core-protocols` | **Cluster**: `rhetoric-nlp` | **License**: `Apache-2.0`
@@ -796,8 +796,38 @@
 - **Install**: `pip install "git+https://github.com/skupriienko/contra-lex.git"`
 - **URL**: https://github.com/skupriienko/contra-lex
 
-### 132. keystone-org (v1.0.0)
+### 137. keystone-org (v1.0.0)
 - **Track**: `oss-diamonds` | **Cluster**: `cognitive-focus` | **License**: `Apache-2.0`
 - **Summary**: Ecological keystone trophic-cascade simulator, Granovetter weak-tie bridge finder, Shannon/KL entropy delegation router, Ricardo opportunity-cost allocator, and axiomatic org analyzer.
 - **Install**: `pip install "git+https://github.com/skupriienko/keystone-org.git"`
 - **URL**: https://github.com/skupriienko/keystone-org
+
+### 133. causal-do (v0.1.0)
+- **Track**: `oss` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0`
+- **Summary**: Interventional Causal Twin and Counterfactual Incident Attribution Engine with Pure Safe Rust graph core, do-calculus, d-separation, and Shapley attribution.
+- **Install**: `pip install "git+https://github.com/skupriienko/causal-do.git"`
+- **URL**: https://github.com/skupriienko/causal-do
+
+### 134. smt-cad (v0.1.0)
+- **Track**: `oss` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0`
+- **Summary**: Deterministic SMT parametric geometry, compliant flexure synthesis, G-code envelope verification, and Kalman digital-twin residual calibration.
+- **Install**: `pip install "git+https://github.com/skupriienko/smt-cad.git"`
+- **URL**: https://github.com/skupriienko/smt-cad
+
+### 135. monosteer (v0.1.0)
+- **Track**: `oss` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0`
+- **Summary**: Deterministic sparse-feature concept steering, polarity-inversion sycophancy suppressor, MDL via-negativa diff gate, and Gram-Schmidt multi-agent orthogonalizer.
+- **Install**: `pip install "git+https://github.com/skupriienko/monosteer.git"`
+- **URL**: https://github.com/skupriienko/monosteer
+
+### 136. operad-capsule (v0.1.0)
+- **Track**: `oss` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0`
+- **Summary**: Cryptographic operadic pipeline composition, salted-leaf Merkle redaction capsules, Winternitz post-quantum hash signatures, and monotone capability attenuation.
+- **Install**: `pip install "git+https://github.com/skupriienko/operad-capsule.git"`
+- **URL**: https://github.com/skupriienko/operad-capsule
+
+### 137. zpd-forge (v0.1.0)
+- **Track**: `oss` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0`
+- **Summary**: Open-ended ZPD curriculum generator, MAP-Elites quality-diversity explorer, bounded Kripke invariant checker, and Gittins-index R&D compute allocator.
+- **Install**: `pip install "git+https://github.com/skupriienko/zpd-forge.git"`
+- **URL**: https://github.com/skupriienko/zpd-forge
