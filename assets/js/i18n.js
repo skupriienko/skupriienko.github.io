@@ -7,13 +7,13 @@ export const TRANSLATIONS = {
     skipToContent: "Skip to main content",
     navFlagships: "Flagships",
     navLab: "Live AI Lab",
-    navEcosystem: "Ecosystem (137)",
+    navEcosystem: "Ecosystem (139)",
     navSkillsMind: "Skills & Mind",
     navTheses: "Theses & Media",
     navSearch: "Search",
-    heroKicker: "137 PUBLIC REPOSITORIES · 0 RUNTIME DEPENDENCIES · PURE SAFE RUST CORES · NATIVE STDIO MCP · LIVE BROWSER AI LAB",
+    heroKicker: "139 PUBLIC REPOSITORIES · 0 RUNTIME DEPENDENCIES · PURE SAFE RUST CORES · NATIVE STDIO MCP · LIVE BROWSER AI LAB",
     heroTitle:
-      "Global Open-Source & Cognitive AI Product Hub: 137 Zero-Dependency Python, Pure Safe Rust & MCP Diamonds.",
+      "Global Open-Source & Cognitive AI Product Hub: 139 Zero-Dependency Python, Pure Safe Rust & MCP Diamonds.",
     heroSubtitle:
       "Deterministic AI protocols, sub-millisecond L7 MCP security, CI/AST gates, epistemic borrow-checkers, and TRIZ/cognitive engines—built with 0 runtime dependencies, Pure Safe Rust cores, and native Stdio MCP servers.",
     heroCtaLab: "Launch Interactive AI Lab ↓",
@@ -41,7 +41,7 @@ export const TRANSLATIONS = {
     hireTrack1Title: "1. Staff / Senior Python Systems & Packaging",
     hireTrack1Desc: "conda-forge / PyPI (1M+/mo downloads), cross-platform wheels, CMake/Meson, CUDA & ABI debugging across Linux, macOS, and Windows/MSYS2.",
     hireTrack2Title: "2. AI Agent Infrastructure & L7 Security",
-    hireTrack2Desc: "Zero-dependency AI protocols (pause-effect, QLOOM/2.0, QUIPU/2.0), OWASP MCP03 L7 firewalls (~0.08 ms), and deterministic agent harnesses.",
+    hireTrack2Desc: "Zero-dependency AI protocols (pause-effect, QLOOM/2.0, QUIPU/2.1), OWASP MCP03 L7 firewalls (~0.08 ms), and deterministic agent harnesses.",
     hireTrack3Title: "3. Rust + Python High-Throughput Tooling",
     hireTrack3Desc: "Memory-safe Rust cdylib/CLI data planes (3.74x speedup) paired with FastAPI/asyncio/PostgreSQL control planes and strict mypy/ruff QA.",
     hireTrack4Title: "4. Production Edge & Platform Resilience",
@@ -99,8 +99,8 @@ export const TRANSLATIONS = {
     guardPayloadHeading: "Incoming JSON-RPC 2.0 Frame",
     guardReceiptHeading: "Audit Vault Receipt",
     quipuLabNote:
-      "Edit JSON records or load a FinOps/CI preset to encode a typed QUIPU/2.0 @table grid, verify double-entry ^count/^sum/^net invariants, and mint a WebCrypto SHA-256 knot seal.",
-    quipuWireHeading: "Sealed QUIPU/2.0 Columnar Wire Output",
+      "Edit JSON records or load a FinOps/CI preset to encode a typed QUIPU/2.1 @table grid, verify double-entry ^count/^sum/^net invariants, and mint a WebCrypto SHA-256 knot seal.",
+    quipuWireHeading: "Sealed QUIPU/2.1 Columnar Wire Output",
     orchLabNote:
       "Switch between all 5 orchestration & memory engines: bounded-search (4-step funnel), tool-chaining (10-class meta-orchestrator & filament thread), mcp-chaining (NetworkX DAG + FSM sub-loops), expel (SQLite FTS5 error memory), and concurrency-gate (Bernstein R/W waves).",
     orchOutHeading: "Orchestration, Funnel & Memory Trace",
@@ -168,7 +168,7 @@ export const TRANSLATIONS = {
     polymathBody:
       "Before engineering cross-platform build matrices and AI protocols, I earned a PhD in History (185+ scholarly citations, 1,480+ international research followers), assembled one of the largest open digital source corpora on Incan Quipu systems, and authored/moderated structured encyclopedic ontologies across Law, Political Science, and Sociology. That discipline—turning chaotic historical manuscripts into verifiable knowledge graphs—directly powers my software architecture:",
     bridgeRow1Src: "Incan Quipu decimal cords & top-cord checksums",
-    bridgeRow1Dst: "QUIPU/2.0 (.quipu) — Typed tables, double-entry math & SHA-256 seals",
+    bridgeRow1Dst: "QUIPU/2.1 (.quipu) — Typed tables, double-entry math & SHA-256 seals",
     bridgeRow2Src: "Andean Z/S structural spin & warp/weft invariants",
     bridgeRow2Dst: "QLOOM/2.0 (.qloom) — 6-plane agent state & Bernstein R/W wave locks",
     bridgeRow3Src: "Prosodic philology & clause end-focus structure",
@@ -184,7 +184,7 @@ export const TRANSLATIONS = {
       "Zero-dependency AI protocols, edge & supply-chain security, and reproducible Python + Rust engineering.",
     ecosystemTitle: "8-Cluster Open-Source & Cognitive AI Directory (137 Repositories)",
     ecosystemLead:
-      "Explore all 137 public repositories across 8 discovery clusters and 4 engineering tracks—with 1-click pip install, MCP JSON configs, and live browser lab launch.",
+      "Explore all 139 public repositories across 8 discovery clusters and 4 engineering tracks—with 1-click pip install, MCP JSON configs, and live browser lab launch.",
     trackAll: "All (137)",
     trackCore: "Core Protocols (36)",
     trackDiamonds: "OSS Diamonds (32)",
@@ -239,7 +239,7 @@ export const TRANSLATIONS = {
     hireTrack1Title: "1. Staff / Senior Python Systems & Packaging",
     hireTrack1Desc: "conda-forge / PyPI (1M+/міс завантажень), кросплатформні wheels, CMake/Meson, CUDA та діагностика ABI на Linux, macOS і Windows/MSYS2.",
     hireTrack2Title: "2. Інфраструктура ШІ-агентів і L7-безпека",
-    hireTrack2Desc: "Протоколи з нулем залежностей (pause-effect, QLOOM/2.0, QUIPU/2.0), L7 OWASP MCP03 фаєрволи (~0.08 мс) та детерміновані гарнеси.",
+    hireTrack2Desc: "Протоколи з нулем залежностей (pause-effect, QLOOM/2.0, QUIPU/2.1), L7 OWASP MCP03 фаєрволи (~0.08 мс) та детерміновані гарнеси.",
     hireTrack3Title: "3. Високопродуктивні тули на Rust + Python",
     hireTrack3Desc: "Безпечні за пам'яттю Rust cdylib/CLI ядра (прискорення 3.74x) у парі з FastAPI/asyncio/PostgreSQL і суворим контролем mypy/ruff.",
     hireTrack4Title: "4. Надійність Edge та продакшн-платформ",
@@ -297,8 +297,8 @@ export const TRANSLATIONS = {
     guardPayloadHeading: "Вхідний кадр JSON-RPC 2.0",
     guardReceiptHeading: "Квитанція аудиту (WORM Vault)",
     quipuLabNote:
-      "Редагуйте JSON-рядки або оберіть FinOps/CI-пресет, щоб перетворити їх на типізовану таблицю QUIPU/2.0 @table, перевірити інваріанти ^count/^sum/^net і поставити SHA-256 печатку.",
-    quipuWireHeading: "Підписаний табличний формат QUIPU/2.0",
+      "Редагуйте JSON-рядки або оберіть FinOps/CI-пресет, щоб перетворити їх на типізовану таблицю QUIPU/2.1 @table, перевірити інваріанти ^count/^sum/^net і поставити SHA-256 печатку.",
+    quipuWireHeading: "Підписаний табличний формат QUIPU/2.1",
     orchLabNote:
       "Перемикайтеся між 5 рушіями оркестрації та пам'яті: bounded-search (4-крокова воронка), tool-chaining (10-класовий мета-оркестратор і filament-нитка), mcp-chaining (NetworkX DAG + FSM-підцикли), expel (пам'ять помилок SQLite FTS5) та concurrency-gate (хвилі Бернштейна).",
     orchOutHeading: "Трасування оркестрації, воронки та пам'яті",
@@ -377,7 +377,7 @@ export const TRANSLATIONS = {
     polymathBody:
       "Ще до інженерії кросплатформних матриць збірки та протоколів ШІ я захистив дисертацію PhD з історії (185+ наукових цитувань, 1,480+ підписників серед міжнародних дослідників), зібрав один із найбільших у світі відкритих цифрових корпусів джерел про системи інкського кіпу (Quipu), а також створював і модерував структуровані енциклопедичні онтології у галузях права, політології та соціології. Ця дисципліна перетворення хаотичних першоджерел на верифіковані графи знань напряму живить мою програмну архітектуру:",
     bridgeRow1Src: "Інкське кіпу (десяткові вузли та контрольні шнури)",
-    bridgeRow1Dst: "QUIPU/2.0 (.quipu) — Типізовані таблиці, подвійна бухгалтерія й SHA-256",
+    bridgeRow1Dst: "QUIPU/2.1 (.quipu) — Типізовані таблиці, подвійна бухгалтерія й SHA-256",
     bridgeRow2Src: "Андське структурне кручення Z/S та інваріанти основи/утоку",
     bridgeRow2Dst: "QLOOM/2.0 (.qloom) — 6-площинний стан агентів і блокування Бернштейна",
     bridgeRow3Src: "Просодична філологія та фокус на межах фраз",

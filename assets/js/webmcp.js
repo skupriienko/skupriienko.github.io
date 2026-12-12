@@ -174,7 +174,7 @@ export function registerWebMcpTools() {
     },
     {
       name: "encode_quipu_table",
-      description: "Encode JSON rows into a QUIPU/2.0 @table and verify row count.",
+      description: "Encode JSON rows into a QUIPU/2.1 @table and verify row count.",
       inputSchema: {
         type: "object",
         properties: { rows: { type: "array", description: "Array of homogeneous row objects" } },
@@ -183,7 +183,7 @@ export function registerWebMcpTools() {
       annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
       execute: async (params) => {
         const rows = Array.isArray(params?.rows) ? params.rows.slice(0, 50) : [];
-        return { standard: "QUIPU/2.0", row_count: rows.length, bijection: "100%" };
+        return { standard: "QUIPU/2.1", row_count: rows.length, bijection: "100%" };
       },
     },
     {

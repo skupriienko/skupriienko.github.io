@@ -513,7 +513,7 @@ function initGuardLab() {
   }
 }
 
-/* --- Tab 4: QUIPU/2.0 Columnar Codec & Double-Entry Verifier --- */
+/* --- Tab 4: QUIPU/2.1 Columnar Codec & Double-Entry Verifier --- */
 const QUIPU_PRESETS = {
   ledger: JSON.stringify(
     {
@@ -592,7 +592,7 @@ function initQuipuLab() {
       const valid = countOk && netOk;
 
       const wireBody = [
-        '~= QUIPU/2.0 mode="strict" bijection="100%" max_aliases=1024',
+        '~= QUIPU/2.1 mode="strict" bijection="100%" max_aliases=1024',
         `@table(${cols.join(", ")}) ^count=${declaredCount}${numCol ? ` ^net(${numCol})=${declaredNet}` : ""}`,
         ...bodyLines,
       ].join("\n");

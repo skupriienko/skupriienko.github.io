@@ -24,7 +24,7 @@ const state = {
   showAll: false,
   repos: [...CURATED_REPOS],
   totalStars: 145,
-  publicCount: 126,
+  publicCount: 139,
 };
 
 function readStoredTheme() {
