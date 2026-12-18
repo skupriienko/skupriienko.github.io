@@ -7,13 +7,13 @@ export const TRANSLATIONS = {
     skipToContent: "Skip to main content",
     navFlagships: "Flagships",
     navLab: "Live AI Lab",
-    navEcosystem: "Ecosystem (139)",
+    navEcosystem: "Ecosystem (140)",
     navSkillsMind: "Skills & Mind",
     navTheses: "Theses & Media",
     navSearch: "Search",
-    heroKicker: "139 PUBLIC REPOSITORIES · 0 RUNTIME DEPENDENCIES · PURE SAFE RUST CORES · NATIVE STDIO MCP · LIVE BROWSER AI LAB",
+    heroKicker: "140 PUBLIC REPOSITORIES · 0 RUNTIME DEPENDENCIES · PURE SAFE RUST CORES · NATIVE STDIO MCP · LIVE BROWSER AI LAB",
     heroTitle:
-      "Global Open-Source & Cognitive AI Product Hub: 139 Zero-Dependency Python, Pure Safe Rust & MCP Diamonds.",
+      "Global Open-Source & Cognitive AI Product Hub: 140 Zero-Dependency Python, Pure Safe Rust & MCP Diamonds.",
     heroSubtitle:
       "Deterministic AI protocols, sub-millisecond L7 MCP security, CI/AST gates, epistemic borrow-checkers, and TRIZ/cognitive engines—built with 0 runtime dependencies, Pure Safe Rust cores, and native Stdio MCP servers.",
     heroCtaLab: "Launch Interactive AI Lab ↓",
@@ -41,7 +41,7 @@ export const TRANSLATIONS = {
     hireTrack1Title: "1. Staff / Senior Python Systems & Packaging",
     hireTrack1Desc: "conda-forge / PyPI (1M+/mo downloads), cross-platform wheels, CMake/Meson, CUDA & ABI debugging across Linux, macOS, and Windows/MSYS2.",
     hireTrack2Title: "2. AI Agent Infrastructure & L7 Security",
-    hireTrack2Desc: "Zero-dependency AI protocols (pause-effect, QLOOM/2.0, QUIPU/2.1), OWASP MCP03 L7 firewalls (~0.08 ms), and deterministic agent harnesses.",
+    hireTrack2Desc: "Zero-dependency AI protocols (git-cortex, pause-effect, QLOOM/2.0, QUIPU/2.1), OWASP MCP03 L7 firewalls (~0.08 ms), and deterministic agent harnesses.",
     hireTrack3Title: "3. Rust + Python High-Throughput Tooling",
     hireTrack3Desc: "Memory-safe Rust cdylib/CLI data planes (3.74x speedup) paired with FastAPI/asyncio/PostgreSQL control planes and strict mypy/ruff QA.",
     hireTrack4Title: "4. Production Edge & Platform Resilience",
@@ -50,11 +50,12 @@ export const TRANSLATIONS = {
     hireCtaLinkedIn: "Connect & Message on LinkedIn ↗",
     flagshipsTitle: "Highest-Potential Breakthroughs & Open Standards",
     flagshipsLead:
-      "Top four flagship bets engineered to eliminate context rot, prompt-injection escalation, multi-agent race conditions, and runaway token spend.",
+      "Top five flagship bets engineered to eliminate context rot, memory amnesia, prompt-injection escalation, multi-agent race conditions, and runaway token spend.",
     badgeTopBet1: "Breakout Bet #1 · Zero-GPU NLP",
     badgeTopBet2: "Breakout Bet #2 · Enterprise AI Sec",
     badgeTopBet3: "Breakout Bet #3 · Agent State",
     badgeTopBet4: "Breakout Bet #4 · Data Standard",
+    badgeTopBet5: "Breakout Bet #5 · Cognitive Memory",
     bentoPauseDesc:
       "Prosodic & orthographic pause-boundary sparse topic extractor, zero-GPU 8k context skeletonizer, and cadence profiler. Scans only 2%–8% of tokens anchored at verified punctuation boundaries with zero runtime dependencies.",
     bentoGuardDesc:
@@ -63,6 +64,8 @@ export const TRANSLATIONS = {
       "6-plane algebraic agent state & handoff dialect (@charter, @lattice, @weave, @contracts, @vault, @pulse) with lossless L4→L0 compaction, Bernstein R/W race-free parallel waves, and SHA-256 knot seals.",
     bentoQuipuDesc:
       "Hazard-free structured data format eliminating YAML alias bombs (CWE-776) and JSON key repetition. Features typed @table grids, inline double-entry math (^sum, ^net, ^tol), T0–T3 taint tiers, and SHA-256 provenance seals.",
+    bentoCortexDesc:
+      "Zero-dependency Git reftable + ?mode=ro SQLite FTS5, 2-hop PPR & int8 vector cognitive memory and Cowan 4±1 focus router. Pure Safe Rust (#![forbid(unsafe_code)]) microkernel, 97.2% R@5 / 99.6% R@10 LongMemEval ([vectors]), 94.65% R@10 LoCoMo ([stdlib]), and a 19-tool Stdio MCP server.",
     bentoSuiteOrchTitle: "Multi-Agent & Context Engines",
     bentoSuiteOrchDesc:
       "concurrency-gate (Bernstein R/W scheduler), bounded-search (4-step token funnel), mcp-chaining (NetworkX DAG sub-loops), tool-chaining (10-class sliding window), and expel (SQLite FTS5 error memory).",
@@ -182,14 +185,14 @@ export const TRANSLATIONS = {
     shareStripLabel: "Spread the Discovery:",
     footerTagline:
       "Zero-dependency AI protocols, edge & supply-chain security, and reproducible Python + Rust engineering.",
-    ecosystemTitle: "8-Cluster Open-Source & Cognitive AI Directory (137 Repositories)",
+    ecosystemTitle: "8-Cluster Open-Source & Cognitive AI Directory (138 Repositories)",
     ecosystemLead:
-      "Explore all 139 public repositories across 8 discovery clusters and 4 engineering tracks—with 1-click pip install, MCP JSON configs, and live browser lab launch.",
-    trackAll: "All (137)",
-    trackCore: "Core Protocols (36)",
-    trackDiamonds: "OSS Diamonds (32)",
-    trackOpenCore: "Open-Core (58)",
-    trackRust: "Pure Safe Rust (38)",
+      "Explore all 140 public repositories across 8 discovery clusters and 4 engineering tracks—with 1-click pip install, MCP JSON configs, and live browser lab launch.",
+    trackAll: "All (138)",
+    trackCore: "Core Protocols (39)",
+    trackDiamonds: "OSS Diamonds (34)",
+    trackOpenCore: "Open-Core (60)",
+    trackRust: "Pure Safe Rust (45)",
     diamondsLabNote:
       "Universal 62-Diamond + SemVer-Gate Workbench: select any repository, load a cluster scenario, run the deterministic client-side analyzer, and copy ready-to-use CLI + MCP JSON-RPC 2026-07-28 payloads.",
     tocLabNote:
@@ -205,13 +208,13 @@ export const TRANSLATIONS = {
     skipToContent: "Перейти до основного вмісту",
     navFlagships: "Флагмани",
     navLab: "Live AI Лабораторія",
-    navEcosystem: "Екосистема (137)",
+    navEcosystem: "Екосистема (140)",
     navSkillsMind: "Навички й масштаб",
     navTheses: "Тези й медіа",
     navSearch: "Пошук",
-    heroKicker: "137 ПУБЛІЧНІ РЕПОЗИТОРІЇ · 0 ЗАЛЕЖНОСТЕЙ · PURE SAFE RUST ЯДРА · НАТИВНИЙ STDIO MCP · LIVE БРАУЗЕРНА AI-ЛАБОРАТОРІЯ",
+    heroKicker: "140 ПУБЛІЧНИХ РЕПОЗИТОРІЇВ · 0 ЗАЛЕЖНОСТЕЙ · PURE SAFE RUST ЯДРА · НАТИВНИЙ STDIO MCP · LIVE БРАУЗЕРНА AI-ЛАБОРАТОРІЯ",
     heroTitle:
-      "Глобальний Open-Source та Cognitive AI Хаб: 137 продукти на Python, Pure Safe Rust та MCP без залежностей.",
+      "Глобальний Open-Source та Cognitive AI Хаб: 140 продуктів на Python, Pure Safe Rust та MCP без залежностей.",
     heroSubtitle:
       "Детерміновані протоколи ШІ, субмілісекундний L7-захист MCP, CI/AST-гейти, borrow-checker аргументів та рушії ТРВЗ/когнітивного фокусу — з нулем залежностей, ядрами Pure Safe Rust і нативним Stdio MCP.",
     heroCtaLab: "Запустити AI Лабораторію ↓",
@@ -239,7 +242,7 @@ export const TRANSLATIONS = {
     hireTrack1Title: "1. Staff / Senior Python Systems & Packaging",
     hireTrack1Desc: "conda-forge / PyPI (1M+/міс завантажень), кросплатформні wheels, CMake/Meson, CUDA та діагностика ABI на Linux, macOS і Windows/MSYS2.",
     hireTrack2Title: "2. Інфраструктура ШІ-агентів і L7-безпека",
-    hireTrack2Desc: "Протоколи з нулем залежностей (pause-effect, QLOOM/2.0, QUIPU/2.1), L7 OWASP MCP03 фаєрволи (~0.08 мс) та детерміновані гарнеси.",
+    hireTrack2Desc: "Протоколи з нулем залежностей (git-cortex, pause-effect, QLOOM/2.0, QUIPU/2.1), L7 OWASP MCP03 фаєрволи (~0.08 мс) та детерміновані гарнеси.",
     hireTrack3Title: "3. Високопродуктивні тули на Rust + Python",
     hireTrack3Desc: "Безпечні за пам'яттю Rust cdylib/CLI ядра (прискорення 3.74x) у парі з FastAPI/asyncio/PostgreSQL і суворим контролем mypy/ruff.",
     hireTrack4Title: "4. Надійність Edge та продакшн-платформ",
@@ -248,11 +251,12 @@ export const TRANSLATIONS = {
     hireCtaLinkedIn: "Написати в LinkedIn ↗",
     flagshipsTitle: "Найперспективніші прориви та відкриті стандарти",
     flagshipsLead:
-      "Чотири головні флагмани, спроєктовані для усунення деградації контексту, ін'єкцій підказок, гонок даних між агентами та неконтрольованих витрат токенів.",
+      "П’ять головних флагманів, спроєктованих для усунення деградації контексту, амнезії пам’яті, ін’єкцій підказок, гонок даних між агентами та неконтрольованих витрат токенів.",
     badgeTopBet1: "Флагман #1 · Zero-GPU NLP",
     badgeTopBet2: "Флагман #2 · Enterprise AI Sec",
     badgeTopBet3: "Флагман #3 · Стан агентів",
     badgeTopBet4: "Флагман #4 · Стандарт даних",
+    badgeTopBet5: "Флагман #5 · Когнітивна пам’ять",
     bentoPauseDesc:
       "Розріджений екстрактор ключових тем за межами просодичних пауз, 8k-скелетонізатор контексту без GPU та профілювальник каденсу. Сканує лише 2%–8% токенів на верифікованих межах пунктуації з нулем залежностей.",
     bentoGuardDesc:
@@ -261,6 +265,8 @@ export const TRANSLATIONS = {
       "6-площинний алгебраїчний діалект стану агентів (@charter, @lattice, @weave, @contracts, @vault, @pulse) із безвтратним стисненням L4→L0, хвильовим плануванням за Бернштейном і SHA-256 печатками.",
     bentoQuipuDesc:
       "Безпечний формат структурованих даних без YAML-бомб (CWE-776) і дублювання ключів JSON. Містить типізовані таблиці @table, вбудовану математику (^sum, ^net, ^tol), рівні довіри T0–T3 та SHA-256 контроль.",
+    bentoCortexDesc:
+      "Когнітивна пам’ять і маршрутизатор фокуса Cowan 4±1 без залежностей на базі Git reftable та ?mode=ro SQLite FTS5, 2-hop PPR й int8-векторів. Мікроядро Pure Safe Rust (#![forbid(unsafe_code)]), 97.2% R@5 / 99.6% R@10 на LongMemEval ([vectors]), 94.65% R@10 на LoCoMo ([stdlib]) і 19-інструментний Stdio MCP-сервер.",
     bentoSuiteOrchTitle: "Рушії мультиагентності та контексту",
     bentoSuiteOrchDesc:
       "concurrency-gate (планувальник Бернштейна), bounded-search (4-крокова воронка токенів), mcp-chaining (DAG-підцикли), tool-chaining (10-класовий оркестратор) та expel (пам'ять помилок SQLite FTS5).",
@@ -320,14 +326,14 @@ export const TRANSLATIONS = {
     taxisRunBtn: "Скомпілювати й перевірити карту",
     taxisCliHeading: "CLI-приклади для копіювання",
     taxisOutHeading: "Хвильовий DAG, ваги BWM та доказ неперетину",
-    ecosystemTitle: "8-кластерний каталог Open-Source та Cognitive AI (137 репозиторії)",
+    ecosystemTitle: "8-кластерний каталог Open-Source та Cognitive AI (138 репозиторіїв)",
     ecosystemLead:
-      "Досліджуйте всі 137 публічні репозиторії у 8 доменах та 4 інженерних треках — із копіюванням pip install, MCP JSON та запуском у браузерній лабораторії.",
-    trackAll: "Усі (137)",
-    trackCore: "Ядро протоколів (36)",
-    trackDiamonds: "OSS Діаманти (32)",
-    trackOpenCore: "Open-Core (58)",
-    trackRust: "Pure Safe Rust (38)",
+      "Досліджуйте всі 140 публічних репозиторіїв у 8 доменах та 4 інженерних треках — із копіюванням pip install, MCP JSON та запуском у браузерній лабораторії.",
+    trackAll: "Усі (138)",
+    trackCore: "Ядро протоколів (39)",
+    trackDiamonds: "OSS Діаманти (34)",
+    trackOpenCore: "Open-Core (60)",
+    trackRust: "Pure Safe Rust (45)",
     diamondsLabNote:
       "Універсальна майстерня 62 діамантів + SemVer-Gate: оберіть будь-який репозиторій, завантажте сценарій кластера, запустіть детермінований аналіз та скопіюйте CLI і MCP JSON-RPC 2026-07-28.",
     tocLabNote:

@@ -1,10 +1,10 @@
 /**
  * Curated public repository catalog for Serhii Kupriienko (@skupriienko).
- * 139 public repositories: 26 OSS + 66 public prototypes + 28 business gateways + 12 heritage.
+ * 140 public repositories: 27 OSS + 66 public prototypes + 28 business gateways + 12 heritage.
  */
 
 export const DOMAIN_CLUSTERS = Object.freeze([
-  { id: "all", label: "All 139", labelUk: "Усі 139" },
+  { id: "all", label: "All 140", labelUk: "Усі 140" },
   { id: "agent-protocols", label: "Agent Protocols", labelUk: "Протоколи агентів" },
   { id: "code-ci-gates", label: "Code & CI Gates", labelUk: "Код і CI-гейти" },
   { id: "appsec-supply", label: "AppSec & Supply Chain", labelUk: "AppSec і безпека" },
@@ -135,6 +135,38 @@ export const CURATED_REPOS = Object.freeze(
     "url": "https://github.com/skupriienko/quipu"
   },
   {
+    "name": "git-cortex",
+    "track": "core-protocols",
+    "cluster": "agent-protocols",
+    "lenses": [
+      "all",
+      "ai-protocols",
+      "python-rust",
+      "nlp-data"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": false,
+    "version": "v1.0.0",
+    "license": "MIT",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-18T20:45:00Z",
+    "featuredRank": 5,
+    "stack": [
+      "Python 3.11+",
+      "Pure Safe Rust",
+      "Git reftable",
+      "SQLite FTS5",
+      "MCP (19 Tools)",
+      "0 Deps"
+    ],
+    "summary": "Zero-dependency Git reftable + ?mode=ro SQLite FTS5/2-hop PPR/int8 vector cognitive memory and Cowan 4±1 focus router with Pure Safe Rust (#![forbid(unsafe_code)]) microkernel, 97.2% R@5 / 99.6% R@10 LongMemEval ([vectors]), 94.65% R@10 LoCoMo ([stdlib]), and a 19-tool Stdio MCP server.",
+    "summaryUk": "Когнітивна пам’ять і маршрутизатор фокуса Cowan 4±1 без залежностей на базі Git reftable та ?mode=ro SQLite FTS5 / 2-hop PPR / int8-векторів із мікроядром Pure Safe Rust (#![forbid(unsafe_code)]), 97.2% R@5 / 99.6% R@10 на LongMemEval ([vectors]), 94.65% R@10 на LoCoMo ([stdlib]) та 19-інструментним Stdio MCP-сервером.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/git-cortex.git\"",
+    "url": "https://github.com/skupriienko/git-cortex"
+  },
+  {
     "name": "eloquence-engine",
     "track": "core-protocols",
     "cluster": "rhetoric-nlp",
@@ -152,7 +184,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 5,
+    "featuredRank": 6,
     "stack": [
       "Python 3.10+",
       "Rust cdylib",
@@ -182,7 +214,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 6,
+    "featuredRank": 7,
     "stack": [
       "Python 3.10+",
       "Rust cdylib",
@@ -213,7 +245,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 7,
+    "featuredRank": 8,
     "stack": [
       "Python 3.10+",
       "Safe Rust (0 unsafe)",
@@ -244,7 +276,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 8,
+    "featuredRank": 9,
     "stack": [
       "Python",
       "Rust",
@@ -273,7 +305,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 9,
+    "featuredRank": 10,
     "stack": [
       "Python",
       "Pure Safe Rust",
@@ -303,7 +335,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 10,
+    "featuredRank": 11,
     "stack": [
       "Python",
       "Safe Rust",
@@ -331,7 +363,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 11,
+    "featuredRank": 12,
     "stack": [
       "Python",
       "Safe Rust",
@@ -359,7 +391,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 12,
+    "featuredRank": 13,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -389,7 +421,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 66,
     "forks": 17,
     "updatedAt": "2026-12-08T09:26:07Z",
-    "featuredRank": 13,
+    "featuredRank": 14,
     "stack": [
       "Python",
       "Ukrainian NLP",
@@ -417,7 +449,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 15,
     "forks": 5,
     "updatedAt": "2026-12-08T09:26:19Z",
-    "featuredRank": 14,
+    "featuredRank": 15,
     "stack": [
       "Python",
       "Sentiment",
@@ -447,7 +479,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 15,
+    "featuredRank": 16,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -478,7 +510,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 16,
+    "featuredRank": 17,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -509,7 +541,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 17,
+    "featuredRank": 18,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -540,7 +572,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 18,
+    "featuredRank": 19,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -571,7 +603,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 19,
+    "featuredRank": 20,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -601,7 +633,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 20,
+    "featuredRank": 21,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -632,7 +664,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 21,
+    "featuredRank": 22,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -662,7 +694,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 22,
+    "featuredRank": 23,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -693,7 +725,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 23,
+    "featuredRank": 24,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -724,7 +756,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 24,
+    "featuredRank": 25,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -751,7 +783,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 47,
     "forks": 20,
     "updatedAt": "2026-12-08T09:02:47Z",
-    "featuredRank": 31,
+    "featuredRank": 32,
     "stack": [
       "Python",
       "Roadmaps",
@@ -778,7 +810,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 8,
     "forks": 6,
     "updatedAt": "2026-12-08T09:02:53Z",
-    "featuredRank": 33,
+    "featuredRank": 34,
     "stack": [
       "Conda",
       "conda-build",
@@ -806,7 +838,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 34,
+    "featuredRank": 35,
     "stack": [
       "Python",
       "Bernstein",
@@ -834,7 +866,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 35,
+    "featuredRank": 36,
     "stack": [
       "Python",
       "AST/Search",
@@ -862,7 +894,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 36,
+    "featuredRank": 37,
     "stack": [
       "Python",
       "AppSec",
@@ -890,7 +922,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 37,
+    "featuredRank": 38,
     "stack": [
       "Python",
       "AST",
@@ -918,7 +950,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 38,
+    "featuredRank": 39,
     "stack": [
       "Python",
       "NetworkX",
@@ -947,7 +979,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 39,
+    "featuredRank": 40,
     "stack": [
       "Python",
       "Meta-Orchestrator",
@@ -975,7 +1007,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 40,
+    "featuredRank": 41,
     "stack": [
       "Python",
       "FSM",
@@ -1003,7 +1035,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 41,
+    "featuredRank": 42,
     "stack": [
       "Python",
       "SQLite FTS5",
@@ -1031,7 +1063,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 42,
+    "featuredRank": 43,
     "stack": [
       "Python",
       "CLI Hooks",
@@ -1059,7 +1091,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 43,
+    "featuredRank": 44,
     "stack": [
       "Python",
       "SDLC",
@@ -1087,7 +1119,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 44,
+    "featuredRank": 45,
     "stack": [
       "Python",
       "Meta-Testing",
@@ -1115,7 +1147,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 45,
+    "featuredRank": 46,
     "stack": [
       "Python",
       "ASD-STE100",
@@ -1142,7 +1174,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 46,
+    "featuredRank": 47,
     "stack": [
       "Python",
       "Evolutionary",
@@ -1170,7 +1202,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 4,
     "forks": 8,
     "updatedAt": "2026-12-08T09:01:08Z",
-    "featuredRank": 47,
+    "featuredRank": 48,
     "stack": [
       "Python",
       "PostgreSQL",
@@ -1198,7 +1230,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 1,
     "forks": 1,
     "updatedAt": "2026-12-08T08:58:56Z",
-    "featuredRank": 48,
+    "featuredRank": 49,
     "stack": [
       "Python",
       "PDF",
@@ -1228,7 +1260,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 50,
+    "featuredRank": 51,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -1258,7 +1290,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 51,
+    "featuredRank": 52,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -1289,7 +1321,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 52,
+    "featuredRank": 53,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -1320,7 +1352,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 53,
+    "featuredRank": 54,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -1350,7 +1382,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 54,
+    "featuredRank": 55,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -1381,7 +1413,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 55,
+    "featuredRank": 56,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -1411,7 +1443,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 56,
+    "featuredRank": 57,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -1442,7 +1474,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 57,
+    "featuredRank": 58,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -1472,7 +1504,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 58,
+    "featuredRank": 59,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -1503,7 +1535,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 59,
+    "featuredRank": 60,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -1533,7 +1565,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 60,
+    "featuredRank": 61,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -1563,7 +1595,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 61,
+    "featuredRank": 62,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -1594,7 +1626,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 62,
+    "featuredRank": 63,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -1624,7 +1656,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 63,
+    "featuredRank": 64,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -1654,7 +1686,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 64,
+    "featuredRank": 65,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -1685,7 +1717,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 65,
+    "featuredRank": 66,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -1715,7 +1747,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 66,
+    "featuredRank": 67,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -1745,7 +1777,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 67,
+    "featuredRank": 68,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -1776,7 +1808,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 68,
+    "featuredRank": 69,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -1806,7 +1838,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 69,
+    "featuredRank": 70,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -1837,7 +1869,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 70,
+    "featuredRank": 71,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -1867,7 +1899,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 71,
+    "featuredRank": 72,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -1897,7 +1929,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 72,
+    "featuredRank": 73,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -1927,7 +1959,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 73,
+    "featuredRank": 74,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -1958,7 +1990,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 74,
+    "featuredRank": 75,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -1989,7 +2021,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 75,
+    "featuredRank": 76,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2019,7 +2051,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 76,
+    "featuredRank": 77,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2049,7 +2081,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 77,
+    "featuredRank": 78,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -2080,7 +2112,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 78,
+    "featuredRank": 79,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2110,7 +2142,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 79,
+    "featuredRank": 80,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -2141,7 +2173,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 80,
+    "featuredRank": 81,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -2172,7 +2204,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 81,
+    "featuredRank": 82,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2202,7 +2234,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 82,
+    "featuredRank": 83,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2232,7 +2264,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 83,
+    "featuredRank": 84,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -2263,7 +2295,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 84,
+    "featuredRank": 85,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2293,7 +2325,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 85,
+    "featuredRank": 86,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -2324,7 +2356,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 86,
+    "featuredRank": 87,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2354,7 +2386,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 87,
+    "featuredRank": 88,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2384,7 +2416,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 88,
+    "featuredRank": 89,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -2415,7 +2447,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 89,
+    "featuredRank": 90,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2445,7 +2477,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 90,
+    "featuredRank": 91,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2475,7 +2507,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 91,
+    "featuredRank": 92,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -2506,7 +2538,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 92,
+    "featuredRank": 93,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2536,7 +2568,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 93,
+    "featuredRank": 94,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2566,7 +2598,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 94,
+    "featuredRank": 95,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2596,7 +2628,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 95,
+    "featuredRank": 96,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -2627,7 +2659,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 96,
+    "featuredRank": 97,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2657,7 +2689,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 97,
+    "featuredRank": 98,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2687,7 +2719,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 98,
+    "featuredRank": 99,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -2718,7 +2750,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 99,
+    "featuredRank": 100,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2748,7 +2780,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 100,
+    "featuredRank": 101,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2778,7 +2810,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 101,
+    "featuredRank": 102,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -2811,7 +2843,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 102,
+    "featuredRank": 103,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -2846,7 +2878,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 103,
+    "featuredRank": 104,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -2879,7 +2911,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 104,
+    "featuredRank": 105,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -2912,7 +2944,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 105,
+    "featuredRank": 106,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2943,7 +2975,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 106,
+    "featuredRank": 107,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -2975,7 +3007,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 107,
+    "featuredRank": 108,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -3008,7 +3040,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 108,
+    "featuredRank": 109,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -3040,7 +3072,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 109,
+    "featuredRank": 110,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -3071,7 +3103,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 110,
+    "featuredRank": 111,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -3102,7 +3134,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 111,
+    "featuredRank": 112,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -3134,7 +3166,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 112,
+    "featuredRank": 113,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -3166,7 +3198,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 113,
+    "featuredRank": 114,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -3197,7 +3229,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 114,
+    "featuredRank": 115,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -3228,7 +3260,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 115,
+    "featuredRank": 116,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -3259,7 +3291,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 116,
+    "featuredRank": 117,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -3290,7 +3322,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 117,
+    "featuredRank": 118,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -3321,7 +3353,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 118,
+    "featuredRank": 119,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -3352,7 +3384,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 119,
+    "featuredRank": 120,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -3383,7 +3415,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 120,
+    "featuredRank": 121,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -3414,7 +3446,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 121,
+    "featuredRank": 122,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -3445,7 +3477,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 122,
+    "featuredRank": 123,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -3476,7 +3508,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 123,
+    "featuredRank": 124,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -3508,7 +3540,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 124,
+    "featuredRank": 125,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -3540,7 +3572,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 125,
+    "featuredRank": 126,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -3572,7 +3604,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 126,
+    "featuredRank": 127,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -3604,7 +3636,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 127,
+    "featuredRank": 128,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -3635,7 +3667,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 128,
+    "featuredRank": 129,
     "stack": [
       "Python 3.11+",
       "MCP 2026-07-28",
@@ -3663,7 +3695,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-08T08:49:42Z",
-    "featuredRank": 129,
+    "featuredRank": 130,
     "stack": [
       "Python 3.10+",
       "Heritage",
@@ -3691,7 +3723,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-08T08:50:12Z",
-    "featuredRank": 130,
+    "featuredRank": 131,
     "stack": [
       "Python 3.10+",
       "Heritage",
@@ -3719,7 +3751,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-08T08:49:53Z",
-    "featuredRank": 131,
+    "featuredRank": 132,
     "stack": [
       "Python 3.10+",
       "Heritage",
@@ -3746,7 +3778,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-08T09:01:02Z",
-    "featuredRank": 137,
+    "featuredRank": 138,
     "stack": [
       "Python 3.10+",
       "Heritage",
@@ -3774,7 +3806,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-08T08:56:36Z",
-    "featuredRank": 133,
+    "featuredRank": 134,
     "stack": [
       "Python 3.10+",
       "Heritage",
@@ -3802,7 +3834,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-08T08:52:45Z",
-    "featuredRank": 134,
+    "featuredRank": 135,
     "stack": [
       "Python 3.10+",
       "Heritage",
@@ -3831,7 +3863,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 135,
+    "featuredRank": 136,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -3861,7 +3893,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 136,
+    "featuredRank": 137,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -3894,7 +3926,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 137,
+    "featuredRank": 138,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -3926,7 +3958,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 138,
+    "featuredRank": 139,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -3959,7 +3991,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 139,
+    "featuredRank": 140,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -3991,7 +4023,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 140,
+    "featuredRank": 141,
     "stack": [
       "Python 3.11+",
       "Pure Safe Rust",
@@ -4023,7 +4055,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 141,
+    "featuredRank": 142,
     "stack": [
       "Python 3.10+",
       "Pure Safe Rust",
@@ -4055,7 +4087,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 142,
+    "featuredRank": 143,
     "stack": [
       "Python 3.10+",
       "Pure Safe Rust",
@@ -4087,7 +4119,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 143,
+    "featuredRank": 144,
     "stack": [
       "Python 3.10+",
       "Pure Safe Rust",
@@ -4119,7 +4151,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 144,
+    "featuredRank": 145,
     "stack": [
       "Python 3.10+",
       "Pure Safe Rust",
@@ -4151,7 +4183,7 @@ export const CURATED_REPOS = Object.freeze(
     "stars": 0,
     "forks": 0,
     "updatedAt": "2026-12-12T16:44:58Z",
-    "featuredRank": 145,
+    "featuredRank": 146,
     "stack": [
       "Python 3.10+",
       "Pure Safe Rust",

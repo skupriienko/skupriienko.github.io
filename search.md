@@ -1,4 +1,4 @@
-# Agent Search Index — Serhii Kupriienko (@skupriienko, 99 Repositories)
+# Agent Search Index — Serhii Kupriienko (@skupriienko, 103 Repositories)
 
 | Repository | Cluster | Track | License | Rust | MCP | URL |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -6,6 +6,7 @@
 | `mcp-spendguard` | `appsec-supply` | `open-core` | Apache-2.0 (<200 Free) | Yes | Yes | https://github.com/skupriienko/mcp-spendguard |
 | `qloom` | `agent-protocols` | `core-protocols` | MIT | No | Yes | https://github.com/skupriienko/qloom |
 | `quipu` | `agent-protocols` | `core-protocols` | MIT | No | Yes | https://github.com/skupriienko/quipu |
+| `git-cortex` | `agent-protocols` | `core-protocols` | MIT | Yes | Yes | https://github.com/skupriienko/git-cortex |
 | `eloquence-engine` | `rhetoric-nlp` | `core-protocols` | MIT | Yes | Yes | https://github.com/skupriienko/eloquence-engine |
 | `rationale-engine` | `epistemic-logic` | `core-protocols` | MIT | Yes | Yes | https://github.com/skupriienko/rationale-engine |
 | `pravopys` | `rhetoric-nlp` | `core-protocols` | MIT | Yes | Yes | https://github.com/skupriienko/pravopys |
