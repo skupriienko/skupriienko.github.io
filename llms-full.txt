@@ -1,14 +1,14 @@
-# Serhii Kupriienko — Full 138-Repository Technical Catalog
+# Serhii Kupriienko — Full 145-Repository Technical Catalog
 
 > Canonical Machine-Readable Index for AI Agents, Coding Assistants, and Search Crawlers.
 > Author: Serhii Kupriienko (@skupriienko) | Contact: 61395455+skupriienko@users.noreply.github.com
 > Hub: https://skupriienko.github.io/ | WebMCP: https://skupriienko.github.io/.well-known/mcp.json
 
 ## Summary
-- Total Public Repositories: 138 (Core Protocols: 39 · OSS Diamonds: 34 · Open-Core Gateways: 60)
+- Total Public Repositories: 145 (Core Protocols: 39 · OSS Diamonds: 34 · Open-Core Gateways: 60)
 - Runtime Dependencies: 0 (Python Stdlib + Pure Safe Rust `forbid(unsafe_code)`)
 
-## Repositories (138)
+## Repositories (145)
 
 ### 1. pause-effect (v2.0.2)
 - **Track**: `core-protocols` | **Cluster**: `rhetoric-nlp` | **License**: `Apache-2.0`
@@ -826,14 +826,21 @@
 - **Install**: `pip install "git+https://github.com/skupriienko/monosteer.git"`
 - **URL**: https://github.com/skupriienko/monosteer
 
-### 137. operad-capsule (v0.1.0)
+### 145. operad-capsule (v0.1.0)
 - **Track**: `oss` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0`
 - **Summary**: Cryptographic operadic pipeline composition, salted-leaf Merkle redaction capsules, Winternitz post-quantum hash signatures, and monotone capability attenuation.
 - **Install**: `pip install "git+https://github.com/skupriienko/operad-capsule.git"`
 - **URL**: https://github.com/skupriienko/operad-capsule
 
-### 138. zpd-forge (v0.1.0)
+### 145. zpd-forge (v0.1.0)
 - **Track**: `oss` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0`
 - **Summary**: Open-ended ZPD curriculum generator, MAP-Elites quality-diversity explorer, bounded Kripke invariant checker, and Gittins-index R&D compute allocator.
 - **Install**: `pip install "git+https://github.com/skupriienko/zpd-forge.git"`
 - **URL**: https://github.com/skupriienko/zpd-forge
+- [pulse-spine](https://github.com/skupriienko/pulse-spine): Zero-daemon SQLite WAL event broker and W3C TraceContext JSONL lifecycle engine with Pure Safe Rust (#![forbid(unsafe_code)]) microkernel.
+- [qualitas](https://github.com/skupriienko/qualitas): Deterministic SPC capability, FMEA/8D/BIQ, ISO 9001 readiness, and DORA/SRE/Little's Law flow metrics engine.
+- [skill-chaining](https://github.com/skupriienko/skill-chaining): Multi-skill agent workflow orchestrator with any-to-any SkillMesh pathfinding and StateFuzz 7-invariant FSM verification.
+- [undo-fix-gate](https://github.com/skupriienko/undo-fix-gate): Deterministic undoable patch and fix verification gate enforcing atomic rollback invariants before merge.
+- [meter-guard](https://github.com/skupriienko/meter-guard): Deterministic token and cost metering guard enforcing hard budget ceilings for MCP and agentic pipelines.
+- [otel-breaker](https://github.com/skupriienko/otel-breaker): OpenTelemetry trace-budget and error-rate circuit breaker for distributed agent workflows.
+- [specdrift](https://github.com/skupriienko/specdrift): Deterministic AST-to-spec drift detector enforcing EARS/SDD contract parity across code and documentation.

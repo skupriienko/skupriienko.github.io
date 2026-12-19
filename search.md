@@ -1,4 +1,4 @@
-# Agent Search Index — Serhii Kupriienko (@skupriienko, 103 Repositories)
+# Agent Search Index — Serhii Kupriienko (@skupriienko, 145 Repositories)
 
 | Repository | Cluster | Track | License | Rust | MCP | URL |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -105,3 +105,10 @@
 | `amdahl-liebig` | `code-ci-gates` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/amdahl-liebig |
 | `contra-lex` | `rhetoric-nlp` | `open-core` | Apache-2.0 (<200 Free) | Yes | Yes | https://github.com/skupriienko/contra-lex |
 | `keystone-org` | `cognitive-focus` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/keystone-org |
+| `pulse-spine` | `agent-protocols` | `core-protocols` | MIT | Yes | Yes | https://github.com/skupriienko/pulse-spine |
+| `qualitas` | `code-ci-gates` | `core-protocols` | MIT | No | Yes | https://github.com/skupriienko/qualitas |
+| `skill-chaining` | `agent-protocols` | `core-protocols` | MIT | No | Yes | https://github.com/skupriienko/skill-chaining |
+| `undo-fix-gate` | `code-ci-gates` | `core-protocols` | MIT | No | Yes | https://github.com/skupriienko/undo-fix-gate |
+| `meter-guard` | `appsec-supply` | `core-protocols` | MIT | No | Yes | https://github.com/skupriienko/meter-guard |
+| `otel-breaker` | `appsec-supply` | `core-protocols` | MIT | No | Yes | https://github.com/skupriienko/otel-breaker |
+| `specdrift` | `code-ci-gates` | `core-protocols` | MIT | No | Yes | https://github.com/skupriienko/specdrift |

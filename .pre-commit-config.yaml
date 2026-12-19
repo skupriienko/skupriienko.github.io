@@ -1,0 +1,98 @@
+minimum_pre_commit_version: "4.0.0"
+fail_fast: true
+default_install_hook_types: [pre-commit, commit-msg, pre-push]
+default_language_version:
+  python: python3
+default_stages: [pre-commit]
+
+exclude: |
+  (?x)^(
+      .*\{\{.*\}\}.*|
+      docs/site/.*|
+      \.history/.*|
+      .*cache.*/.*|
+      .*venv.*/.*|
+      build/.*|
+      dist/.*|
+      target/.*|
+      .*/_bin/.*|
+      .*/versioneer\.py|
+      .*/_version\.py|
+      assets/js/app\.min\.js|
+      assets/css/styles\.min\.css|
+      .*/.*\.svg
+  )$
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: check-added-large-files
+        args: ["--maxkb=1024"]
+      - id: check-merge-conflict
+      - id: forbid-new-submodules
+      - id: no-commit-to-branch
+        args: ["--branch", "main", "--branch", "master"]
+        stages: [manual]
+      - id: check-vcs-permalinks
+      - id: check-case-conflict
+      - id: check-illegal-windows-names
+      - id: check-symlinks
+      - id: destroyed-symlinks
+      - id: check-executables-have-shebangs
+      - id: check-shebang-scripts-are-executable
+        exclude: ^(tests/fuzz/|rust/)
+      - id: check-json
+      - id: check-toml
+      - id: check-yaml
+        args: ["--allow-multiple-documents"]
+        exclude: ^(conda\.recipe|conda-recipe)/meta\.yaml$
+      - id: fix-byte-order-marker
+      - id: end-of-file-fixer
+      - id: mixed-line-ending
+        args: ["--fix=lf"]
+      - id: trailing-whitespace
+        args: ["--markdown-linebreak-ext=md"]
+      - id: detect-private-key
+
+  - repo: https://github.com/pre-commit/pygrep-hooks
+    rev: v1.10.0
+    hooks:
+      - id: text-unicode-replacement-char
+
+  - repo: https://github.com/python-jsonschema/check-jsonschema
+    rev: 0.40.0
+    hooks:
+      - id: check-dependabot
+      - id: check-github-workflows
+        files: ^\.github/workflows/.*\.ya?ml$
+
+  - repo: https://github.com/woodruffw/zizmor-pre-commit
+    rev: v1.32.0
+    hooks:
+      - id: zizmor
+        args: ["--min-severity=medium"]
+        stages: [pre-push, manual]
+
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.30.0
+    hooks:
+      - id: gitleaks
+
+  - repo: https://github.com/Yelp/detect-secrets
+    rev: v1.5.0
+    hooks:
+      - id: detect-secrets
+        stages: [pre-push, manual]
+
+  - repo: https://github.com/crate-ci/typos
+    rev: v1.53.0
+    hooks:
+      - id: typos
+        stages: [manual]
+
+  - repo: https://github.com/commitizen-tools/commitizen
+    rev: v4.20.1
+    hooks:
+      - id: commitizen
+        stages: [commit-msg]
