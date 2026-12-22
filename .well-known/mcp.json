@@ -2,10 +2,10 @@
   "$schema": "https://static.modelcontextprotocol.io/schema/2025-07-09/server-card.json",
   "name": "skupriienko-ai-lab-mcp",
   "description": "In-browser WebMCP & static MCP discovery card for Serhii Kupriienko's 137 zero-dependency Python, Pure Safe Rust, and Stdio MCP repositories.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "serverInfo": {
     "name": "skupriienko-ai-lab-mcp",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "url": "https://skupriienko.github.io/.well-known/mcp/server-card.json",
   "transport": "http",

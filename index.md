@@ -3,7 +3,8 @@
 > **Global Open-Source & Cognitive AI Product Hub** · [Live Browser AI Lab (21 Engines)](https://skupriienko.github.io/#ai-lab) · [GitHub](https://github.com/skupriienko) · [LinkedIn](https://www.linkedin.com/in/serhii-kupriienko/)
 
 ## Key Highlights
-- 145 Cataloged Public Repositories (147 Total): 35 OSS Core Packages (including flagships `git-cortex`, `pulse-spine`, `pause-effect`, `mcp-spendguard`, `qloom`, `quipu`, `semver-gate`) + 67 Track-3 BWI Prototypes + 31 Autonomous Business Gateways + 12 Heritage & Ukrainian NLP + 2 Hub repos.
+- 145 Cataloged Public Repositories (147 Total): 35 OSS Core Packages (including flagships `pause-effect v2.0.5`, `mcp-spendguard v1.0.3`, `qloom v2.0.5`, `quipu v2.1.3`, `git-cortex v1.0.1`, `pulse-spine v1.0.1`, `eloquence-engine v2.5.2`, `rationale-engine v2.0.5`, `roster-engine v1.1.3`, `rostra v1.2.2`, `taxis v1.0.4`, `siglum v0.1.3`, `semver-gate v1.0.4`) + 67 Track-3 BWI Prototypes + 31 Autonomous Business Gateways + 12 Heritage & Ukrainian NLP + 2 Hub repos.
+- `pulse-spine v1.0.1` is a pure-Python zero-daemon SQLite WAL + DLQ + asyncio SSE/WebSocket event broker with W3C TraceContext JSONL lifecycle (zero external dependencies).
 - 0 Runtime Dependencies: Standard-library Python 3.10+/3.11+ paired with Pure Safe Rust (`#![forbid(unsafe_code)]`) cores.
 - Native Stdio MCP (2026-07-28): 75+ repositories ship deterministic CLI + Stdio MCP servers.
 - Scale: 1,000,000+ monthly PyPI SDK downloads, 1,000,000+ yearly active platform users, 60%+ WAF origin offload.

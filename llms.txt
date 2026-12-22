@@ -20,17 +20,20 @@
 - [Full 145-Repository Catalog](https://skupriienko.github.io/llms-full.txt): Complete 145-repo index with install commands.
 
 ## Flagship Core Protocols & Top Diamonds
-- [pause-effect](https://github.com/skupriienko/pause-effect): Zero-dependency Python + Rust `cdylib` (`3.74x` speedup, `533.70 ops/sec`) prosodic pause-boundary sparse topic extractor (`2%–8%` tokens scanned), zero-GPU 8k context skeletonizer, and Stdio MCP server (MIT).
-- [mcp-spendguard](https://github.com/skupriienko/mcp-spendguard): Deterministic L7 MCP Proxy (`~0.08 ms/call`), SHA-256 `mcp-lock.json` schema pinning, OWASP MCP03:2025 anti-poisoning scanner, STDIO sanitizer, and 3-strike token-loop circuit breaker (Apache-2.0).
-- [qloom](https://github.com/skupriienko/qloom): `QLOOM/2.0` (`.qloom`) 6-plane algebraic agent state & handoff dialect with lossless `L4->L0` compaction, Bernstein race-free parallel wave planning, and SHA-256 knot seals (MIT).
-- [quipu](https://github.com/skupriienko/quipu): `QUIPU/2.1` (`.quipu`) structured data standard with 100% JSON bijection, typed `@table` grids, inline double-entry math (`^sum`, `^net`), `T0–T3` taint tiers, and SHA-256 seals (MIT).
-- [git-cortex](https://github.com/skupriienko/git-cortex): `v1.0.0` zero-dependency Git `reftable` + `?mode=ro` SQLite `FTS5`/2-hop PPR/`int8` vector cognitive memory & Cowan `4±1` focus router with Pure Safe Rust (`#![forbid(unsafe_code)]`) microkernel, `97.2% R@5 / 99.6% R@10` LongMemEval (`[vectors]`), `94.65% R@10` LoCoMo (`[stdlib]`), and 19-tool Stdio MCP server (MIT).
-- [pulse-spine](https://github.com/skupriienko/pulse-spine): `v1.0.0` zero-daemon SQLite WAL event broker & W3C TraceContext JSONL lifecycle engine with Pure Safe Rust (`#![forbid(unsafe_code)]`) microkernel (MIT).
-- [eloquence-engine](https://github.com/skupriienko/eloquence-engine): `v2.3.3` universal Python + Rust C-ABI human-presentation engine with context-gated ASD-STE100, 7-Law Rhetorical FSM, 6-stage deterministic chain, 10+ locales, and 11-tool Stdio MCP server (MIT).
-- [rationale-engine](https://github.com/skupriienko/rationale-engine): `v2.0.3` First-Principles 5-Layer Proposal Rationale, MCDA +/-15% sensitivity, 7-Law FSM & 12-tool MCP (MIT).
+- [pause-effect](https://github.com/skupriienko/pause-effect): `v2.0.5` zero-dependency Python + Rust `cdylib` (`3.74x` speedup, `533.70 ops/sec`) prosodic pause-boundary sparse topic extractor (`2%–8%` tokens scanned), zero-GPU 8k context skeletonizer, and Stdio MCP server (MIT).
+- [mcp-spendguard](https://github.com/skupriienko/mcp-spendguard): `v1.0.3` deterministic L7 MCP Proxy (`~0.08 ms/call`), SHA-256 `mcp-lock.json` schema pinning, OWASP MCP03:2025 anti-poisoning scanner, STDIO sanitizer, and 3-strike token-loop circuit breaker (Apache-2.0).
+- [qloom](https://github.com/skupriienko/qloom): `v2.0.5` `QLOOM/2.0` (`.qloom`) 6-plane algebraic agent state & handoff dialect with lossless `L4->L0` compaction, Bernstein race-free parallel wave planning, and SHA-256 knot seals (MIT).
+- [quipu](https://github.com/skupriienko/quipu): `v2.1.3` `QUIPU/2.1` (`.quipu`) structured data standard with 100% JSON bijection, typed `@table` grids, inline double-entry math (`^sum`, `^net`), `T0–T3` taint tiers, and SHA-256 seals (MIT).
+- [git-cortex](https://github.com/skupriienko/git-cortex): `v1.0.1` zero-dependency Git `reftable` + `?mode=ro` SQLite `FTS5`/2-hop PPR/`int8` vector cognitive memory & Cowan `4±1` focus router with Pure Safe Rust (`#![forbid(unsafe_code)]`) microkernel, `97.2% R@5 / 99.6% R@10` LongMemEval (`[vectors]`), `94.65% R@10` LoCoMo (`[stdlib]`), and 19-tool Stdio MCP server (MIT).
+- [pulse-spine](https://github.com/skupriienko/pulse-spine): `v1.0.1` pure-Python zero-daemon SQLite WAL + DLQ + asyncio SSE/WebSocket event broker with W3C TraceContext JSONL lifecycle (MIT).
+- [eloquence-engine](https://github.com/skupriienko/eloquence-engine): `v2.5.2` universal Python + Rust C-ABI human-presentation engine with context-gated ASD-STE100, 7-Law Rhetorical FSM, 6-stage deterministic chain, 10+ locales, and 11-tool Stdio MCP server (MIT).
+- [rationale-engine](https://github.com/skupriienko/rationale-engine): `v2.0.5` First-Principles 5-Layer Proposal Rationale, MCDA +/-15% sensitivity, 7-Law FSM & 12-tool MCP (MIT).
 - [pravopys](https://github.com/skupriienko/pravopys): `v1.0.0` Ruff-inspired Ukrainian Orthography 2026 (§§ 1–168 + 8,942 Покажчик entries) linter, formatter, Stdio LSP & 12-tool MCP (Python + Pure Safe Rust, MIT).
-- [roster-engine](https://github.com/skupriienko/roster-engine): `v1.1.2` Multi-agent orchestration & governance runtime (Python + Pure Safe Rust, 0 deps, Apache-2.0).
-- [semver-gate](https://github.com/skupriienko/semver-gate): `v1.0.0` Deterministic Python & Pure Safe Rust SemVer breaking-change & AST API diff gate (MIT).
+- [roster-engine](https://github.com/skupriienko/roster-engine): `v1.1.3` Multi-agent orchestration & governance runtime (Python + Pure Safe Rust, 0 deps, Apache-2.0).
+- [rostra](https://github.com/skupriienko/rostra): `v1.2.2` Multi-agent dialectical debate protocol, Dung AF grounded solver, 164-entry 8-tradition catalog & 9-tool MCP (Apache-2.0).
+- [taxis](https://github.com/skupriienko/taxis): `v1.0.4` 28-role cognitive subagent taxonomy, Rezaei BWM capability weighting, Bernstein verification & 8-tool MCP (Apache-2.0).
+- [siglum](https://github.com/skupriienko/siglum): `v0.1.3` Open Knowledge Format (OKF v0.3) validator, trust-tier provenance (`I204`), URI/path escape guard (`E301`) & Stdio MCP (Apache-2.0).
+- [semver-gate](https://github.com/skupriienko/semver-gate): `v1.0.4` Deterministic Python & Pure Safe Rust SemVer breaking-change & AST API diff gate (MIT).
 - [flowtoc](https://github.com/skupriienko/flowtoc): Vitruvius & TOC Engineering Flow Profiler (Pure Safe Rust + Python + Stdio MCP 2026-07-28, MCDA 94.5).
 - [flakegate](https://github.com/skupriienko/flakegate): Adversarial Pytest, Doc-Test & SplitMix64 Flake Chaos Gate (MCDA 93.2).
 - [argborrow](https://github.com/skupriienko/argborrow): Logos Minor: Rust Borrow-Checker for Arguments & Precedents (MCDA 90.4).
