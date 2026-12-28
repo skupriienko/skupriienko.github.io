@@ -2,10 +2,11 @@
 
 **Live Site:** https://skupriienko.github.io/
 
-140 zero-dependency Python, Pure Safe Rust (`#![forbid(unsafe_code)]`), and native Stdio MCP repositories across 8 discovery clusters:
-- **33 Core Protocols & Tooling** (`pause-effect`, `mcp-spendguard`, `qloom`, `quipu`, `git-cortex`, `eloquence-engine`, `rationale-engine`, `pravopys`, `roster-engine`, `siglum`, `rostra`, `taxis`, `agent-ready`, `context-cascade`, etc.)
-- **1 Release Gate** (`semver-gate`)
-- **69 Applied Research Open-Source & Open-Core Diamonds** (TOC/Vitruvius, Flake Chaos, Logos Argument Borrow-Checker, KREDO Constitutional Veto, `cogtop`, HabitOps, Trade-Off 39x39 Contradiction Crucible, `percolate-sre`, `amdahl-liebig`, `contra-lex`, `keystone-org`, EU CRA CSAF/OpenVEX, PCI DSS 6.4.3, WBCSD PACT v3, etc.)
+150 public zero-dependency Python, Pure Safe Rust (`#![forbid(unsafe_code)]`), and native Stdio MCP repositories across 9 discovery clusters:
+- **Flagship Golden Exemplar:** `grayck` (`v0.1.0` zero-gray deontic interlingua compiler, dual-tier binary ROBDD prover `<=64` vars, `@rule_contract` HD=1 flip-test verifier, Pure Safe Rust worker `13.62x`, 6-tool MCP)
+- **38+ OSS Core Protocols & Tooling** (`pause-effect`, `mcp-spendguard`, `qloom`, `quipu`, `git-cortex`, `eloquence-engine`, `rationale-engine`, `pravopys`, `roster-engine`, `siglum`, `rostra`, `taxis`, `agent-ready`, `context-cascade`, `verbwire`, `symlease`, `semver-gate`, etc.)
+- **67 Public Applied Research Prototypes** (TOC/Vitruvius, Flake Chaos, Logos Argument Borrow-Checker, KREDO Constitutional Veto, `cogtop`, HabitOps, Trade-Off 39x39 Contradiction Crucible, `percolate-sre`, `amdahl-liebig`, `contra-lex`, `keystone-org`, etc.)
+- **31 Business / Regulatory / FinOps Gateways** (EU CRA CSAF/OpenVEX, PCI DSS 6.4.3, WBCSD PACT v3, DORA, Peppol, KSeF, Veri*factu, etc.)
 
 ## Architecture & Security Posture
 - Zero-framework Vanilla ES6+ + Semantic HTML5 + Self-hosted fonts
