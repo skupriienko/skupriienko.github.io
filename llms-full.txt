@@ -1,14 +1,14 @@
-# Serhii Kupriienko — Full 147-Repository Technical Catalog
+# Serhii Kupriienko — Full 148-Repository Technical Catalog
 
 > Canonical Machine-Readable Index for AI Agents, Coding Assistants, and Search Crawlers.
 > Author: Serhii Kupriienko (@skupriienko) | Contact: 61395455+skupriienko@users.noreply.github.com
 > Hub: https://skupriienko.github.io/ | WebMCP: https://skupriienko.github.io/.well-known/mcp.json
 
 ## Summary
-- Total Public Repositories: 147 (Core Protocols: 41 · OSS Diamonds: 34 · Open-Core Gateways: 60)
+- Total Public Repositories: 148 (Core Protocols: 42 · OSS Diamonds: 34 · Open-Core Gateways: 60)
 - Runtime Dependencies: 0 (Python Stdlib + Pure Safe Rust `forbid(unsafe_code)`)
 
-## Repositories (147)
+## Repositories (148)
 
 ### 1. pause-effect (v2.0.5)
 - **Track**: `core-protocols` | **Cluster**: `rhetoric-nlp` | **License**: `Apache-2.0`
@@ -856,3 +856,9 @@
 - **Summary**: Coordinate zero-copy parallel agent code edits via AST symbol signature vs body hashing (BODY_ONLY_PARALLEL), Cahill SSI rw-antidependency cycle blocking, SQLite-WAL leases, and 6-tool Stdio MCP.
 - **Install**: `pip install "git+https://github.com/skupriienko/symlease.git"`
 - **URL**: https://github.com/skupriienko/symlease
+
+### 148. grayck (v0.1.0)
+- **Track**: `core-protocols` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0`
+- **Summary**: Zero-gray deontic interlingua compiler (P(P(x))=P(x)), gray-token linter, dual-tier 2-color Boolean partition prover (packed u64 bitset + hash-consed ROBDD up to 64 vars), @bwc_contract HD=1 flip-test verifier, Pure Safe Rust worker (13.62x), and 6-tool Stdio MCP.
+- **Install**: `pip install "git+https://github.com/skupriienko/grayck.git"`
+- **URL**: https://github.com/skupriienko/grayck

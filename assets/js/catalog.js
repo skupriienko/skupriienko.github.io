@@ -4,7 +4,7 @@
  */
 
 export const DOMAIN_CLUSTERS = Object.freeze([
-  { id: "all", label: "All 149", labelUk: "Усі 149" },
+  { id: "all", label: "All 150", labelUk: "Усі 150" },
   { id: "agent-protocols", label: "Agent Protocols", labelUk: "Протоколи агентів" },
   { id: "code-ci-gates", label: "Code & CI Gates", labelUk: "Код і CI-гейти" },
   { id: "appsec-supply", label: "AppSec & Supply Chain", labelUk: "AppSec і безпека" },
@@ -4252,6 +4252,36 @@ export const CURATED_REPOS = Object.freeze(
     "summaryUk": "Координація паралельних редагувань коду агентами без клонування worktree через розділення хешів AST-сигнатур і тіл функцій (BODY_ONLY_PARALLEL), блокування циклів Cahill SSI rw та SQLite-WAL.",
     "installCmd": "pip install \"git+https://github.com/skupriienko/symlease.git\"",
     "url": "https://github.com/skupriienko/symlease"
+  },
+  {
+    "name": "grayck",
+    "track": "core-protocols",
+    "cluster": "epistemic-logic",
+    "lenses": [
+      "all",
+      "ai-protocols",
+      "epistemic-logic",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": false,
+    "version": "v0.1.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-28T16:40:00Z",
+    "featuredRank": 149,
+    "stack": [
+      "Python 3.10+",
+      "Pure Safe Rust",
+      "ROBDD 64-var",
+      "0 Deps"
+    ],
+    "summary": "Zero-gray deontic interlingua compiler (P(P(x))=P(x)), gray-token linter, dual-tier 2-color Boolean partition prover (packed u64 bitset + hash-consed ROBDD up to 64 vars), @bwc_contract HD=1 flip-test verifier, Pure Safe Rust worker (13.62x), and 6-tool Stdio MCP.",
+    "summaryUk": "Компілятор деонтичної інтерлінгви без сірих зон (P(P(x))=P(x)), лінтер неоднозначних токенів, дворівневий доводчик 2-кольорового розбиття (u64 bitset + ROBDD до 64 змінних), @bwc_contract верифікатор HD=1, воркер на Pure Safe Rust (13.62x) та 6-інструментний Stdio MCP.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/grayck.git\"",
+    "url": "https://github.com/skupriienko/grayck"
   }
 ]
 );
