@@ -154,11 +154,11 @@
 - **Install**: `pip install "git+https://github.com/skupriienko/shoshin-gate.git"`
 - **URL**: https://github.com/skupriienko/shoshin-gate
 
-### 25. triz-crucible (v1.0.1)
-- **Track**: `oss-diamonds` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0`
-- **Summary**: 39x39 Altshuller Technical Contradiction Matrix, 40 Inventive Principles & Physical Contradiction separation solver + Ideal Final Result compiler, Metis protocol driver, MVE vertical-slice reducer, and principle linker.
-- **Install**: `pip install "git+https://github.com/skupriienko/triz-crucible.git"`
-- **URL**: https://github.com/skupriienko/triz-crucible
+### 25. tradeoff-crucible (v1.0.1)
+- **Track**: `oss-diamonds` | **Cluster**: `strategy-synthesis` | **License**: `Apache-2.0`
+- **Summary**: 39x39 Engineering Contradiction Matrix, 40 Inventive Principles & Physical Contradiction separation solver + Ideal Final Result compiler, Metis protocol driver, MVE vertical-slice reducer, and principle linker.
+- **Install**: `pip install "git+https://github.com/skupriienko/tradeoff-crucible.git"`
+- **URL**: https://github.com/skupriienko/tradeoff-crucible
 
 ### 26. python-atlas (Curated)
 - **Track**: `core-protocols` | **Cluster**: `cognitive-focus` | **License**: `MIT`
@@ -323,7 +323,7 @@
 - **URL**: https://github.com/skupriienko/memento-ci
 
 ### 53. cohortpulse (v0.1.1)
-- **Track**: `open-core` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0 / Commercial`
+- **Track**: `open-core` | **Cluster**: `strategy-synthesis` | **License**: `Apache-2.0 / Commercial`
 - **Summary**: Zero-dep deterministic RFM, survival/churn & LTV cohort modeling on CSV/JSON, multi-hop stakeholder persuasion path planner, and audience objection & framing simulator.
 - **Install**: `pip install "git+https://github.com/skupriienko/cohortpulse.git"`
 - **URL**: https://github.com/skupriienko/cohortpulse
@@ -341,7 +341,7 @@
 - **URL**: https://github.com/skupriienko/kredo-gate
 
 ### 56. strategos (v0.1.1)
-- **Track**: `open-core` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0 / Commercial`
+- **Track**: `open-core` | **Cluster**: `strategy-synthesis` | **License**: `Apache-2.0 / Commercial`
 - **Summary**: Sun Tzu force-concentration & bottleneck terrain allocator, 5-Dysfunctions team interaction & PR-review health scorer, Conway's-Law communication-to-architecture auditor, and asymmetric counter-positioning solver.
 - **Install**: `pip install "git+https://github.com/skupriienko/strategos.git"`
 - **URL**: https://github.com/skupriienko/strategos
@@ -395,13 +395,13 @@
 - **URL**: https://github.com/skupriienko/desirepath
 
 ### 65. barbell-ev (v0.1.1)
-- **Track**: `open-core` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0 / Commercial`
+- **Track**: `open-core` | **Cluster**: `strategy-synthesis` | **License**: `Apache-2.0 / Commercial`
 - **Summary**: Taleb 90/10 barbell capital/time allocator & hormetic stress test, real life-hour opportunity-cost & Pascal expected-value wager gate, loss-aversion milestone escrow verifier, and scarcity constraint solver.
 - **Install**: `pip install "git+https://github.com/skupriienko/barbell-ev.git"`
 - **URL**: https://github.com/skupriienko/barbell-ev
 
 ### 66. fattail-sim (v1.0.1)
-- **Track**: `open-core` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0 / Commercial`
+- **Track**: `open-core` | **Cluster**: `strategy-synthesis` | **License**: `Apache-2.0 / Commercial`
 - **Summary**: Deterministic Pareto/Cauchy fat-tail stress-test engine and cascading-failure simulator for SRE budgets and portfolio resilience.
 - **Install**: `pip install "git+https://github.com/skupriienko/fattail-sim.git"`
 - **URL**: https://github.com/skupriienko/fattail-sim
@@ -473,13 +473,13 @@
 - **URL**: https://github.com/skupriienko/hypobisect
 
 ### 78. agudeza (v1.0.1)
-- **Track**: `oss-diamonds` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0`
+- **Track**: `oss-diamonds` | **Cluster**: `strategy-synthesis` | **License**: `Apache-2.0`
 - **Summary**: Koestler bisociation and Baltasar Gracian Agudeza engine colliding orthogonal domains across knowledge graphs to surface non-obvious syntheses.
 - **Install**: `pip install "git+https://github.com/skupriienko/agudeza.git"`
 - **URL**: https://github.com/skupriienko/agudeza
 
 ### 79. tacitmarket (v0.1.1)
-- **Track**: `open-core` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0 / Commercial`
+- **Track**: `open-core` | **Cluster**: `strategy-synthesis` | **License**: `Apache-2.0 / Commercial`
 - **Summary**: Veteran-to-operator tacit-competency & crisis-playbook matching engine paired with SKILL.md security/token-budget/frontmatter scorer, capability-vector indexer, and duplicate detector.
 - **Install**: `pip install "git+https://github.com/skupriienko/tacitmarket.git"`
 - **URL**: https://github.com/skupriienko/tacitmarket
@@ -491,7 +491,7 @@
 - **URL**: https://github.com/skupriienko/mnemosyne
 
 ### 81. oceanradar (v1.0.1)
-- **Track**: `open-core` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0 / Commercial`
+- **Track**: `open-core` | **Cluster**: `strategy-synthesis` | **License**: `Apache-2.0 / Commercial`
 - **Summary**: Quantitative Blue-Ocean ERRC feature-overlap & Red-Ocean scanner, Shoshin anti-summarizer surfacing 1% negative outliers erased by LLM averages, Roche-limit org split calculator, blind pre-meeting dispersion pulse, and Rust fat-tail crisis simulator.
 - **Install**: `pip install "git+https://github.com/skupriienko/oceanradar.git"`
 - **URL**: https://github.com/skupriienko/oceanradar
@@ -521,14 +521,14 @@
 - **URL**: https://github.com/skupriienko/gardenpath
 
 ### 86. kairos-oracle (v0.1.1)
-- **Track**: `open-core` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0 / Commercial`
+- **Track**: `open-core` | **Cluster**: `strategy-synthesis` | **License**: `Apache-2.0 / Commercial`
 - **Summary**: Opportune-window & irreversibility timing simulator paired with structured 300-maxim Balthasar Gracian, Sun Tzu & Machiavelli situational decision matrix CLI/MCP.
 - **Install**: `pip install "git+https://github.com/skupriienko/kairos-oracle.git"`
 - **URL**: https://github.com/skupriienko/kairos-oracle
 
 ### 87. shadowcards (v1.0.1)
 - **Track**: `open-core` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0 / Commercial`
-- **Summary**: Consolidated BWI Card Decks engine: adversarial Jungian shadow-assumption challenger, structured card-collision synthesis, controlled stochastic perturbation draw, and stakeholder role-inversion deck.
+- **Summary**: Consolidated Synthesis Card Decks engine: adversarial Jungian shadow-assumption challenger, structured card-collision synthesis, controlled stochastic perturbation draw, and stakeholder role-inversion deck.
 - **Install**: `pip install "git+https://github.com/skupriienko/shadowcards.git"`
 - **URL**: https://github.com/skupriienko/shadowcards
 
@@ -544,11 +544,11 @@
 - **Install**: `pip install "git+https://github.com/skupriienko/focuswall.git"`
 - **URL**: https://github.com/skupriienko/focuswall
 
-### 90. bwi-council (v0.1.1)
+### 90. inner-council (v0.1.1)
 - **Track**: `open-core` | **Cluster**: `cognitive-focus` | **License**: `Apache-2.0 / Commercial`
-- **Summary**: Consolidated BWI Card Decks Part 2: multi-archetype internal boardroom debate simulator, trade-off cardinal vector resolver, hero/obstacle story-arc transformer, geodesic path finder, and combinatorial card spark.
-- **Install**: `pip install "git+https://github.com/skupriienko/bwi-council.git"`
-- **URL**: https://github.com/skupriienko/bwi-council
+- **Summary**: Consolidated Synthesis Card Decks Part 2: multi-archetype internal boardroom debate simulator, trade-off cardinal vector resolver, hero/obstacle story-arc transformer, geodesic path finder, and combinatorial card spark.
+- **Install**: `pip install "git+https://github.com/skupriienko/inner-council.git"`
+- **URL**: https://github.com/skupriienko/inner-council
 
 ### 91. aporia (v1.0.1)
 - **Track**: `oss-diamonds` | **Cluster**: `cognitive-focus` | **License**: `MIT`
@@ -833,7 +833,7 @@
 - **URL**: https://github.com/skupriienko/operad-capsule
 
 ### 145. zpd-forge (v0.1.0)
-- **Track**: `oss` | **Cluster**: `strategy-triz` | **License**: `Apache-2.0`
+- **Track**: `oss` | **Cluster**: `strategy-synthesis` | **License**: `Apache-2.0`
 - **Summary**: Open-ended ZPD curriculum generator, MAP-Elites quality-diversity explorer, bounded Kripke invariant checker, and Gittins-index R&D compute allocator.
 - **Install**: `pip install "git+https://github.com/skupriienko/zpd-forge.git"`
 - **URL**: https://github.com/skupriienko/zpd-forge
@@ -859,6 +859,6 @@
 
 ### 148. grayck (v0.1.0)
 - **Track**: `core-protocols` | **Cluster**: `epistemic-logic` | **License**: `Apache-2.0`
-- **Summary**: Zero-gray deontic interlingua compiler (P(P(x))=P(x)), gray-token linter, dual-tier 2-color Boolean partition prover (packed u64 bitset + hash-consed ROBDD up to 64 vars), @bwc_contract HD=1 flip-test verifier, Pure Safe Rust worker (13.62x), and 6-tool Stdio MCP.
+- **Summary**: Zero-gray deontic interlingua compiler (P(P(x))=P(x)), gray-token linter, dual-tier binary Boolean partition prover (packed u64 bitset + hash-consed ROBDD up to 64 vars), @rule_contract HD=1 flip-test verifier, Pure Safe Rust worker (13.62x), and 6-tool Stdio MCP.
 - **Install**: `pip install "git+https://github.com/skupriienko/grayck.git"`
 - **URL**: https://github.com/skupriienko/grayck

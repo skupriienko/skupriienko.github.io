@@ -15,7 +15,7 @@ export const TRANSLATIONS = {
     heroTitle:
       "Global Open-Source & Cognitive AI Product Hub: 140 Zero-Dependency Python, Pure Safe Rust & MCP Diamonds.",
     heroSubtitle:
-      "Deterministic AI protocols, sub-millisecond L7 MCP security, CI/AST gates, epistemic borrow-checkers, and TRIZ/cognitive engines—built with 0 runtime dependencies, Pure Safe Rust cores, and native Stdio MCP servers.",
+      "Deterministic AI protocols, sub-millisecond L7 MCP security, CI/AST gates, epistemic borrow-checkers, and trade-off synthesis/cognitive engines—built with 0 runtime dependencies, Pure Safe Rust cores, and native Stdio MCP servers.",
     heroCtaLab: "Launch Interactive AI Lab ↓",
     heroCtaGithub: "Explore & Star on GitHub ↗",
     metricPyPi: "Monthly PyPI SDK Downloads",
@@ -86,7 +86,7 @@ export const TRANSLATIONS = {
     browseCommunity: "Explore Community ↓",
     labTitle: "Interactive Zero-Install AI & Cognitive Lab (18 Engines · 94+ Repos Live)",
     labLead:
-      "Test flagship protocols, the Universal 62-Diamond Workbench, TOC/Flake Chaos, Logos Argument Borrow-Checker, and cogtop/TRIZ directly in your browser—no API keys, zero tracking.",
+      "Test flagship protocols, the Universal 62-Diamond Workbench, TOC/Flake Chaos, Logos Argument Borrow-Checker, and cogtop/Crucible directly in your browser—no API keys, zero tracking.",
     presetLabel: "Load Sample:",
     kpiScanned: "Tokens Scanned",
     kpiAnchors: "Pause Anchors",
@@ -199,10 +199,10 @@ export const TRANSLATIONS = {
       "TOC/Vitruvius & Flake Chaos Gate: measure Goldratt commit->review wait-state muda, bus-factor=1 hotspots, SplitMix64 flake chaos, and SemVer breaking AST diffs.",
     logosLabNote:
       "Logos Argument Borrow-Checker & Constitutional Veto: detect double-moved evidence, unbounded quantifiers, Popper falsifiability gaps, and KREDO one-way-door violations.",
-    bwiPhysicsLabNote:
-      "BWI Physics & Agent Readiness Workbench: test agent-ready 12-pillar scans, context-cascade L0-L4 budgets, percolate-sre cascades, amdahl-liebig USL scaling, contra-lex contract asymmetry, and keystone-org trophic cascades.",
+    systemsPhysicsLabNote:
+      "Systems Physics & Agent Readiness Workbench: test agent-ready 12-pillar scans, context-cascade L0-L4 budgets, percolate-sre cascades, amdahl-liebig USL scaling, contra-lex contract asymmetry, and keystone-org trophic cascades.",
     cogtopLabNote:
-      "cogtop Cognitive Load, HabitOps Diff & TRIZ Contradiction Crucible: enforce Miller WIP=4 limits, Stoic dichotomy gates, and TRIZ 39x39 Ideal Final Result (IFR) synthesis.",
+      "cogtop Cognitive Load, HabitOps Diff & Trade-Off Contradiction Crucible: enforce Miller WIP=4 limits, Stoic dichotomy gates, and 39x39 Contradiction Matrix Ideal Final Result (IFR) synthesis.",
   },
   uk: {
     skipToContent: "Перейти до основного вмісту",
@@ -216,7 +216,7 @@ export const TRANSLATIONS = {
     heroTitle:
       "Глобальний Open-Source та Cognitive AI Хаб: 140 продуктів на Python, Pure Safe Rust та MCP без залежностей.",
     heroSubtitle:
-      "Детерміновані протоколи ШІ, субмілісекундний L7-захист MCP, CI/AST-гейти, borrow-checker аргументів та рушії ТРВЗ/когнітивного фокусу — з нулем залежностей, ядрами Pure Safe Rust і нативним Stdio MCP.",
+      "Детерміновані протоколи ШІ, субмілісекундний L7-захист MCP, CI/AST-гейти, borrow-checker аргументів та рушії синтезу/когнітивного фокусу — з нулем залежностей, ядрами Pure Safe Rust і нативним Stdio MCP.",
     heroCtaLab: "Запустити AI Лабораторію ↓",
     heroCtaGithub: "Дивитися й ставити ★ на GitHub ↗",
     metricPyPi: "Завантажень PyPI SDK / міс",
@@ -287,7 +287,7 @@ export const TRANSLATIONS = {
     browseCommunity: "Дивитися ком'юніті ↓",
     labTitle: "Інтерактивна AI та когнітивна лабораторія (18 рушіїв · 94+ репо наживо)",
     labLead:
-      "Тестуйте флагманські протоколи, універсальну майстерню 62 діамантів, TOC/Flake Chaos, Logos Borrow-Checker та cogtop/ТРВЗ прямо у браузері — без API-ключів і трекінгу.",
+      "Тестуйте флагманські протоколи, універсальну майстерню 62 діамантів, TOC/Flake Chaos, Logos Borrow-Checker та cogtop/Crucible прямо у браузері — без API-ключів і трекінгу.",
     presetLabel: "Приклад тексту:",
     kpiScanned: "Скановано токенів",
     kpiAnchors: "Якорів пауз",
@@ -340,10 +340,10 @@ export const TRANSLATIONS = {
       "TOC/Vitruvius та Flake Chaos Gate: вимірюйте втрати очікування Голдратта, вузли з bus-factor=1, SplitMix64 хаос-тести та несумісні AST-зміни SemVer.",
     logosLabNote:
       "Logos Borrow-Checker аргументів та конституційне вето: виявляйте повторно переміщені докази, необмежені квантори, прогалини фальсифікованості Поппера та порушення KREDO.",
-    bwiPhysicsLabNote:
-      "Лабораторія BWI Physics & Agent Readiness: перевіряйте 12-компонентну готовність сайтів (agent-ready), бюджети L0-L4 (context-cascade), каскади перколяції (percolate-sre), USL-масштабування (amdahl-liebig), асиметрію контрактів (contra-lex) та трофічні каскади (keystone-org).",
+    systemsPhysicsLabNote:
+      "Лабораторія Systems Physics & Agent Readiness: перевіряйте 12-компонентну готовність сайтів (agent-ready), бюджети L0-L4 (context-cascade), каскади перколяції (percolate-sre), USL-масштабування (amdahl-liebig), асиметрію контрактів (contra-lex) та трофічні каскади (keystone-org).",
     cogtopLabNote:
-      "cogtop Когнітивне навантаження, HabitOps Diff та ТРВЗ-тигель: контролюйте ліміт Miller WIP=4, стоїчні фільтри та синтез ІКР за матрицею ТРВЗ 39×39.",
+      "cogtop Когнітивне навантаження, HabitOps Diff та Тигель суперечностей: контролюйте ліміт Miller WIP=4, стоїчні фільтри та синтез ІКР за матрицею суперечностей 39×39.",
     skillsMindTitle: "Технічний стек, Soft Skills та масштаб мислення",
     skillsMindLead:
       "Рідкісне поєднання низькорівневої майстерності пакування й ABI, автономної інженерної відповідальності та глибокої наукової школи.",

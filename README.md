@@ -5,7 +5,7 @@
 140 zero-dependency Python, Pure Safe Rust (`#![forbid(unsafe_code)]`), and native Stdio MCP repositories across 8 discovery clusters:
 - **33 Core Protocols & Tooling** (`pause-effect`, `mcp-spendguard`, `qloom`, `quipu`, `git-cortex`, `eloquence-engine`, `rationale-engine`, `pravopys`, `roster-engine`, `siglum`, `rostra`, `taxis`, `agent-ready`, `context-cascade`, etc.)
 - **1 Release Gate** (`semver-gate`)
-- **69 BWI Open-Source & Open-Core Diamonds** (TOC/Vitruvius, Flake Chaos, Logos Argument Borrow-Checker, KREDO Constitutional Veto, `cogtop`, HabitOps, TRIZ 39x39 Crucible, `percolate-sre`, `amdahl-liebig`, `contra-lex`, `keystone-org`, EU CRA CSAF/OpenVEX, PCI DSS 6.4.3, WBCSD PACT v3, etc.)
+- **69 Applied Research Open-Source & Open-Core Diamonds** (TOC/Vitruvius, Flake Chaos, Logos Argument Borrow-Checker, KREDO Constitutional Veto, `cogtop`, HabitOps, Trade-Off 39x39 Contradiction Crucible, `percolate-sre`, `amdahl-liebig`, `contra-lex`, `keystone-org`, EU CRA CSAF/OpenVEX, PCI DSS 6.4.3, WBCSD PACT v3, etc.)
 
 ## Architecture & Security Posture
 - Zero-framework Vanilla ES6+ + Semantic HTML5 + Self-hosted fonts

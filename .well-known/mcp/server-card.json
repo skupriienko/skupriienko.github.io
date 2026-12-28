@@ -43,7 +43,7 @@
               "code-ci-gates",
               "appsec-supply",
               "epistemic-logic",
-              "strategy-triz",
+              "strategy-synthesis",
               "cognitive-focus",
               "rhetoric-nlp"
             ]
@@ -293,7 +293,7 @@
     },
     {
       "name": "run_diamond_workbench",
-      "description": "Inspect and deterministically evaluate any of the 62 BWI Python/Pure-Safe-Rust/MCP diamonds or semver-gate with MCP JSON-RPC 2026-07-28 output.",
+      "description": "Inspect and deterministically evaluate any of the 62 Applied Research Python/Pure-Safe-Rust/MCP modules or semver-gate with MCP JSON-RPC 2026-07-28 output.",
       "inputSchema": {
         "type": "object",
         "properties": {

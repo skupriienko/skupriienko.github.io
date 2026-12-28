@@ -24,7 +24,7 @@ export function registerWebMcpTools() {
       inputSchema: {
         type: "object",
         properties: {
-          query: { type: "string", description: "Search keyword (python, rust, mcp, nlp, triz, ast)" },
+          query: { type: "string", description: "Search keyword (python, rust, mcp, nlp, synthesis, ast)" },
           cluster: {
             type: "string",
             enum: [
@@ -33,7 +33,7 @@ export function registerWebMcpTools() {
               "code-ci-gates",
               "appsec-supply",
               "epistemic-logic",
-              "strategy-triz",
+              "strategy-synthesis",
               "cognitive-focus",
               "rhetoric-nlp",
             ],
@@ -369,7 +369,7 @@ export function registerWebMcpTools() {
     {
       name: "run_diamond_workbench",
       description:
-        "Inspect and deterministically evaluate any of the 66 BWI Python/Pure-Safe-Rust/MCP diamonds, agent-ready, context-cascade, or semver-gate with MCP JSON-RPC 2026-07-28 output.",
+        "Inspect and deterministically evaluate any of the 66 Applied Research Python/Pure-Safe-Rust/MCP modules, agent-ready, context-cascade, or semver-gate with MCP JSON-RPC 2026-07-28 output.",
       inputSchema: {
         type: "object",
         properties: {

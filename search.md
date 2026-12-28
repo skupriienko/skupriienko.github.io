@@ -28,7 +28,7 @@
 | `handoff-pack` | `agent-protocols` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/handoff-pack |
 | `wavecache` | `code-ci-gates` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/wavecache |
 | `shoshin-gate` | `appsec-supply` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/shoshin-gate |
-| `triz-crucible` | `strategy-triz` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/triz-crucible |
+| `tradeoff-crucible` | `strategy-synthesis` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/tradeoff-crucible |
 | `python-atlas` | `cognitive-focus` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/python-atlas |
 | `conda-handbook` | `code-ci-gates` | `core-protocols` | CC-BY-SA-4.0 | No | No | https://github.com/skupriienko/conda-handbook |
 | `concurrency-gate` | `agent-protocols` | `core-protocols` | MIT | No | No | https://github.com/skupriienko/concurrency-gate |
@@ -56,10 +56,10 @@
 | `scriptforge` | `code-ci-gates` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/scriptforge |
 | `lexblame` | `appsec-supply` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/lexblame |
 | `memento-ci` | `code-ci-gates` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/memento-ci |
-| `cohortpulse` | `strategy-triz` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/cohortpulse |
+| `cohortpulse` | `strategy-synthesis` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/cohortpulse |
 | `myelingc` | `cognitive-focus` | `open-core` | MIT | Yes | Yes | https://github.com/skupriienko/myelingc |
 | `kredo-gate` | `epistemic-logic` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/kredo-gate |
-| `strategos` | `strategy-triz` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/strategos |
+| `strategos` | `strategy-synthesis` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/strategos |
 | `cicerograph` | `code-ci-gates` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/cicerograph |
 | `apoptosis` | `code-ci-gates` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/apoptosis |
 | `api-archeology` | `code-ci-gates` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/api-archeology |
@@ -68,8 +68,8 @@
 | `meetpulse` | `cognitive-focus` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/meetpulse |
 | `dialectica` | `epistemic-logic` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/dialectica |
 | `desirepath` | `agent-protocols` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/desirepath |
-| `barbell-ev` | `strategy-triz` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/barbell-ev |
-| `fattail-sim` | `strategy-triz` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/fattail-sim |
+| `barbell-ev` | `strategy-synthesis` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/barbell-ev |
+| `fattail-sim` | `strategy-synthesis` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/fattail-sim |
 | `focusblade` | `cognitive-focus` | `oss-diamonds` | MIT | Yes | Yes | https://github.com/skupriienko/focusblade |
 | `stylometry` | `rhetoric-nlp` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/stylometry |
 | `praemissa` | `epistemic-logic` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/praemissa |
@@ -81,19 +81,19 @@
 | `zettellink` | `epistemic-logic` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/zettellink |
 | `stigmergy-guard` | `agent-protocols` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/stigmergy-guard |
 | `hypobisect` | `code-ci-gates` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/hypobisect |
-| `agudeza` | `strategy-triz` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/agudeza |
-| `tacitmarket` | `strategy-triz` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/tacitmarket |
+| `agudeza` | `strategy-synthesis` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/agudeza |
+| `tacitmarket` | `strategy-synthesis` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/tacitmarket |
 | `mnemosyne` | `cognitive-focus` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/mnemosyne |
-| `oceanradar` | `strategy-triz` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/oceanradar |
+| `oceanradar` | `strategy-synthesis` | `open-core` | Apache-2.0 / Commercial | Yes | Yes | https://github.com/skupriienko/oceanradar |
 | `zeigarnik` | `cognitive-focus` | `oss-diamonds` | MIT | No | Yes | https://github.com/skupriienko/zeigarnik |
 | `entelechy` | `cognitive-focus` | `oss-diamonds` | MIT | No | Yes | https://github.com/skupriienko/entelechy |
 | `tetralemma` | `epistemic-logic` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/tetralemma |
 | `gardenpath` | `rhetoric-nlp` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/gardenpath |
-| `kairos-oracle` | `strategy-triz` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/kairos-oracle |
+| `kairos-oracle` | `strategy-synthesis` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/kairos-oracle |
 | `shadowcards` | `epistemic-logic` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/shadowcards |
 | `neuroflux` | `cognitive-focus` | `oss-diamonds` | MIT | Yes | Yes | https://github.com/skupriienko/neuroflux |
 | `focuswall` | `cognitive-focus` | `oss-diamonds` | MIT | No | Yes | https://github.com/skupriienko/focuswall |
-| `bwi-council` | `cognitive-focus` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/bwi-council |
+| `inner-council` | `cognitive-focus` | `open-core` | Apache-2.0 / Commercial | No | Yes | https://github.com/skupriienko/inner-council |
 | `aporia` | `cognitive-focus` | `oss-diamonds` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/aporia |
 | `clinproto-qa` | `appsec-supply` | `oss-diamonds` | Apache-2.0 | No | Yes | https://github.com/skupriienko/clinproto-qa |
 | `eqmirror` | `rhetoric-nlp` | `open-core` | MIT | No | Yes | https://github.com/skupriienko/eqmirror |

@@ -23,7 +23,7 @@
     },
     {
       "name": "run_diamond_workbench",
-      "description": "Inspect and deterministically evaluate any of the 66 BWI diamonds, agent-ready, context-cascade, or semver-gate."
+      "description": "Inspect and deterministically evaluate any of the 66 Applied Research modules, agent-ready, context-cascade, or semver-gate."
     }
   ]
 }

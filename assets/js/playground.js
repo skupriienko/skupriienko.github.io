@@ -1447,16 +1447,16 @@ const REPO_LAB_MAP = {
   "decidestack": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "popper_ledger" },
   "shoshin-gate": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "shoshin_pr" },
   "lexblame": { tabId: "tab-logos-arg", attr: "data-logos-preset", val: "lex_blame" },
-  "cogtop": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "cogtop_load" },
-  "habitops-diff": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "habitops_diff" },
-  "triz-crucible": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "triz_crucible" },
-  "myelingc": { tabId: "tab-cogtop-triz", attr: "data-cogtop-preset", val: "myelin_gc" },
-  "agent-ready": { tabId: "tab-bwi-physics", attr: "data-bwi-physics-preset", val: "agent_ready" },
-  "context-cascade": { tabId: "tab-bwi-physics", attr: "data-bwi-physics-preset", val: "context_cascade" },
-  "percolate-sre": { tabId: "tab-bwi-physics", attr: "data-bwi-physics-preset", val: "percolate_sre" },
-  "amdahl-liebig": { tabId: "tab-bwi-physics", attr: "data-bwi-physics-preset", val: "amdahl_liebig" },
-  "contra-lex": { tabId: "tab-bwi-physics", attr: "data-bwi-physics-preset", val: "contra_lex" },
-  "keystone-org": { tabId: "tab-bwi-physics", attr: "data-bwi-physics-preset", val: "keystone_org" },
+  "cogtop": { tabId: "tab-cogtop-crucible", attr: "data-cogtop-preset", val: "cogtop_load" },
+  "habitops-diff": { tabId: "tab-cogtop-crucible", attr: "data-cogtop-preset", val: "habitops_diff" },
+  "tradeoff-crucible": { tabId: "tab-cogtop-crucible", attr: "data-cogtop-preset", val: "tradeoff_crucible" },
+  "myelingc": { tabId: "tab-cogtop-crucible", attr: "data-cogtop-preset", val: "myelin_gc" },
+  "agent-ready": { tabId: "tab-systems-physics", attr: "data-systems-physics-preset", val: "agent_ready" },
+  "context-cascade": { tabId: "tab-systems-physics", attr: "data-systems-physics-preset", val: "context_cascade" },
+  "percolate-sre": { tabId: "tab-systems-physics", attr: "data-systems-physics-preset", val: "percolate_sre" },
+  "amdahl-liebig": { tabId: "tab-systems-physics", attr: "data-systems-physics-preset", val: "amdahl_liebig" },
+  "contra-lex": { tabId: "tab-systems-physics", attr: "data-systems-physics-preset", val: "contra_lex" },
+  "keystone-org": { tabId: "tab-systems-physics", attr: "data-systems-physics-preset", val: "keystone_org" },
   "causal-do": { tabId: "tab-penta-v49", attr: "data-penta-v49-preset", val: "causal_do" },
   "smt-cad": { tabId: "tab-penta-v49", attr: "data-penta-v49-preset", val: "smt_cad" },
   "monosteer": { tabId: "tab-penta-v49", attr: "data-penta-v49-preset", val: "monosteer" },
@@ -2046,8 +2046,8 @@ export function initPlayground() {
   initDiamondsWorkbench();
   initTocFlowLab();
   initLogosArgLab();
-  initCogtopTrizLab();
-  initBwiPhysicsLab();
+  initCogtopCrucibleLab();
+  initSystemsPhysicsLab();
   initPentaV49Lab();
 
   for (const cbtn of document.querySelectorAll(".lab-cluster-btn")) {
@@ -2441,7 +2441,7 @@ const TAXIS_28_ROLES = [
   { id: "prestage-quartermaster", phase: "discovery", domain: "commands", power: "flash", tier: "L4_FOCUSED_OPERATOR", write: false, best: "breadth_recon", subject: "Runtime & binaries", object: "Readiness manifest", strength: "Prevents wave stalls", weakness: "No feature design" },
   { id: "socratic-interrogator", phase: "discovery", domain: "okf", power: "pro", tier: "L6_PRINCIPAL", write: false, best: "breadth_recon", subject: "Ambiguous intent", object: "Clarified constraints", strength: "Eliminates spec assumptions", weakness: "Never edits code" },
   { id: "memory-custodian", phase: "discovery", domain: "okf", power: "flash", tier: "L5_SENIOR_SPECIALIST", write: false, best: "breadth_recon", subject: "Tiered memory & ADRs", object: "Drift & failure recall", strength: "Prevents repeat bugs", weakness: "No live code synthesis" },
-  { id: "bwi-inventor", phase: "divergence", domain: "creativity", power: "pro", tier: "L7_FELLOW", write: false, best: "divergent_novelty", subject: "Contradictions & TRIZ", object: "IFR & Diamond synthesis", strength: "Resolves impossible trade-offs", weakness: "Not for routine CRUD" },
+  { id: "synthesis-inventor", phase: "divergence", domain: "creativity", power: "pro", tier: "L7_FELLOW", write: false, best: "divergent_novelty", subject: "Contradictions & Synthesis", object: "IFR & Diamond synthesis", strength: "Resolves impossible trade-offs", weakness: "Not for routine CRUD" },
   { id: "divergent-ideator", phase: "divergence", domain: "creativity", power: "flash", tier: "L5_SENIOR_SPECIALIST", write: false, best: "divergent_novelty", subject: "15 cognitive lenses", object: "Orthogonal Zwicky options", strength: "Zero premature critique", weakness: "Requires convergent filter" },
   { id: "portfolio-orchestrator", phase: "planning", domain: "artifacts", power: "pro", tier: "L7_FELLOW", write: true, best: "structural_planning", subject: "Multi-epic waves", object: "Orchestration Map", strength: "Strict W_i∩W_j=∅ scheduling", weakness: "Does not implement leaf code" },
   { id: "okf-triad-curator", phase: "planning", domain: "okf", power: "flash", tier: "L5_SENIOR_SPECIALIST", write: true, best: "structural_planning", subject: "SDD Triad & OKF", object: "spec/plan/tasks artifacts", strength: "Schema-strict planning", weakness: "No runtime execution" },
@@ -2488,7 +2488,7 @@ const TAXIS_PRESETS = {
       "S5 | verification | gateway | - | S4 | Goldfish 0-history security gate sign-off",
     ].join("\n"),
   },
-  bwi_invention_sprint: {
+  synthesis_sprint: {
     goal: "Resolve latency vs. zero-unsafe contradiction via BWM + Zwicky synthesis",
     steps: [
       "S1 | discovery | constraints | - | - | Extract hard latency and memory invariants",
@@ -2659,8 +2659,8 @@ const DIAMOND_CLUSTER_PRESETS = {
     label: "Logos Argument & Epistemic Ledger",
     sample: "Claim: Zero-dep Rust FFI cuts p99 latency 3.7x.\nPremise A (measured): 533.70 ops/sec vs 142.70 ops/sec.\nPremise B (unverified): Always works on every workload.\nFalsifier: Benchmark with 10MB binary blobs.",
   },
-  "strategy-triz": {
-    label: "TRIZ Contradiction & Barbell Strategy",
+  "strategy-synthesis": {
+    label: "Contradiction Matrix & Barbell Strategy",
     sample: "Improving: Throughput & Static Determinism\nWorsening: Onboarding Complexity\nOption A: Monolithic LLM router (high tail risk)\nOption B: 85% deterministic Rust/Python + 15% bounded frontier",
   },
   "cognitive-focus": {
@@ -2766,7 +2766,7 @@ function initDiamondsWorkbench() {
         falsifiable: /falsifier|measured|benchmark/i.test(text),
         borrow_check: hasRisk ? "BORROW_CONFLICT_DETECTED" : "SOUND",
       },
-      "strategy-triz": {
+      "strategy-synthesis": {
         contradiction_pair: "Throughput_vs_Complexity",
         barbell_split: "85% deterministic / 15% bounded frontier",
         tail_risk_alert: /monolithic|high tail/i.test(text),
@@ -3031,22 +3031,22 @@ controllable_actions: ["ship deterministic Rust gate", "write 3 unit tests"]`,
 + trigger: run_90s_stoic_breath_or_read_spec (0m drift)
 - wip_limit: 7
 + wip_limit: 3`,
-  triz_crucible: `# TRIZ 39x39 Contradiction Matrix & IFR
+  tradeoff_crucible: `# 39x39 Engineering Contradiction Matrix & IFR
 Improving Parameter (#39): Productivity / Speed
 Worsening Parameter (#36): Device Complexity
 Ideal Final Result (IFR): The system verifies itself at zero runtime dependency cost.`,
   myelin_gc: `# PKM Myelin Graph & Mark-and-Sweep GC
 total_notes: 1240
 orphaned_gt_180d: 84
-high_myelin_hubs: ["QLOOM/2.0", "Bernstein_Waves", "TRIZ_IFR"]`,
+high_myelin_hubs: ["QLOOM/2.0", "Bernstein_Waves", "CRUCIBLE_IFR"]`,
 };
 
-function initCogtopTrizLab() {
+function initCogtopCrucibleLab() {
   const inputEl = document.getElementById("cogtop-input");
   const runBtn = document.getElementById("cogtop-run-btn");
   const kpiLoad = document.getElementById("cogtop-kpi-load");
   const kpiWip = document.getElementById("cogtop-kpi-wip");
-  const kpiTriz = document.getElementById("cogtop-kpi-triz");
+  const kpiCrucible = document.getElementById("cogtop-kpi-crucible");
   const reportEl = document.getElementById("cogtop-report");
   const presetBtns = document.querySelectorAll("[data-cogtop-preset]");
   if (!inputEl || !reportEl) return;
@@ -3058,18 +3058,18 @@ function initCogtopTrizLab() {
     const switchesMatch = txt.match(/context_switches_per_hr:\s*(\d+)/i);
     const switches = switchesMatch ? Number(switchesMatch[1]) : 2;
     const loadPct = Math.min(100, Math.round(wip * 11 + switches * 4));
-    const isTriz = /TRIZ|Improving Parameter|IFR/i.test(txt);
+    const isCrucible = /Contradiction|Improving Parameter|IFR/i.test(txt);
 
     if (kpiLoad) kpiLoad.textContent = `${loadPct}%`;
     if (kpiWip) kpiWip.textContent = wip > 4 ? `${wip} (OVER)` : `${wip} (OK)`;
-    if (kpiTriz) kpiTriz.textContent = isTriz ? "#10 #28 #35" : "STOIC_PASS";
+    if (kpiCrucible) kpiCrucible.textContent = isCrucible ? "#10 #28 #35" : "STOIC_PASS";
 
     reportEl.textContent = JSON.stringify(
       {
-        engine: "cogtop + habitops-diff + triz-crucible",
+        engine: "cogtop + habitops-diff + tradeoff-crucible",
         cognitive_load_pct: loadPct,
         miller_wip_gate: wip > 4 ? "CIRCUIT_BREAKER_TRIPPED (limit=4)" : "WITHIN_WORKING_MEMORY",
-        triz_inventive_principles: [
+        inventive_principles: [
           "Principle #10: Preliminary Action (pre-compile deterministic gates)",
           "Principle #28: Mechanics Substitution (replace LLM-as-judge with Rust AST)",
           "Principle #35: Parameter Changes (0 runtime dependencies)",
@@ -3097,7 +3097,7 @@ function initCogtopTrizLab() {
   applyPreset("cogtop_load");
 }
 
-const BWI_PHYSICS_PRESETS = {
+const SYSTEMS_PHYSICS_PRESETS = {
   agent_ready: `# agent-ready: 12-Pillar Web Readiness Scan
 llms_txt: true
 llms_full_txt: true
@@ -3143,16 +3143,16 @@ weak_tie_bridges: 2
 entropy_delegation_bits: 2.84`,
 };
 
-function initBwiPhysicsLab() {
-  const inputEl = document.getElementById("bwi-physics-input");
-  const runBtn = document.getElementById("bwi-physics-run-btn");
-  const kpiPrimary = document.getElementById("bwi-kpi-primary");
-  const kpiSecondary = document.getElementById("bwi-kpi-secondary");
-  const kpiPrimaryLbl = document.getElementById("bwi-kpi-primary-lbl");
-  const kpiSecondaryLbl = document.getElementById("bwi-kpi-secondary-lbl");
-  const kpiGate = document.getElementById("bwi-kpi-gate");
-  const reportEl = document.getElementById("bwi-physics-report");
-  const presetBtns = document.querySelectorAll("[data-bwi-physics-preset]");
+function initSystemsPhysicsLab() {
+  const inputEl = document.getElementById("systems-physics-input");
+  const runBtn = document.getElementById("systems-physics-run-btn");
+  const kpiPrimary = document.getElementById("systems-kpi-primary");
+  const kpiSecondary = document.getElementById("systems-kpi-secondary");
+  const kpiPrimaryLbl = document.getElementById("systems-kpi-primary-lbl");
+  const kpiSecondaryLbl = document.getElementById("systems-kpi-secondary-lbl");
+  const kpiGate = document.getElementById("systems-kpi-gate");
+  const reportEl = document.getElementById("systems-physics-report");
+  const presetBtns = document.querySelectorAll("[data-systems-physics-preset]");
   if (!inputEl || !reportEl) return;
 
   let activeKey = "agent_ready";
@@ -3263,16 +3263,16 @@ function initBwiPhysicsLab() {
   };
 
   const applyPreset = (key) => {
-    activeKey = BWI_PHYSICS_PRESETS[key] ? key : "agent_ready";
-    inputEl.value = BWI_PHYSICS_PRESETS[activeKey];
+    activeKey = SYSTEMS_PHYSICS_PRESETS[key] ? key : "agent_ready";
+    inputEl.value = SYSTEMS_PHYSICS_PRESETS[activeKey];
     for (const b of presetBtns) {
-      b.classList.toggle("is-active", b.getAttribute("data-bwi-physics-preset") === activeKey);
+      b.classList.toggle("is-active", b.getAttribute("data-systems-physics-preset") === activeKey);
     }
     evaluate();
   };
 
   for (const b of presetBtns) {
-    b.addEventListener("click", () => applyPreset(b.getAttribute("data-bwi-physics-preset") || "agent_ready"));
+    b.addEventListener("click", () => applyPreset(b.getAttribute("data-systems-physics-preset") || "agent_ready"));
   }
   runBtn?.addEventListener("click", evaluate);
   inputEl.addEventListener("input", evaluate);

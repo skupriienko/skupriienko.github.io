@@ -9,7 +9,7 @@ export const DOMAIN_CLUSTERS = Object.freeze([
   { id: "code-ci-gates", label: "Code & CI Gates", labelUk: "Код і CI-гейти" },
   { id: "appsec-supply", label: "AppSec & Supply Chain", labelUk: "AppSec і безпека" },
   { id: "epistemic-logic", label: "Epistemic Logic", labelUk: "Епістемічна логіка" },
-  { id: "strategy-triz", label: "Strategy & TRIZ", labelUk: "Стратегія і ТРВЗ" },
+  { id: "strategy-synthesis", label: "Strategy & Synthesis", labelUk: "Стратегія і синтез" },
   { id: "cognitive-focus", label: "Cognitive & Focus", labelUk: "Когнітивний фокус" },
   { id: "rhetoric-nlp", label: "Rhetoric & NLP", labelUk: "Риторика і NLP" },
 ]);
@@ -738,12 +738,12 @@ export const CURATED_REPOS = Object.freeze(
     "url": "https://github.com/skupriienko/shoshin-gate"
   },
   {
-    "name": "triz-crucible",
+    "name": "tradeoff-crucible",
     "track": "oss-diamonds",
-    "cluster": "strategy-triz",
+    "cluster": "strategy-synthesis",
     "lenses": [
       "all",
-      "strategy-triz"
+      "strategy-synthesis"
     ],
     "hasRust": false,
     "hasMcp": true,
@@ -762,10 +762,10 @@ export const CURATED_REPOS = Object.freeze(
       "MCP 2026-07-28",
       "0 Deps"
     ],
-    "summary": "39x39 Altshuller Technical Contradiction Matrix, 40 Inventive Principles & Physical Contradiction separation solver + Ideal Final Result compiler, Metis protocol driver, MVE vertical-slice reducer, and principle linker.",
-    "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: TRIZ 39x39 Contradiction, Metis & IFR Crucible (MCDA 89.5, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/triz-crucible.git\"",
-    "url": "https://github.com/skupriienko/triz-crucible"
+    "summary": "39x39 Engineering Contradiction Matrix, 40 Inventive Principles & Physical Contradiction separation solver + Ideal Final Result compiler, Metis protocol driver, MVE vertical-slice reducer, and principle linker.",
+    "summaryUk": "Стратегічний аналіз, синтез та антикрихкість: 39x39 Contradiction Matrix, Metis & IFR Crucible (MCDA 89.5, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/tradeoff-crucible.git\"",
+    "url": "https://github.com/skupriienko/tradeoff-crucible"
   },
   {
     "name": "python-atlas",
@@ -1549,10 +1549,10 @@ export const CURATED_REPOS = Object.freeze(
   {
     "name": "cohortpulse",
     "track": "open-core",
-    "cluster": "strategy-triz",
+    "cluster": "strategy-synthesis",
     "lenses": [
       "all",
-      "strategy-triz"
+      "strategy-synthesis"
     ],
     "hasRust": false,
     "hasMcp": true,
@@ -1572,7 +1572,7 @@ export const CURATED_REPOS = Object.freeze(
       "0 Deps"
     ],
     "summary": "Zero-dep deterministic RFM, survival/churn & LTV cohort modeling on CSV/JSON, multi-hop stakeholder persuasion path planner, and audience objection & framing simulator.",
-    "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: Predictive RFM/Churn/LTV Cohort & Influence Autopilot (MCDA 88.4, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
+    "summaryUk": "Стратегічний аналіз, синтез та антикрихкість: Predictive RFM/Churn/LTV Cohort & Influence Autopilot (MCDA 88.4, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
     "installCmd": "pip install \"git+https://github.com/skupriienko/cohortpulse.git\"",
     "url": "https://github.com/skupriienko/cohortpulse"
   },
@@ -1640,10 +1640,10 @@ export const CURATED_REPOS = Object.freeze(
   {
     "name": "strategos",
     "track": "open-core",
-    "cluster": "strategy-triz",
+    "cluster": "strategy-synthesis",
     "lenses": [
       "all",
-      "strategy-triz"
+      "strategy-synthesis"
     ],
     "hasRust": false,
     "hasMcp": true,
@@ -1663,7 +1663,7 @@ export const CURATED_REPOS = Object.freeze(
       "0 Deps"
     ],
     "summary": "Sun Tzu force-concentration & bottleneck terrain allocator, 5-Dysfunctions team interaction & PR-review health scorer, Conway's-Law communication-to-architecture auditor, and asymmetric counter-positioning solver.",
-    "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: Strategos Force-Concentration, Lencioni & Lumen Suite (MCDA 88.0, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
+    "summaryUk": "Стратегічний аналіз, синтез та антикрихкість: Strategos Force-Concentration, Lencioni & Lumen Suite (MCDA 88.0, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
     "installCmd": "pip install \"git+https://github.com/skupriienko/strategos.git\"",
     "url": "https://github.com/skupriienko/strategos"
   },
@@ -1913,10 +1913,10 @@ export const CURATED_REPOS = Object.freeze(
   {
     "name": "barbell-ev",
     "track": "open-core",
-    "cluster": "strategy-triz",
+    "cluster": "strategy-synthesis",
     "lenses": [
       "all",
-      "strategy-triz"
+      "strategy-synthesis"
     ],
     "hasRust": false,
     "hasMcp": true,
@@ -1936,17 +1936,17 @@ export const CURATED_REPOS = Object.freeze(
       "0 Deps"
     ],
     "summary": "Taleb 90/10 barbell capital/time allocator & hormetic stress test, real life-hour opportunity-cost & Pascal expected-value wager gate, loss-aversion milestone escrow verifier, and scarcity constraint solver.",
-    "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: Antifragile Barbell, Pascal Clock & Scarcity Solver (MCDA 87.2, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
+    "summaryUk": "Стратегічний аналіз, синтез та антикрихкість: Antifragile Barbell, Pascal Clock & Scarcity Solver (MCDA 87.2, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
     "installCmd": "pip install \"git+https://github.com/skupriienko/barbell-ev.git\"",
     "url": "https://github.com/skupriienko/barbell-ev"
   },
   {
     "name": "fattail-sim",
     "track": "open-core",
-    "cluster": "strategy-triz",
+    "cluster": "strategy-synthesis",
     "lenses": [
       "all",
-      "strategy-triz"
+      "strategy-synthesis"
     ],
     "hasRust": true,
     "hasMcp": true,
@@ -1967,7 +1967,7 @@ export const CURATED_REPOS = Object.freeze(
       "0 Deps"
     ],
     "summary": "Deterministic Pareto/Cauchy fat-tail stress-test engine and cascading-failure simulator for SRE budgets and portfolio resilience.",
-    "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: Fat-Tail Antifragile Crisis & Black-Swan Simulator (MCDA 87.1, 97% детермінованості, Pure Safe Rust + Stdio MCP).",
+    "summaryUk": "Стратегічний аналіз, синтез та антикрихкість: Fat-Tail Antifragile Crisis & Black-Swan Simulator (MCDA 87.1, 97% детермінованості, Pure Safe Rust + Stdio MCP).",
     "installCmd": "pip install \"git+https://github.com/skupriienko/fattail-sim.git\"",
     "url": "https://github.com/skupriienko/fattail-sim"
   },
@@ -2309,10 +2309,10 @@ export const CURATED_REPOS = Object.freeze(
   {
     "name": "agudeza",
     "track": "oss-diamonds",
-    "cluster": "strategy-triz",
+    "cluster": "strategy-synthesis",
     "lenses": [
       "all",
-      "strategy-triz"
+      "strategy-synthesis"
     ],
     "hasRust": true,
     "hasMcp": true,
@@ -2333,17 +2333,17 @@ export const CURATED_REPOS = Object.freeze(
       "0 Deps"
     ],
     "summary": "Koestler bisociation and Baltasar Gracian Agudeza engine colliding orthogonal domains across knowledge graphs to surface non-obvious syntheses.",
-    "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: Agudeza Distant-Concept Bisociation & Collision Engine (MCDA 86.2, 95% детермінованості, Pure Safe Rust + Stdio MCP).",
+    "summaryUk": "Стратегічний аналіз, синтез та антикрихкість: Agudeza Distant-Concept Bisociation & Collision Engine (MCDA 86.2, 95% детермінованості, Pure Safe Rust + Stdio MCP).",
     "installCmd": "pip install \"git+https://github.com/skupriienko/agudeza.git\"",
     "url": "https://github.com/skupriienko/agudeza"
   },
   {
     "name": "tacitmarket",
     "track": "open-core",
-    "cluster": "strategy-triz",
+    "cluster": "strategy-synthesis",
     "lenses": [
       "all",
-      "strategy-triz"
+      "strategy-synthesis"
     ],
     "hasRust": false,
     "hasMcp": true,
@@ -2363,7 +2363,7 @@ export const CURATED_REPOS = Object.freeze(
       "0 Deps"
     ],
     "summary": "Veteran-to-operator tacit-competency & crisis-playbook matching engine paired with SKILL.md security/token-budget/frontmatter scorer, capability-vector indexer, and duplicate detector.",
-    "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: SpotCom Tacit-Skill Transfer & Marketplace Linter (MCDA 86.2, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
+    "summaryUk": "Стратегічний аналіз, синтез та антикрихкість: SpotCom Tacit-Skill Transfer & Marketplace Linter (MCDA 86.2, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
     "installCmd": "pip install \"git+https://github.com/skupriienko/tacitmarket.git\"",
     "url": "https://github.com/skupriienko/tacitmarket"
   },
@@ -2400,10 +2400,10 @@ export const CURATED_REPOS = Object.freeze(
   {
     "name": "oceanradar",
     "track": "open-core",
-    "cluster": "strategy-triz",
+    "cluster": "strategy-synthesis",
     "lenses": [
       "all",
-      "strategy-triz"
+      "strategy-synthesis"
     ],
     "hasRust": true,
     "hasMcp": true,
@@ -2424,7 +2424,7 @@ export const CURATED_REPOS = Object.freeze(
       "0 Deps"
     ],
     "summary": "Quantitative Blue-Ocean ERRC feature-overlap & Red-Ocean scanner, Shoshin anti-summarizer surfacing 1% negative outliers erased by LLM averages, Roche-limit org split calculator, blind pre-meeting dispersion pulse, and Rust fat-tail crisis simulator.",
-    "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: Blue Ocean ERRC Navigator, Shoshin Outlier & Crisis Simulator (MCDA 86.0, 95% детермінованості, Pure Safe Rust + Stdio MCP).",
+    "summaryUk": "Стратегічний аналіз, синтез та антикрихкість: Blue Ocean ERRC Navigator, Shoshin Outlier & Crisis Simulator (MCDA 86.0, 95% детермінованості, Pure Safe Rust + Stdio MCP).",
     "installCmd": "pip install \"git+https://github.com/skupriienko/oceanradar.git\"",
     "url": "https://github.com/skupriienko/oceanradar"
   },
@@ -2552,10 +2552,10 @@ export const CURATED_REPOS = Object.freeze(
   {
     "name": "kairos-oracle",
     "track": "open-core",
-    "cluster": "strategy-triz",
+    "cluster": "strategy-synthesis",
     "lenses": [
       "all",
-      "strategy-triz"
+      "strategy-synthesis"
     ],
     "hasRust": false,
     "hasMcp": true,
@@ -2575,7 +2575,7 @@ export const CURATED_REPOS = Object.freeze(
       "0 Deps"
     ],
     "summary": "Opportune-window & irreversibility timing simulator paired with structured 300-maxim Balthasar Gracian, Sun Tzu & Machiavelli situational decision matrix CLI/MCP.",
-    "summaryUk": "Стратегічний аналіз, ТРВЗ та антикрихкість: Kairos Opportune-Window & Gracian Decision Matrix (MCDA 85.7, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
+    "summaryUk": "Стратегічний аналіз, синтез та антикрихкість: Kairos Opportune-Window & Gracian Decision Matrix (MCDA 85.7, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
     "installCmd": "pip install \"git+https://github.com/skupriienko/kairos-oracle.git\"",
     "url": "https://github.com/skupriienko/kairos-oracle"
   },
@@ -2604,8 +2604,8 @@ export const CURATED_REPOS = Object.freeze(
       "MCP 2026-07-28",
       "0 Deps"
     ],
-    "summary": "Consolidated BWI Card Decks engine: adversarial Jungian shadow-assumption challenger, structured card-collision synthesis, controlled stochastic perturbation draw, and stakeholder role-inversion deck.",
-    "summaryUk": "Епістемічна логіка та верифікація аргументів: BWI Shadow Twin, Dialectical & Perspective Card Decks (MCDA 85.6, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
+    "summary": "Consolidated Synthesis Card Decks engine: adversarial Jungian shadow-assumption challenger, structured card-collision synthesis, controlled stochastic perturbation draw, and stakeholder role-inversion deck.",
+    "summaryUk": "Епістемічна логіка та верифікація аргументів: Shadow Twin, Dialectical & Perspective Synthesis Card Decks (MCDA 85.6, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
     "installCmd": "pip install \"git+https://github.com/skupriienko/shadowcards.git\"",
     "url": "https://github.com/skupriienko/shadowcards"
   },
@@ -2671,7 +2671,7 @@ export const CURATED_REPOS = Object.freeze(
     "url": "https://github.com/skupriienko/focuswall"
   },
   {
-    "name": "bwi-council",
+    "name": "inner-council",
     "track": "open-core",
     "cluster": "cognitive-focus",
     "lenses": [
@@ -2695,10 +2695,10 @@ export const CURATED_REPOS = Object.freeze(
       "MCP 2026-07-28",
       "0 Deps"
     ],
-    "summary": "Consolidated BWI Card Decks Part 2: multi-archetype internal boardroom debate simulator, trade-off cardinal vector resolver, hero/obstacle story-arc transformer, geodesic path finder, and combinatorial card spark.",
+    "summary": "Consolidated Synthesis Card Decks Part 2: multi-archetype internal boardroom debate simulator, trade-off cardinal vector resolver, hero/obstacle story-arc transformer, geodesic path finder, and combinatorial card spark.",
     "summaryUk": "Когнітивне навантаження, фокус і PKM: Inner Council, Values Compass & Narrative Alchemy Decks (MCDA 85.3, 98% детермінованості, Pure Safe Rust + Stdio MCP).",
-    "installCmd": "pip install \"git+https://github.com/skupriienko/bwi-council.git\"",
-    "url": "https://github.com/skupriienko/bwi-council"
+    "installCmd": "pip install \"git+https://github.com/skupriienko/inner-council.git\"",
+    "url": "https://github.com/skupriienko/inner-council"
   },
   {
     "name": "aporia",
@@ -4009,7 +4009,7 @@ export const CURATED_REPOS = Object.freeze(
     "cluster": "cognitive-focus",
     "lenses": [
       "all",
-      "strategy-triz",
+      "strategy-synthesis",
       "python-rust"
     ],
     "hasRust": true,
@@ -4166,10 +4166,10 @@ export const CURATED_REPOS = Object.freeze(
   {
     "name": "zpd-forge",
     "track": "oss",
-    "cluster": "strategy-triz",
+    "cluster": "strategy-synthesis",
     "lenses": [
       "all",
-      "strategy-triz",
+      "strategy-synthesis",
       "python-rust"
     ],
     "hasRust": true,
@@ -4278,8 +4278,8 @@ export const CURATED_REPOS = Object.freeze(
       "ROBDD 64-var",
       "0 Deps"
     ],
-    "summary": "Zero-gray deontic interlingua compiler (P(P(x))=P(x)), gray-token linter, dual-tier 2-color Boolean partition prover (packed u64 bitset + hash-consed ROBDD up to 64 vars), @bwc_contract HD=1 flip-test verifier, Pure Safe Rust worker (13.62x), and 6-tool Stdio MCP.",
-    "summaryUk": "Компілятор деонтичної інтерлінгви без сірих зон (P(P(x))=P(x)), лінтер неоднозначних токенів, дворівневий доводчик 2-кольорового розбиття (u64 bitset + ROBDD до 64 змінних), @bwc_contract верифікатор HD=1, воркер на Pure Safe Rust (13.62x) та 6-інструментний Stdio MCP.",
+    "summary": "Zero-gray deontic interlingua compiler (P(P(x))=P(x)), gray-token linter, dual-tier binary Boolean partition prover (packed u64 bitset + hash-consed ROBDD up to 64 vars), @rule_contract HD=1 flip-test verifier, Pure Safe Rust worker (13.62x), and 6-tool Stdio MCP.",
+    "summaryUk": "Компілятор деонтичної інтерлінгви без сірих зон (P(P(x))=P(x)), лінтер неоднозначних токенів, дворівневий доводчик бінарного розбиття (u64 bitset + ROBDD до 64 змінних), @rule_contract верифікатор HD=1, воркер на Pure Safe Rust (13.62x) та 6-інструментний Stdio MCP.",
     "installCmd": "pip install \"git+https://github.com/skupriienko/grayck.git\"",
     "url": "https://github.com/skupriienko/grayck"
   }
