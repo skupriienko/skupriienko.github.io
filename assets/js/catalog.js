@@ -1,10 +1,10 @@
 /**
  * Curated public repository catalog for Serhii Kupriienko (@skupriienko).
- * 140 public repositories: 27 OSS + 66 public prototypes + 28 business gateways + 12 heritage.
+ * 155 public repositories (153 cataloged engineering tools + 2 Hub repos).
  */
 
 export const DOMAIN_CLUSTERS = Object.freeze([
-  { id: "all", label: "All 150", labelUk: "Усі 150" },
+  { id: "all", label: "All 155", labelUk: "Усі 155" },
   { id: "agent-protocols", label: "Agent Protocols", labelUk: "Протоколи агентів" },
   { id: "code-ci-gates", label: "Code & CI Gates", labelUk: "Код і CI-гейти" },
   { id: "appsec-supply", label: "AppSec & Supply Chain", labelUk: "AppSec і безпека" },
@@ -4282,6 +4282,149 @@ export const CURATED_REPOS = Object.freeze(
     "summaryUk": "Компілятор деонтичної інтерлінгви без сірих зон (P(P(x))=P(x)), лінтер неоднозначних токенів, дворівневий доводчик бінарного розбиття (u64 bitset + ROBDD до 64 змінних), @rule_contract верифікатор HD=1, воркер на Pure Safe Rust (13.62x) та 6-інструментний Stdio MCP.",
     "installCmd": "pip install \"git+https://github.com/skupriienko/grayck.git\"",
     "url": "https://github.com/skupriienko/grayck"
+  },
+  {
+    "name": "trifecta-guard",
+    "track": "core-protocols",
+    "cluster": "appsec-supply",
+    "lenses": [
+      "all",
+      "appsec-finops",
+      "ai-protocols",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": false,
+    "version": "v0.1.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-28T23:44:00Z",
+    "featuredRank": 150,
+    "stack": [
+      "Python 3.10+",
+      "Pure Safe Rust",
+      "Dinic Min-Cut",
+      "0 Deps"
+    ],
+    "summary": "Static Denning information-flow lattice prover (U & S & E == 0) with lexicographic Dinic minimum capability cuts and a 6-stratum agent deontic policy compiler (L0..L5).",
+    "summaryUk": "Статичний доводчик інформаційних потоків за ґраткою Деннінга (U & S & E == 0) із лексикографічним мінімальним розрізом Дініца та 6-шаровим деонтичним компілятором політик (L0..L5).",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/trifecta-guard.git\"",
+    "url": "https://github.com/skupriienko/trifecta-guard"
+  },
+  {
+    "name": "idemp-wcet",
+    "track": "core-protocols",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "ai-protocols",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": false,
+    "version": "v0.1.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-28T23:44:00Z",
+    "featuredRank": 151,
+    "stack": [
+      "Python 3.10+",
+      "Pure Safe Rust",
+      "Thompson NFA",
+      "0 Deps"
+    ],
+    "summary": "Algebraic retry idempotence prover (f(f(s)) = f(s)) and linear-time Thompson-NFA ReDoS/WCET Schmitt breaker with minimal attack pump synthesis.",
+    "summaryUk": "Алгебричний доводчик ідемпотентності повторів (f(f(s)) = f(s)) та лінійний тригер Шмітта на Thompson-NFA проти ReDoS/WCET з синтезом мінімальних pump-свідків.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/idemp-wcet.git\"",
+    "url": "https://github.com/skupriienko/idemp-wcet"
+  },
+  {
+    "name": "exact-lens",
+    "track": "core-protocols",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": false,
+    "version": "v0.1.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-28T23:44:00Z",
+    "featuredRank": 152,
+    "stack": [
+      "Python 3.10+",
+      "Pure Safe Rust",
+      "Galois Lenses",
+      "0 Deps"
+    ],
+    "summary": "Exact Z^8 SI dimensional and rational arithmetic prover paired with bidirectional Galois schema migrations (D(U(x), R(x)) = x) and instant rollback.",
+    "summaryUk": "Точний доводчик СІ-розмірностей (Z^8) та раціональної арифметики разом із двоспрямованим верифікатором бієктивних лінз Галуа для міграцій схем.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/exact-lens.git\"",
+    "url": "https://github.com/skupriienko/exact-lens"
+  },
+  {
+    "name": "witness-parity",
+    "track": "core-protocols",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": false,
+    "version": "v0.1.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-28T23:44:00Z",
+    "featuredRank": 153,
+    "stack": [
+      "Python 3.10+",
+      "Pure Safe Rust",
+      "ddmin + D-Alg",
+      "0 Deps"
+    ],
+    "summary": "Synchronous Python-vs-Safe-Rust Milner bisimulation verifier across 16 boundary traps with Zeller ddmin shrinking and O(|AST|) D-algorithm test-oracle sensitivity auditing.",
+    "summaryUk": "Синхронний диференціальний бісимулятор Python vs Pure Safe Rust на 16 крайових пастках із ddmin-стисненням Целлера та D-алгоритмом чутливості тест-оракулів.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/witness-parity.git\"",
+    "url": "https://github.com/skupriienko/witness-parity"
+  },
+  {
+    "name": "hermetic-atom",
+    "track": "core-protocols",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": false,
+    "version": "v0.1.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-28T23:44:00Z",
+    "featuredRank": 154,
+    "stack": [
+      "Python 3.10+",
+      "Pure Safe Rust",
+      "Merkle Bisect",
+      "0 Deps"
+    ],
+    "summary": "7-coordinate hermetic execution envelope with O(log N) Merkle first-byte divergence bisection and crash-only POSIX AtomicTxn barrier (st_dev, fsync, os.replace).",
+    "summaryUk": "7-координатний герметичний конверт виконання з O(log N) Merkle-бісекцією першого байта розбіжності та crash-only POSIX транзакційним бар'єром AtomicTxn.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/hermetic-atom.git\"",
+    "url": "https://github.com/skupriienko/hermetic-atom"
   }
 ]
 );

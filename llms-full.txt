@@ -862,3 +862,33 @@
 - **Summary**: Zero-gray deontic interlingua compiler (P(P(x))=P(x)), gray-token linter, dual-tier binary Boolean partition prover (packed u64 bitset + hash-consed ROBDD up to 64 vars), @rule_contract HD=1 flip-test verifier, Pure Safe Rust worker (13.62x), and 6-tool Stdio MCP.
 - **Install**: `pip install "git+https://github.com/skupriienko/grayck.git"`
 - **URL**: https://github.com/skupriienko/grayck
+
+### 149. trifecta-guard (v0.1.0)
+- **Track**: `core-protocols` | **Cluster**: `appsec-supply` | **License**: `Apache-2.0`
+- **Summary**: Static Denning information-flow lattice prover (U & S & E == 0) with lexicographic Dinic minimum capability cuts and 6-stratum agent deontic policy compiler (L0..L5).
+- **Install**: `pip install "git+https://github.com/skupriienko/trifecta-guard.git"`
+- **URL**: https://github.com/skupriienko/trifecta-guard
+
+### 150. idemp-wcet (v0.1.0)
+- **Track**: `core-protocols` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0`
+- **Summary**: Algebraic retry idempotence prover (f(f(s)) = f(s)) and linear-time Thompson-NFA ReDoS/WCET Schmitt breaker with minimal attack pump synthesis.
+- **Install**: `pip install "git+https://github.com/skupriienko/idemp-wcet.git"`
+- **URL**: https://github.com/skupriienko/idemp-wcet
+
+### 151. exact-lens (v0.1.0)
+- **Track**: `core-protocols` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0`
+- **Summary**: Exact Z^8 SI dimensional and rational arithmetic prover paired with bidirectional Galois schema migrations (D(U(x), R(x)) = x) and instant rollback.
+- **Install**: `pip install "git+https://github.com/skupriienko/exact-lens.git"`
+- **URL**: https://github.com/skupriienko/exact-lens
+
+### 152. witness-parity (v0.1.0)
+- **Track**: `core-protocols` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0`
+- **Summary**: Synchronous Python-vs-Safe-Rust Milner bisimulation verifier across 16 boundary traps with Zeller ddmin shrinking and O(|AST|) D-algorithm test-oracle sensitivity auditing.
+- **Install**: `pip install "git+https://github.com/skupriienko/witness-parity.git"`
+- **URL**: https://github.com/skupriienko/witness-parity
+
+### 153. hermetic-atom (v0.1.0)
+- **Track**: `core-protocols` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0`
+- **Summary**: 7-coordinate hermetic execution envelope with O(log N) Merkle first-byte divergence bisection and crash-only POSIX AtomicTxn barrier (st_dev, fsync, os.replace).
+- **Install**: `pip install "git+https://github.com/skupriienko/hermetic-atom.git"`
+- **URL**: https://github.com/skupriienko/hermetic-atom

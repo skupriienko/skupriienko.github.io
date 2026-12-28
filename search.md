@@ -1,6 +1,6 @@
-# Agent Search Index — Serhii Kupriienko (@skupriienko, 148 Repositories)
+# Agent Search Index — Serhii Kupriienko (@skupriienko, 153 Repositories)
 
-> Flagship versions: `pause-effect v2.0.5`, `mcp-spendguard v1.0.3`, `qloom v2.0.5`, `quipu v2.1.3`, `git-cortex v1.0.1`, `pulse-spine v1.0.1` (pure-Python zero-daemon SQLite WAL + DLQ + asyncio SSE/WebSocket event broker with W3C TraceContext), `eloquence-engine v2.5.2`, `rationale-engine v2.0.5`, `roster-engine v1.1.3`, `rostra v1.2.2`, `taxis v1.0.4`, `siglum v0.1.3`, `semver-gate v1.0.4`, `verbwire v0.1.0`, `symlease v0.1.0`, `grayck v0.1.0`.
+> Flagship versions: `pause-effect v2.0.5`, `mcp-spendguard v1.0.3`, `qloom v2.0.5`, `quipu v2.1.3`, `git-cortex v1.0.1`, `pulse-spine v1.0.1` (pure-Python zero-daemon SQLite WAL + DLQ + asyncio SSE/WebSocket event broker with W3C TraceContext), `eloquence-engine v2.5.2`, `rationale-engine v2.0.5`, `roster-engine v1.1.3`, `rostra v1.2.2`, `taxis v1.0.4`, `siglum v0.1.3`, `semver-gate v1.0.4`, `verbwire v0.1.0`, `symlease v0.1.0`, `grayck v0.1.0`, `trifecta-guard v0.1.0`, `idemp-wcet v0.1.0`, `exact-lens v0.1.0`, `witness-parity v0.1.0`, `hermetic-atom v0.1.0`.
 
 | Repository | Cluster | Track | License | Rust | MCP | URL |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -117,3 +117,8 @@
 | `verbwire` | `agent-protocols` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/verbwire |
 | `symlease` | `code-ci-gates` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/symlease |
 | `grayck` | `epistemic-logic` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/grayck |
+| `trifecta-guard` | `appsec-supply` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/trifecta-guard |
+| `idemp-wcet` | `code-ci-gates` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/idemp-wcet |
+| `exact-lens` | `code-ci-gates` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/exact-lens |
+| `witness-parity` | `code-ci-gates` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/witness-parity |
+| `hermetic-atom` | `code-ci-gates` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/hermetic-atom |

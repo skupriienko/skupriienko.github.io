@@ -7,13 +7,13 @@ export const TRANSLATIONS = {
     skipToContent: "Skip to main content",
     navFlagships: "Flagships",
     navLab: "Live AI Lab",
-    navEcosystem: "Ecosystem (140)",
+    navEcosystem: "Ecosystem (155)",
     navSkillsMind: "Skills & Mind",
     navTheses: "Theses & Media",
     navSearch: "Search",
-    heroKicker: "140 PUBLIC REPOSITORIES · 0 RUNTIME DEPENDENCIES · PURE SAFE RUST CORES · NATIVE STDIO MCP · LIVE BROWSER AI LAB",
+    heroKicker: "155 PUBLIC REPOSITORIES · 0 RUNTIME DEPENDENCIES · PURE SAFE RUST CORES · NATIVE STDIO MCP · LIVE BROWSER AI LAB",
     heroTitle:
-      "Global Open-Source & Cognitive AI Product Hub: 140 Zero-Dependency Python, Pure Safe Rust & MCP Diamonds.",
+      "Global Open-Source & Cognitive AI Product Hub: 155 Zero-Dependency Python, Pure Safe Rust & MCP Diamonds.",
     heroSubtitle:
       "Deterministic AI protocols, sub-millisecond L7 MCP security, CI/AST gates, epistemic borrow-checkers, and trade-off synthesis/cognitive engines—built with 0 runtime dependencies, Pure Safe Rust cores, and native Stdio MCP servers.",
     heroCtaLab: "Launch Interactive AI Lab ↓",
@@ -84,9 +84,9 @@ export const TRANSLATIONS = {
     tryUkNlp: "Try Ukrainian NLP Lab",
     browseSuite: "Browse Suite ↓",
     browseCommunity: "Explore Community ↓",
-    labTitle: "Interactive Zero-Install AI & Cognitive Lab (18 Engines · 94+ Repos Live)",
+    labTitle: "Interactive Zero-Install AI & Cognitive Lab (22 Engines · 105+ Repos Live)",
     labLead:
-      "Test flagship protocols, the Universal 62-Diamond Workbench, TOC/Flake Chaos, Logos Argument Borrow-Checker, and cogtop/Crucible directly in your browser—no API keys, zero tracking.",
+      "Test flagship protocols, the 5-package Formal Verification suite, Universal 67-Diamond Workbench, TOC/Flake Chaos, Logos Argument Borrow-Checker, and cogtop/Crucible directly in your browser—no API keys, zero tracking.",
     presetLabel: "Load Sample:",
     kpiScanned: "Tokens Scanned",
     kpiAnchors: "Pause Anchors",
@@ -185,14 +185,14 @@ export const TRANSLATIONS = {
     shareStripLabel: "Spread the Discovery:",
     footerTagline:
       "Zero-dependency AI protocols, edge & supply-chain security, and reproducible Python + Rust engineering.",
-    ecosystemTitle: "8-Cluster Open-Source & Cognitive AI Directory (138 Repositories)",
+    ecosystemTitle: "8-Cluster Open-Source & Cognitive AI Directory (153 Cataloged Tools · 155 Total)",
     ecosystemLead:
-      "Explore all 140 public repositories across 8 discovery clusters and 4 engineering tracks—with 1-click pip install, MCP JSON configs, and live browser lab launch.",
-    trackAll: "All (138)",
-    trackCore: "Core Protocols (39)",
+      "Explore all 155 public repositories (153 cataloged engineering tools + 2 Hub repos) across 8 discovery clusters and 4 engineering tracks—with 1-click pip install, MCP JSON configs, and live browser lab launch.",
+    trackAll: "All (153)",
+    trackCore: "Core Protocols (47)",
     trackDiamonds: "OSS Diamonds (34)",
     trackOpenCore: "Open-Core (60)",
-    trackRust: "Pure Safe Rust (45)",
+    trackRust: "Pure Safe Rust (53)",
     diamondsLabNote:
       "Universal 62-Diamond + SemVer-Gate Workbench: select any repository, load a cluster scenario, run the deterministic client-side analyzer, and copy ready-to-use CLI + MCP JSON-RPC 2026-07-28 payloads.",
     tocLabNote:
@@ -208,13 +208,13 @@ export const TRANSLATIONS = {
     skipToContent: "Перейти до основного вмісту",
     navFlagships: "Флагмани",
     navLab: "Live AI Лабораторія",
-    navEcosystem: "Екосистема (140)",
+    navEcosystem: "Екосистема (155)",
     navSkillsMind: "Навички й масштаб",
     navTheses: "Тези й медіа",
     navSearch: "Пошук",
-    heroKicker: "140 ПУБЛІЧНИХ РЕПОЗИТОРІЇВ · 0 ЗАЛЕЖНОСТЕЙ · PURE SAFE RUST ЯДРА · НАТИВНИЙ STDIO MCP · LIVE БРАУЗЕРНА AI-ЛАБОРАТОРІЯ",
+    heroKicker: "155 ПУБЛІЧНИХ РЕПОЗИТОРІЇВ · 0 ЗАЛЕЖНОСТЕЙ · PURE SAFE RUST ЯДРА · НАТИВНИЙ STDIO MCP · LIVE БРАУЗЕРНА AI-ЛАБОРАТОРІЯ",
     heroTitle:
-      "Глобальний Open-Source та Cognitive AI Хаб: 140 продуктів на Python, Pure Safe Rust та MCP без залежностей.",
+      "Глобальний Open-Source та Cognitive AI Хаб: 155 продуктів на Python, Pure Safe Rust та MCP без залежностей.",
     heroSubtitle:
       "Детерміновані протоколи ШІ, субмілісекундний L7-захист MCP, CI/AST-гейти, borrow-checker аргументів та рушії синтезу/когнітивного фокусу — з нулем залежностей, ядрами Pure Safe Rust і нативним Stdio MCP.",
     heroCtaLab: "Запустити AI Лабораторію ↓",
@@ -285,9 +285,9 @@ export const TRANSLATIONS = {
     tryUkNlp: "Український NLP Lab",
     browseSuite: "До каталогу ↓",
     browseCommunity: "Дивитися ком'юніті ↓",
-    labTitle: "Інтерактивна AI та когнітивна лабораторія (18 рушіїв · 94+ репо наживо)",
+    labTitle: "Інтерактивна AI та когнітивна лабораторія (22 рушії · 105+ репо наживо)",
     labLead:
-      "Тестуйте флагманські протоколи, універсальну майстерню 62 діамантів, TOC/Flake Chaos, Logos Borrow-Checker та cogtop/Crucible прямо у браузері — без API-ключів і трекінгу.",
+      "Тестуйте флагманські протоколи, 5 рушіїв формальної верифікації, майстерню 67 діамантів, TOC/Flake Chaos, Logos Borrow-Checker та cogtop/Crucible прямо у браузері — без API-ключів і трекінгу.",
     presetLabel: "Приклад тексту:",
     kpiScanned: "Скановано токенів",
     kpiAnchors: "Якорів пауз",
@@ -326,14 +326,14 @@ export const TRANSLATIONS = {
     taxisRunBtn: "Скомпілювати й перевірити карту",
     taxisCliHeading: "CLI-приклади для копіювання",
     taxisOutHeading: "Хвильовий DAG, ваги BWM та доказ неперетину",
-    ecosystemTitle: "8-кластерний каталог Open-Source та Cognitive AI (138 репозиторіїв)",
+    ecosystemTitle: "8-кластерний каталог Open-Source та Cognitive AI (153 інструменти · 155 загалом)",
     ecosystemLead:
-      "Досліджуйте всі 140 публічних репозиторіїв у 8 доменах та 4 інженерних треках — із копіюванням pip install, MCP JSON та запуском у браузерній лабораторії.",
-    trackAll: "Усі (138)",
-    trackCore: "Ядро протоколів (39)",
+      "Досліджуйте всі 155 публічних репозиторіїв (153 інструменти в каталозі + 2 Hub-репо) у 8 доменах та 4 інженерних треках — із копіюванням pip install, MCP JSON та запуском у браузерній лабораторії.",
+    trackAll: "Усі (153)",
+    trackCore: "Ядро протоколів (47)",
     trackDiamonds: "OSS Діаманти (34)",
     trackOpenCore: "Open-Core (60)",
-    trackRust: "Pure Safe Rust (45)",
+    trackRust: "Pure Safe Rust (53)",
     diamondsLabNote:
       "Універсальна майстерня 62 діамантів + SemVer-Gate: оберіть будь-який репозиторій, завантажте сценарій кластера, запустіть детермінований аналіз та скопіюйте CLI і MCP JSON-RPC 2026-07-28.",
     tocLabNote:

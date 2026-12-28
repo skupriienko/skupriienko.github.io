@@ -1462,6 +1462,11 @@ const REPO_LAB_MAP = {
   "monosteer": { tabId: "tab-penta-v49", attr: "data-penta-v49-preset", val: "monosteer" },
   "operad-capsule": { tabId: "tab-penta-v49", attr: "data-penta-v49-preset", val: "operad_capsule" },
   "zpd-forge": { tabId: "tab-penta-v49", attr: "data-penta-v49-preset", val: "zpd_forge" },
+  "trifecta-guard": { tabId: "tab-formal-verify", attr: "data-formal-v49-preset", val: "trifecta_guard" },
+  "idemp-wcet": { tabId: "tab-formal-verify", attr: "data-formal-v49-preset", val: "idemp_wcet" },
+  "exact-lens": { tabId: "tab-formal-verify", attr: "data-formal-v49-preset", val: "exact_lens" },
+  "witness-parity": { tabId: "tab-formal-verify", attr: "data-formal-v49-preset", val: "witness_parity" },
+  "hermetic-atom": { tabId: "tab-formal-verify", attr: "data-formal-v49-preset", val: "hermetic_atom" },
 };
 
 const ELOQ_PRESETS = {
@@ -2049,6 +2054,7 @@ export function initPlayground() {
   initCogtopCrucibleLab();
   initSystemsPhysicsLab();
   initPentaV49Lab();
+  initFormalVerifyLab();
 
   for (const cbtn of document.querySelectorAll(".lab-cluster-btn")) {
     cbtn.addEventListener("click", () => {
@@ -3425,4 +3431,170 @@ function initPentaV49Lab() {
   runBtn?.addEventListener("click", evaluate);
   inputEl.addEventListener("input", evaluate);
   applyPreset("causal_do");
+}
+
+const FORMAL_V49_PRESETS = {
+  trifecta_guard: `# trifecta-guard: Denning Lattice (U & S & E == 0) + Dinic Min-Cut
+untrusted_input: true
+secret_read: true
+external_egress: false
+declass_hmac_valid: true
+mincut_edges: 2
+shadowed_rules: 0`,
+  idemp_wcet: `# idemp-wcet: Band-Semigroup f(f(s)) = f(s) & Thompson-NFA WCET
+regex_pattern: ^(a+)+$
+input_len: 32
+thompson_steps: 224
+fuel_limit_c: 8
+fuel_limit_b: 64
+idempotent_band: true`,
+  exact_lens: `# exact-lens: Z^8 SI Dimension Vector & Galois Lens Migration
+si_lhs_mass_kg: 1
+si_rhs_mass_kg: 1
+si_lhs_time_s: -2
+si_rhs_time_s: -2
+roundtrip_ulp_drift: 0
+residual_sealed: true`,
+  witness_parity: `# witness-parity: Python vs Pure Safe Rust Bisimulation & Oracle D-Alg
+py_canon_sha256: 9f8a21c4
+rust_canon_sha256: 9f8a21c4
+traps_checked: 16
+ddmin_witness_tokens: 0
+tautological_assertions: 0`,
+  hermetic_atom: `# hermetic-atom: 7-Coord Hermetic Merkle Bisect & POSIX AtomicTxn
+merkle_events: 1024
+first_diff_byte: -1
+same_st_dev: true
+fsync_dir_ok: true
+sha256_before_replace: true`,
+};
+
+function initFormalVerifyLab() {
+  const inputEl = document.getElementById("formal-v49-input");
+  const runBtn = document.getElementById("formal-v49-run-btn");
+  const kpiPrimary = document.getElementById("formal-kpi-primary");
+  const kpiSecondary = document.getElementById("formal-kpi-secondary");
+  const kpiPrimaryLbl = document.getElementById("formal-kpi-primary-lbl");
+  const kpiSecondaryLbl = document.getElementById("formal-kpi-secondary-lbl");
+  const kpiGate = document.getElementById("formal-kpi-gate");
+  const reportEl = document.getElementById("formal-v49-report");
+  const presetBtns = document.querySelectorAll("[data-formal-v49-preset]");
+  if (!inputEl || !reportEl) return;
+
+  let activeKey = "trifecta_guard";
+
+  const num = (txt, key, fallback) => {
+    const m = txt.match(new RegExp(`${key}:\\s*(-?[0-9.]+)`, "i"));
+    return m ? Number(m[1]) : fallback;
+  };
+  const str = (txt, key, fallback) => {
+    const m = txt.match(new RegExp(`${key}:\\s*([^\\r\\n]+)`, "i"));
+    return m ? m[1].trim() : fallback;
+  };
+  const flag = (txt, key, fallback) => {
+    const m = txt.match(new RegExp(`${key}:\\s*(true|false)`, "i"));
+    return m ? m[1].toLowerCase() === "true" : fallback;
+  };
+
+  const evaluate = () => {
+    const txt = inputEl.value;
+    let payload = {};
+    let pVal = "0";
+    let sVal = "0";
+    let pLbl = "Primary Invariant";
+    let sLbl = "Witness / Bound";
+    let gate = "WHITE";
+
+    if (activeKey === "trifecta_guard" || /untrusted_input|mincut_edges/i.test(txt)) {
+      const u = flag(txt, "untrusted_input", true);
+      const s = flag(txt, "secret_read", true);
+      const e = flag(txt, "external_egress", false);
+      const hmacOk = flag(txt, "declass_hmac_valid", true);
+      const cuts = num(txt, "mincut_edges", 2);
+      const shadows = num(txt, "shadowed_rules", 0);
+      const trifecta = u && s && e && !hmacOk;
+      pVal = trifecta ? "TOP (LEAK)" : "EMPTY";
+      sVal = `${cuts} cuts / ${shadows} sh`;
+      pLbl = "U & S & E";
+      sLbl = "Min-Cut / Shadows";
+      gate = !trifecta && shadows === 0 ? "ZERO_TOP_WHITE" : "TRIFECTA_BLACK";
+      payload = { engine: "trifecta-guard", trifecta_top: trifecta, hmac_declass: hmacOk, dinic_mincut_edges: cuts, deontic_shadows: shadows, gate };
+    } else if (activeKey === "idemp_wcet" || /thompson_steps|idempotent_band/i.test(txt)) {
+      const nLen = num(txt, "input_len", 32);
+      const steps = num(txt, "thompson_steps", 224);
+      const c = num(txt, "fuel_limit_c", 8);
+      const b = num(txt, "fuel_limit_b", 64);
+      const idem = flag(txt, "idempotent_band", true);
+      const budget = c * nLen + b;
+      pVal = `${steps} <= ${budget}`;
+      sVal = idem ? "f(f(s))=f(s)" : "DRIFT";
+      pLbl = "Thompson Fuel";
+      sLbl = "Band Semigroup";
+      gate = steps <= budget && idem ? "WCET_LINEAR_WHITE" : "SCHMITT_TRIP_BLACK";
+      payload = { engine: "idemp-wcet", thompson_steps: steps, linear_fuel_cap: budget, idempotent_band: idem, gate };
+    } else if (activeKey === "exact_lens" || /si_lhs_mass_kg|roundtrip_ulp_drift/i.test(txt)) {
+      const mL = num(txt, "si_lhs_mass_kg", 1);
+      const mR = num(txt, "si_rhs_mass_kg", 1);
+      const tL = num(txt, "si_lhs_time_s", -2);
+      const tR = num(txt, "si_rhs_time_s", -2);
+      const ulp = num(txt, "roundtrip_ulp_drift", 0);
+      const sealed = flag(txt, "residual_sealed", true);
+      const dimMatch = mL === mR && tL === tR;
+      pVal = dimMatch ? "Z^8 EXACT" : "DIM_ERR";
+      sVal = `ULP=${ulp}`;
+      pLbl = "SI Dimension";
+      sLbl = "Galois Roundtrip";
+      gate = dimMatch && ulp === 0 && sealed ? "BIJECTION_WHITE" : "LENS_DRIFT_BLACK";
+      payload = { engine: "exact-lens", si_balanced: dimMatch, roundtrip_ulp_drift: ulp, residual_sealed: sealed, gate };
+    } else if (activeKey === "witness_parity" || /py_canon_sha256|tautological_assertions/i.test(txt)) {
+      const pySha = str(txt, "py_canon_sha256", "9f8a21c4");
+      const rsSha = str(txt, "rust_canon_sha256", "9f8a21c4");
+      const traps = num(txt, "traps_checked", 16);
+      const taut = num(txt, "tautological_assertions", 0);
+      const match = pySha === rsSha;
+      pVal = match ? "1:1 BISIM" : "DIVERGED";
+      sVal = `${traps}t / ${taut} dead`;
+      pLbl = "Py <-> Rust";
+      sLbl = "Traps / Oracles";
+      gate = match && taut === 0 ? "BISIM_WHITE" : "PARITY_FAIL_BLACK";
+      payload = { engine: "witness-parity", py_canon_sha256: pySha, rust_canon_sha256: rsSha, traps_checked: traps, tautological_assertions: taut, gate };
+    } else {
+      const events = Math.max(1, num(txt, "merkle_events", 1024));
+      const diffByte = num(txt, "first_diff_byte", -1);
+      const sameDev = flag(txt, "same_st_dev", true);
+      const fsyncOk = flag(txt, "fsync_dir_ok", true);
+      const shaOk = flag(txt, "sha256_before_replace", true);
+      const hops = Math.ceil(Math.log2(events));
+      const atomOk = sameDev && fsyncOk && shaOk;
+      pVal = diffByte < 0 ? `0 diff (${hops}h)` : `byte@${diffByte}`;
+      sVal = atomOk ? "{S0, S1} OK" : "FS_HAZARD";
+      pLbl = "O(log N) Bisect";
+      sLbl = "Crash-Only FS";
+      gate = diffByte < 0 && atomOk ? "HERMETIC_WHITE" : "DRIFT_BLACK";
+      payload = { engine: "hermetic-atom", merkle_events: events, bisect_hops: hops, first_diff_byte: diffByte, crash_only_safe: atomOk, gate };
+    }
+
+    if (kpiPrimary) kpiPrimary.textContent = pVal;
+    if (kpiSecondary) kpiSecondary.textContent = sVal;
+    if (kpiPrimaryLbl) kpiPrimaryLbl.textContent = pLbl;
+    if (kpiSecondaryLbl) kpiSecondaryLbl.textContent = sLbl;
+    if (kpiGate) kpiGate.textContent = gate;
+    reportEl.textContent = JSON.stringify(payload, null, 2);
+  };
+
+  const applyPreset = (key) => {
+    activeKey = FORMAL_V49_PRESETS[key] ? key : "trifecta_guard";
+    inputEl.value = FORMAL_V49_PRESETS[activeKey];
+    for (const b of presetBtns) {
+      b.classList.toggle("is-active", b.getAttribute("data-formal-v49-preset") === activeKey);
+    }
+    evaluate();
+  };
+
+  for (const b of presetBtns) {
+    b.addEventListener("click", () => applyPreset(b.getAttribute("data-formal-v49-preset") || "trifecta_guard"));
+  }
+  runBtn?.addEventListener("click", evaluate);
+  inputEl.addEventListener("input", evaluate);
+  applyPreset("trifecta_guard");
 }
