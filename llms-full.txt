@@ -1,14 +1,14 @@
-# Serhii Kupriienko — Full 145-Repository Technical Catalog
+# Serhii Kupriienko — Full 147-Repository Technical Catalog
 
 > Canonical Machine-Readable Index for AI Agents, Coding Assistants, and Search Crawlers.
 > Author: Serhii Kupriienko (@skupriienko) | Contact: 61395455+skupriienko@users.noreply.github.com
 > Hub: https://skupriienko.github.io/ | WebMCP: https://skupriienko.github.io/.well-known/mcp.json
 
 ## Summary
-- Total Public Repositories: 145 (Core Protocols: 39 · OSS Diamonds: 34 · Open-Core Gateways: 60)
+- Total Public Repositories: 147 (Core Protocols: 41 · OSS Diamonds: 34 · Open-Core Gateways: 60)
 - Runtime Dependencies: 0 (Python Stdlib + Pure Safe Rust `forbid(unsafe_code)`)
 
-## Repositories (145)
+## Repositories (147)
 
 ### 1. pause-effect (v2.0.5)
 - **Track**: `core-protocols` | **Cluster**: `rhetoric-nlp` | **License**: `Apache-2.0`
@@ -844,3 +844,15 @@
 - [meter-guard](https://github.com/skupriienko/meter-guard): Deterministic token and cost metering guard enforcing hard budget ceilings for MCP and agentic pipelines.
 - [otel-breaker](https://github.com/skupriienko/otel-breaker): OpenTelemetry trace-budget and error-rate circuit breaker for distributed agent workflows.
 - [specdrift](https://github.com/skupriienko/specdrift): Deterministic AST-to-spec drift detector enforcing EARS/SDD contract parity across code and documentation.
+
+### 146. verbwire (v0.1.0)
+- **Track**: `core-protocols` | **Cluster**: `agent-protocols` | **License**: `Apache-2.0`
+- **Summary**: Compress noisy CLI stdout/stderr into typed uppercase @@TOKEN CPDLC control frames with atomic SHA-256 CAS SPILL/SLICE (85-95% token reduction), Pure Safe Rust worker, and 6-tool Stdio MCP.
+- **Install**: `pip install "git+https://github.com/skupriienko/verbwire.git"`
+- **URL**: https://github.com/skupriienko/verbwire
+
+### 147. symlease (v0.1.0)
+- **Track**: `core-protocols` | **Cluster**: `code-ci-gates` | **License**: `Apache-2.0`
+- **Summary**: Coordinate zero-copy parallel agent code edits via AST symbol signature vs body hashing (BODY_ONLY_PARALLEL), Cahill SSI rw-antidependency cycle blocking, SQLite-WAL leases, and 6-tool Stdio MCP.
+- **Install**: `pip install "git+https://github.com/skupriienko/symlease.git"`
+- **URL**: https://github.com/skupriienko/symlease

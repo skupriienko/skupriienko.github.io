@@ -4,7 +4,7 @@
  */
 
 export const DOMAIN_CLUSTERS = Object.freeze([
-  { id: "all", label: "All 140", labelUk: "Усі 140" },
+  { id: "all", label: "All 149", labelUk: "Усі 149" },
   { id: "agent-protocols", label: "Agent Protocols", labelUk: "Протоколи агентів" },
   { id: "code-ci-gates", label: "Code & CI Gates", labelUk: "Код і CI-гейти" },
   { id: "appsec-supply", label: "AppSec & Supply Chain", labelUk: "AppSec і безпека" },
@@ -4194,6 +4194,64 @@ export const CURATED_REPOS = Object.freeze(
     "summaryUk": "Відкритий генератор навчальних траєкторій ZPD, дослідник MAP-Elites, обмежений перевіряльник інваріантів Кріпке та алокатор Гіттінса.",
     "installCmd": "pip install \"git+https://github.com/skupriienko/zpd-forge.git\"",
     "url": "https://github.com/skupriienko/zpd-forge"
+  },
+  {
+    "name": "verbwire",
+    "track": "core-protocols",
+    "cluster": "agent-protocols",
+    "lenses": [
+      "all",
+      "ai-protocols",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": false,
+    "version": "v0.1.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-28T14:15:00Z",
+    "featuredRank": 147,
+    "stack": [
+      "Python 3.10+",
+      "Pure Safe Rust",
+      "MCP 2024-11-05",
+      "0 Deps"
+    ],
+    "summary": "Compress noisy CLI stdout/stderr into typed uppercase @@TOKEN CPDLC control frames with atomic SHA-256 CAS SPILL/SLICE (85-95% token reduction), Pure Safe Rust worker, and 6-tool Stdio MCP.",
+    "summaryUk": "Стиснення галасливого stdout/stderr у типізовані керівні кадри @@TOKEN (CPDLC) з атомарним SHA-256 CAS SPILL/SLICE (85-95% економії токенів), воркером на Pure Safe Rust та 6-інструментним Stdio MCP.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/verbwire.git\"",
+    "url": "https://github.com/skupriienko/verbwire"
+  },
+  {
+    "name": "symlease",
+    "track": "core-protocols",
+    "cluster": "code-ci-gates",
+    "lenses": [
+      "all",
+      "code-ci-gates",
+      "python-rust"
+    ],
+    "hasRust": true,
+    "hasMcp": true,
+    "isDiamond": false,
+    "version": "v0.1.0",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "forks": 0,
+    "updatedAt": "2026-12-28T14:15:00Z",
+    "featuredRank": 148,
+    "stack": [
+      "Python 3.10+",
+      "Pure Safe Rust",
+      "SQLite WAL",
+      "0 Deps"
+    ],
+    "summary": "Coordinate zero-copy parallel agent code edits via AST symbol signature vs body hashing (BODY_ONLY_PARALLEL), Cahill SSI rw-antidependency cycle blocking, SQLite-WAL leases, and 6-tool Stdio MCP.",
+    "summaryUk": "Координація паралельних редагувань коду агентами без клонування worktree через розділення хешів AST-сигнатур і тіл функцій (BODY_ONLY_PARALLEL), блокування циклів Cahill SSI rw та SQLite-WAL.",
+    "installCmd": "pip install \"git+https://github.com/skupriienko/symlease.git\"",
+    "url": "https://github.com/skupriienko/symlease"
   }
 ]
 );
