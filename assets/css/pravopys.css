@@ -493,6 +493,7 @@ body {
   border: 1px solid var(--line);
   border-radius: 999px;
   flex-wrap: wrap;
+  max-width: 100%;
 }
 
 .pv-header .pv-seg {
@@ -575,6 +576,12 @@ body {
   gap: 20px;
 }
 
+.pv-main > *,
+.pv-workspace > * {
+  min-width: 0;
+  max-width: 100%;
+}
+
 /* 2-Pane Above-the-Fold Workspace */
 .pv-workspace {
   display: grid;
@@ -591,6 +598,7 @@ body {
   display: flex;
   flex-direction: column;
   min-width: 0;
+  max-width: 100%;
   overflow: hidden;
 }
 
@@ -1129,6 +1137,8 @@ body {
   padding: 16px 18px;
   display: grid;
   gap: 14px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .pv-controls-bar {
@@ -1331,6 +1341,8 @@ body {
 .pv-drawer-panel {
   display: grid;
   gap: 14px;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .pv-drawer-panel[hidden] {
@@ -1345,7 +1357,9 @@ body {
 }
 
 .pv-search-input {
-  flex: 1 1 280px;
+  flex: 1 1 240px;
+  min-width: 0;
+  max-width: 100%;
   background: var(--ground-header);
   color: var(--ink);
   border: 1px solid var(--line-2);
@@ -1447,6 +1461,9 @@ body {
   display: grid;
   gap: 10px;
   align-content: start;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
 }
 
 .pv-info-box h3 {
@@ -1727,6 +1744,50 @@ body {
   .pv-editor,
   .pv-output-body {
     min-height: 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pv-seg,
+  .pv-header .pv-seg {
+    flex-wrap: wrap;
+    max-width: 100%;
+    border-radius: var(--radius-md);
+  }
+
+  .pv-seg-btn {
+    white-space: normal;
+    text-align: center;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+
+  .pv-btn-primary,
+  .pv-btn-secondary,
+  .pv-btn-mini,
+  .pv-tool-btn,
+  .pv-chip {
+    white-space: normal;
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .pv-controls-bar,
+  .pv-options-inline,
+  .pv-select-group,
+  .pv-drawer-head,
+  .pv-search-row {
+    max-width: 100%;
+    min-width: 0;
+  }
+
+  .pv-select-group {
+    flex-wrap: wrap;
+  }
+
+  .pv-select {
+    max-width: 100%;
+    min-width: 0;
   }
 }
 

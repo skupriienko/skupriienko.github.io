@@ -156,7 +156,6 @@ jobs:
           for jp in (root / ".well-known").rglob("*"):
               if jp.is_file() and (
                   jp.suffix == ".json"
-                  or "oauth-protected-resource" in jp.parts
                   or jp.name in {"api-catalog", "oauth-protected-resource", "oauth-authorization-server", "openid-configuration", "http-message-signatures-directory"}
               ):
                   json.loads(jp.read_text(encoding="utf-8"))

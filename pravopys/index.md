@@ -39,7 +39,7 @@ All text checking executes strictly in browser RAM with zero network egress, zer
 
 ## Machine-Readable Discovery Endpoints
 - Search Index: `https://skupriienko.github.io/search.md?q={query}`
-- OAuth Protected Resource (RFC 9728): `https://skupriienko.github.io/.well-known/oauth-protected-resource/pravopys/`
+- OAuth Protected Resource (RFC 9728): `https://skupriienko.github.io/.well-known/oauth-protected-resource`
 - API Catalog (RFC 9727): `https://skupriienko.github.io/.well-known/api-catalog`
 - AI Catalog / ARD: `https://skupriienko.github.io/.well-known/ai-catalog.json`
 - MCP Server Card: `https://skupriienko.github.io/.well-known/mcp/server-card.json`
