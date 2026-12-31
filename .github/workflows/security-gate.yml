@@ -127,6 +127,27 @@ jobs:
               m = banned_js.search(txt)
               assert not m, f"Unsafe JS pattern '{m.group(0)}' in {js_file.relative_to(root)}"
 
+          banned_pravopys_fs = re.compile(
+              r'type\s*=\s*["\']?file\b'
+              r"|\bpv-file-input\b"
+              r"|\bpv-export-txt\b"
+              r"|\bFileReader\b"
+              r"|\bcreateObjectURL\b"
+              r"|\bshowOpenFilePicker\b"
+              r"|\bshowSaveFilePicker\b"
+              r"|\bwebkitdirectory\b",
+              re.IGNORECASE,
+          )
+          for rel_p in (
+              "pravopys/index.html",
+              "assets/js/pravopys-ui.js",
+              "assets/js/pravopys.min.js",
+          ):
+              p_path = (root / rel_p).resolve()
+              assert p_path.is_file(), f"Missing Pravopys asset: {rel_p}"
+              m_fs = banned_pravopys_fs.search(p_path.read_text(encoding="utf-8"))
+              assert not m_fs, f"Banned local-FS hook '{m_fs.group(0)}' in {rel_p}"
+
           secret_re = re.compile(r"ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY")
           for tf in root.rglob("*"):
               if ".git" not in tf.parts and tf.is_file() and tf.suffix.lower() not in {".png", ".ico", ".woff2"}:

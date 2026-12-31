@@ -8,7 +8,6 @@
 
   var THEME_KEY = "skupriienko_theme";
   var MAX_EDITOR_CHARS = 100000;
-  var MAX_FILE_BYTES = 1048576;
   var MAX_UNDO_DEPTH = 50;
   var MAX_VISIBLE_CARDS = 200;
   var ISSUES_CHOOSE_URL = "https://github.com/skupriienko/pravopys/issues/new/choose";
@@ -1244,66 +1243,6 @@
       lexListEl.replaceChildren(frag);
     }
 
-    function exportTxtReport() {
-      var raw = editor.value || "";
-      var lines = [
-        "ЗВІТ ПЕРЕВІРКИ — ОНЛАЙН ПРАВОПИС-2026 (СДМ-2026, §§ 1–168)",
-        "Дата: " + formatTodayUk(),
-        "Профіль: " + state.profile + " | Варіантність: " + state.variantPolicy,
-        "Символів: " + String(raw.length) + " | Слів: " + String(countWords(raw)),
-        "Виявлено зауважень: " + String(state.diagnostics.length),
-      ];
-      if (state.lastFsm) {
-        lines.push(
-          "7-Law FSM: " +
-            (state.lastFsm.passed ? "ПРОЙДЕНО" : "ПОТРЕБУЄ УВАГИ") +
-            " | SHA-256: " +
-            String(state.lastFsm.receiptSha256 || "—")
-        );
-      }
-      lines.push("------------------------------------------------------------");
-      if (state.diagnostics.length === 0) {
-        lines.push("Порушень за обраним профілем не виявлено.");
-      } else {
-        for (var i = 0; i < state.diagnostics.length; i++) {
-          var d = state.diagnostics[i];
-          var sug =
-            d.replacement !== null && d.replacement !== undefined && d.replacement !== ""
-              ? " -> «" + String(d.replacement) + "»"
-              : "";
-          lines.push(
-            String(i + 1) +
-              ". [" +
-              String(d.code) +
-              " | " +
-              formatSectionLabel(d.section) +
-              " | рядок " +
-              String(d.line || 1) +
-              ":" +
-              String(d.column || 1) +
-              "] «" +
-              String(d.snippet || "") +
-              "»" +
-              sug +
-              " — " +
-              String(d.message || "")
-          );
-        }
-      }
-      var blob = new Blob([lines.join("\n") + "\n"], { type: "text/plain;charset=utf-8" });
-      var url = URL.createObjectURL(blob);
-      var a = document.createElement("a");
-      a.setAttribute("href", url);
-      a.setAttribute("download", "pravopys-2026-zvit.txt");
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      window.setTimeout(function () {
-        URL.revokeObjectURL(url);
-      }, 1000);
-      showToast("Звіт збережено (pravopys-2026-zvit.txt)");
-    }
-
     // Bind Header & Workspace Controls
     var themeBtn = document.getElementById("pv-theme-toggle");
     if (themeBtn) {
@@ -1332,46 +1271,34 @@
       });
     }
 
-    var fileInput = document.getElementById("pv-file-input");
-    if (fileInput) {
-      fileInput.addEventListener("change", function () {
-        var file = fileInput.files && fileInput.files[0];
-        fileInput.value = "";
-        if (!file) {
-          return;
-        }
-        var lower = String(file.name || "").toLowerCase();
-        if (!lower.endsWith(".txt") && !lower.endsWith(".md")) {
-          showToast("Підтримуються лише файли .txt та .md");
-          return;
-        }
-        if (file.size > MAX_FILE_BYTES) {
-          showToast("Файл перевищує обмеження 1 МБ");
-          return;
-        }
-        var reader = new FileReader();
-        reader.onload = function () {
-          var content = typeof reader.result === "string" ? reader.result : "";
-          var truncated = content.length > MAX_EDITOR_CHARS;
-          var nextVal = truncated ? content.slice(0, MAX_EDITOR_CHARS) : content;
-          if (editor.value) {
-            pushUndo(editor.value);
-          }
-          state.lastBeforeFix = null;
-          editor.value = nextVal;
-          evaluateNow();
-          showToast(
-            truncated
-              ? "Файл завантажено локально (обрізано до 100 000 символів)"
-              : "Файл завантажено локально в пам’ять браузера"
-          );
-        };
-        reader.onerror = function () {
-          showToast("Помилка читання локального файлу");
-        };
-        reader.readAsText(file, "utf-8");
-      });
+    // OS File Drag-and-Drop Isolation Guard (RAM-only: allow plain-text selection drag, block OS files)
+    function isFileDragEvent(ev) {
+      return Boolean(
+        ev &&
+          ev.dataTransfer &&
+          ev.dataTransfer.types &&
+          Array.prototype.indexOf.call(ev.dataTransfer.types, "Files") !== -1
+      );
     }
+
+    function blockFileDragOver(ev) {
+      if (isFileDragEvent(ev)) {
+        ev.preventDefault();
+      }
+    }
+
+    function blockFileDrop(ev) {
+      if (isFileDragEvent(ev)) {
+        ev.preventDefault();
+        ev.stopPropagation();
+        showToast("Доступ до локальних файлів вимкнено: вставте текст через буфер обміну");
+      }
+    }
+
+    window.addEventListener("dragover", blockFileDragOver);
+    window.addEventListener("drop", blockFileDrop);
+    editor.addEventListener("dragover", blockFileDragOver);
+    editor.addEventListener("drop", blockFileDrop);
 
     var monoBtn = document.getElementById("pv-mono-toggle");
     if (monoBtn) {
@@ -1484,11 +1411,6 @@
           state.activeTab === "clean" ? "Чистий текст скопійовано" : "Текст редактора скопійовано"
         );
       });
-    }
-
-    var exportBtn = document.getElementById("pv-export-txt");
-    if (exportBtn) {
-      exportBtn.addEventListener("click", exportTxtReport);
     }
 
     var catChips = document.querySelectorAll("[data-cat]");
