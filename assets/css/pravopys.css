@@ -481,6 +481,8 @@ body {
   background: var(--live-wash);
   color: var(--live);
   white-space: nowrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 /* Segmented Controls */
@@ -678,7 +680,8 @@ body {
   position: absolute;
   left: 0;
   top: calc(100% + 6px);
-  min-width: 248px;
+  min-width: min(260px, calc(100vw - 32px));
+  max-width: calc(100vw - 24px);
   background: var(--surface);
   border: 1px solid var(--line-2);
   border-radius: var(--radius-md);
@@ -1486,6 +1489,8 @@ body {
   display: grid;
   gap: 7px;
   font-size: 0.86rem;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .pv-links-list a {
@@ -1506,6 +1511,8 @@ body {
   font-size: 0.84rem;
   color: var(--ink);
   line-height: 1.55;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 .pv-fsm-box {
@@ -1572,7 +1579,8 @@ body {
   font-family: var(--mono);
   font-size: 0.76rem;
   color: var(--ink-2);
-  word-break: break-all;
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }
 
 /* Native HTML5 Dialog for Sanitized False-Positive Card */
@@ -1748,6 +1756,20 @@ body {
 }
 
 @media (max-width: 768px) {
+  .pv-header {
+    position: static;
+  }
+
+  .pv-header-actions {
+    flex-wrap: wrap;
+    max-width: 100%;
+  }
+
+  .pv-trust-pill {
+    white-space: normal;
+    max-width: 100%;
+  }
+
   .pv-seg,
   .pv-header .pv-seg {
     flex-wrap: wrap;
@@ -1789,6 +1811,20 @@ body {
     max-width: 100%;
     min-width: 0;
   }
+
+  .pv-lex-ref {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .pv-dropdown-menu {
+    min-width: min(260px, calc(100vw - 56px));
+    max-width: calc(100vw - 40px);
+  }
+
+  .pv-toolbar {
+    width: 100%;
+  }
 }
 
 @media (max-width: 768px), (pointer: coarse) {
@@ -1810,12 +1846,27 @@ body {
     padding: 0 12px;
   }
 
+  .pv-card-section {
+    padding: 14px 12px;
+  }
+
   .pv-trust-pill {
     display: none;
   }
 
   .pv-diag-list {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 400px) {
+  .pv-brand {
+    flex-shrink: 1;
+    min-width: 0;
+  }
+
+  .pv-brand-title {
+    white-space: normal;
   }
 }
 
