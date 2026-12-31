@@ -5,6 +5,7 @@
 import { el } from "./security.js";
 
 const SECTIONS = [
+  { label: "Онлайн Правопис-2026 — Ukrainian Orthography 2026 Linter", href: "pravopys/", meta: "Live App" },
   { label: "Flagship Architecture & Bento Showcase", href: "#flagships", meta: "Section" },
   { label: "Interactive Zero-Install AI Lab (18 Tabs · 94+ Repos)", href: "#ai-lab", meta: "Lab" },
   { label: "Complete 137-Repo Open-Source & Product Directory", href: "#ecosystem", meta: "Directory" },

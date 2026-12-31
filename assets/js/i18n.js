@@ -6,6 +6,7 @@ export const TRANSLATIONS = {
   en: {
     skipToContent: "Skip to main content",
     navFlagships: "Flagships",
+    navPravopys: "Pravopys-2026",
     navLab: "Live AI Lab",
     navEcosystem: "Ecosystem (155)",
     navSkillsMind: "Skills & Mind",
@@ -17,6 +18,7 @@ export const TRANSLATIONS = {
     heroSubtitle:
       "Deterministic AI protocols, sub-millisecond L7 MCP security, CI/AST gates, epistemic borrow-checkers, and trade-off synthesis/cognitive engines—built with 0 runtime dependencies, Pure Safe Rust cores, and native Stdio MCP servers.",
     heroCtaLab: "Launch Interactive AI Lab ↓",
+    heroCtaPravopys: "Ukrainian Pravopys-2026 App ↗",
     heroCtaGithub: "Explore & Star on GitHub ↗",
     metricPyPi: "Monthly PyPI SDK Downloads",
     metricUsers: "Yearly Active Platform Users",
@@ -207,6 +209,7 @@ export const TRANSLATIONS = {
   uk: {
     skipToContent: "Перейти до основного вмісту",
     navFlagships: "Флагмани",
+    navPravopys: "Правопис-2026",
     navLab: "Live AI Лабораторія",
     navEcosystem: "Екосистема (155)",
     navSkillsMind: "Навички й масштаб",
@@ -218,6 +221,7 @@ export const TRANSLATIONS = {
     heroSubtitle:
       "Детерміновані протоколи ШІ, субмілісекундний L7-захист MCP, CI/AST-гейти, borrow-checker аргументів та рушії синтезу/когнітивного фокусу — з нулем залежностей, ядрами Pure Safe Rust і нативним Stdio MCP.",
     heroCtaLab: "Запустити AI Лабораторію ↓",
+    heroCtaPravopys: "Онлайн Правопис-2026 ↗",
     heroCtaGithub: "Дивитися й ставити ★ на GitHub ↗",
     metricPyPi: "Завантажень PyPI SDK / міс",
     metricUsers: "Активних користувачів / рік",

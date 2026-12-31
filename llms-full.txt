@@ -52,9 +52,10 @@
 - **Install**: `pip install "git+https://github.com/skupriienko/rationale-engine.git"`
 - **URL**: https://github.com/skupriienko/rationale-engine
 
-### 8. pravopys (v1.0.2)
+### 8. pravopys (v1.1.0)
 - **Track**: `core-protocols` | **Cluster**: `rhetoric-nlp` | **License**: `Apache-2.0`
-- **Summary**: Ruff-inspired Ukrainian Orthography 2026 (§§ 1–168 + 8,942 Покажчик entries) linter, idempotent formatter, Stdio LSP server, 7-Law FSM, DOCX adapter, and 12-tool Stdio MCP server with optional Pure Safe Rust (#![forbid(unsafe_code)]) scanner.
+- **Summary**: Ruff-inspired Ukrainian Orthography 2026 (§§ 1–168 + Покажчик lexicon) linter, idempotent formatter, standalone offline browser app (https://skupriienko.github.io/pravopys/), Stdio LSP server, 7-Law FSM, DOCX adapter, and 12-tool Stdio MCP server with optional Pure Safe Rust (#![forbid(unsafe_code)]) scanner.
+- **Live App**: https://skupriienko.github.io/pravopys/
 - **Install**: `pip install "git+https://github.com/skupriienko/pravopys.git"`
 - **URL**: https://github.com/skupriienko/pravopys
 

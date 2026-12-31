@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <title>Онлайн Правопис-2026 — перевірка українського правопису (СДМ-2026, §§ 1–168)</title>
+  <meta name="description" content="Безкоштовний офлайн-лінтер і форматтер українського правопису 2026 (СДМ-2026, §§ 1–168 та Словник-покажчик). Працює цілком локально в браузері без передання тексту на сервер.">
+  <meta name="author" content="Serhii Kupriienko">
+  <meta name="theme-color" content="#F6F4EF">
+
+  <link rel="canonical" href="https://skupriienko.github.io/pravopys/">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/pravopys/">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:title" content="Онлайн Правопис-2026 — перевірка українського правопису (СДМ-2026)">
+  <meta property="og:description" content="Детермінована перевірка текстів за Стандартом державної мови 2026 (§§ 1–168 + Словник-покажчик). Локально в браузері, без трекінгу й мережевих запитів.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Онлайн Правопис-2026 — перевірка українського правопису (СДМ-2026)">
+  <meta name="twitter:description" content="Офлайн-лінтер і форматтер Українського правопису 2026 (§§ 1–168). Працює локально в браузері.">
+  <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
+
+  <link rel="preload" href="../assets/fonts/font-fd8b74284fe6.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/font-6d5e7fb80500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/font-eb83d8d40af4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/font-cc27b3047125.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/pravopys.min.css?v=735c54d313" integrity="sha384-zMiOCDZFNGFDrNvLXUBPGpMaJGPPQA2t9b+hKcsaQSOZYgGF8fGLTtht/yi5pPda" crossorigin="anonymous">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "@id": "https://skupriienko.github.io/pravopys/#webapp",
+    "name": "Онлайн Правопис-2026",
+    "alternateName": "Ukrainian Orthography 2026 Online Linter & Formatter",
+    "url": "https://skupriienko.github.io/pravopys/",
+    "inLanguage": "uk",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Modern ES6+ browser, works offline",
+    "softwareVersion": "1.1.0",
+    "isAccessibleForFree": true,
+    "license": "https://www.apache.org/licenses/LICENSE-2.0",
+    "codeRepository": "https://github.com/skupriienko/pravopys",
+    "image": "https://skupriienko.github.io/assets/og-banner.png",
+    "description": "Детермінований браузерний лінтер, ідемпотентний форматтер, довідник §§ 1–168 і Словник-покажчик Українського правопису як стандарту державної мови (СДМ-2026).",
+    "author": {
+      "@type": "Person",
+      "name": "Serhii Kupriienko",
+      "url": "https://skupriienko.github.io/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#pv-main">Перейти до редактора</a>
+
+  <header class="pv-header">
+    <div class="pv-header-inner pv-wrap">
+      <div class="pv-brand-group">
+        <a class="pv-brand" href="#pv-main">
+          <img src="../assets/favicon.svg" alt="" width="24" height="24">
+          <h1 class="pv-brand-title">Онлайн Правопис-2026</h1>
+        </a>
+        <span class="pv-trust-pill">СДМ-2026 · §§ 1–168 · Локально в браузері 🔒</span>
+      </div>
+
+      <div class="pv-seg" role="radiogroup" aria-label="Профіль перевірки">
+        <button type="button" class="pv-seg-btn is-active" role="radio" aria-checked="true" data-profile="general">Загальний</button>
+        <button type="button" class="pv-seg-btn" role="radio" aria-checked="false" data-profile="academic">Академічний</button>
+        <button type="button" class="pv-seg-btn" role="radio" aria-checked="false" data-profile="strict-2026">Суворий 2026</button>
+        <button type="button" class="pv-seg-btn" role="radio" aria-checked="false" data-profile="encyclopedic">Енциклопедичний</button>
+      </div>
+
+      <div class="pv-header-actions">
+        <button type="button" id="pv-theme-toggle" class="pv-icon-btn" aria-label="Увімкнути темну тему">
+          <span id="pv-theme-icon" aria-hidden="true">☾</span>
+          <span>Тема</span>
+        </button>
+        <a class="pv-back-link" href="../">← skupriienko.github.io</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="pv-main" class="pv-main pv-wrap">
+    <section class="pv-workspace" aria-label="Робочий простір перевірки правопису">
+      <div class="pv-pane">
+        <div class="pv-pane-head">
+          <h2 class="pv-pane-title">Вхідний текст</h2>
+          <div class="pv-toolbar">
+            <details id="pv-preset-menu" class="pv-dropdown">
+              <summary class="pv-tool-btn">Приклади ▾</summary>
+              <div class="pv-dropdown-menu" role="menu">
+                <button type="button" class="pv-menu-item" role="menuitem" data-preset="ortho">
+                  <strong>Орфографія-2026</strong>
+                  <span class="pv-menu-sub">проєкт, пів Києва, контрадмірал, апостроф, лапки</span>
+                </button>
+                <button type="button" class="pv-menu-item" role="menuitem" data-preset="euphony">
+                  <strong>Милозвучність і кальки</strong>
+                  <span class="pv-menu-sub">у/в, наказовий спосіб, лексичні кальки</span>
+                </button>
+                <button type="button" class="pv-menu-item" role="menuitem" data-preset="markup">
+                  <strong>Markdown / Код / Вікі</strong>
+                  <span class="pv-menu-sub">ізоляція коду, URL, LaTeX, посилань і шаблонів</span>
+                </button>
+                <button type="button" class="pv-menu-item" role="menuitem" data-preset="encyclopedic">
+                  <strong>Енциклопедичний стиль</strong>
+                  <span class="pv-menu-sub">нейтральність, без плеоназмів і часових дейктиків</span>
+                </button>
+              </div>
+            </details>
+
+            <label class="pv-tool-btn" for="pv-file-input">
+              <span aria-hidden="true">📂</span>
+              <span>Файл</span>
+            </label>
+            <input id="pv-file-input" class="sr-only" type="file" accept=".txt,.md,text/plain,text/markdown">
+
+            <button type="button" id="pv-mono-toggle" class="pv-tool-btn" aria-pressed="false">Моно</button>
+            <button type="button" id="pv-clear-btn" class="pv-tool-btn">✕ Очистити</button>
+          </div>
+        </div>
+
+        <div class="pv-editor-wrap">
+          <label class="sr-only" for="pv-editor">Текст для перевірки за Українським правописом 2026</label>
+          <textarea
+            id="pv-editor"
+            name="pv-editor"
+            class="pv-editor"
+            maxlength="100000"
+            spellcheck="false"
+            autocomplete="off"
+            autocorrect="off"
+            autocapitalize="off"
+            data-gramm="false"
+            data-gramm_editor="false"
+            data-enable-grammarly="false"
+            placeholder="Вставте або введіть український текст для перевірки за Стандартом державної мови 2026 (§§ 1–168)..."></textarea>
+        </div>
+
+        <div class="pv-pane-foot">
+          <span id="pv-stats" class="pv-stats" aria-live="polite">0 символів · 0 слів · 0,0 мс</span>
+          <label class="pv-check-label" for="pv-autofix-pause">
+            <input id="pv-autofix-pause" type="checkbox">
+            <span>⚡ Автовиправлення під час паузи</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="pv-pane">
+        <div class="pv-pane-head">
+          <h2 class="pv-pane-title">Результат</h2>
+          <div class="pv-seg" role="tablist" aria-label="Режим відображення результату">
+            <button type="button" id="pv-tab-highlight" class="pv-seg-btn is-active" role="tab" aria-selected="true" aria-controls="pv-panel-highlight">Підсвітка (0)</button>
+            <button type="button" id="pv-tab-clean" class="pv-seg-btn" role="tab" aria-selected="false" aria-controls="pv-panel-clean">Чистий текст</button>
+            <button type="button" id="pv-tab-diff" class="pv-seg-btn" role="tab" aria-selected="false" aria-controls="pv-panel-diff">Порівняння (До → Після)</button>
+          </div>
+        </div>
+
+        <div class="pv-output-body">
+          <div id="pv-panel-highlight" class="pv-tab-panel" role="tabpanel" aria-labelledby="pv-tab-highlight">
+            <div id="pv-highlight-canvas"></div>
+          </div>
+
+          <div id="pv-panel-clean" class="pv-tab-panel" role="tabpanel" aria-labelledby="pv-tab-clean" hidden>
+            <div id="pv-clean-canvas"></div>
+          </div>
+
+          <div id="pv-panel-diff" class="pv-tab-panel" role="tabpanel" aria-labelledby="pv-tab-diff" hidden>
+            <div id="pv-diff-banner" class="pv-sub-banner">Порівняння (До → Після)</div>
+            <div id="pv-diff-canvas"></div>
+          </div>
+
+          <div id="pv-mark-popover" class="pv-popover" role="region" aria-label="Деталі правила" aria-live="polite" hidden></div>
+        </div>
+
+        <div class="pv-action-bar">
+          <button type="button" id="pv-fix-safe" class="pv-btn-primary">⚡ Виправити правопис</button>
+          <button type="button" id="pv-fix-all" class="pv-btn-secondary pv-btn-accent">✨ + Милозвучність і кальки</button>
+          <button type="button" id="pv-undo" class="pv-btn-secondary" disabled>↶ Скасувати</button>
+          <button type="button" id="pv-redo" class="pv-btn-secondary" disabled>↷ Повторити</button>
+          <button type="button" id="pv-copy" class="pv-btn-secondary">📋 Копіювати</button>
+          <button type="button" id="pv-export-txt" class="pv-btn-secondary">⬇ Звіт (.txt)</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="pv-card-section" aria-label="Діагностики та налаштування перевірки">
+      <div class="pv-controls-bar">
+        <div class="pv-chips" role="group" aria-label="Фільтр категорій зауважень">
+          <button type="button" class="pv-chip is-active" data-cat="all" aria-pressed="true"><span>Усі</span> <span class="pv-chip-count">(0)</span></button>
+          <button type="button" class="pv-chip" data-cat="ortho" aria-pressed="false"><span>Орфографія</span> <span class="pv-chip-count">(0)</span></button>
+          <button type="button" class="pv-chip" data-cat="typo" aria-pressed="false"><span>Типографіка й безпека</span> <span class="pv-chip-count">(0)</span></button>
+          <button type="button" class="pv-chip" data-cat="euphony" aria-pressed="false"><span>Милозвучність і кальки</span> <span class="pv-chip-count">(0)</span></button>
+          <button type="button" class="pv-chip" data-cat="variant" aria-pressed="false"><span>Варіантність</span> <span class="pv-chip-count">(0)</span></button>
+          <button type="button" class="pv-chip" data-cat="encyclopedic" aria-pressed="false"><span>Енциклопедичний стиль</span> <span class="pv-chip-count">(0)</span></button>
+        </div>
+
+        <div class="pv-options-inline">
+          <label class="pv-select-group" for="pv-variant-policy">
+            <span>Варіантність (§§ 95, 121–137)</span>
+            <select id="pv-variant-policy" name="pv-variant-policy" class="pv-select">
+              <option value="preserve" selected>Зберігати авторський варіант</option>
+              <option value="academic-main">Академічний основний (ефір, кафедра, міф)</option>
+              <option value="variant-b">Паралельний варіант Б (етер, катедра, міт)</option>
+              <option value="consistent-per-doc">Єдність варіанта в документі</option>
+            </select>
+          </label>
+
+          <label class="pv-check-label" for="pv-nbsp-toggle">
+            <input id="pv-nbsp-toggle" type="checkbox">
+            <span>Нерозривні пробіли (nbsp)</span>
+          </label>
+
+          <button type="button" id="pv-reset-ignored" class="pv-btn-mini" hidden>Повернути приховані (0)</button>
+        </div>
+      </div>
+
+      <div id="pv-diag-list" class="pv-diag-list" aria-live="polite">
+        <p class="pv-diag-empty">Список діагностик з’явиться після введення тексту.</p>
+      </div>
+    </section>
+
+    <section class="pv-card-section" aria-label="Довідник СДМ-2026 та офіційні першоджерела">
+      <div class="pv-drawer-head">
+        <h2 class="pv-drawer-title">Довідник СДМ-2026, Словник-покажчик та першоджерела</h2>
+        <div class="pv-seg" role="tablist" aria-label="Вкладки довідника та верифікації">
+          <button type="button" id="pv-dtab-sections" class="pv-seg-btn is-active" role="tab" aria-selected="true" aria-controls="pv-dpanel-sections">Довідник §§ 1–168 СДМ-2026</button>
+          <button type="button" id="pv-dtab-lexicon" class="pv-seg-btn" role="tab" aria-selected="false" aria-controls="pv-dpanel-lexicon">Словник-покажчик СДМ-2026</button>
+          <button type="button" id="pv-dtab-sources" class="pv-seg-btn" role="tab" aria-selected="false" aria-controls="pv-dpanel-sources">Офіційні першоджерела (ДСТУ 8302:2015) та 7-Law FSM квитанція</button>
+        </div>
+      </div>
+
+      <div id="pv-dpanel-sections" class="pv-drawer-panel" role="tabpanel" aria-labelledby="pv-dtab-sections">
+        <div class="pv-search-row">
+          <label class="sr-only" for="pv-sec-q">Пошук за параграфами СДМ-2026</label>
+          <input
+            type="search"
+            id="pv-sec-q"
+            name="pv-sec-q"
+            class="pv-search-input"
+            maxlength="160"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="Пошук за номером § або темою (напр., 35, апостроф, пів, тире)...">
+          <span id="pv-sec-count" class="pv-stats">Знайдено: 0</span>
+        </div>
+        <div id="pv-sec-list" class="pv-ref-list"></div>
+      </div>
+
+      <div id="pv-dpanel-lexicon" class="pv-drawer-panel" role="tabpanel" aria-labelledby="pv-dtab-lexicon" hidden>
+        <div class="pv-search-row">
+          <label class="sr-only" for="pv-lex-q">Пошук у Словнику-покажчику СДМ-2026</label>
+          <input
+            type="search"
+            id="pv-lex-q"
+            name="pv-lex-q"
+            class="pv-search-input"
+            maxlength="160"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="Пошук слова в Покажчику (напр., Київ, проєкт, контрадмірал, пів Києва)...">
+          <span id="pv-lex-count" class="pv-stats">Уведіть слово або виберіть приклад</span>
+        </div>
+        <div id="pv-lex-list" class="pv-lex-grid"></div>
+      </div>
+
+      <div id="pv-dpanel-sources" class="pv-drawer-panel" role="tabpanel" aria-labelledby="pv-dtab-sources" hidden>
+        <div class="pv-sources-grid">
+          <article class="pv-info-box">
+            <h3>Верифіковані офіційні першоджерела</h3>
+            <ul class="pv-links-list">
+              <li><a href="https://mova.gov.ua/storage/app/sites/19/2026/rishennja-komisiji/01-03/sdm-ukrayinskii-pravopis-vidannia.pdf" target="_blank" rel="noopener noreferrer">Оригінал Стандарту 2026 (PDF, 426 с.) ↗</a></li>
+              <li><a href="https://mova.gov.ua/diyalnist-i-proyekti/termini/pravopys-ukrainskoi-movy" target="_blank" rel="noopener noreferrer">Сторінка стандарту на mova.gov.ua ↗</a></li>
+              <li><a href="https://mova.gov.ua/storage/app/sites/19/2026/rishennja-komisiji/01-03/47-projekt-risennia-nksdm-shhodo-pravopisu-2.pdf" target="_blank" rel="noopener noreferrer">Рішення НКСДМ № 47 від 01.03.2026 (PDF) ↗</a></li>
+              <li><a href="https://mova.gov.ua/rozyasnennya/rishennia-2026/berezen-2026/rishennia-47-vid-1-bereznia" target="_blank" rel="noopener noreferrer">Картка рішення у реєстрі НКСДМ ↗</a></li>
+              <li><a href="https://mova.gov.ua/news/ukrainskyi-pravopys-iak-standart-derzhavnoi-movy-nabrav-chynnosti" target="_blank" rel="noopener noreferrer">Повідомлення про набрання чинності 28.03.2026 ↗</a></li>
+              <li><a href="https://zakon.rada.gov.ua/laws/show/398-2026-%D0%BF" target="_blank" rel="noopener noreferrer">Постанова КМУ № 398 від 27.03.2026 ↗</a></li>
+              <li><a href="https://zakon.rada.gov.ua/laws/show/4764-20" target="_blank" rel="noopener noreferrer">Постанова ВРУ № 4764-IX від 15.01.2026 ↗</a></li>
+            </ul>
+          </article>
+
+          <article class="pv-info-box">
+            <h3>Наукові інституції — розробники Стандарту</h3>
+            <p><strong>Орган затвердження:</strong> Національна комісія зі стандартів державної мови (НКСДМ).</p>
+            <p><strong>Академічні інституції:</strong> Інститут мовознавства ім. О. О. Потебні НАН України, Інститут української мови НАН України, Український мовно-інформаційний фонд НАН України.</p>
+            <p><strong>Університети й експертиза:</strong> КНУ ім. Тараса Шевченка, ОНУ ім. І. І. Мечникова, ДНУ ім. Олеся Гончара, ЛНУ ім. Івана Франка, ХНУ ім. В. Н. Каразіна та ін. (експертні висновки НАН України, галузевих національних академій наук, УІНП та 21 ЗВО).</p>
+            <p><strong>Програмна реалізація:</strong> відкритий пакет <a href="https://github.com/skupriienko/pravopys" target="_blank" rel="noopener noreferrer">skupriienko/pravopys</a> (v1.1.0, ліцензія Apache-2.0, автор Сергій Купрієнко).</p>
+          </article>
+
+          <article class="pv-info-box pv-fsm-box">
+            <div class="pv-fsm-head">
+              <h3>Бібліографічні описи за ДСТУ 8302:2015</h3>
+              <button type="button" id="pv-copy-bib" class="pv-btn-secondary">📋 Скопіювати бібліографію (ДСТУ 8302:2015)</button>
+            </div>
+            <ol class="pv-bib-list">
+              <li>Український правопис : стандарт державної мови / Нац. комісія зі стандартів держ. мови. Київ, 2026. 426 с. URL: https://mova.gov.ua/storage/app/sites/19/2026/rishennja-komisiji/01-03/sdm-ukrayinskii-pravopis-vidannia.pdf (дата звернення: <span class="pv-access-date">31.12.2026</span>).</li>
+              <li>Про схвалення Українського правопису як стандарту державної мови : рішення Нац. комісії зі стандартів держ. мови від 01.03.2026 № 47. URL: https://mova.gov.ua/rozyasnennya/rishennia-2026/berezen-2026/rishennia-47-vid-1-bereznia (дата звернення: <span class="pv-access-date">31.12.2026</span>).</li>
+              <li>Про визнання такою, що втратила чинність, постанови Кабінету Міністрів України від 22 травня 2019 р. № 437 : постанова Кабінету Міністрів України від 27.03.2026 № 398. URL: https://zakon.rada.gov.ua/laws/show/398-2026-%D0%BF (дата звернення: <span class="pv-access-date">31.12.2026</span>).</li>
+              <li>Український правопис / НАН України, Ін-т мовознавства ім. О. О. Потебні, Ін-т укр. мови, МОН України. Київ : Наукова думка, 2019. 392 с. ISBN 978-966-00-1728-3.</li>
+            </ol>
+          </article>
+
+          <article class="pv-info-box pv-fsm-box">
+            <div class="pv-fsm-head">
+              <h3>7-Law FSM квитанція верифікації</h3>
+              <span id="pv-fsm-status" class="pv-badge pv-badge-info">Очікує тексту</span>
+            </div>
+            <ul id="pv-fsm-laws" class="pv-fsm-laws"></ul>
+            <div class="pv-receipt-row">
+              <span id="pv-fsm-receipt">SHA-256: —</span>
+              <button type="button" id="pv-copy-receipt" class="pv-btn-mini">Копіювати SHA-256</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pv-footer">
+    <div class="pv-footer-inner pv-wrap">
+      <span>Відкритий пакет <strong>skupriienko/pravopys</strong> (v1.1.0, Apache-2.0) · Повна ізоляція мережі (CSP) · Локально в браузері</span>
+      <div class="pv-footer-links">
+        <a href="../">skupriienko.github.io</a>
+        <a href="https://github.com/skupriienko/pravopys" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://github.com/skupriienko/pravopys/issues/new/choose" target="_blank" rel="noopener noreferrer">GitHub Issues ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="pv-fp-dialog" class="pv-dialog" aria-labelledby="pv-fp-title">
+    <div class="pv-dialog-body">
+      <div class="pv-dialog-head">
+        <h2 id="pv-fp-title" class="pv-dialog-title">⚑ Хибне спрацювання?</h2>
+        <button type="button" id="pv-fp-close" class="pv-btn-mini" aria-label="Закрити вікно">✕</button>
+      </div>
+      <p class="pv-privacy-note">До картки входить лише код правила, §, один позначений фрагмент, активний профіль і версія рушія (v1.1.0). Повний текст рукопису ніколи не копіюється й не передається в URL.</p>
+      <pre id="pv-fp-preview" class="pv-code-block"></pre>
+      <div class="pv-dialog-actions">
+        <button type="button" id="pv-fp-copy" class="pv-btn-primary">📋 Скопіювати картку (Facebook / X / Telegram / Signal / пошта)</button>
+        <a id="pv-fp-issue-link" class="pv-btn-secondary" href="https://github.com/skupriienko/pravopys/issues/new/choose" target="_blank" rel="noopener noreferrer">Відкрити GitHub Issue ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="pv-toast-region" class="pv-toast-region" role="status" aria-live="polite"></div>
+
+  <script src="../assets/js/pravopys.min.js?v=29db08e08e" integrity="sha384-ibv48qnXJ+aHuzeyBrC9lPU69P+UoRT9TBw7bbfxd3TEmqzi2+CQmL7u/O1OvgTx" crossorigin="anonymous" defer></script>
+</body>
+</html>

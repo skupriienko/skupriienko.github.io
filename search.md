@@ -11,7 +11,7 @@
 | `git-cortex` | `agent-protocols` | `core-protocols` | MIT | Yes | Yes | https://github.com/skupriienko/git-cortex |
 | `eloquence-engine` | `rhetoric-nlp` | `core-protocols` | MIT | Yes | Yes | https://github.com/skupriienko/eloquence-engine |
 | `rationale-engine` | `epistemic-logic` | `core-protocols` | MIT | Yes | Yes | https://github.com/skupriienko/rationale-engine |
-| `pravopys` | `rhetoric-nlp` | `core-protocols` | MIT | Yes | Yes | https://github.com/skupriienko/pravopys |
+| `pravopys` | `rhetoric-nlp` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/pravopys |
 | `roster-engine` | `agent-protocols` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/roster-engine |
 | `siglum` | `epistemic-logic` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/siglum |
 | `rostra` | `epistemic-logic` | `core-protocols` | Apache-2.0 | Yes | Yes | https://github.com/skupriienko/rostra |

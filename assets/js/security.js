@@ -30,12 +30,38 @@ export function sanitizeUrl(rawUrl) {
     return "#";
   }
   const trimmed = rawUrl.trim();
-  if (trimmed.startsWith("#") || trimmed.startsWith("/")) {
+  if (
+    !trimmed ||
+    /[\u0000-\u001f\u007f]/.test(trimmed) ||
+    trimmed.startsWith("//") ||
+    trimmed.startsWith("/\\") ||
+    trimmed.startsWith("\\")
+  ) {
+    return "#";
+  }
+  if (
+    trimmed.startsWith("#") ||
+    (trimmed.startsWith("/") && !trimmed.startsWith("//") && !trimmed.startsWith("/\\"))
+  ) {
     return trimmed;
   }
+  if (!/^[a-zA-Z][a-zA-Z0-9+.-]*:/.test(trimmed)) {
+    if (trimmed.includes("\\")) {
+      return "#";
+    }
+    try {
+      const rel = new URL(trimmed, window.location.origin);
+      if (rel.origin === window.location.origin) {
+        return trimmed;
+      }
+    } catch {
+      return "#";
+    }
+    return "#";
+  }
   try {
-    const parsed = new URL(trimmed, window.location.origin);
-    if (parsed.protocol === "https:" || parsed.protocol === "http:") {
+    const parsed = new URL(trimmed);
+    if (parsed.protocol === "https:") {
       return parsed.toString();
     }
   } catch {

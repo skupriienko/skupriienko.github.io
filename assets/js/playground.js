@@ -1651,7 +1651,7 @@ function initRationaleLab() {
     const stripped = raw.replace(/```[\s\S]*?```/g, "").replace(/`[^`]*`/g, "");
     const found = [];
     for (const lp of layerPatterns) {
-      const m = lp.re.exec(stripped);
+      const m = stripped.match(lp.re);
       if (m) found.push({ name: lp.name, idx: m.index });
     }
     let ordered = true;

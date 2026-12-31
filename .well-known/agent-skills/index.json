@@ -39,9 +39,9 @@
     {
       "name": "ukrainian-pravopys",
       "type": "skill-md",
-      "description": "Use pravopys v1.0.0 (Python + Pure Safe Rust #![forbid(unsafe_code)], 0 deps) for Ruff-style Ukrainian Orthography 2026 (§§ 1-168 + 8,942 Покажчик) linting, idempotent formatting, Stdio LSP, and 12-tool MCP.",
+      "description": "Use pravopys v1.1.0 (Apache-2.0, Python + Pure Safe Rust #![forbid(unsafe_code)], 0 deps, offline browser app https://skupriienko.github.io/pravopys/) for Ruff-style Ukrainian Orthography 2026 (§§ 1–168 + Покажчик) linting, idempotent formatting, Stdio LSP, and 12-tool MCP.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/ukrainian-pravopys/SKILL.md",
-      "digest": "sha256:8e1a8ecac8cf9309823c4a0cc9f75dbce899f6767fcc4ed8db097ff6e276f072"
+      "digest": "sha256:4f39a23440807525fc8097300c848b2c9f9e5f9e1eff8e0fee357f1be1259f75"
     },
     {
       "name": "roster-governance",

@@ -394,6 +394,47 @@ export function registerWebMcpTools() {
         };
       },
     },
+    {
+      name: "check_ukrainian_pravopys",
+      description:
+        "Inspect Ukrainian text against Ukrainian Orthography 2026 (SDM-2026, §§ 1–168) or open the offline browser linter at https://skupriienko.github.io/pravopys/.",
+      inputSchema: {
+        type: "object",
+        properties: {
+          text: { type: "string", description: "Ukrainian prose snippet to inspect" },
+          profile: {
+            type: "string",
+            enum: ["general", "academic", "strict-2026", "encyclopedic"],
+            description: "Orthography profile",
+          },
+        },
+        required: ["text"],
+      },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
+      execute: (input) => {
+        const text = String(input?.text || "").slice(0, 100000);
+        const profile = String(input?.profile || "general");
+        if (typeof window !== "undefined" && window.Pravopys2026 && typeof window.Pravopys2026.evaluate === "function") {
+          const diags = window.Pravopys2026.evaluate(text, { profile });
+          return {
+            engine: "pravopys",
+            version: window.Pravopys2026.version || "1.1.0",
+            profile,
+            count: diags.length,
+            diagnostics: diags.slice(0, 50),
+            app_url: "https://skupriienko.github.io/pravopys/",
+          };
+        }
+        return {
+          engine: "pravopys",
+          version: "1.1.0",
+          profile,
+          chars: text.length,
+          app_url: "https://skupriienko.github.io/pravopys/",
+          standard: "SDM-2026 (§§ 1–168)",
+        };
+      },
+    },
   ];
 
   for (const tool of tools) {

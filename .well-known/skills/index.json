@@ -6,14 +6,14 @@
       "type": "skill-md",
       "description": "Use pause-effect, QLOOM/2.0, and QUIPU/2.0 zero-dependency Python/Rust protocols for sparse extraction, 8k compaction, Bernstein waves, and SHA-256 provenance.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/zero-dep-ai-protocols/SKILL.md",
-      "digest": "sha256:b460681fa1496983a1eaf7a01ca1a2017b2dccc79f24c027681a58de642fcc8f"
+      "digest": "sha256:3f74067ae127aea66796fdaa22e770a2f11d8f18cab2cb2921a5f9a934733f56"
     },
     {
       "name": "mcp-security-hardening",
       "type": "skill-md",
       "description": "Harden Model Context Protocol servers against OWASP MCP03:2025 tool poisoning, schema rug-pulls, and runaway token loops using mcp-spendguard.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/mcp-security-hardening/SKILL.md",
-      "digest": "sha256:aa7bc2fe6b09a24659e22c15d9d2c1be2f4fbbc006bec8cdd4fd4ca5dff927c1"
+      "digest": "sha256:6e3833b18482b001eb4b57a74e3c75eb03d04821ba27d298a9fc462bb5918f36"
     },
     {
       "name": "skupriienko-portfolio-lookup",
@@ -39,9 +39,9 @@
     {
       "name": "ukrainian-pravopys",
       "type": "skill-md",
-      "description": "Use pravopys v1.0.0 (Python + Pure Safe Rust #![forbid(unsafe_code)], 0 deps) for Ruff-style Ukrainian Orthography 2026 (§§ 1-168 + 8,942 Покажчик) linting, idempotent formatting, Stdio LSP, and 12-tool MCP.",
+      "description": "Use pravopys v1.1.0 (Apache-2.0, Python + Pure Safe Rust #![forbid(unsafe_code)], 0 deps, offline browser app https://skupriienko.github.io/pravopys/) for Ruff-style Ukrainian Orthography 2026 (§§ 1–168 + Покажчик) linting, idempotent formatting, Stdio LSP, and 12-tool MCP.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/ukrainian-pravopys/SKILL.md",
-      "digest": "sha256:bd96e8464237182838ad6e3b4c948c7bcc3d2def8e9388e1eeb31c5b5ec5bbba"
+      "digest": "sha256:4f39a23440807525fc8097300c848b2c9f9e5f9e1eff8e0fee357f1be1259f75"
     },
     {
       "name": "roster-governance",

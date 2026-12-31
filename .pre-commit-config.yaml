@@ -19,7 +19,9 @@ exclude: |
       .*/versioneer\.py|
       .*/_version\.py|
       assets/js/app\.min\.js|
+      assets/js/pravopys\.min\.js|
       assets/css/styles\.min\.css|
+      assets/css/pravopys\.min\.css|
       .*/.*\.svg
   )$
 

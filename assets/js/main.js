@@ -99,6 +99,18 @@ function buildRepoCard(repo) {
     actions.push(mcpBtn);
   }
 
+  if (repo.liveUrl) {
+    actions.push(
+      el("a", {
+        className: "btn-mini btn-accent-outline",
+        href: repo.liveUrl,
+        textContent: isUk
+          ? repo.liveLabelUk || "Онлайн Правопис-2026 ↗"
+          : repo.liveLabel || "Live App ↗",
+      }),
+    );
+  }
+
   if (openRepoInLab(repo.name, true)) {
     const labBtn = el("button", {
       type: "button",

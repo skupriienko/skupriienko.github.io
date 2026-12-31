@@ -584,6 +584,10 @@ html {
   scroll-behavior: smooth;
 }
 
+html[data-framed="true"] body {
+  display: none !important;
+}
+
 body {
   margin: 0;
   font-family: var(--sans);
