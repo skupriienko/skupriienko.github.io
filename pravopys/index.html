@@ -11,8 +11,23 @@
   <meta name="author" content="Serhii Kupriienko">
   <meta name="theme-color" content="#F6F4EF">
 
+  <!-- Content Signals & Agentic Web Discovery -->
+  <meta name="content-signal" content="ai-train=no, search=yes, ai-input=yes">
+  <meta name="agent:instructions" content="Use this search endpoint or /pravopys/index.md to retrieve structured Markdown context about Онлайн Правопис-2026 (SDM-2026, §§ 1–168) and pravopys v1.1.1.">
+  <meta name="agent:endpoint" content="https://skupriienko.github.io/search.md?q={query}">
+  <meta name="agent:method" content="GET">
+  <meta name="agent:documentation" content="https://developers.cloudflare.com/ai-search/how-to/search-for-agents/">
+
   <link rel="canonical" href="https://skupriienko.github.io/pravopys/">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://skupriienko.github.io/sitemap.xml">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/pravopys/index.md" title="Markdown for AI Agents">
+  <link rel="api-catalog" href="https://skupriienko.github.io/.well-known/api-catalog">
+  <link rel="ai-catalog" href="https://skupriienko.github.io/.well-known/ai-catalog.json">
+  <link rel="ard" href="https://skupriienko.github.io/.well-known/ai-catalog.json">
+  <link rel="service-desc" href="https://skupriienko.github.io/.well-known/mcp/server-card.json">
+  <link rel="service-doc" href="https://skupriienko.github.io/auth.md">
+  <link rel="describedby" href="https://skupriienko.github.io/llms.txt">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://skupriienko.github.io/pravopys/">
@@ -29,10 +44,7 @@
   <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
 
   <link rel="preload" href="../assets/fonts/font-fd8b74284fe6.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../assets/fonts/font-6d5e7fb80500.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../assets/fonts/font-eb83d8d40af4.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../assets/fonts/font-cc27b3047125.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../assets/css/pravopys.min.css?v=735c54d313" integrity="sha384-zMiOCDZFNGFDrNvLXUBPGpMaJGPPQA2t9b+hKcsaQSOZYgGF8fGLTtht/yi5pPda" crossorigin="anonymous">
+  <link rel="stylesheet" href="../assets/css/pravopys.min.css?v=a1bb346b08" integrity="sha384-+h1v9TKb/82HggKFqLOn/mTtbwQPYYaMP3QBRA+E1XHGAhcOmupukS6uNERUnVz5" crossorigin="anonymous">
 
   <script type="application/ld+json">
   {
@@ -46,7 +58,7 @@
     "applicationCategory": "UtilitiesApplication",
     "operatingSystem": "Any",
     "browserRequirements": "Modern ES6+ browser, works offline",
-    "softwareVersion": "1.1.0",
+    "softwareVersion": "1.1.1",
     "isAccessibleForFree": true,
     "license": "https://www.apache.org/licenses/LICENSE-2.0",
     "codeRepository": "https://github.com/skupriienko/pravopys",
@@ -81,7 +93,7 @@
       </div>
 
       <div class="pv-header-actions">
-        <button type="button" id="pv-theme-toggle" class="pv-icon-btn" aria-label="Увімкнути темну тему">
+        <button type="button" id="pv-theme-toggle" class="pv-icon-btn" aria-label="Тема: увімкнути темний режим">
           <span id="pv-theme-icon" aria-hidden="true">☾</span>
           <span>Тема</span>
         </button>
@@ -286,7 +298,7 @@
             <p><strong>Орган затвердження:</strong> Національна комісія зі стандартів державної мови (НКСДМ).</p>
             <p><strong>Академічні інституції:</strong> Інститут мовознавства ім. О. О. Потебні НАН України, Інститут української мови НАН України, Український мовно-інформаційний фонд НАН України.</p>
             <p><strong>Університети й експертиза:</strong> КНУ ім. Тараса Шевченка, ОНУ ім. І. І. Мечникова, ДНУ ім. Олеся Гончара, ЛНУ ім. Івана Франка, ХНУ ім. В. Н. Каразіна та ін. (експертні висновки НАН України, галузевих національних академій наук, УІНП та 21 ЗВО).</p>
-            <p><strong>Програмна реалізація:</strong> відкритий пакет <a href="https://github.com/skupriienko/pravopys" target="_blank" rel="noopener noreferrer">skupriienko/pravopys</a> (v1.1.0, ліцензія Apache-2.0, автор Сергій Купрієнко).</p>
+            <p><strong>Програмна реалізація:</strong> відкритий пакет <a href="https://github.com/skupriienko/pravopys" target="_blank" rel="noopener noreferrer">skupriienko/pravopys</a> (v1.1.1, ліцензія Apache-2.0, автор Сергій Купрієнко).</p>
           </article>
 
           <article class="pv-info-box pv-fsm-box">
@@ -320,7 +332,7 @@
 
   <footer class="pv-footer">
     <div class="pv-footer-inner pv-wrap">
-      <span>Відкритий пакет <strong>skupriienko/pravopys</strong> (v1.1.0, Apache-2.0) · Повна ізоляція мережі (CSP) · Локально в браузері</span>
+      <span>Відкритий пакет <strong>skupriienko/pravopys</strong> (v1.1.1, Apache-2.0) · Повна ізоляція мережі (CSP) · Локально в браузері</span>
       <div class="pv-footer-links">
         <a href="../">skupriienko.github.io</a>
         <a href="https://github.com/skupriienko/pravopys" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
@@ -335,7 +347,7 @@
         <h2 id="pv-fp-title" class="pv-dialog-title">⚑ Хибне спрацювання?</h2>
         <button type="button" id="pv-fp-close" class="pv-btn-mini" aria-label="Закрити вікно">✕</button>
       </div>
-      <p class="pv-privacy-note">До картки входить лише код правила, §, один позначений фрагмент, активний профіль і версія рушія (v1.1.0). Повний текст рукопису ніколи не копіюється й не передається в URL.</p>
+      <p class="pv-privacy-note">До картки входить лише код правила, §, один позначений фрагмент, активний профіль і версія рушія (v1.1.1). Повний текст рукопису ніколи не копіюється й не передається в URL.</p>
       <pre id="pv-fp-preview" class="pv-code-block"></pre>
       <div class="pv-dialog-actions">
         <button type="button" id="pv-fp-copy" class="pv-btn-primary">📋 Скопіювати картку (Facebook / X / Telegram / Signal / пошта)</button>
@@ -346,6 +358,6 @@
 
   <div id="pv-toast-region" class="pv-toast-region" role="status" aria-live="polite"></div>
 
-  <script src="../assets/js/pravopys.min.js?v=4d97609496" integrity="sha384-fbyRWkwam/0OGsUvaAL7pXuS4GIkqjxYRSOYJuvdL/JfRKYpSLAt07tw+7ZTVVqk" crossorigin="anonymous" defer></script>
+  <script src="../assets/js/pravopys.min.js?v=096432c403" integrity="sha384-RqveMUn+FUb/L3nkdNXRwwph46IgznteiH+FPsTqxpplpRa2WteShDuI4bXXdg56" crossorigin="anonymous" defer></script>
 </body>
 </html>

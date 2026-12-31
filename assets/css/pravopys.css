@@ -252,7 +252,7 @@
   --code-bg: #F3EFE6;
   --ink: #141413;
   --ink-2: #4E4C47;
-  --ink-3: #646159;
+  --ink-3: #57544D;
   --line: #E1DDD3;
   --line-2: #CFC9BC;
 
@@ -502,6 +502,10 @@ body {
 
 .pv-seg-btn {
   appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
   border: 0;
   background: transparent;
   color: var(--ink-2);
@@ -536,6 +540,7 @@ body {
 .pv-back-link {
   display: inline-flex;
   align-items: center;
+  min-height: 32px;
   gap: 4px;
   padding: 5px 9px;
   border-radius: 999px;
@@ -620,6 +625,7 @@ body {
 .pv-tool-btn {
   display: inline-flex;
   align-items: center;
+  min-height: 32px;
   gap: 5px;
   padding: 5px 10px;
   border-radius: var(--radius-sm);
@@ -983,6 +989,7 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  min-height: 32px;
   gap: 5px;
   border-radius: 999px;
   font-family: var(--sans);
@@ -1141,6 +1148,7 @@ body {
 
 .pv-chip {
   appearance: none;
+  min-height: 32px;
   border: 1px solid var(--line-2);
   background: var(--surface);
   color: var(--ink-2);
@@ -1190,6 +1198,7 @@ body {
 }
 
 .pv-select {
+  min-height: 32px;
   background: var(--surface);
   color: var(--ink);
   border: 1px solid var(--line-2);
@@ -1729,7 +1738,8 @@ body {
   .pv-btn-primary,
   .pv-btn-secondary,
   .pv-btn-mini,
-  .pv-chip {
+  .pv-chip,
+  .pv-select {
     min-height: 40px;
   }
 }

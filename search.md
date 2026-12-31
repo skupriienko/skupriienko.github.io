@@ -1,6 +1,16 @@
-# Agent Search Index — Serhii Kupriienko (@skupriienko, 153 Repositories)
+---
+agent:
+  endpoint: "https://skupriienko.github.io/search.md?q={query}"
+  method: "GET"
+  instructions: "Use this search endpoint or /index.md and /pravopys/index.md to retrieve structured Markdown context about Онлайн Правопис-2026 (SDM-2026, §§ 1–168) and Serhii Kupriienko's Python/Rust/MCP repositories."
+  documentation: "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+---
 
-> Flagship versions: `pause-effect v2.0.5`, `mcp-spendguard v1.0.3`, `qloom v2.0.5`, `quipu v2.1.3`, `git-cortex v1.0.1`, `pulse-spine v1.0.1` (pure-Python zero-daemon SQLite WAL + DLQ + asyncio SSE/WebSocket event broker with W3C TraceContext), `eloquence-engine v2.5.2`, `rationale-engine v2.0.5`, `roster-engine v1.1.3`, `rostra v1.2.2`, `taxis v1.0.4`, `siglum v0.1.3`, `semver-gate v1.0.4`, `verbwire v0.1.0`, `symlease v0.1.0`, `grayck v0.1.0`, `trifecta-guard v0.1.0`, `idemp-wcet v0.1.0`, `exact-lens v0.1.0`, `witness-parity v0.1.0`, `hermetic-atom v0.1.0`.
+# Search results
+
+> **Agent Search Index — Serhii Kupriienko (@skupriienko, 153 Repositories)**
+> **Featured Standalone Browser App:** [Онлайн Правопис-2026](https://skupriienko.github.io/pravopys/) ([Markdown twin](https://skupriienko.github.io/pravopys/index.md)) — powered by `pravopys v1.1.1` (Apache-2.0, SDM-2026 §§ 1–168 + Покажчик, zero-egress `connect-src 'none'`, zero local-FS coupling, 7-Law FSM).
+> Flagship versions: `pravopys v1.1.1`, `pause-effect v2.0.5`, `mcp-spendguard v1.0.3`, `qloom v2.0.5`, `quipu v2.1.3`, `git-cortex v1.0.1`, `pulse-spine v1.0.1` (pure-Python zero-daemon SQLite WAL + DLQ + asyncio SSE/WebSocket event broker with W3C TraceContext), `eloquence-engine v2.5.2`, `rationale-engine v2.0.5`, `roster-engine v1.1.3`, `rostra v1.2.2`, `taxis v1.0.4`, `siglum v0.1.3`, `semver-gate v1.0.4`, `verbwire v0.1.0`, `symlease v0.1.0`, `grayck v0.1.0`, `trifecta-guard v0.1.0`, `idemp-wcet v0.1.0`, `exact-lens v0.1.0`, `witness-parity v0.1.0`, `hermetic-atom v0.1.0`.
 
 | Repository | Cluster | Track | License | Rust | MCP | URL |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |

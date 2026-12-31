@@ -10,6 +10,7 @@
   var MAX_EDITOR_CHARS = 100000;
   var MAX_UNDO_DEPTH = 50;
   var MAX_VISIBLE_CARDS = 200;
+  var INITIAL_SECTIONS_CAP = 24;
   var ISSUES_CHOOSE_URL = "https://github.com/skupriienko/pravopys/issues/new/choose";
 
   var PROFILE_DEFAULT_VARIANT = {
@@ -192,7 +193,7 @@
     if (btn) {
       btn.setAttribute(
         "aria-label",
-        resolved === "light" ? "Увімкнути темну тему" : "Увімкнути світлу тему"
+        resolved === "light" ? "Тема: увімкнути темний режим" : "Тема: увімкнути світлий режим"
       );
       var icon = document.getElementById("pv-theme-icon");
       if (icon) {
@@ -234,7 +235,7 @@
       "Фрагмент: «" + snippet + "»",
       "Пропозиція: " + (diag.replacement ? "«" + String(diag.replacement).slice(0, 64) + "»" : "немає"),
       "Профіль: " + String(meta.profile || "general") + " | Варіантність: " + String(meta.variantPolicy || "preserve"),
-      "Версія рушія: v" + String(meta.version || "1.1.0") + " (skupriienko/pravopys)",
+      "Версія рушія: v" + String(meta.version || "1.1.1") + " (skupriienko/pravopys)",
     ];
     return {
       clipboardText: lines.join("\n"),
@@ -263,6 +264,7 @@
       lastFsm: null,
       selectedDiagId: null,
       visibleCardLimit: MAX_VISIBLE_CARDS,
+      showAllSections: false,
       ignoredCodes: new Set(),
       ignoredSpanKeys: new Set(),
       undoStack: [],
@@ -353,7 +355,7 @@
         profile: state.profile,
         variantPolicy: state.variantPolicy,
         surface: "standalone",
-        version: api && api.version ? api.version : "1.1.0",
+        version: api && api.version ? api.version : "1.1.1",
       };
       var card =
         api && typeof api.buildFeedbackCard === "function"
@@ -1139,7 +1141,7 @@
       }
     }
 
-    function renderSections(query) {
+    function renderSections(query, showAll) {
       if (!secListEl) {
         return;
       }
@@ -1149,18 +1151,26 @@
         );
         return;
       }
-      var items = api.searchSections(query || "") || [];
-      if (secCountEl) {
-        secCountEl.textContent = "Знайдено: " + String(items.length);
-      }
+      var trimmed = String(query || "").trim();
+      var items = api.searchSections(trimmed) || [];
       if (items.length === 0) {
+        if (secCountEl) {
+          secCountEl.textContent = "Знайдено: 0";
+        }
         secListEl.replaceChildren(
           el("p", { className: "pv-diag-empty", textContent: "За цим запитом параграфів не знайдено." })
         );
         return;
       }
+      var expandAll = Boolean(showAll) || state.showAllSections || trimmed.length > 0;
+      var limit = expandAll ? items.length : Math.min(items.length, INITIAL_SECTIONS_CAP);
+      if (secCountEl) {
+        secCountEl.textContent =
+          !expandAll && items.length > limit
+            ? "Усього: " + String(items.length) + " (показано " + String(limit) + ")"
+            : "Знайдено: " + String(items.length);
+      }
       var frag = document.createDocumentFragment();
-      var limit = Math.min(items.length, 180);
       for (var i = 0; i < limit; i++) {
         var s = items[i];
         var secStr = s.section !== undefined && s.section !== null ? String(s.section) : "";
@@ -1181,10 +1191,23 @@
                   (Number(s.notes_count || 0) > 0 ? " · приміток: " + String(s.notes_count) : ""),
               }),
             ]),
-            el("h4", { className: "pv-ref-title", textContent: String(s.title || "") }),
+            el("h3", { className: "pv-ref-title", textContent: String(s.title || "") }),
             el("p", { className: "pv-ref-summary", textContent: String(s.summary || "") }),
           ])
         );
+      }
+      if (!expandAll && items.length > limit) {
+        var showAllBtn = el("button", {
+          type: "button",
+          id: "pv-sec-show-all",
+          className: "pv-btn-secondary",
+          textContent: "Показати всі " + String(items.length) + " записів довідника",
+        });
+        showAllBtn.addEventListener("click", function () {
+          state.showAllSections = true;
+          renderSections(secInput ? secInput.value : "", true);
+        });
+        frag.appendChild(showAllBtn);
       }
       secListEl.replaceChildren(frag);
     }
@@ -1552,7 +1575,7 @@
                 profile: prof,
                 checkEncyclopedic: prof === "encyclopedic",
               });
-              return { engine: "pravopys", version: api.version || "1.1.0", count: res.length, diagnostics: res.slice(0, 50) };
+              return { engine: "pravopys", version: api.version || "1.1.1", count: res.length, diagnostics: res.slice(0, 50) };
             },
           })
         ).catch(function () {});
@@ -1563,9 +1586,17 @@
 
     // Initial render
     updateHistoryButtons();
-    renderSections("");
-    renderLexicon("");
     evaluateNow();
+
+    var deferBelowFold = function () {
+      renderSections("");
+      renderLexicon("");
+    };
+    if (typeof window.requestIdleCallback === "function") {
+      window.requestIdleCallback(deferBelowFold, { timeout: 600 });
+    } else {
+      window.setTimeout(deferBelowFold, 1);
+    }
   }
 
   if (document.readyState === "loading") {

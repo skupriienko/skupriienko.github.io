@@ -50,6 +50,18 @@
         "search skupriienko repositories and tech stack",
         "find Python and Rust open-source packages"
       ]
+    },
+    {
+      "identifier": "urn:air:skupriienko.github.io:app:pravopys",
+      "displayName": "Онлайн Правопис-2026 (SDM-2026 Zero-Egress Validator)",
+      "type": "text/html",
+      "url": "https://skupriienko.github.io/pravopys/",
+      "service-doc": "https://skupriienko.github.io/pravopys/index.md",
+      "representativeQueries": [
+        "Онлайн Правопис-2026 перевірка українського правопису СДМ-2026",
+        "pravopys v1.1.1 Ukrainian Orthography 2026 linter and formatter",
+        "offline zero-egress browser spellchecker connect-src none"
+      ]
     }
   ]
 }
