@@ -544,9 +544,12 @@ body {
 }
 
 .wrap {
-  max-width: 1120px;
-  margin: 0 auto;
-  padding: 0 20px;
+  max-width: 1200px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
 }
 
 /* Header & Editorial Nav */
@@ -561,8 +564,10 @@ body {
 
 .nav-pill {
   max-width: 1200px;
-  margin: 0 auto;
-  padding: 10px 16px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 10px 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -580,6 +585,36 @@ body {
   font-size: 0.95rem;
   letter-spacing: -0.01em;
   white-space: nowrap;
+}
+
+.brand-mark a {
+  color: var(--ink-2);
+  text-decoration: none;
+}
+
+.brand-mark a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.brand-mark strong {
+  color: var(--ink);
+}
+
+body[data-lab-page] .brand-mark {
+  white-space: normal;
+  flex-wrap: wrap;
+}
+
+body[data-lab-page] .nav-links {
+  flex-wrap: wrap;
+  max-width: 100%;
+  min-width: 0;
+}
+
+body[data-lab-page] .nav-links a {
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
 
 .nav-links {
@@ -716,9 +751,15 @@ body {
 /* Main Page Shell & Editorial Hero */
 .page-shell {
   width: 100%;
-  max-width: 100%;
   overflow-x: clip;
   padding-bottom: 72px;
+}
+
+.page-shell.wrap,
+.page-shell.container {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .hero-section {
@@ -1165,12 +1206,17 @@ body {
 /* Split-Pane Interactive AI Lab (.lab-shell) */
 .lab-shell {
   display: grid;
-  grid-template-columns: 280px minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: var(--shadow);
+}
+
+.lab-shell:has(> .lab-sidebar) {
+  grid-template-columns: 280px minmax(0, 1fr);
 }
 
 .lab-sidebar {
@@ -1234,10 +1280,24 @@ body {
 
 .lab-main {
   min-width: 0;
+  width: 100%;
   background: var(--surface);
 }
 
 .lab-panel {
+  padding: 22px;
+  width: 100%;
+}
+
+section.lab-panel,
+main > form.lab-grid {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+
+main > form.lab-grid {
   padding: 22px;
 }
 
@@ -1249,6 +1309,64 @@ body {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
+  width: 100%;
+}
+
+.preset-row .sort-select,
+.lab-input-row .sort-select {
+  width: auto;
+  min-width: 120px;
+  flex: 0 1 auto;
+}
+
+.preset-row input[type="number"].sort-select {
+  width: 84px;
+  min-width: 72px;
+}
+
+#diamond-select {
+  flex: 1 1 240px;
+}
+
+.output-block table,
+.page-shell table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+  margin-top: 4px;
+}
+
+.output-block th,
+.output-block td,
+.page-shell th,
+.page-shell td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+.output-block th,
+.page-shell th {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--ink-3);
+}
+
+.section-block > .output-block + .output-block {
+  margin-top: 16px;
+}
+
+.output-block > .lab-toolbar {
+  margin-top: 12px;
+}
+
+body[data-lab-page] .section-block {
+  padding-top: 32px;
+}
+
+body[data-lab-page] .section-lead,
+body[data-lab-page] .hero-subtitle {
+  max-width: 92ch;
 }
 
 .lab-col {
@@ -1448,14 +1566,26 @@ pre.mono-stat {
 
 .stage-item {
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
+  gap: 6px;
   padding: 8px 12px;
   border-radius: var(--radius-sm);
   background: var(--surface-2);
   border: 1px solid var(--line);
   font-family: var(--mono);
   font-size: 0.8rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.stage-item strong,
+.output-block strong {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  min-width: 0;
 }
 
 .stage-item.is-blocked {
@@ -1926,7 +2056,7 @@ pre.mono-stat {
 
 /* Responsive Breakpoints */
 @media (max-width: 1180px) {
-  .nav-links {
+  .site-header:has(.mobile-nav) .nav-links {
     display: none;
   }
 
@@ -1952,7 +2082,8 @@ pre.mono-stat {
 }
 
 @media (max-width: 900px) {
-  .lab-shell {
+  .lab-shell,
+  .lab-shell:has(> .lab-sidebar) {
     grid-template-columns: 1fr;
   }
 
@@ -2220,20 +2351,26 @@ pre.mono-stat {
     grid-template-columns: 1fr;
   }
 
-  .wrap {
-    padding: 0 14px;
+  .wrap,
+  .nav-pill {
+    padding-left: 14px;
+    padding-right: 14px;
   }
 }
 
 .container {
-  max-width: 1120px;
-  margin: 0 auto;
-  padding: 0 20px;
+  max-width: 1200px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
 }
 
 @media (max-width: 600px) {
   .container {
-    padding: 0 14px;
+    padding-left: 14px;
+    padding-right: 14px;
   }
 }
 
