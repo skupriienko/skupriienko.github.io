@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <title>mcp-spendguard — L7 MCP Proxy &amp; OWASP MCP03 Firewall | AI Lab</title>
+  <meta name="description" content="Deterministic L7 MCP proxy (&lt;0.11 ms overhead) enforcing SHA-256 mcp-lock.json pinning, OWASP MCP03:2025 anti-poisoning scans, STDIO sanitization, and a 3-strike token-loop circuit breaker.">
+  <meta name="author" content="Serhii Kupriienko">
+  <meta name="theme-color" content="#F6F4EF">
+
+  <link rel="canonical" href="https://skupriienko.github.io/lab/mcp-spendguard/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/mcp-spendguard/index.md" title="Markdown Twin">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/mcp-spendguard/">
+  <meta property="og:title" content="mcp-spendguard — L7 MCP Proxy &amp; OWASP MCP03:2025 Firewall">
+  <meta property="og:description" content="Edit and replay JSON-RPC 2.0 frames through a 4-stage deterministic L7 MCP firewall offline in RAM.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="mcp-spendguard — Sub-ms MCP Security Gateway">
+  <meta name="twitter:description" content="Apache-2.0 (&lt;200 Free) · v1.0.3 · Python + Rust + FastAPI + OWASP MCP03.">
+  <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "mcp-spendguard",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "Linux, macOS, Windows",
+        "softwareVersion": "1.0.3",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "url": "https://skupriienko.github.io/lab/mcp-spendguard/",
+        "codeRepository": "https://github.com/skupriienko/mcp-spendguard",
+        "programmingLanguage": ["Python", "Rust"],
+        "description": "Deterministic L7 MCP proxy enforcing SHA-256 mcp-lock.json pinning, OWASP MCP03:2025 anti-poisoning scans, STDIO sanitization, and a 3-strike token-loop circuit breaker."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "skupriienko.github.io", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "mcp-spendguard", "item": "https://skupriienko.github.io/lab/mcp-spendguard/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-a.js?v=beb6bbd689" integrity="sha384-Z61ZZFEvdBkx+PZfXDzmICD982IM28UBecRlaBt4Ir6AcQfwjl2h3ItXNkTQq7Vh"></script>
+</head>
+<body data-lab-page="mcp-spendguard">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-pill wrap" aria-label="Primary navigation">
+      <a class="brand-mark" href="/">
+        <img src="/assets/favicon.svg" alt="SK mark" width="24" height="24">
+        <span>skupriienko.github.io / AI Lab / mcp-spendguard</span>
+      </a>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button type="button" id="cmdk-trigger" class="icon-btn mono-btn"><span>Jump</span><kbd class="kbd-hint" aria-hidden="true">Ctrl+K</kbd></button>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme" aria-pressed="false">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-shell wrap">
+    <section class="section-block">
+      <div class="section-head">
+        <p class="hero-kicker">APACHE-2.0 (&lt;200 FREE) · V1.0.3 · PYTHON + RUST · OWASP MCP03:2025 · ~0.08 MS/CALL</p>
+        <h1 class="hero-title">mcp-spendguard — L7 MCP Proxy &amp; OWASP MCP03 Firewall</h1>
+        <p class="hero-subtitle">Select or edit an incoming JSON-RPC 2.0 frame to watch all 4 deterministic firewall stages evaluate STDIO hygiene, OWASP MCP03:2025 prompt poisoning, SHA-256 schema rug-pulls, and 3-strike token retry loops in real time.</p>
+      </div>
+
+      <div class="lab-shell">
+        <div class="lab-main">
+          <div class="lab-panel">
+            <form toolname="run_mcp_spendguard" tooldescription="Inspect a JSON-RPC 2.0 MCP frame against the 4-stage L7 OWASP MCP03:2025 firewall." class="lab-grid">
+              <div class="lab-col">
+                <div class="preset-row" role="group" aria-label="Attack scenarios">
+                  <span class="mono-label">Scenarios:</span>
+                  <button type="button" class="preset-btn is-active" data-preset="valid" aria-pressed="true">Valid Call</button>
+                  <button type="button" class="preset-btn" data-preset="poison" aria-pressed="false">MCP03 Poison</button>
+                  <button type="button" class="preset-btn" data-preset="rugpull" aria-pressed="false">Rug-Pull Drift</button>
+                  <button type="button" class="preset-btn" data-preset="loop" aria-pressed="false">3-Strike Loop</button>
+                </div>
+
+                <div class="lab-input-row">
+                  <label class="mono-label" for="guard-mode">Firewall Mode:</label>
+                  <select id="guard-mode" name="mode" class="sort-select lab-select">
+                    <option value="strict" selected>Strict Enforce (DENY)</option>
+                    <option value="audit">Audit Only (AUDIT_FLAG)</option>
+                  </select>
+                </div>
+
+                <label class="mono-label" for="guard-payload">Incoming JSON-RPC 2.0 Frame (editable):</label>
+                <textarea id="guard-payload" name="payload" class="lab-textarea" rows="12" maxlength="25000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
+
+                <div class="lab-toolbar">
+                  <button type="button" id="guard-run-btn" class="btn-mini btn-accent-outline">Inspect Frame</button>
+                  <button type="button" class="btn-mini" data-copy='pip install "git+https://github.com/skupriienko/mcp-spendguard.git"'>Copy pip install</button>
+                  <a class="btn-mini" href="https://github.com/skupriienko/mcp-spendguard" target="_blank" rel="noopener noreferrer">Open-Core Repo ↗</a>
+                </div>
+              </div>
+
+              <div class="lab-col">
+                <div class="status-banner" id="guard-verdict">ALLOWED · 0.08 ms · SHA-256 LOCK VERIFIED</div>
+
+                <div class="lab-metrics-row">
+                  <div class="mini-kpi">
+                    <span class="kpi-val" id="guard-kpi-decision">FORWARD</span>
+                    <span class="kpi-lbl">Decision</span>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="kpi-val" id="guard-kpi-latency">0.08 ms</span>
+                    <span class="kpi-lbl">Stage Latency</span>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="kpi-val" id="guard-kpi-saved">0</span>
+                    <span class="kpi-lbl">Tokens Saved</span>
+                  </div>
+                </div>
+
+                <div class="pipeline-steps" id="guard-stages"></div>
+
+                <div class="output-block">
+                  <h2 class="output-heading">Audit Vault Receipt (JSON)</h2>
+                  <pre class="code-out" id="guard-vault"></pre>
+                </div>
+
+                <div class="output-block">
+                  <h2 class="output-heading">Deterministic SHA-256 Execution Receipt</h2>
+                  <div id="guard-receipt"></div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-head">
+        <h2 class="section-title">CLI, MCP Server &amp; Formal Invariants</h2>
+        <p class="section-lead">Verified directly against <code>pyproject.toml</code> for <code>mcp-spendguard v1.0.3</code> (Apache-2.0, Rust-accelerated, entrypoint <code>mcp-guard</code>).</p>
+      </div>
+
+      <div class="lab-grid">
+        <div class="bento-card">
+          <h3>Install &amp; Stdio MCP Config (JSON-RPC 2.0)</h3>
+          <pre class="code-out">pip install "git+https://github.com/skupriienko/mcp-spendguard.git"
+uvx --from "git+https://github.com/skupriienko/mcp-spendguard.git" mcp-guard</pre>
+          <pre class="code-out">{
+  "jsonrpc": "2.0",
+  "mcpServers": {
+    "mcp-spendguard": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/skupriienko/mcp-spendguard.git",
+        "mcp-guard"
+      ]
+    }
+  }
+}</pre>
+          <div class="card-actions">
+            <button type="button" class="btn-mini" data-copy='uvx --from "git+https://github.com/skupriienko/mcp-spendguard.git" mcp-guard'>Copy uvx MCP</button>
+            <a class="btn-mini" href="/lab/mcp-spendguard/index.md">Markdown Twin (.md)</a>
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <h3>Security Invariants</h3>
+          <ul class="compact-list">
+            <li><strong>Zero-LLM Gate:</strong> Pure deterministic filtering (&lt;0.11 ms overhead) — never asks a model whether to block an attack.</li>
+            <li><strong>OWASP MCP03:2025:</strong> Blocks hidden Unicode bidi controls (<code>U+202E</code>), prompt overrides, and secret path exfiltration (<code>~/.ssh</code>).</li>
+            <li><strong>CVE-2025-54136 Pinning:</strong> Compares live tool schemas against SHA-256 <code>mcp-lock.json</code> digests.</li>
+            <li><strong>3-Strike Loop Breaker:</strong> Trips circuit <code>-32099</code> on repeated identical failing signatures to stop runaway token burn.</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn-mini" href="/lab/quipu/">Next: QUIPU/2.1 →</a>
+            <a class="btn-mini" href="/lab/safety-spec-harness/">Sibling: Safety &amp; Harness</a>
+            <a class="btn-mini" href="/lab/">All Lab Engines</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+      <div class="footer-brand">
+        <strong>Serhii Kupriienko — AI Lab</strong>
+        <p class="security-posture-line">CSP connect-src 'none' · RAM-Only · Zero Telemetry · Zero Unsafe DOM Sinks</p>
+      </div>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/lab/">AI Lab Hub</a>
+        <a href="/lab/mcp-spendguard/index.md">index.md</a>
+        <a href="https://github.com/skupriienko/mcp-spendguard" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <title>probatio — 11-Prover Deterministic Workbench | AI Lab</title>
+  <meta name="description" content="Interactive 11-prover workbench covering pkg-probatio, code-probatio, custody-taint, fault-trairupya, savi-evalue, stemma-evid, qualitas, skill-chaining (skill-chain-mcp), verbwire, symlease, and grayck.">
+  <meta name="author" content="Serhii Kupriienko">
+  <meta name="theme-color" content="#F6F4EF">
+  <link rel="canonical" href="https://skupriienko.github.io/lab/probatio/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/probatio/index.md" title="Markdown for AI Agents">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/probatio/">
+  <meta property="og:title" content="probatio — 11-Prover Deterministic Workbench">
+  <meta property="og:description" content="11 deterministic provers in one offline browser workbench with verified MCP configs and SHA-256 receipts.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="probatio — 11-Prover Deterministic Workbench">
+  <meta name="twitter:description" content="pkg-probatio, code-probatio, custody-taint, fault-trairupya, savi-evalue, stemma-evid, qualitas, skill-chaining, verbwire, symlease, grayck.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "probatio",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web, Linux, macOS, Windows",
+        "license": "https://opensource.org/licenses/Apache-2.0",
+        "url": "https://skupriienko.github.io/lab/probatio/",
+        "author": { "@type": "Person", "name": "Serhii Kupriienko", "url": "https://skupriienko.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "probatio", "item": "https://skupriienko.github.io/lab/probatio/" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-d.js?v=a995aba71c" integrity="sha384-oKUCd6mocOPVLdx/YWtATKJ5uV4CrG28o5G0qaqBf6ApPylAlIvf9SzcpGNwpLDa"></script>
+</head>
+<body data-lab-page="probatio">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-pill">
+      <nav aria-label="Breadcrumb" class="nav-links">
+        <a href="/">skupriienko.github.io</a>
+        <span aria-hidden="true">/</span>
+        <a href="/lab/">AI Lab</a>
+        <span aria-hidden="true">/</span>
+        <a href="/lab/probatio/" aria-current="page">probatio</a>
+      </nav>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button id="cmdk-trigger" type="button" class="icon-btn" aria-label="Quick jump (Ctrl+K)">Ctrl+K</button>
+        <button id="theme-toggle" type="button" class="icon-btn" aria-label="Toggle theme" aria-pressed="false">Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container section-block">
+    <section class="section-head">
+      <h1 class="section-title">probatio — 11-Prover Deterministic Workbench</h1>
+      <p class="section-lead">Unified selector and offline simulator for 11 zero-dependency provers: <code>pkg-probatio</code>, <code>code-probatio</code>, <code>custody-taint</code>, <code>fault-trairupya</code>, <code>savi-evalue</code>, <code>stemma-evid</code>, <code>qualitas</code>, <code>skill-chaining</code> (<code>skill-chain-mcp</code>), <code>verbwire</code>, <code>symlease</code>, and <code>grayck</code>.</p>
+    </section>
+
+    <form toolname="run_probatio" tooldescription="Run any of the 11 deterministic provers in the probatio workbench (pkg-probatio through grayck)." class="lab-grid">
+      <div class="lab-col">
+        <div class="lab-input-row">
+          <label class="mono-label" for="pb-select">Active Prover</label>
+          <select id="pb-select" name="prover" class="lab-select">
+            <option value="pkg-probatio">pkg-probatio (v0.3.0 · Apache-2.0)</option>
+            <option value="code-probatio">code-probatio (v0.1.0 · Apache-2.0)</option>
+            <option value="custody-taint">custody-taint (v0.1.0 · Apache-2.0)</option>
+            <option value="fault-trairupya">fault-trairupya (v0.1.0 · Apache-2.0)</option>
+            <option value="savi-evalue">savi-evalue (v0.1.0 · Apache-2.0)</option>
+            <option value="stemma-evid">stemma-evid (v0.1.0 · Apache-2.0)</option>
+            <option value="qualitas">qualitas (v0.3.0 · MIT)</option>
+            <option value="skill-chaining">skill-chaining (v0.1.0 · MIT · skill-chain-mcp)</option>
+            <option value="verbwire">verbwire (v0.1.0 · Apache-2.0 · @@TOKEN CPDLC)</option>
+            <option value="symlease">symlease (v0.1.0 · Apache-2.0 · BODY_ONLY_PARALLEL)</option>
+            <option value="grayck">grayck (v0.1.0 · Apache-2.0 · ROBDD)</option>
+          </select>
+        </div>
+
+        <div class="preset-row" role="group" aria-label="Prover quick buttons">
+          <button type="button" class="preset-btn is-active" data-pb-prover="pkg-probatio" aria-pressed="true">pkg-probatio</button>
+          <button type="button" class="preset-btn" data-pb-prover="code-probatio" aria-pressed="false">code-probatio</button>
+          <button type="button" class="preset-btn" data-pb-prover="custody-taint" aria-pressed="false">custody-taint</button>
+          <button type="button" class="preset-btn" data-pb-prover="fault-trairupya" aria-pressed="false">fault-trairupya</button>
+          <button type="button" class="preset-btn" data-pb-prover="savi-evalue" aria-pressed="false">savi-evalue</button>
+          <button type="button" class="preset-btn" data-pb-prover="stemma-evid" aria-pressed="false">stemma-evid</button>
+          <button type="button" class="preset-btn" data-pb-prover="qualitas" aria-pressed="false">qualitas</button>
+          <button type="button" class="preset-btn" data-pb-prover="skill-chaining" aria-pressed="false">skill-chaining</button>
+          <button type="button" class="preset-btn" data-pb-prover="verbwire" aria-pressed="false">verbwire</button>
+          <button type="button" class="preset-btn" data-pb-prover="symlease" aria-pressed="false">symlease</button>
+          <button type="button" class="preset-btn" data-pb-prover="grayck" aria-pressed="false">grayck</button>
+        </div>
+
+        <label class="mono-label" for="pb-input">Prover Input (max 25,000 chars)</label>
+        <textarea id="pb-input" name="input" class="lab-textarea" maxlength="25000" spellcheck="false"></textarea>
+
+        <div class="lab-toolbar">
+          <button id="pb-run-btn" type="button" class="btn-mini btn-accent-outline">Run Prover</button>
+        </div>
+      </div>
+
+      <div class="lab-col">
+        <div class="lab-metrics-row">
+          <div class="mini-kpi"><span id="pb-kpi-primary" class="kpi-val">—</span><span class="kpi-lbl">Primary Check</span></div>
+          <div class="mini-kpi"><span id="pb-kpi-secondary" class="kpi-val">—</span><span class="kpi-lbl">Secondary Metric</span></div>
+          <div class="mini-kpi"><span id="pb-kpi-gate" class="kpi-val">—</span><span class="kpi-lbl">Prover Verdict</span></div>
+        </div>
+
+        <div class="output-block">
+          <h2 class="output-heading">Checks</h2>
+          <div id="pb-stages" class="lab-col"></div>
+        </div>
+
+        <div class="output-block">
+          <h2 class="output-heading">JSON Output</h2>
+          <pre id="pb-report" class="mono-stat"></pre>
+        </div>
+
+        <div class="output-block">
+          <h2 class="output-heading">SHA-256 Execution Receipt</h2>
+          <div id="pb-receipt"></div>
+        </div>
+      </div>
+    </form>
+
+    <section class="section-block">
+      <div class="output-block">
+        <h2 class="output-heading">Selected Prover Install &amp; Verified MCP Config</h2>
+        <pre id="pb-pip-cmd" class="mono-stat"></pre>
+        <pre id="pb-mcp-config" class="mono-stat"></pre>
+        <div class="lab-toolbar">
+          <a class="btn-mini" href="/lab/probatio/index.md">Markdown Twin</a>
+          <a class="btn-mini" href="/lab/formal-verify/">← formal-verify</a>
+          <a class="btn-mini" href="/lab/">All 24 Apps</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>probatio · AI Lab #23</strong>
+        <p class="security-posture-line">CSP: default-src 'none'; connect-src 'none'; trusted-types 'none'</p>
+      </div>
+      <div class="footer-links">
+        <a href="/lab/">AI Lab</a>
+        <a href="/lab/formal-verify/">formal-verify</a>
+        <a href="/lab/probatio/index.md">index.md</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

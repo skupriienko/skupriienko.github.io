@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F6F4EF">
+  <title>siglum — Open Knowledge Format (OKF) v0.3 Engine — AI Lab</title>
+  <meta name="description" content="Zero-dependency Open Knowledge Format (OKF) v0.3 engine (v0.1.3, Apache-2.0) with Pure Safe Rust core, CLI, and Stdio MCP server (siglum-mcp).">
+  <meta name="author" content="Serhii Kupriienko">
+  <link rel="canonical" href="https://skupriienko.github.io/lab/siglum/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/siglum/index.md" title="Markdown twin">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/siglum/">
+  <meta property="og:title" content="siglum v0.1.3 — OKF v0.3 Trust &amp; Path Engine">
+  <meta property="og:description" content="Validate OKF v0.3 frontmatter, trust-tier decay (I204), deprecation rules (E206), and bundle path traversal (E301) offline in RAM.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="siglum v0.1.3 — OKF v0.3 Engine">
+  <meta name="twitter:description" content="Apache-2.0 Python + Pure Safe Rust Open Knowledge Format v0.3 validator with Stdio MCP.">
+  <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-b.js?v=52524a5ce3" integrity="sha384-tGrcwGIx7wuzhbzM0XXwipUN4AFxYaONbwVhydVYAp2qbds1GfBLVS2c3R06YXb/"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "siglum",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web, Linux, macOS, Windows",
+        "url": "https://skupriienko.github.io/lab/siglum/",
+        "codeRepository": "https://github.com/skupriienko/siglum",
+        "softwareVersion": "0.1.3",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Person", "name": "Serhii Kupriienko", "url": "https://skupriienko.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "skupriienko.github.io", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "siglum", "item": "https://skupriienko.github.io/lab/siglum/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-lab-page="siglum">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-pill wrap" aria-label="Breadcrumb and controls">
+      <div class="brand-mark">
+        <a href="/">skupriienko.github.io</a>
+        <span aria-hidden="true">/</span>
+        <a href="/lab/">AI Lab</a>
+        <span aria-hidden="true">/</span>
+        <strong class="brand-name">siglum</strong>
+      </div>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button type="button" id="cmdk-trigger" class="icon-btn mono-btn">Jump <kbd class="kbd-hint" aria-hidden="true">Ctrl+K</kbd></button>
+        <button type="button" id="theme-toggle" class="icon-btn mono-btn" aria-pressed="false" aria-label="Toggle light or dark theme">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-shell wrap">
+    <section class="section-block">
+      <p class="hero-kicker">APACHE-2.0 · v0.1.3 · PYTHON + PURE SAFE RUST · STDIO MCP (siglum-mcp) · 0 RUNTIME DEPS</p>
+      <h1 class="section-title">siglum — Open Knowledge Format (OKF) v0.3 Engine</h1>
+      <p class="section-lead">
+        Validate OKF v0.3 Markdown frontmatter, cryptographic provenance timestamps (<code>I204</code> stale-verification trust drop), deprecation lineage (<code>E206</code>), and bundle root traversal containment (<code>E301</code>).
+      </p>
+    </section>
+
+    <section class="section-block" aria-label="Interactive workbench">
+      <form class="lab-shell" toolname="run_siglum" tooldescription="Validate Open Knowledge Format (OKF) v0.3 frontmatter, trust tier, and bundle path containment.">
+        <div class="lab-main">
+          <div class="lab-panel is-active">
+            <div class="lab-grid">
+              <div class="lab-col">
+                <div class="preset-row" role="group" aria-label="OKF v0.3 presets">
+                  <span class="mono-label">Preset:</span>
+                  <button type="button" class="preset-btn is-active" data-preset="human" aria-pressed="true">1. Human-Reviewed</button>
+                  <button type="button" class="preset-btn" data-preset="i204" aria-pressed="false">2. I204 Trust Drop</button>
+                  <button type="button" class="preset-btn" data-preset="deprecated" aria-pressed="false">3. Deprecated</button>
+                  <button type="button" class="preset-btn" data-preset="escape" aria-pressed="false">4. E301 Path Escape</button>
+                </div>
+                <div class="preset-row">
+                  <label class="mono-label" for="siglum-strict">
+                    <input type="checkbox" id="siglum-strict" name="strict" checked> Strict YAML frontmatter check (E101)
+                  </label>
+                </div>
+                <label class="sr-only" for="siglum-input">OKF v0.3 Markdown frontmatter and body</label>
+                <textarea id="siglum-input" name="text" class="lab-textarea" rows="10" maxlength="25000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
+                <div class="lab-toolbar">
+                  <button type="button" id="siglum-run-btn" class="btn-mini btn-accent-outline">Run OKF v0.3 Audit</button>
+                  <button type="button" class="btn-mini" data-copy='pip install "git+https://github.com/skupriienko/siglum.git"'>Copy pip install</button>
+                  <a class="btn-mini" href="https://github.com/skupriienko/siglum" target="_blank" rel="noopener noreferrer">Source Repo ↗</a>
+                </div>
+              </div>
+              <div class="lab-col lab-output">
+                <div class="status-banner" id="siglum-banner">SIGLUM v0.1.3 · READY</div>
+                <div class="lab-metrics-row">
+                  <div class="mini-kpi">
+                    <span class="kpi-val mono-stat" id="siglum-tier">human-reviewed</span>
+                    <span class="kpi-lbl">Trust Tier</span>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="kpi-val mono-stat" id="siglum-diags">0</span>
+                    <span class="kpi-lbl">Diagnostics</span>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="kpi-val mono-stat" id="siglum-status">PASS</span>
+                    <span class="kpi-lbl">OKF v0.3</span>
+                  </div>
+                </div>
+                <div class="output-block">
+                  <h2 class="output-heading">Validation &amp; Trust Receipt</h2>
+                  <pre class="code-out" id="siglum-report"></pre>
+                </div>
+                <div class="output-block">
+                  <h2 class="output-heading">Deterministic SHA-256 Execution Receipt</h2>
+                  <div id="siglum-receipt"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="section-block" aria-label="Installation and MCP configuration">
+      <div class="output-block">
+        <h2 class="output-heading">Install &amp; Stdio MCP Configuration (JSON-RPC 2.0)</h2>
+        <pre class="code-out">pip install "git+https://github.com/skupriienko/siglum.git"
+uvx --from "git+https://github.com/skupriienko/siglum.git" siglum-mcp
+
+{
+  "jsonrpc": "2.0",
+  "mcpServers": {
+    "siglum": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/skupriienko/siglum.git", "siglum-mcp"]
+    }
+  }
+}</pre>
+        <div class="lab-toolbar">
+          <button type="button" class="btn-mini" data-copy='uvx --from "git+https://github.com/skupriienko/siglum.git" siglum-mcp'>Copy uvx MCP</button>
+        </div>
+      </div>
+
+      <div class="output-block">
+        <h2 class="output-heading">Verified Invariants</h2>
+        <table>
+          <thead>
+            <tr><th>Rule</th><th>Condition</th><th>Severity</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>I204</code></td><td>All <code>verified</code> timestamps precede <code>generated.at</code></td><td>INFO (downgrades to <code>unverified</code>)</td></tr>
+            <tr><td><code>E206</code></td><td><code>superseded_by</code> present without <code>status: deprecated</code></td><td>ERROR</td></tr>
+            <tr><td><code>E301</code></td><td>Relative resource path escapes OKF bundle root (<code>../../</code>)</td><td>ERROR</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="output-block">
+        <h2 class="output-heading">Sibling Workbenches &amp; Machine-Readable Twin</h2>
+        <div class="lab-toolbar">
+          <a class="btn-mini" href="/lab/rationale-engine/">rationale-engine</a>
+          <a class="btn-mini" href="/lab/rostra/">rostra</a>
+          <a class="btn-mini" href="/lab/quipu/">quipu</a>
+          <a class="btn-mini" href="/lab/">All AI Lab Workbenches</a>
+          <a class="btn-mini" href="/lab/siglum/index.md">Markdown Twin (index.md)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <title>pulse-spine v1.0.1 — SQLite WAL Event Broker &amp; W3C Trace | AI Lab</title>
+  <meta name="description" content="Interactive 3-mode simulator for pulse-spine v1.0.1 (Apache-2.0): SQLite WAL monotonic LSN frame sequencer, W3C traceparent validator &amp; span correlator, and PII-redacted DLQ JSONL replay inspector.">
+  <meta name="author" content="Serhii Kupriienko">
+  <meta name="theme-color" content="#F6F4EF">
+  <link rel="canonical" href="https://skupriienko.github.io/lab/pulse-spine/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/pulse-spine/index.md" title="Markdown for AI Agents">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/pulse-spine/">
+  <meta property="og:title" content="pulse-spine v1.0.1 — SQLite WAL Event Broker &amp; W3C Trace">
+  <meta property="og:description" content="Zero-daemon hybrid event broker: WAL LSN sequencer, W3C traceparent correlator, and PII-redacted DLQ replay inspector.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="pulse-spine v1.0.1 — SQLite WAL Event Broker &amp; W3C Trace">
+  <meta name="twitter:description" content="Apache-2.0 zero-dependency SQLite WAL event broker with DLQ, SSE/WS pub/sub, and W3C tracing.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "pulse-spine",
+        "softwareVersion": "1.0.1",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web, Linux, macOS, Windows",
+        "license": "https://opensource.org/licenses/Apache-2.0",
+        "url": "https://skupriienko.github.io/lab/pulse-spine/",
+        "author": { "@type": "Person", "name": "Serhii Kupriienko", "url": "https://skupriienko.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "pulse-spine", "item": "https://skupriienko.github.io/lab/pulse-spine/" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-d.js?v=a995aba71c" integrity="sha384-oKUCd6mocOPVLdx/YWtATKJ5uV4CrG28o5G0qaqBf6ApPylAlIvf9SzcpGNwpLDa"></script>
+</head>
+<body data-lab-page="pulse-spine">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-pill">
+      <nav aria-label="Breadcrumb" class="nav-links">
+        <a href="/">skupriienko.github.io</a>
+        <span aria-hidden="true">/</span>
+        <a href="/lab/">AI Lab</a>
+        <span aria-hidden="true">/</span>
+        <a href="/lab/pulse-spine/" aria-current="page">pulse-spine</a>
+      </nav>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button id="cmdk-trigger" type="button" class="icon-btn" aria-label="Quick jump (Ctrl+K)">Ctrl+K</button>
+        <button id="theme-toggle" type="button" class="icon-btn" aria-label="Toggle theme" aria-pressed="false">Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container section-block">
+    <section class="section-head">
+      <h1 class="section-title">pulse-spine v1.0.1 — SQLite WAL Event Broker</h1>
+      <p class="section-lead">Interactive 3-mode simulator: (1) SQLite WAL frame sequencer with monotonic LSN &amp; checkpointing, (2) W3C <code>traceparent</code> (<code>00-&lt;32hex&gt;-&lt;16hex&gt;-&lt;2hex&gt;</code>) validator &amp; span correlator, and (3) PII-redacted DLQ JSONL replay inspector.</p>
+    </section>
+
+    <form toolname="run_pulse_spine" tooldescription="Run pulse-spine v1.0.1 WAL LSN sequencer, W3C traceparent validator, or PII-redacted DLQ inspector." class="lab-grid">
+      <div class="lab-col">
+        <div class="preset-row" role="group" aria-label="pulse-spine modes">
+          <button type="button" class="preset-btn is-active" data-ps-preset="wal" data-preset="wal" aria-pressed="true">WAL LSN Sequencer</button>
+          <button type="button" class="preset-btn" data-ps-preset="traceparent" data-preset="traceparent" aria-pressed="false">W3C traceparent</button>
+          <button type="button" class="preset-btn" data-ps-preset="dlq" data-preset="dlq" aria-pressed="false">PII-Redacted DLQ</button>
+        </div>
+
+        <label class="mono-label" for="ps-input">Event / Trace / JSONL Input (max 25,000 chars)</label>
+        <textarea id="ps-input" name="input" class="lab-textarea" maxlength="25000" spellcheck="false"></textarea>
+
+        <div class="lab-toolbar">
+          <button id="ps-run-btn" type="button" class="btn-mini btn-accent-outline">Inspect</button>
+        </div>
+      </div>
+
+      <div class="lab-col">
+        <div class="lab-metrics-row">
+          <div class="mini-kpi"><span id="ps-kpi-primary" class="kpi-val">—</span><span class="kpi-lbl">Primary Metric</span></div>
+          <div class="mini-kpi"><span id="ps-kpi-secondary" class="kpi-val">—</span><span class="kpi-lbl">Count / Duration</span></div>
+          <div class="mini-kpi"><span id="ps-kpi-gate" class="kpi-val">—</span><span class="kpi-lbl">Broker Status</span></div>
+        </div>
+
+        <div class="output-block">
+          <h2 class="output-heading">Verification Stages</h2>
+          <div id="ps-stages" class="lab-col"></div>
+        </div>
+
+        <div class="output-block">
+          <h2 class="output-heading">Structured Output</h2>
+          <pre id="ps-report" class="mono-stat"></pre>
+        </div>
+
+        <div class="output-block">
+          <h2 class="output-heading">SHA-256 Execution Receipt</h2>
+          <div id="ps-receipt"></div>
+        </div>
+      </div>
+    </form>
+
+    <section class="section-block">
+      <div class="output-block">
+        <h2 class="output-heading">CLI / MCP Integration</h2>
+        <p class="lab-note">Version: <code>v1.0.1</code> · License: <code>Apache-2.0</code> · Runtime Dependencies: <code>0</code> (SQLite WAL + asyncio SSE/WS + Stdio MCP).</p>
+        <div class="lab-toolbar">
+          <button type="button" class="btn-mini" data-copy='pip install "git+https://github.com/skupriienko/pulse-spine.git"'>Copy pip install</button>
+          <a class="btn-mini" href="https://github.com/skupriienko/pulse-spine" rel="noopener">GitHub Repo ↗</a>
+          <a class="btn-mini" href="/lab/pulse-spine/index.md">Markdown Twin</a>
+          <a class="btn-mini" href="/lab/">← All 24 Apps</a>
+        </div>
+        <pre id="ps-mcp-config" class="mono-stat"></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>pulse-spine v1.0.1 · AI Lab #21</strong>
+        <p class="security-posture-line">CSP: default-src 'none'; connect-src 'none'; trusted-types 'none'</p>
+      </div>
+      <div class="footer-links">
+        <a href="/lab/">AI Lab</a>
+        <a href="/lab/git-cortex/">git-cortex</a>
+        <a href="/lab/pulse-spine/index.md">index.md</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

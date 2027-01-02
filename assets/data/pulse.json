@@ -1,0 +1,1305 @@
+{
+  "schemaVersion": 1,
+  "snapshotDate": "2027-01-02",
+  "totalStars": 151,
+  "totalForks": 62,
+  "publicCount": 161,
+  "toolCount": 159,
+  "hubRepos": [
+    "skupriienko",
+    "skupriienko.github.io"
+  ],
+  "targetStars": 10000,
+  "targetDate": "2027-07-01T00:00:00Z",
+  "daysRemaining": 180,
+  "repos": {
+    "ukrainian-stopwords": {
+      "stars": 66,
+      "forks": 17,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:18:50Z",
+      "archived": false,
+      "isHub": false
+    },
+    "python-atlas": {
+      "stars": 47,
+      "forks": 20,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:18:40Z",
+      "archived": false,
+      "isHub": false
+    },
+    "ukrainian-sentiment": {
+      "stars": 15,
+      "forks": 5,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:18:54Z",
+      "archived": false,
+      "isHub": false
+    },
+    "conda-handbook": {
+      "stars": 8,
+      "forks": 6,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:18:28Z",
+      "archived": false,
+      "isHub": false
+    },
+    "colab-postgres": {
+      "stars": 4,
+      "forks": 8,
+      "language": "Jupyter Notebook",
+      "pushedAt": "2026-12-28T23:18:25Z",
+      "archived": false,
+      "isHub": false
+    },
+    "docurl-parser": {
+      "stars": 2,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:18:30Z",
+      "archived": false,
+      "isHub": false
+    },
+    "serp-links": {
+      "stars": 2,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:18:48Z",
+      "archived": false,
+      "isHub": false
+    },
+    "dialectica": {
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:12:02Z",
+      "archived": false,
+      "isHub": false
+    },
+    "gmail-reader": {
+      "stars": 1,
+      "forks": 2,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:18:33Z",
+      "archived": false,
+      "isHub": false
+    },
+    "iata-dgd": {
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:07:01Z",
+      "archived": false,
+      "isHub": false
+    },
+    "jobscraper": {
+      "stars": 1,
+      "forks": 1,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:18:36Z",
+      "archived": false,
+      "isHub": false
+    },
+    "kyiv-weather": {
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:18:38Z",
+      "archived": false,
+      "isHub": false
+    },
+    "pravopys": {
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-31T10:40:30Z",
+      "archived": false,
+      "isHub": false
+    },
+    "pyxtract": {
+      "stars": 1,
+      "forks": 1,
+      "language": "Jupyter Notebook",
+      "pushedAt": "2026-12-28T23:18:45Z",
+      "archived": false,
+      "isHub": false
+    },
+    "agent-ready": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:41:52Z",
+      "archived": false,
+      "isHub": false
+    },
+    "agent-sdlc": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T22:59:48Z",
+      "archived": false,
+      "isHub": false
+    },
+    "agudeza": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:09:33Z",
+      "archived": false,
+      "isHub": false
+    },
+    "amdahl-liebig": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:09:45Z",
+      "archived": false,
+      "isHub": false
+    },
+    "api-archeology": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:09:54Z",
+      "archived": false,
+      "isHub": false
+    },
+    "apoptosis": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:10:03Z",
+      "archived": false,
+      "isHub": false
+    },
+    "aporia": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:10:12Z",
+      "archived": false,
+      "isHub": false
+    },
+    "argborrow": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:10:21Z",
+      "archived": false,
+      "isHub": false
+    },
+    "barbell-ev": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:46:08Z",
+      "archived": false,
+      "isHub": false
+    },
+    "battery-dpp": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:05:52Z",
+      "archived": false,
+      "isHub": false
+    },
+    "bm25-sieve": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:10:42Z",
+      "archived": false,
+      "isHub": false
+    },
+    "bounded-search": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T22:59:59Z",
+      "archived": false,
+      "isHub": false
+    },
+    "causal-do": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:00:07Z",
+      "archived": false,
+      "isHub": false
+    },
+    "cbpr-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:06:01Z",
+      "archived": false,
+      "isHub": false
+    },
+    "cdisc-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:06:08Z",
+      "archived": false,
+      "isHub": false
+    },
+    "cicerograph": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:10:52Z",
+      "archived": false,
+      "isHub": false
+    },
+    "clinproto-qa": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:46:24Z",
+      "archived": false,
+      "isHub": false
+    },
+    "code-graph": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:00:15Z",
+      "archived": false,
+      "isHub": false
+    },
+    "code-probatio": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-30T06:23:54Z",
+      "archived": false,
+      "isHub": false
+    },
+    "cogtop": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:11:08Z",
+      "archived": false,
+      "isHub": false
+    },
+    "cohortpulse": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:46:39Z",
+      "archived": false,
+      "isHub": false
+    },
+    "commit-rhetor": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:46:54Z",
+      "archived": false,
+      "isHub": false
+    },
+    "concurrency-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:00:23Z",
+      "archived": false,
+      "isHub": false
+    },
+    "conda-polyglot-lock": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:11:28Z",
+      "archived": false,
+      "isHub": false
+    },
+    "context-cascade": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:00:32Z",
+      "archived": false,
+      "isHub": false
+    },
+    "contra-lex": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:11:37Z",
+      "archived": false,
+      "isHub": false
+    },
+    "custody-taint": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-30T06:24:07Z",
+      "archived": false,
+      "isHub": false
+    },
+    "ddex-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:43:17Z",
+      "archived": false,
+      "isHub": false
+    },
+    "decidestack": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:11:49Z",
+      "archived": false,
+      "isHub": false
+    },
+    "desirepath": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:47:08Z",
+      "archived": false,
+      "isHub": false
+    },
+    "dispute-autopsy": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:43:28Z",
+      "archived": false,
+      "isHub": false
+    },
+    "donegate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:47:22Z",
+      "archived": false,
+      "isHub": false
+    },
+    "dora-xbrl": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:06:23Z",
+      "archived": false,
+      "isHub": false
+    },
+    "edi856-guard": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:43:41Z",
+      "archived": false,
+      "isHub": false
+    },
+    "eforms-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:06:35Z",
+      "archived": false,
+      "isHub": false
+    },
+    "eloquence-engine": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:00:43Z",
+      "archived": false,
+      "isHub": false
+    },
+    "emir-upi": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:43:54Z",
+      "archived": false,
+      "isHub": false
+    },
+    "entelechy": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:12:17Z",
+      "archived": false,
+      "isHub": false
+    },
+    "episentry": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:12:27Z",
+      "archived": false,
+      "isHub": false
+    },
+    "eqmirror": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:12:35Z",
+      "archived": false,
+      "isHub": false
+    },
+    "eudr-geojson": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:44:06Z",
+      "archived": false,
+      "isHub": false
+    },
+    "evopip": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:12:43Z",
+      "archived": false,
+      "isHub": false
+    },
+    "exact-lens": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:43:40Z",
+      "archived": false,
+      "isHub": false
+    },
+    "expel": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:01:03Z",
+      "archived": false,
+      "isHub": false
+    },
+    "fattail-sim": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:12:52Z",
+      "archived": false,
+      "isHub": false
+    },
+    "fault-trairupya": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-30T06:24:31Z",
+      "archived": false,
+      "isHub": false
+    },
+    "ferc881-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:06:54Z",
+      "archived": false,
+      "isHub": false
+    },
+    "flakegate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:13:00Z",
+      "archived": false,
+      "isHub": false
+    },
+    "flowtoc": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:13:08Z",
+      "archived": false,
+      "isHub": false
+    },
+    "focusblade": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:13:16Z",
+      "archived": false,
+      "isHub": false
+    },
+    "focuswall": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:13:24Z",
+      "archived": false,
+      "isHub": false
+    },
+    "gardenpath": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:47:34Z",
+      "archived": false,
+      "isHub": false
+    },
+    "git-cortex": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:01:15Z",
+      "archived": false,
+      "isHub": false
+    },
+    "grayck": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T21:18:23Z",
+      "archived": false,
+      "isHub": false
+    },
+    "habitops-diff": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:13:36Z",
+      "archived": false,
+      "isHub": false
+    },
+    "handoff-pack": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:47:57Z",
+      "archived": false,
+      "isHub": false
+    },
+    "hermetic-atom": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:44:41Z",
+      "archived": false,
+      "isHub": false
+    },
+    "hook-guard": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:01:38Z",
+      "archived": false,
+      "isHub": false
+    },
+    "hypobisect": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:48:11Z",
+      "archived": false,
+      "isHub": false
+    },
+    "ics2-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:07:10Z",
+      "archived": false,
+      "isHub": false
+    },
+    "idemp-wcet": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:43:56Z",
+      "archived": false,
+      "isHub": false
+    },
+    "inner-council": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:48:26Z",
+      "archived": false,
+      "isHub": false
+    },
+    "intentcodec": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:13:59Z",
+      "archived": false,
+      "isHub": false
+    },
+    "iris-1099da": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:07:18Z",
+      "archived": false,
+      "isHub": false
+    },
+    "kairos-oracle": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:14:07Z",
+      "archived": false,
+      "isHub": false
+    },
+    "keystone-org": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:14:17Z",
+      "archived": false,
+      "isHub": false
+    },
+    "kintsugi-chaos": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:14:25Z",
+      "archived": false,
+      "isHub": false
+    },
+    "kredo-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:48:39Z",
+      "archived": false,
+      "isHub": false
+    },
+    "ksef-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:07:27Z",
+      "archived": false,
+      "isHub": false
+    },
+    "lats-bft": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:14:37Z",
+      "archived": false,
+      "isHub": false
+    },
+    "lexblame": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:14:45Z",
+      "archived": false,
+      "isHub": false
+    },
+    "mcp-chaining": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:02:01Z",
+      "archived": false,
+      "isHub": false
+    },
+    "mcp-spendguard": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:44:17Z",
+      "archived": false,
+      "isHub": false
+    },
+    "meetpulse": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:14:54Z",
+      "archived": false,
+      "isHub": false
+    },
+    "memento-ci": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:48:52Z",
+      "archived": false,
+      "isHub": false
+    },
+    "metaharness": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:02:10Z",
+      "archived": false,
+      "isHub": false
+    },
+    "meter-guard": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:44:30Z",
+      "archived": false,
+      "isHub": false
+    },
+    "mismo-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:44:41Z",
+      "archived": false,
+      "isHub": false
+    },
+    "mnemosyne": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:15:08Z",
+      "archived": false,
+      "isHub": false
+    },
+    "monosteer": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:02:20Z",
+      "archived": false,
+      "isHub": false
+    },
+    "myelingc": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:15:16Z",
+      "archived": false,
+      "isHub": false
+    },
+    "negolint": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:15:25Z",
+      "archived": false,
+      "isHub": false
+    },
+    "neuroflux": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:15:34Z",
+      "archived": false,
+      "isHub": false
+    },
+    "oceanradar": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:15:41Z",
+      "archived": false,
+      "isHub": false
+    },
+    "ooxml-scrub": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:44:53Z",
+      "archived": false,
+      "isHub": false
+    },
+    "openbim-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:07:56Z",
+      "archived": false,
+      "isHub": false
+    },
+    "openvex-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:45:18Z",
+      "archived": false,
+      "isHub": false
+    },
+    "operad-capsule": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:02:28Z",
+      "archived": false,
+      "isHub": false
+    },
+    "otel-breaker": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:45:24Z",
+      "archived": false,
+      "isHub": false
+    },
+    "pact-pcf": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:08:16Z",
+      "archived": false,
+      "isHub": false
+    },
+    "pause-effect": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:42:06Z",
+      "archived": false,
+      "isHub": false
+    },
+    "pciscript-guard": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:08:25Z",
+      "archived": false,
+      "isHub": false
+    },
+    "peppol-guard": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:45:39Z",
+      "archived": false,
+      "isHub": false
+    },
+    "percolate-sre": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:15:50Z",
+      "archived": false,
+      "isHub": false
+    },
+    "pkg-probatio": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-31T15:38:06Z",
+      "archived": false,
+      "isHub": false
+    },
+    "praemissa": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:15:57Z",
+      "archived": false,
+      "isHub": false
+    },
+    "pulse-spine": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:02:43Z",
+      "archived": false,
+      "isHub": false
+    },
+    "python-reading": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:18:43Z",
+      "archived": false,
+      "isHub": false
+    },
+    "qloom": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:02:53Z",
+      "archived": false,
+      "isHub": false
+    },
+    "qualitas": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:27:11Z",
+      "archived": false,
+      "isHub": false
+    },
+    "quipu": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:03:08Z",
+      "archived": false,
+      "isHub": false
+    },
+    "rationale-engine": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:03:18Z",
+      "archived": false,
+      "isHub": false
+    },
+    "roster-engine": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:03:29Z",
+      "archived": false,
+      "isHub": false
+    },
+    "rostra": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:03:40Z",
+      "archived": false,
+      "isHub": false
+    },
+    "rustport": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:16:05Z",
+      "archived": false,
+      "isHub": false
+    },
+    "savi-evalue": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-30T06:24:19Z",
+      "archived": false,
+      "isHub": false
+    },
+    "scriptforge": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:49:06Z",
+      "archived": false,
+      "isHub": false
+    },
+    "semver-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:03:50Z",
+      "archived": false,
+      "isHub": false
+    },
+    "shadowcards": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:16:18Z",
+      "archived": false,
+      "isHub": false
+    },
+    "shoshin-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:16:26Z",
+      "archived": false,
+      "isHub": false
+    },
+    "siglum": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:03:58Z",
+      "archived": false,
+      "isHub": false
+    },
+    "skill-breed": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:42:37Z",
+      "archived": false,
+      "isHub": false
+    },
+    "skill-chaining": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:04:11Z",
+      "archived": false,
+      "isHub": false
+    },
+    "skill-scanner": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:42:47Z",
+      "archived": false,
+      "isHub": false
+    },
+    "skupriienko": {
+      "stars": 0,
+      "forks": 2,
+      "language": null,
+      "pushedAt": "2026-12-28T23:52:22Z",
+      "archived": false,
+      "isHub": true
+    },
+    "skupriienko.github.io": {
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "pushedAt": "2026-12-31T10:52:49Z",
+      "archived": false,
+      "isHub": true
+    },
+    "smt-cad": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:04:22Z",
+      "archived": false,
+      "isHub": false
+    },
+    "specdrift": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:45:54Z",
+      "archived": false,
+      "isHub": false
+    },
+    "statefuzz": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:04:35Z",
+      "archived": false,
+      "isHub": false
+    },
+    "ste-writer": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:04:45Z",
+      "archived": false,
+      "isHub": false
+    },
+    "stemma-evid": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-30T06:24:43Z",
+      "archived": false,
+      "isHub": false
+    },
+    "stigmergy-guard": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:16:36Z",
+      "archived": false,
+      "isHub": false
+    },
+    "stirshaken-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:08:45Z",
+      "archived": false,
+      "isHub": false
+    },
+    "stoic-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:16:47Z",
+      "archived": false,
+      "isHub": false
+    },
+    "strategos": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:16:58Z",
+      "archived": false,
+      "isHub": false
+    },
+    "stratigraph": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:17:08Z",
+      "archived": false,
+      "isHub": false
+    },
+    "stylometry": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:49:21Z",
+      "archived": false,
+      "isHub": false
+    },
+    "subproc-sync": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:08:56Z",
+      "archived": false,
+      "isHub": false
+    },
+    "symlease": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:04:53Z",
+      "archived": false,
+      "isHub": false
+    },
+    "tacitmarket": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:49:36Z",
+      "archived": false,
+      "isHub": false
+    },
+    "taxis": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:42:57Z",
+      "archived": false,
+      "isHub": false
+    },
+    "tetralemma": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:17:27Z",
+      "archived": false,
+      "isHub": false
+    },
+    "thymus-waf": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:17:36Z",
+      "archived": false,
+      "isHub": false
+    },
+    "tool-chaining": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:43:07Z",
+      "archived": false,
+      "isHub": false
+    },
+    "tradeoff-crucible": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:17:45Z",
+      "archived": false,
+      "isHub": false
+    },
+    "trifecta-guard": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:44:26Z",
+      "archived": false,
+      "isHub": false
+    },
+    "ultradian": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:49:50Z",
+      "archived": false,
+      "isHub": false
+    },
+    "undo-fix-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:18:01Z",
+      "archived": false,
+      "isHub": false
+    },
+    "verbwire": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:05:23Z",
+      "archived": false,
+      "isHub": false
+    },
+    "verifactu-gate": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:09:04Z",
+      "archived": false,
+      "isHub": false
+    },
+    "vies-vault": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:09:14Z",
+      "archived": false,
+      "isHub": false
+    },
+    "wavecache": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:50:03Z",
+      "archived": false,
+      "isHub": false
+    },
+    "wh347-guard": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:09:24Z",
+      "archived": false,
+      "isHub": false
+    },
+    "witness-parity": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:44:11Z",
+      "archived": false,
+      "isHub": false
+    },
+    "zeigarnik": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:18:17Z",
+      "archived": false,
+      "isHub": false
+    },
+    "zettellink": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:50:15Z",
+      "archived": false,
+      "isHub": false
+    },
+    "zpd-forge": {
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2026-12-28T23:05:43Z",
+      "archived": false,
+      "isHub": false
+    }
+  }
+}

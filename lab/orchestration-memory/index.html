@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <title>Orchestration &amp; Memory Suite (5 Packages) | AI Lab</title>
+  <meta name="description" content="Interactive 5-package multi-agent orchestration and memory workbench: bounded-search, tool-chaining, mcp-chaining, expel (SQLite FTS5), and concurrency-gate (Bernstein R/W).">
+  <meta name="author" content="Serhii Kupriienko">
+  <meta name="theme-color" content="#F6F4EF">
+
+  <link rel="canonical" href="https://skupriienko.github.io/lab/orchestration-memory/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/orchestration-memory/index.md" title="Markdown Twin">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/orchestration-memory/">
+  <meta property="og:title" content="Orchestration &amp; Memory Suite (5 Packages) — AI Lab">
+  <meta property="og:description" content="Test bounded-search, tool-chaining, mcp-chaining DAGs, expel FTS5 recall, and concurrency-gate Bernstein scheduling offline.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Orchestration &amp; Memory Suite — 5 Zero-Dependency Packages">
+  <meta name="twitter:description" content="MIT / Apache-2.0 · Python + Pure Safe Rust · Deterministic offline workbench.">
+  <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Orchestration & Memory Suite",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Linux, macOS, Windows",
+        "softwareVersion": "1.2.3",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "url": "https://skupriienko.github.io/lab/orchestration-memory/",
+        "codeRepository": "https://github.com/skupriienko/mcp-chaining",
+        "programmingLanguage": ["Python", "Rust"],
+        "description": "5-package multi-agent orchestration and memory suite: bounded-search, tool-chaining, mcp-chaining, expel, and concurrency-gate."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "skupriienko.github.io", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "orchestration-memory", "item": "https://skupriienko.github.io/lab/orchestration-memory/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-a.js?v=beb6bbd689" integrity="sha384-Z61ZZFEvdBkx+PZfXDzmICD982IM28UBecRlaBt4Ir6AcQfwjl2h3ItXNkTQq7Vh"></script>
+</head>
+<body data-lab-page="orchestration-memory">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-pill wrap" aria-label="Primary navigation">
+      <a class="brand-mark" href="/">
+        <img src="/assets/favicon.svg" alt="SK mark" width="24" height="24">
+        <span>skupriienko.github.io / AI Lab / orchestration-memory</span>
+      </a>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button type="button" id="cmdk-trigger" class="icon-btn mono-btn"><span>Jump</span><kbd class="kbd-hint" aria-hidden="true">Ctrl+K</kbd></button>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme" aria-pressed="false">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-shell wrap">
+    <section class="section-block">
+      <div class="section-head">
+        <p class="hero-kicker">5-PACKAGE SUITE · MIT &amp; APACHE-2.0 · PYTHON + PURE SAFE RUST · MCP-CHAINING</p>
+        <h1 class="hero-title">Orchestration &amp; Memory Suite (5 Packages)</h1>
+        <p class="hero-subtitle">Simulate token-capped 4-step search funnels, 10-class sliding-window tool threads, NetworkX topological MCP DAGs, SQLite FTS5 error distillation, and Bernstein R/W parallel wave scheduling—100% locally in RAM.</p>
+      </div>
+
+      <div class="lab-shell">
+        <div class="lab-main">
+          <div class="lab-panel">
+            <form toolname="run_orchestration_memory" tooldescription="Run any of the 5 orchestration and memory engines (bounded-search, tool-chaining, mcp-chaining, expel, concurrency-gate)." class="lab-grid">
+              <div class="lab-col">
+                <div class="preset-row" role="group" aria-label="Suite engines">
+                  <span class="mono-label">Engine:</span>
+                  <button type="button" class="preset-btn is-active" data-preset="bounded_search" aria-pressed="true">bounded-search</button>
+                  <button type="button" class="preset-btn" data-preset="tool_chaining" aria-pressed="false">tool-chaining</button>
+                  <button type="button" class="preset-btn" data-preset="mcp_chaining" aria-pressed="false">mcp-chaining</button>
+                  <button type="button" class="preset-btn" data-preset="expel_mem" aria-pressed="false">expel</button>
+                  <button type="button" class="preset-btn" data-preset="concurrency_gate" aria-pressed="false">concurrency-gate</button>
+                </div>
+
+                <label class="mono-label" for="orch-input">Input Query / DAG / Worker Spec:</label>
+                <textarea id="orch-input" name="input" class="lab-textarea" rows="11" maxlength="25000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
+
+                <div class="lab-toolbar">
+                  <button type="button" id="orch-run-btn" class="btn-mini btn-accent-outline">Run Engine</button>
+                  <button type="button" id="orch-copy-pkg" class="btn-mini">Copy bounded-search pip install</button>
+                  <a id="orch-repo-link" class="btn-mini" href="https://github.com/skupriienko/bounded-search" target="_blank" rel="noopener noreferrer">Open bounded-search (v1.1.3 · MIT) ↗</a>
+                </div>
+              </div>
+
+              <div class="lab-col">
+                <div class="status-banner" id="orch-verdict">BOUNDED-SEARCH READY</div>
+
+                <div class="lab-metrics-row">
+                  <div class="mini-kpi">
+                    <span class="kpi-val" id="orch-kpi-pkg">bounded-search</span>
+                    <span class="kpi-lbl">Active Package</span>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="kpi-val" id="orch-kpi-metric">0% saved</span>
+                    <span class="kpi-lbl">Primary Metric</span>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="kpi-val" id="orch-kpi-status">WINDOWED</span>
+                    <span class="kpi-lbl">Verdict</span>
+                  </div>
+                </div>
+
+                <div class="output-block">
+                  <h2 class="output-heading">Deterministic Trace Output</h2>
+                  <pre class="code-out" id="orch-output"></pre>
+                </div>
+
+                <div class="output-block">
+                  <h2 class="output-heading">Deterministic SHA-256 Execution Receipt</h2>
+                  <div id="orch-receipt"></div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-head">
+        <h2 class="section-title">Package Matrix, MCP Config &amp; Invariants</h2>
+        <p class="section-lead">Only <code>mcp-chaining</code> ships a Stdio MCP server (<code>mcp-chain</code>). The other 4 packages are focused zero-dependency CLI/library modules.</p>
+      </div>
+
+      <div class="lab-grid">
+        <div class="bento-card">
+          <h3>Stdio MCP Config (<code>mcp-chaining v1.2.3</code>)</h3>
+          <pre class="code-out">{
+  "jsonrpc": "2.0",
+  "mcpServers": {
+    "mcp-chaining": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/skupriienko/mcp-chaining.git",
+        "mcp-chain"
+      ]
+    }
+  }
+}</pre>
+          <div class="card-actions">
+            <button type="button" class="btn-mini" data-copy='uvx --from "git+https://github.com/skupriienko/mcp-chaining.git" mcp-chain'>Copy uvx MCP</button>
+            <a class="btn-mini" href="/lab/orchestration-memory/index.md">Markdown Twin (.md)</a>
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <h3>Verified Suite Inventory</h3>
+          <ul class="compact-list">
+            <li><strong><code>bounded-search</code></strong> (v1.1.3 · MIT · Rust · CLI): 4-step search funnel (<code>exists → count → locate → window</code>).</li>
+            <li><strong><code>tool-chaining</code></strong> (v1.0.3 · Apache-2.0 · Rust · CLI): 10-class sliding-window meta-orchestrator.</li>
+            <li><strong><code>mcp-chaining</code></strong> (v1.2.3 · Apache-2.0 · Rust · MCP <code>mcp-chain</code>): Acyclic DAG FSM sub-loop pipelining.</li>
+            <li><strong><code>expel</code></strong> (v1.1.3 · MIT · Python · CLI): SQLite FTS5 experiential error memory.</li>
+            <li><strong><code>concurrency-gate</code></strong> (v1.1.2 · MIT · Rust · CLI): Bernstein R/W wave conflict detector.</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn-mini" href="/lab/safety-spec-harness/">Next: Safety &amp; Harness →</a>
+            <a class="btn-mini" href="/lab/qloom/">Sibling: qloom</a>
+            <a class="btn-mini" href="/lab/">All Lab Engines</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+      <div class="footer-brand">
+        <strong>Serhii Kupriienko — AI Lab</strong>
+        <p class="security-posture-line">CSP connect-src 'none' · RAM-Only · Zero Telemetry · Zero Unsafe DOM Sinks</p>
+      </div>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/lab/">AI Lab Hub</a>
+        <a href="/lab/orchestration-memory/index.md">index.md</a>
+        <a href="https://github.com/skupriienko/mcp-chaining" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

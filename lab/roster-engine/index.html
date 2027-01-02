@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F6F4EF">
+  <title>roster-engine — Multi-Agent Governance Runtime — AI Lab</title>
+  <meta name="description" content="Multi-agent orchestration and governance runtime (v1.1.3, Apache-2.0, Pure Safe Rust, 12-tool Stdio MCP) with 10 echelons, BM25 routing, and Bernstein R/W wave planning.">
+  <meta name="author" content="Serhii Kupriienko">
+  <link rel="canonical" href="https://skupriienko.github.io/lab/roster-engine/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/roster-engine/index.md" title="Markdown twin">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/roster-engine/">
+  <meta property="og:title" content="roster-engine v1.1.3 — Multi-Agent Governance Runtime">
+  <meta property="og:description" content="Route tasks via BM25 across 10 echelons, split Bernstein R/W hazards, and arbitrate One-Way Doors offline in browser RAM.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="roster-engine v1.1.3 — Multi-Agent Governance">
+  <meta name="twitter:description" content="Apache-2.0 Python + Pure Safe Rust multi-agent orchestration runtime with 12-tool Stdio MCP server.">
+  <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-b.js?v=52524a5ce3" integrity="sha384-tGrcwGIx7wuzhbzM0XXwipUN4AFxYaONbwVhydVYAp2qbds1GfBLVS2c3R06YXb/"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "roster-engine",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web, Linux, macOS, Windows",
+        "url": "https://skupriienko.github.io/lab/roster-engine/",
+        "codeRepository": "https://github.com/skupriienko/roster-engine",
+        "softwareVersion": "1.1.3",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Person", "name": "Serhii Kupriienko", "url": "https://skupriienko.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "skupriienko.github.io", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "roster-engine", "item": "https://skupriienko.github.io/lab/roster-engine/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-lab-page="roster-engine">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-pill wrap" aria-label="Breadcrumb and controls">
+      <div class="brand-mark">
+        <a href="/">skupriienko.github.io</a>
+        <span aria-hidden="true">/</span>
+        <a href="/lab/">AI Lab</a>
+        <span aria-hidden="true">/</span>
+        <strong class="brand-name">roster-engine</strong>
+      </div>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button type="button" id="cmdk-trigger" class="icon-btn mono-btn">Jump <kbd class="kbd-hint" aria-hidden="true">Ctrl+K</kbd></button>
+        <button type="button" id="theme-toggle" class="icon-btn mono-btn" aria-pressed="false" aria-label="Toggle light or dark theme">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-shell wrap">
+    <section class="section-block">
+      <p class="hero-kicker">APACHE-2.0 · v1.1.3 · PYTHON + PURE SAFE RUST · 12-TOOL STDIO MCP · 0 RUNTIME DEPS</p>
+      <h1 class="section-title">roster-engine — Multi-Agent Orchestration &amp; Governance Runtime</h1>
+      <p class="section-lead">
+        Routes tasks via lexical BM25 across 10 canonical echelons, packs Bernstein-disjoint waves, enforces <code>ScoutDownshiftGuard</code> and <code>ConductorBloatBreaker</code>, and arbitrates reversibility risk doors.
+      </p>
+    </section>
+
+    <section class="section-block" aria-label="Interactive workbench">
+      <form class="lab-shell" toolname="run_roster_engine" tooldescription="Route tasks across 10 canonical agent echelons, pack Bernstein-disjoint waves, and arbitrate risk doors.">
+        <div class="lab-main">
+          <div class="lab-panel is-active">
+            <div class="lab-grid">
+              <div class="lab-col">
+                <div class="preset-row" role="group" aria-label="Scenario presets">
+                  <span class="mono-label">Preset:</span>
+                  <button type="button" class="preset-btn is-active" data-preset="lean_coding_5" aria-pressed="true">1. Lean Squad (5)</button>
+                  <button type="button" class="preset-btn" data-preset="overnight_bernstein_wave" aria-pressed="false">2. Bernstein Wave</button>
+                  <button type="button" class="preset-btn" data-preset="one_way_door_arbitration" aria-pressed="false">3. One-Way Door</button>
+                </div>
+                <div class="preset-row">
+                  <label class="mono-label" for="roster-files">Files:</label>
+                  <input type="number" id="roster-files" name="files" class="sort-select" min="1" max="50" value="5" maxlength="3">
+                  <label class="mono-label" for="roster-reads">Direct Reads:</label>
+                  <input type="number" id="roster-reads" name="reads" class="sort-select" min="0" max="20" value="2" maxlength="3">
+                  <label class="mono-label" for="roster-quota">Quota %:</label>
+                  <input type="number" id="roster-quota" name="quota" class="sort-select" min="0" max="100" value="42" maxlength="3">
+                </div>
+                <div class="preset-row">
+                  <label class="mono-label" for="roster-collision">R/W Lock Mode:</label>
+                  <select id="roster-collision" name="collision" class="sort-select">
+                    <option value="disjoint" selected>Bernstein Disjoint (Parallel)</option>
+                    <option value="rw_hazard">R∩W / W∩W Hazard (Split Waves)</option>
+                  </select>
+                  <label class="mono-label" for="roster-door">Risk Door:</label>
+                  <select id="roster-door" name="door" class="sort-select">
+                    <option value="READ_ONLY">READ_ONLY</option>
+                    <option value="TWO_WAY_DOOR" selected>TWO_WAY_DOOR</option>
+                    <option value="ONE_WAY_DOOR">ONE_WAY_DOOR</option>
+                  </select>
+                </div>
+                <label class="sr-only" for="roster-prompt">Task prompt for Roster Engine</label>
+                <textarea id="roster-prompt" name="prompt" class="lab-textarea" rows="8" maxlength="25000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
+                <div class="lab-toolbar">
+                  <button type="button" id="roster-run-btn" class="btn-mini btn-accent-outline">Run Governance Check</button>
+                  <button type="button" class="btn-mini" data-copy='pip install "git+https://github.com/skupriienko/roster-engine.git"'>Copy pip install</button>
+                  <a class="btn-mini" href="https://github.com/skupriienko/roster-engine" target="_blank" rel="noopener noreferrer">Source Repo ↗</a>
+                </div>
+              </div>
+              <div class="lab-col lab-output">
+                <div class="status-banner" id="roster-banner">ROSTER ENGINE v1.1.3 · READY</div>
+                <div class="lab-metrics-row">
+                  <div class="mini-kpi">
+                    <span class="kpi-val mono-stat" id="roster-top-echelon">conductor</span>
+                    <span class="kpi-lbl">Top Echelon</span>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="kpi-val mono-stat" id="roster-waves">1w / 1g</span>
+                    <span class="kpi-lbl">Waves / Guards</span>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="kpi-val mono-stat" id="roster-verdict">AUTO_RESOLVED</span>
+                    <span class="kpi-lbl">Arbitration</span>
+                  </div>
+                </div>
+                <div class="output-block">
+                  <h2 class="output-heading">Governance Trace &amp; Wave Plan</h2>
+                  <pre class="code-out" id="roster-report"></pre>
+                </div>
+                <div class="output-block">
+                  <h2 class="output-heading">Deterministic SHA-256 Execution Receipt</h2>
+                  <div id="roster-receipt"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="section-block" aria-label="Installation and MCP configuration">
+      <div class="output-block">
+        <h2 class="output-heading">Install &amp; Stdio MCP Configuration (JSON-RPC 2.0)</h2>
+        <pre class="code-out">pip install "git+https://github.com/skupriienko/roster-engine.git"
+uvx --from "git+https://github.com/skupriienko/roster-engine.git" roster-engine mcp
+
+{
+  "jsonrpc": "2.0",
+  "mcpServers": {
+    "roster-engine": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/skupriienko/roster-engine.git", "roster-engine", "mcp"]
+    }
+  }
+}</pre>
+        <div class="lab-toolbar">
+          <button type="button" class="btn-mini" data-copy='uvx --from "git+https://github.com/skupriienko/roster-engine.git" roster-engine mcp'>Copy uvx MCP</button>
+        </div>
+      </div>
+
+      <div class="output-block">
+        <h2 class="output-heading">Verified Invariants</h2>
+        <table>
+          <thead>
+            <tr><th>Property</th><th>Verified Value</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Version / License</td><td>v1.1.3 · Apache-2.0</td></tr>
+            <tr><td>Runtime Dependencies</td><td>0 (Python stdlib + Pure Safe Rust)</td></tr>
+            <tr><td>Stdio MCP Entrypoint</td><td><code>roster-engine mcp</code> (12 tools)</td></tr>
+            <tr><td>Wave Isolation</td><td>Bernstein disjointness (<code>R∩W = ∅</code>, <code>W∩R = ∅</code>, <code>W∩W = ∅</code>)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="output-block">
+        <h2 class="output-heading">Sibling Workbenches &amp; Machine-Readable Twin</h2>
+        <div class="lab-toolbar">
+          <a class="btn-mini" href="/lab/qloom/">qloom</a>
+          <a class="btn-mini" href="/lab/pulse-spine/">pulse-spine</a>
+          <a class="btn-mini" href="/lab/rostra/">rostra</a>
+          <a class="btn-mini" href="/lab/">All AI Lab Workbenches</a>
+          <a class="btn-mini" href="/lab/roster-engine/index.md">Markdown Twin (index.md)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

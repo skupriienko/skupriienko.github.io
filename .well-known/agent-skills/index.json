@@ -6,49 +6,64 @@
       "type": "skill-md",
       "description": "Use pause-effect, QLOOM/2.0, QUIPU/2.1, git-cortex, and eloquence-engine zero-dependency Python/Rust protocols for sparse extraction, 8k compaction, Bernstein waves, SHA-256 provenance, Git reftable cognitive memory, and prose auditing.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/zero-dep-ai-protocols/SKILL.md",
-      "digest": "sha256:3f74067ae127aea66796fdaa22e770a2f11d8f18cab2cb2921a5f9a934733f56"
+      "digest": "sha256:3f74067ae127aea66796fdaa22e770a2f11d8f18cab2cb2921a5f9a934733f56",
+      "sha256": "3f74067ae127aea66796fdaa22e770a2f11d8f18cab2cb2921a5f9a934733f56"
     },
     {
       "name": "mcp-security-hardening",
       "type": "skill-md",
       "description": "Harden Model Context Protocol servers against OWASP MCP03:2025 tool poisoning, schema rug-pulls, and runaway token loops using mcp-spendguard.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/mcp-security-hardening/SKILL.md",
-      "digest": "sha256:6e3833b18482b001eb4b57a74e3c75eb03d04821ba27d298a9fc462bb5918f36"
+      "digest": "sha256:6e3833b18482b001eb4b57a74e3c75eb03d04821ba27d298a9fc462bb5918f36",
+      "sha256": "6e3833b18482b001eb4b57a74e3c75eb03d04821ba27d298a9fc462bb5918f36"
     },
     {
       "name": "skupriienko-portfolio-lookup",
       "type": "skill-md",
       "description": "Query Serhii Kupriienko's 24+ public GitHub repositories, quantified engineering metrics, 6-cluster tech stack, and LinkedIn hiring profile.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/skupriienko-portfolio-lookup/SKILL.md",
-      "digest": "sha256:8dac5f6e4af0e852b9e87c4ee40b96da3bb94bcbd1a05a9b89c11ba32354c7b6"
+      "digest": "sha256:8dac5f6e4af0e852b9e87c4ee40b96da3bb94bcbd1a05a9b89c11ba32354c7b6",
+      "sha256": "8dac5f6e4af0e852b9e87c4ee40b96da3bb94bcbd1a05a9b89c11ba32354c7b6"
     },
     {
       "name": "eloquence-human-presentation",
       "type": "skill-md",
       "description": "Use eloquence-engine v2.1.0 (Python + Rust C-ABI, 0 deps) for human-facing prose auditing, context-gated ASD-STE100, and 7-Law Rhetorical FSM.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/eloquence-human-presentation/SKILL.md",
-      "digest": "sha256:aa971c66c5bfda663f79188831fff8c6574d6d46118ba5dee01c416374dc5266"
+      "digest": "sha256:aa971c66c5bfda663f79188831fff8c6574d6d46118ba5dee01c416374dc5266",
+      "sha256": "aa971c66c5bfda663f79188831fff8c6574d6d46118ba5dee01c416374dc5266"
     },
     {
       "name": "first-principles-rationale",
       "type": "skill-md",
       "description": "Use rationale-engine v2.0.0 (Python + Pure Safe Rust, 0 deps) for First-Principles 5-Layer Proposal Rationale across Generic Strategy, Software Engineering, and AI/ML systems.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/first-principles-rationale/SKILL.md",
-      "digest": "sha256:ce8d1589b3a230b0c868ba2d1f1b39acfc2bdfa6c65e242beb8388b7635e6bfa"
+      "digest": "sha256:ce8d1589b3a230b0c868ba2d1f1b39acfc2bdfa6c65e242beb8388b7635e6bfa",
+      "sha256": "ce8d1589b3a230b0c868ba2d1f1b39acfc2bdfa6c65e242beb8388b7635e6bfa"
     },
     {
       "name": "ukrainian-pravopys",
       "type": "skill-md",
       "description": "Use pravopys v1.1.0 (Apache-2.0, Python + Pure Safe Rust #![forbid(unsafe_code)], 0 deps, offline browser app https://skupriienko.github.io/pravopys/) for Ruff-style Ukrainian Orthography 2026 (§§ 1–168 + Покажчик) linting, idempotent formatting, Stdio LSP, and 12-tool MCP.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/ukrainian-pravopys/SKILL.md",
-      "digest": "sha256:4f39a23440807525fc8097300c848b2c9f9e5f9e1eff8e0fee357f1be1259f75"
+      "digest": "sha256:4f39a23440807525fc8097300c848b2c9f9e5f9e1eff8e0fee357f1be1259f75",
+      "sha256": "4f39a23440807525fc8097300c848b2c9f9e5f9e1eff8e0fee357f1be1259f75"
     },
     {
       "name": "roster-governance",
       "type": "skill-md",
       "description": "Use roster-engine v1.0.0 (Python + Pure Safe Rust, Apache-2.0, 0 deps) for multi-agent orchestration across 10 canonical echelons, BM25 routing, Bernstein R/W wave planning, ScoutDownshift & ConductorBloat guards, and Risk-Door arbitration.",
       "url": "https://skupriienko.github.io/.well-known/agent-skills/roster-governance/SKILL.md",
-      "digest": "sha256:10f4b391c81380c8fb45a5b2d310332eb768aa64fb58471710f68079acc64f95"
+      "digest": "sha256:10f4b391c81380c8fb45a5b2d310332eb768aa64fb58471710f68079acc64f95",
+      "sha256": "10f4b391c81380c8fb45a5b2d310332eb768aa64fb58471710f68079acc64f95"
+    },
+    {
+      "name": "ai-lab-workbenches",
+      "type": "skill-md",
+      "description": "Index and invoke all 24 standalone, zero-install, offline browser workbenches (23 AI Lab engines plus Pravopys-2026) and WebMCP tools on skupriienko.github.io.",
+      "url": "https://skupriienko.github.io/.well-known/agent-skills/ai-lab-workbenches/SKILL.md",
+      "digest": "sha256:920c698e8a832f0b851d6428cde6d0ff7d3545cf7bb1365a8bc00886c2e8246e",
+      "sha256": "920c698e8a832f0b851d6428cde6d0ff7d3545cf7bb1365a8bc00886c2e8246e"
     }
   ]
 }

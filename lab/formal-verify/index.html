@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <title>formal-verify — 5-Engine Formal Verification Suite | AI Lab</title>
+  <meta name="description" content="5-engine deterministic formal verification suite: trifecta-guard (Denning U ∩ S ∩ E = ∅ + Dinic min-cut), idemp-wcet (Thompson-NFA WCET), exact-lens (Z^8 SI Galois lens), witness-parity (Milner bisimulation), and hermetic-atom (Merkle bisector).">
+  <meta name="author" content="Serhii Kupriienko">
+  <meta name="theme-color" content="#F6F4EF">
+  <link rel="canonical" href="https://skupriienko.github.io/lab/formal-verify/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/formal-verify/index.md" title="Markdown for AI Agents">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/formal-verify/">
+  <meta property="og:title" content="formal-verify — 5-Engine Formal Verification Suite">
+  <meta property="og:description" content="Denning lattice prover, Thompson-NFA WCET, Z^8 SI Galois lens, Milner bisimulation, and Merkle bisector.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="formal-verify — 5-Engine Formal Verification Suite">
+  <meta name="twitter:description" content="Five Apache-2.0 zero-dependency formal verification engines running offline in browser RAM.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "formal-verify",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web, Linux, macOS, Windows",
+        "license": "https://opensource.org/licenses/Apache-2.0",
+        "url": "https://skupriienko.github.io/lab/formal-verify/",
+        "author": { "@type": "Person", "name": "Serhii Kupriienko", "url": "https://skupriienko.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "formal-verify", "item": "https://skupriienko.github.io/lab/formal-verify/" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-d.js?v=a995aba71c" integrity="sha384-oKUCd6mocOPVLdx/YWtATKJ5uV4CrG28o5G0qaqBf6ApPylAlIvf9SzcpGNwpLDa"></script>
+</head>
+<body data-lab-page="formal-verify">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-pill">
+      <nav aria-label="Breadcrumb" class="nav-links">
+        <a href="/">skupriienko.github.io</a>
+        <span aria-hidden="true">/</span>
+        <a href="/lab/">AI Lab</a>
+        <span aria-hidden="true">/</span>
+        <a href="/lab/formal-verify/" aria-current="page">formal-verify</a>
+      </nav>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button id="cmdk-trigger" type="button" class="icon-btn" aria-label="Quick jump (Ctrl+K)">Ctrl+K</button>
+        <button id="theme-toggle" type="button" class="icon-btn" aria-label="Toggle theme" aria-pressed="false">Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container section-block">
+    <section class="section-head">
+      <h1 class="section-title">formal-verify — 5-Engine Formal Verification Suite</h1>
+      <p class="section-lead">Offline deterministic suite covering <code>trifecta-guard</code> (Denning <code>U ∩ S ∩ E = ∅</code> + Dinic min-cut), <code>idemp-wcet</code> (Thompson-NFA WCET), <code>exact-lens</code> (<code>Z^8</code> SI Galois lens), <code>witness-parity</code> (Milner bisimulation), and <code>hermetic-atom</code> (Merkle bisector).</p>
+    </section>
+
+    <form toolname="run_formal_verify" tooldescription="Run the 5-engine formal-verify suite (trifecta-guard, idemp-wcet, exact-lens, witness-parity, hermetic-atom)." class="lab-grid">
+      <div class="lab-col">
+        <div class="preset-row" role="group" aria-label="Formal verify engines">
+          <button type="button" class="preset-btn is-active" data-fv-preset="trifecta_guard" data-preset="trifecta_guard" aria-pressed="true">trifecta-guard</button>
+          <button type="button" class="preset-btn" data-fv-preset="idemp_wcet" data-preset="idemp_wcet" aria-pressed="false">idemp-wcet</button>
+          <button type="button" class="preset-btn" data-fv-preset="exact_lens" data-preset="exact_lens" aria-pressed="false">exact-lens</button>
+          <button type="button" class="preset-btn" data-fv-preset="witness_parity" data-preset="witness_parity" aria-pressed="false">witness-parity</button>
+          <button type="button" class="preset-btn" data-fv-preset="hermetic_atom" data-preset="hermetic_atom" aria-pressed="false">hermetic-atom</button>
+        </div>
+
+        <label class="mono-label" for="fv-input">Verification Input (max 25,000 chars)</label>
+        <textarea id="fv-input" name="input" class="lab-textarea" maxlength="25000" spellcheck="false"></textarea>
+
+        <div class="lab-toolbar">
+          <button id="fv-run-btn" type="button" class="btn-mini btn-accent-outline">Verify Invariant</button>
+        </div>
+      </div>
+
+      <div class="lab-col">
+        <div class="lab-metrics-row">
+          <div class="mini-kpi"><span id="fv-kpi-primary" class="kpi-val">—</span><span class="kpi-lbl">Primary Invariant</span></div>
+          <div class="mini-kpi"><span id="fv-kpi-secondary" class="kpi-val">—</span><span class="kpi-lbl">Witness / Bound</span></div>
+          <div class="mini-kpi"><span id="fv-kpi-gate" class="kpi-val">—</span><span class="kpi-lbl">Verdict</span></div>
+        </div>
+
+        <div class="output-block">
+          <h2 class="output-heading">Invariant Checks</h2>
+          <div id="fv-stages" class="lab-col"></div>
+        </div>
+
+        <div class="output-block">
+          <h2 class="output-heading">JSON Proof Certificate</h2>
+          <pre id="fv-report" class="mono-stat"></pre>
+        </div>
+
+        <div class="output-block">
+          <h2 class="output-heading">SHA-256 Execution Receipt</h2>
+          <div id="fv-receipt"></div>
+        </div>
+      </div>
+    </form>
+
+    <section class="section-block">
+      <div class="output-block">
+        <h2 class="output-heading">CLI / MCP Integration</h2>
+        <p class="lab-note">License: <code>Apache-2.0</code> · Pure Safe Rust · 0 runtime deps. Sibling packages: <code>trifecta-guard</code>, <code>idemp-wcet</code>, <code>exact-lens</code>, <code>witness-parity</code>, <code>hermetic-atom</code>.</p>
+        <div class="lab-toolbar">
+          <button type="button" class="btn-mini" data-copy='pip install "git+https://github.com/skupriienko/trifecta-guard.git"'>Copy pip install</button>
+          <a class="btn-mini" href="/lab/formal-verify/index.md">Markdown Twin</a>
+          <a class="btn-mini" href="/lab/probatio/">probatio →</a>
+          <a class="btn-mini" href="/lab/">← All 24 Apps</a>
+        </div>
+        <pre id="fv-mcp-config" class="mono-stat"></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>formal-verify · AI Lab #22</strong>
+        <p class="security-posture-line">CSP: default-src 'none'; connect-src 'none'; trusted-types 'none'</p>
+      </div>
+      <div class="footer-links">
+        <a href="/lab/">AI Lab</a>
+        <a href="/lab/causal-formal/">causal-formal</a>
+        <a href="/lab/probatio/">probatio</a>
+        <a href="/lab/formal-verify/index.md">index.md</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

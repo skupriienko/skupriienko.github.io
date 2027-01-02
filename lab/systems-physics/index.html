@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <title>Systems Physics — Readiness, Percolation, USL &amp; Keystone SPOFs | AI Lab</title>
+  <meta name="description" content="Interactive browser workbench for agent-ready, context-cascade, percolate-sre, amdahl-liebig, contra-lex, and keystone-org (Pure Safe Rust + Python). RAM-only.">
+  <meta name="author" content="Serhii Kupriienko">
+  <meta name="theme-color" content="#F6F4EF">
+
+  <link rel="canonical" href="https://skupriienko.github.io/lab/systems-physics/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/systems-physics/index.md" title="Markdown for AI Agents">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/systems-physics/">
+  <meta property="og:title" content="Systems Physics — Readiness, Percolation, USL &amp; Keystone SPOFs">
+  <meta property="og:description" content="Evaluate 12-pillar web readiness, CCM budgets, percolation blast radius, Gunther USL scaling, contract asymmetry, and keystone SPOFs.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Systems Physics — AI Lab Workbench">
+  <meta name="twitter:description" content="agent-ready + context-cascade + percolate-sre + amdahl-liebig + contra-lex + keystone-org.">
+  <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Systems Physics Suite",
+        "version": "1.0.1",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "url": "https://skupriienko.github.io/lab/systems-physics/",
+        "codeRepository": "https://github.com/skupriienko/agent-ready",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "isAccessibleForFree": true,
+        "author": { "@type": "Person", "name": "Serhii Kupriienko", "url": "https://skupriienko.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "skupriienko.github.io", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "systems-physics", "item": "https://skupriienko.github.io/lab/systems-physics/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-lab-page="systems-physics">
+  <a class="skip-link" href="#lab-main">Skip to workbench</a>
+
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Breadcrumb and controls">
+      <a class="brand-mark" href="/">skupriienko.github.io</a>
+      <ul class="nav-links">
+        <li><a href="/lab/">AI Lab</a></li>
+        <li><a href="/lab/systems-physics/" aria-current="page">systems-physics</a></li>
+        <li><a href="/lab/diamonds-workbench/">Diamonds</a></li>
+        <li><a href="/lab/systems-physics/index.md">index.md</a></li>
+      </ul>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button type="button" id="cmdk-trigger" class="icon-btn" aria-label="Quick jump command palette">Apps <span class="kbd-hint">Ctrl+K</span></button>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-pressed="false" aria-label="Toggle light or dark theme">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="lab-main" class="page-shell">
+    <div class="wrap">
+      <section class="hero-section">
+        <p class="hero-kicker">skupriienko.github.io / AI Lab / systems-physics · v1.0.1 · Apache-2.0 · 6 Rust + Python Engines</p>
+        <h1 class="hero-title">Systems Physics — Readiness, Percolation, USL &amp; Keystone SPOFs</h1>
+        <p class="hero-subtitle">Quantitative checks for <code>agent-ready</code>, <code>context-cascade</code>, <code>percolate-sre</code>, <code>amdahl-liebig</code>, <code>contra-lex</code>, and <code>keystone-org</code>.</p>
+      </section>
+
+      <section class="lab-panel" aria-label="Interactive Systems Physics workbench">
+        <form id="systems-form" toolname="run_systems_physics" tooldescription="Evaluate agent web readiness, CCM token budgets, percolation blast radius, Gunther USL scaling, contract asymmetry, and keystone SPOFs." autocomplete="off">
+          <div class="preset-row">
+            <span class="mono-label">Presets:</span>
+            <button type="button" class="preset-btn is-active" data-preset="agent_ready" aria-pressed="true">agent-ready</button>
+            <button type="button" class="preset-btn" data-preset="context_cascade" aria-pressed="false">context-cascade</button>
+            <button type="button" class="preset-btn" data-preset="percolate_sre" aria-pressed="false">percolate-sre</button>
+            <button type="button" class="preset-btn" data-preset="amdahl_liebig" aria-pressed="false">amdahl-liebig</button>
+            <button type="button" class="preset-btn" data-preset="contra_lex" aria-pressed="false">contra-lex</button>
+            <button type="button" class="preset-btn" data-preset="keystone_org" aria-pressed="false">keystone-org</button>
+          </div>
+
+          <div class="lab-grid">
+            <div class="lab-col">
+              <label class="sr-only" for="systems-physics-input">Systems parameters</label>
+              <textarea id="systems-physics-input" name="input" class="lab-textarea" maxlength="25000" spellcheck="false" placeholder="Enter key: value parameters for any of the 6 engines..."></textarea>
+              <div class="lab-toolbar">
+                <button type="button" id="systems-physics-run-btn" class="btn-primary">Compute Model</button>
+                <button type="button" class="btn-mini" data-copy="pip install &quot;git+https://github.com/skupriienko/agent-ready.git&quot;">Copy agent-ready pip</button>
+                <button type="button" class="btn-mini" data-copy="pip install &quot;git+https://github.com/skupriienko/percolate-sre.git&quot;">Copy percolate-sre pip</button>
+              </div>
+            </div>
+
+            <div class="lab-col">
+              <div id="systems-banner" class="status-banner" role="status" aria-live="polite">SYSTEMS PHYSICS · READY</div>
+              <div class="lab-metrics-row">
+                <div class="mini-kpi"><span id="systems-kpi-primary" class="kpi-val">—</span><span id="systems-kpi-primary-lbl" class="kpi-lbl">Primary Metric</span></div>
+                <div class="mini-kpi"><span id="systems-kpi-secondary" class="kpi-val">—</span><span id="systems-kpi-secondary-lbl" class="kpi-lbl">Secondary Metric</span></div>
+                <div class="mini-kpi"><span id="systems-kpi-gate" class="kpi-val">—</span><span class="kpi-lbl">Gate Verdict</span></div>
+              </div>
+              <div class="output-block">
+                <h2 class="output-heading">Model Output (JSON)</h2>
+                <pre id="systems-physics-report" class="code-out"></pre>
+              </div>
+              <div id="systems-receipt" aria-label="Deterministic SHA-256 execution receipt"></div>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <section class="section-block" aria-label="CLI, MCP, and invariants">
+        <h2 class="section-title">CLI, MCP &amp; Invariants</h2>
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-tag">INSTALL</span>
+            <h3>Pure Safe Rust + Python</h3>
+            <pre class="code-out">pip install "git+https://github.com/skupriienko/agent-ready.git"      # Apache-2.0
+pip install "git+https://github.com/skupriienko/context-cascade.git"  # Apache-2.0
+pip install "git+https://github.com/skupriienko/percolate-sre.git"    # Apache-2.0 (&lt;200 Free)
+pip install "git+https://github.com/skupriienko/amdahl-liebig.git"    # Apache-2.0
+pip install "git+https://github.com/skupriienko/contra-lex.git"       # Apache-2.0 (&lt;200 Free)
+pip install "git+https://github.com/skupriienko/keystone-org.git"     # Apache-2.0</pre>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-tag">MCP JSON-RPC 2.0</span>
+            <h3>Stdio Entrypoints</h3>
+            <pre class="code-out">{
+  "jsonrpc": "2.0",
+  "mcpServers": {
+    "agent-ready": { "command": "uvx", "args": ["--from", "git+https://github.com/skupriienko/agent-ready.git", "agent-ready-mcp"] },
+    "amdahl-liebig": { "command": "uvx", "args": ["--from", "git+https://github.com/skupriienko/amdahl-liebig.git", "amdahl-liebig-mcp"] }
+  }
+}</pre>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-tag">MODELS</span>
+            <h3>Closed-Form Checks</h3>
+            <ul class="compact-list">
+              <li>Gunther USL: <code>C(N) = N / (1 + α(N-1) + βN(N-1))</code></li>
+              <li>Liebig barrel minimum stave headroom</li>
+              <li>Percolation threshold <code>p_fail</code> vs <code>p_c</code> shedding</li>
+              <li>Keystone impact ratio &amp; weak-tie bridge count</li>
+            </ul>
+          </article>
+        </div>
+        <div class="lab-toolbar">
+          <a class="btn-mini" href="/lab/cogtop-crucible/">← Cogtop / Crucible</a>
+          <a class="btn-mini" href="/lab/diamonds-workbench/">Diamonds Workbench →</a>
+          <a class="btn-mini" href="/lab/taxis/">taxis →</a>
+          <a class="btn-mini" href="/lab/systems-physics/index.md">Markdown twin (index.md)</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <strong>systems-physics</strong>
+        <p class="security-posture-line">Apache-2.0 / Open-Core · v1.0.1 · 6 Engines · RAM-Only</p>
+      </div>
+      <div class="footer-links">
+        <a href="/lab/">AI Lab Hub</a>
+        <a href="/lab/systems-physics/index.md">index.md</a>
+        <a href="https://github.com/skupriienko/agent-ready" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-c.js?v=301d75a563" integrity="sha384-pcm/hcVxUsM4TBTiVZ8FIzb+sHhujnt1f0lAUcIAgyqvqWVOSzOllMaV9y7AkDwO"></script>
+</body>
+</html>

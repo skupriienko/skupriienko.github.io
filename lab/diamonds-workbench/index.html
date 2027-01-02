@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <title>Diamonds Workbench — 103 Focused Gate &amp; Protocol Demos | AI Lab</title>
+  <meta name="description" content="Interactive browser workbench covering 103 diamond and open-core deterministic repositories across 8 clusters with #diamond=<repo> deep links and verified MCP JSON-RPC 2.0 configs.">
+  <meta name="author" content="Serhii Kupriienko">
+  <meta name="theme-color" content="#F6F4EF">
+
+  <link rel="canonical" href="https://skupriienko.github.io/lab/diamonds-workbench/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/diamonds-workbench/index.md" title="Markdown for AI Agents">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/diamonds-workbench/">
+  <meta property="og:title" content="Diamonds Workbench — 103 Focused Gate &amp; Protocol Demos">
+  <meta property="og:description" content="Inspect CLI commands, verified MCP JSON-RPC 2.0 configs, and deterministic analysis receipts for 103 repositories.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Diamonds Workbench — AI Lab">
+  <meta name="twitter:description" content="103 diamond &amp; open-core repos with #diamond=<repo> deep links. RAM-only.">
+  <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Diamonds Workbench",
+        "version": "1.0.0",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "url": "https://skupriienko.github.io/lab/diamonds-workbench/",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "isAccessibleForFree": true,
+        "author": { "@type": "Person", "name": "Serhii Kupriienko", "url": "https://skupriienko.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "skupriienko.github.io", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "Diamonds Workbench", "item": "https://skupriienko.github.io/lab/diamonds-workbench/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-lab-page="diamonds-workbench">
+  <a class="skip-link" href="#lab-main">Skip to workbench</a>
+
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Breadcrumb and controls">
+      <a class="brand-mark" href="/">skupriienko.github.io</a>
+      <ul class="nav-links">
+        <li><a href="/lab/">AI Lab</a></li>
+        <li><a href="/lab/diamonds-workbench/" aria-current="page">Diamonds Workbench</a></li>
+        <li><a href="/lab/diamonds-workbench/index.md">index.md</a></li>
+      </ul>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button type="button" id="cmdk-trigger" class="icon-btn" aria-label="Quick jump command palette">Apps <span class="kbd-hint">Ctrl+K</span></button>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-pressed="false" aria-label="Toggle light or dark theme">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="lab-main" class="page-shell">
+    <div class="wrap">
+      <section class="hero-section">
+        <p class="hero-kicker">skupriienko.github.io / AI Lab / Diamonds Workbench · 103 Repos · 8 Clusters</p>
+        <h1 class="hero-title">Diamonds Workbench — 103 Focused Gate &amp; Protocol Demos</h1>
+        <p class="hero-subtitle">Select any of 103 diamond and open-core repositories directly or via <code>#diamond=&lt;repo-name&gt;</code> deep links. Generates verified install commands, JSON-RPC 2.0 MCP configs (omitted for CLI-only gateways), and deterministic SHA-256 receipts.</p>
+      </section>
+
+      <section class="lab-panel" aria-label="Interactive Diamonds Workbench">
+        <form id="diamonds-form" toolname="run_diamonds_workbench" tooldescription="Inspect and simulate any of the 103 diamond and open-core deterministic repositories." autocomplete="off">
+          <div class="preset-row">
+            <span class="mono-label">Cluster presets:</span>
+            <button type="button" class="preset-btn is-active" data-preset="code-ci-gates" aria-pressed="true">Code &amp; CI</button>
+            <button type="button" class="preset-btn" data-preset="agent-protocols" aria-pressed="false">Agent Protocols</button>
+            <button type="button" class="preset-btn" data-preset="appsec-supply" aria-pressed="false">AppSec</button>
+            <button type="button" class="preset-btn" data-preset="epistemic-logic" aria-pressed="false">Epistemic</button>
+            <button type="button" class="preset-btn" data-preset="compliance-finops" aria-pressed="false">FinOps</button>
+            <button type="button" class="preset-btn" data-preset="cognitive-focus" aria-pressed="false">Cognitive</button>
+            <button type="button" class="preset-btn" data-preset="rhetoric-nlp" aria-pressed="false">Rhetoric</button>
+            <button type="button" class="preset-btn" data-preset="strategy-synthesis" aria-pressed="false">Strategy</button>
+          </div>
+
+          <div class="lab-grid">
+            <div class="lab-col">
+              <div class="lab-input-row">
+                <label class="sr-only" for="diamond-filter">Filter repositories</label>
+                <input id="diamond-filter" name="filter" class="search-input" type="search" maxlength="100" placeholder="Filter 103 repos (e.g. openvex, flowtoc, meter-guard)...">
+              </div>
+              <div class="lab-input-row">
+                <label class="sr-only" for="diamond-select">Select repository</label>
+                <select id="diamond-select" name="repo" class="sort-select"></select>
+              </div>
+              <label class="sr-only" for="diamond-input">Sample payload</label>
+              <textarea id="diamond-input" name="input" class="lab-textarea" maxlength="25000" spellcheck="false" placeholder="Enter sample payload to analyze..."></textarea>
+              <div class="lab-toolbar">
+                <button type="button" id="diamond-run-btn" class="btn-primary">Run Analysis</button>
+                <button type="button" id="diamond-copy-pip" class="btn-mini">Copy pip install</button>
+                <button type="button" id="diamond-copy-mcp" class="btn-mini">Copy MCP 2.0</button>
+                <a id="diamond-repo-link" class="btn-mini" href="https://github.com/skupriienko" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+
+            <div class="lab-col">
+              <div id="diamond-banner" class="status-banner" role="status" aria-live="polite">DIAMONDS WORKBENCH · READY</div>
+              <div class="lab-metrics-row">
+                <div class="mini-kpi"><span id="diamond-kpi-score" class="kpi-val">—</span><span class="kpi-lbl">Verified Version</span></div>
+                <div class="mini-kpi"><span id="diamond-kpi-det" class="kpi-val">—</span><span class="kpi-lbl">Runtime Stack</span></div>
+                <div class="mini-kpi"><span id="diamond-kpi-gate" class="kpi-val">—</span><span class="kpi-lbl">Gate Verdict</span></div>
+              </div>
+              <div class="output-block">
+                <h2 class="output-heading">Deterministic Analysis Report</h2>
+                <pre id="diamond-report" class="code-out"></pre>
+              </div>
+              <div class="output-block">
+                <h2 class="output-heading">CLI Install &amp; Invocation</h2>
+                <pre id="diamond-cli-out" class="code-out"></pre>
+              </div>
+              <div id="diamond-mcp-wrap" class="output-block">
+                <h2 class="output-heading">MCP JSON-RPC 2.0 Snippet</h2>
+                <pre id="diamond-mcp-out" class="code-out"></pre>
+              </div>
+              <div id="diamond-receipt" aria-label="Deterministic SHA-256 execution receipt"></div>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <section class="section-block" aria-label="Deep links and invariants">
+        <h2 class="section-title">Deep Links &amp; Verified MCP Rules</h2>
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-tag">DEEP LINKS</span>
+            <h3>Hash Auto-Selection</h3>
+            <ul class="compact-list">
+              <li><a href="#diamond=flowtoc">#diamond=flowtoc</a></li>
+              <li><a href="#diamond=openvex-gate">#diamond=openvex-gate</a></li>
+              <li><a href="#diamond=pciscript-guard">#diamond=pciscript-guard</a></li>
+              <li><a href="#diamond=pact-pcf">#diamond=pact-pcf</a></li>
+            </ul>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-tag">JSON-RPC 2.0</span>
+            <h3>Corrected Protocol Envelope</h3>
+            <p>All MCP tool-call snippets use <code>"jsonrpc": "2.0"</code> and exact <code>mcpArgs</code> extracted from verified repository metadata.</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-tag">CLI-ONLY GATEWAYS</span>
+            <h3>Honest MCP Omission</h3>
+            <p>Repositories with <code>hasMcp: false</code> (<code>edi856-guard</code>, <code>ddex-gate</code>, <code>meter-guard</code>, <code>otel-breaker</code>, <code>specdrift</code>) hide the MCP snippet automatically.</p>
+          </article>
+        </div>
+        <div class="lab-toolbar">
+          <a class="btn-mini" href="/lab/taxis/">← taxis</a>
+          <a class="btn-mini" href="/lab/toc-flake-semver/">TOC / Flake / SemVer →</a>
+          <a class="btn-mini" href="/lab/systems-physics/">Systems Physics →</a>
+          <a class="btn-mini" href="/lab/diamonds-workbench/index.md">Markdown twin (index.md)</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <strong>Diamonds Workbench</strong>
+        <p class="security-posture-line">103 repos · 8 domain clusters · Strict CSP (connect-src 'none', trusted-types 'none')</p>
+      </div>
+      <div class="footer-links">
+        <a href="/lab/">AI Lab Hub</a>
+        <a href="/lab/diamonds-workbench/index.md">index.md</a>
+        <a href="https://github.com/skupriienko" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-c.js?v=301d75a563" integrity="sha384-pcm/hcVxUsM4TBTiVZ8FIzb+sHhujnt1f0lAUcIAgyqvqWVOSzOllMaV9y7AkDwO"></script>
+</body>
+</html>

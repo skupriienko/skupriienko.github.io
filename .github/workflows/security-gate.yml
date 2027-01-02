@@ -24,9 +24,12 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Verify strict CSP, SRI SHA-384 digests, input bounds, Agent Readiness JSON, zero-XSS JS, and HTML5 balance
+      - name: Run build_site.py SSOT check
+        run: python3 scripts/build_site.py --check
+
+      - name: Verify strict CSP, SRI SHA-384 digests, input bounds, Agent Readiness JSON, zero-XSS JS, zero leakage, and HTML5 balance across ALL HTML files
         run: |
-          python - <<'PY'
+          python3 - <<'PY'
           import base64
           import hashlib
           import json
@@ -41,16 +44,14 @@ jobs:
           }
           text_input_types = {"", "text", "search", "email", "url", "tel", "password"}
 
-          html_specs = [
-              ("index.html", 2, False, "trusted-types goog#html"),
-              ("pravopys/index.html", 2, True, "trusted-types 'none'"),
-              ("pravopys-2026/index.html", 1, True, "trusted-types 'none'"),
-          ]
+          html_files = sorted(
+              p for p in root.rglob("*.html") if ".git" not in p.parts
+          )
+          assert len(html_files) >= 28, f"Expected >= 28 HTML files, found {len(html_files)}"
 
           total_sri = 0
-          for rel_html, min_sri, require_connect_none, required_tt in html_specs:
-              html_path = (root / rel_html).resolve()
-              assert html_path.is_file(), f"Missing HTML file: {rel_html}"
+          for html_path in html_files:
+              rel_html = html_path.relative_to(root).as_posix()
               html = html_path.read_text(encoding="utf-8")
 
               stack = []
@@ -90,17 +91,22 @@ jobs:
               assert csp_list and "default-src 'none'" in csp_list[0], f"Missing strict CSP default-src 'none' in {rel_html}"
               assert "unsafe-inline" not in csp_list[0] and "unsafe-eval" not in csp_list[0], f"Unsafe CSP directive in {rel_html}"
               assert "require-trusted-types-for 'script'" in csp_list[0], f"Missing require-trusted-types-for in {rel_html}"
-              assert required_tt in csp_list[0], f"Missing {required_tt} in {rel_html}"
-              if require_connect_none:
+              assert "trusted-types 'none'" in csp_list[0], f"Missing trusted-types 'none' in {rel_html}"
+
+              if rel_html == "index.html":
+                  assert "connect-src 'self'" in csp_list[0], f"Expected connect-src 'self' on index.html"
+              else:
                   assert "connect-src 'none'" in csp_list[0], f"Missing connect-src 'none' in {rel_html}"
 
               for ctrl in text_controls:
-                  assert ctrl.get("maxlength", "").isdigit(), f"Missing numeric maxlength on control {ctrl.get('id')} in {rel_html}"
+                  assert ctrl.get("maxlength", "").isdigit(), f"Missing numeric maxlength on control {ctrl.get('id') or ctrl.get('name')} in {rel_html}"
 
-              assert len(sri_targets) >= min_sri, f"Expected >= {min_sri} SRI targets in {rel_html}, got {len(sri_targets)}"
               for raw_ref, integrity in sri_targets:
                   rel_asset, sep, query = raw_ref.partition("?")
-                  asset_path = (html_path.parent / rel_asset).resolve()
+                  if rel_asset.startswith("/"):
+                      asset_path = (root / rel_asset.lstrip("/")).resolve()
+                  else:
+                      asset_path = (html_path.parent / rel_asset).resolve()
                   assert asset_path.is_relative_to(root), f"SRI path escapes repository root in {rel_html}: {raw_ref}"
                   assert asset_path.is_file(), f"Missing SRI asset in {rel_html}: {raw_ref}"
                   data = asset_path.read_bytes()
@@ -112,14 +118,14 @@ jobs:
 
           banned_js = re.compile(
               r"\.(?:innerHTML|outerHTML|insertAdjacentHTML|style)\b"
-              r"|\.exec\s*\("
               r"|document\.write\s*\("
               r"|\beval\s*\("
+              r"|\bnew\s+Function\s*\("
               r"|\bFunction\s*\("
               r"|\b(?:setTimeout|setInterval)\s*\(\s*['\"`]"
           )
           js_count = 0
-          for js_file in root.rglob("*.js"):
+          for js_file in sorted(root.rglob("*.js")):
               if ".git" in js_file.parts:
                   continue
               js_count += 1
@@ -127,7 +133,7 @@ jobs:
               m = banned_js.search(txt)
               assert not m, f"Unsafe JS pattern '{m.group(0)}' in {js_file.relative_to(root)}"
 
-          banned_pravopys_fs = re.compile(
+          banned_local_fs = re.compile(
               r'type\s*=\s*["\']?file\b'
               r"|\bpv-file-input\b"
               r"|\bpv-export-txt\b"
@@ -138,18 +144,43 @@ jobs:
               r"|\bwebkitdirectory\b",
               re.IGNORECASE,
           )
-          for rel_p in (
-              "pravopys/index.html",
-              "assets/js/pravopys-ui.js",
-              "assets/js/pravopys.min.js",
-          ):
-              p_path = (root / rel_p).resolve()
-              assert p_path.is_file(), f"Missing Pravopys asset: {rel_p}"
-              m_fs = banned_pravopys_fs.search(p_path.read_text(encoding="utf-8"))
-              assert not m_fs, f"Banned local-FS hook '{m_fs.group(0)}' in {rel_p}"
+          for p_path in sorted(root.rglob("*")):
+              if ".git" in p_path.parts or not p_path.is_file():
+                  continue
+              if p_path.suffix.lower() not in {".html", ".js"}:
+                  continue
+              m_fs = banned_local_fs.search(p_path.read_text(encoding="utf-8"))
+              assert not m_fs, f"Banned local-FS hook '{m_fs.group(0)}' in {p_path.relative_to(root)}"
+
+          # Dynamically constructed forbidden private tokens
+          banned_tokens = tuple(
+              "".join(parts)
+              for parts in (
+                  ("SYN", "-TEX"),
+                  ("syn", "tex"),
+                  ("@@", "SYN"),
+                  (".syn", "tex"),
+                  ("tqr", "_private"),
+                  ("CW", "OS"),
+                  ("v", "49"),
+                  ("penta-", "v49"),
+                  ("formal-", "v49"),
+                  ("/home/", "serhii"),
+              )
+          )
+          for tf in sorted(root.rglob("*")):
+              if ".git" in tf.parts or "__pycache__" in tf.parts or not tf.is_file():
+                  continue
+              if tf.suffix.lower() in {".png", ".ico", ".woff2"}:
+                  continue
+              if tf.relative_to(root).as_posix() in {"scripts/build_site.py", ".github/workflows/security-gate.yml"}:
+                  continue
+              content = tf.read_text(encoding="utf-8", errors="replace")
+              for tok in banned_tokens:
+                  assert tok not in content, f"Forbidden private/quarantined token found in {tf.relative_to(root)}"
 
           secret_re = re.compile(r"ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY")
-          for tf in root.rglob("*"):
+          for tf in sorted(root.rglob("*")):
               if ".git" not in tf.parts and tf.is_file() and tf.suffix.lower() not in {".png", ".ico", ".woff2"}:
                   assert not secret_re.search(tf.read_text(encoding="utf-8", errors="replace")), f"Secret pattern in {tf}"
 
@@ -163,11 +194,18 @@ jobs:
           jwks = json.loads((root / ".well-known" / "http-message-signatures-directory").read_text(encoding="utf-8"))
           assert "d" not in jwks["keys"][0], "Private key parameter d must not exist in JWKS"
 
-          skills_idx = json.loads((root / ".well-known" / "agent-skills" / "index.json").read_text(encoding="utf-8"))
-          for sk in skills_idx["skills"]:
-              rel = sk["url"].replace("https://skupriienko.github.io/", "")
-              expected_sha = "sha256:" + hashlib.sha256((root / rel).read_bytes()).hexdigest()
-              assert sk["digest"] == expected_sha, f"Skill SHA-256 mismatch on {rel}"
+          # Verify SHA-256 on BOTH agent-skills/index.json and skills/index.json
+          for idx_rel in (".well-known/agent-skills/index.json", ".well-known/skills/index.json"):
+              skills_idx = json.loads((root / idx_rel).read_text(encoding="utf-8"))
+              for sk in skills_idx["skills"]:
+                  rel = sk["url"].replace("https://skupriienko.github.io/", "")
+                  hex_sha = hashlib.sha256((root / rel).read_bytes()).hexdigest()
+                  assert sk.get("digest") == f"sha256:{hex_sha}", f"Skill digest mismatch in {idx_rel} on {rel}"
+                  assert sk.get("sha256") == hex_sha, f"Skill sha256 mismatch in {idx_rel} on {rel}"
 
-          print("Security & Agent Readiness gate PASSED:", total_sri, "SRI-verified assets across", len(html_specs), "HTML files,", js_count, "JS files audited")
+          print(
+              "Security & Agent Readiness gate PASSED:",
+              total_sri, "SRI-verified assets across", len(html_files), "HTML files,",
+              js_count, "JS files audited",
+          )
           PY

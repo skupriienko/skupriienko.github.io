@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <title>TOC, Flake Chaos &amp; SemVer AST Gate | AI Lab</title>
+  <meta name="description" content="Interactive browser workbench combining flowtoc, flakegate, semver-gate, and conda-polyglot-lock (all Apache-2.0, Pure Safe Rust + Python).">
+  <meta name="author" content="Serhii Kupriienko">
+  <meta name="theme-color" content="#F6F4EF">
+
+  <link rel="canonical" href="https://skupriienko.github.io/lab/toc-flake-semver/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/toc-flake-semver/index.md" title="Markdown for AI Agents">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/toc-flake-semver/">
+  <meta property="og:title" content="TOC, Flake Chaos &amp; SemVer AST Gate">
+  <meta property="og:description" content="Measure Goldratt wait muda, SplitMix64 flake risks, SemVer AST breaking diffs, and polyglot lockfile pins locally in RAM.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TOC, Flake Chaos &amp; SemVer AST Gate — AI Lab">
+  <meta name="twitter:description" content="flowtoc + flakegate + semver-gate + conda-polyglot-lock. RAM-only.">
+  <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "TOC, Flake Chaos & SemVer AST Gate",
+        "version": "1.0.2",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "url": "https://skupriienko.github.io/lab/toc-flake-semver/",
+        "codeRepository": "https://github.com/skupriienko/flowtoc",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "isAccessibleForFree": true,
+        "author": { "@type": "Person", "name": "Serhii Kupriienko", "url": "https://skupriienko.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "skupriienko.github.io", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "toc-flake-semver", "item": "https://skupriienko.github.io/lab/toc-flake-semver/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-lab-page="toc-flake-semver">
+  <a class="skip-link" href="#lab-main">Skip to workbench</a>
+
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Breadcrumb and controls">
+      <a class="brand-mark" href="/">skupriienko.github.io</a>
+      <ul class="nav-links">
+        <li><a href="/lab/">AI Lab</a></li>
+        <li><a href="/lab/toc-flake-semver/" aria-current="page">toc-flake-semver</a></li>
+        <li><a href="/lab/diamonds-workbench/">Diamonds</a></li>
+        <li><a href="/lab/toc-flake-semver/index.md">index.md</a></li>
+      </ul>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button type="button" id="cmdk-trigger" class="icon-btn" aria-label="Quick jump command palette">Apps <span class="kbd-hint">Ctrl+K</span></button>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-pressed="false" aria-label="Toggle light or dark theme">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="lab-main" class="page-shell">
+    <div class="wrap">
+      <section class="hero-section">
+        <p class="hero-kicker">skupriienko.github.io / AI Lab / toc-flake-semver · Apache-2.0 · Pure Safe Rust + Python</p>
+        <h1 class="hero-title">TOC Flow, Flake Chaos &amp; SemVer AST Gate</h1>
+        <p class="hero-subtitle">Unified engineering-flow workbench for <code>flowtoc</code> (v1.0.2), <code>flakegate</code> (v1.0.2), <code>semver-gate</code> (v1.0.4), and <code>conda-polyglot-lock</code> (v1.0.2).</p>
+      </section>
+
+      <section class="lab-panel" aria-label="Interactive TOC, Flake, and SemVer workbench">
+        <form id="toc-form" toolname="run_toc_flake_semver" tooldescription="Analyze Theory-of-Constraints wait muda, flaky CI chaos risks, SemVer AST diffs, and lockfile pins." autocomplete="off">
+          <div class="preset-row">
+            <span class="mono-label">Presets:</span>
+            <button type="button" class="preset-btn is-active" data-preset="toc_muda" aria-pressed="true">TOC Wait Muda</button>
+            <button type="button" class="preset-btn" data-preset="flake_chaos" aria-pressed="false">Flake Chaos</button>
+            <button type="button" class="preset-btn" data-preset="semver_diff" aria-pressed="false">SemVer AST Diff</button>
+            <button type="button" class="preset-btn" data-preset="conda_lock" aria-pressed="false">Conda/Rust Lock</button>
+          </div>
+
+          <div class="lab-grid">
+            <div class="lab-col">
+              <label class="sr-only" for="toc-input">Telemetry or diff input</label>
+              <textarea id="toc-input" name="input" class="lab-textarea" maxlength="25000" spellcheck="false" placeholder="Paste TOC telemetry, flake test list, AST diff, or lockfile audit..."></textarea>
+              <div class="lab-toolbar">
+                <button type="button" id="toc-run-btn" class="btn-primary">Run Gate Check</button>
+                <button type="button" class="btn-mini" data-copy="pip install &quot;git+https://github.com/skupriienko/flowtoc.git&quot;">Copy flowtoc pip</button>
+                <button type="button" class="btn-mini" data-copy="pip install &quot;git+https://github.com/skupriienko/semver-gate.git&quot;">Copy semver-gate pip</button>
+              </div>
+            </div>
+
+            <div class="lab-col">
+              <div id="toc-banner" class="status-banner" role="status" aria-live="polite">VITRUVIUS · READY</div>
+              <div class="lab-metrics-row">
+                <div class="mini-kpi"><span id="toc-kpi-muda" class="kpi-val">—</span><span class="kpi-lbl">Wait Muda %</span></div>
+                <div class="mini-kpi"><span id="toc-kpi-risk" class="kpi-val">—</span><span class="kpi-lbl">Risk Alerts</span></div>
+                <div class="mini-kpi"><span id="toc-kpi-verdict" class="kpi-val">—</span><span class="kpi-lbl">Gate Verdict</span></div>
+              </div>
+              <div class="output-block">
+                <h2 class="output-heading">Gate Analysis Report (JSON)</h2>
+                <pre id="toc-report" class="code-out"></pre>
+              </div>
+              <div id="toc-receipt" aria-label="Deterministic SHA-256 execution receipt"></div>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <section class="section-block" aria-label="Suite repositories and MCP">
+        <h2 class="section-title">CLI, MCP &amp; Invariants</h2>
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-tag">INSTALL</span>
+            <h3>Apache-2.0 · Rust + Python</h3>
+            <pre class="code-out">pip install "git+https://github.com/skupriienko/flowtoc.git"
+pip install "git+https://github.com/skupriienko/flakegate.git"
+pip install "git+https://github.com/skupriienko/semver-gate.git"
+pip install "git+https://github.com/skupriienko/conda-polyglot-lock.git"</pre>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-tag">MCP JSON-RPC 2.0</span>
+            <h3>Exact Entrypoints</h3>
+            <pre class="code-out">{
+  "jsonrpc": "2.0",
+  "mcpServers": {
+    "flowtoc": { "command": "uvx", "args": ["--from", "git+https://github.com/skupriienko/flowtoc.git", "flowtoc-mcp"] },
+    "semver-gate": { "command": "uvx", "args": ["--from", "git+https://github.com/skupriienko/semver-gate.git", "semver-gate", "mcp"] }
+  }
+}</pre>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-tag">INVARIANTS</span>
+            <h3>Release Gates</h3>
+            <ul class="compact-list">
+              <li>Wait-state muda vs. active coding hours ratio</li>
+              <li>Bus-factor = 1 module detection</li>
+              <li>SplitMix64 determinism &amp; unpinned SHA-256 blocking</li>
+              <li>Removed public AST symbol detection</li>
+            </ul>
+          </article>
+        </div>
+        <div class="lab-toolbar">
+          <a class="btn-mini" href="/lab/semver-gate/">Dedicated semver-gate →</a>
+          <a class="btn-mini" href="/lab/logos-kredo/">Logos / Kredo →</a>
+          <a class="btn-mini" href="/lab/diamonds-workbench/#diamond=flowtoc">Open in Diamonds →</a>
+          <a class="btn-mini" href="/lab/toc-flake-semver/index.md">Markdown twin (index.md)</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <strong>toc-flake-semver</strong>
+        <p class="security-posture-line">Apache-2.0 · flowtoc · flakegate · semver-gate · conda-polyglot-lock · RAM-Only</p>
+      </div>
+      <div class="footer-links">
+        <a href="/lab/">AI Lab Hub</a>
+        <a href="/lab/toc-flake-semver/index.md">index.md</a>
+        <a href="https://github.com/skupriienko/flowtoc" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-c.js?v=301d75a563" integrity="sha384-pcm/hcVxUsM4TBTiVZ8FIzb+sHhujnt1f0lAUcIAgyqvqWVOSzOllMaV9y7AkDwO"></script>
+</body>
+</html>

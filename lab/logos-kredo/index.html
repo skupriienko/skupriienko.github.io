@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <title>Logos &amp; Kredo — Argument Borrow-Checker &amp; Constitutional Veto | AI Lab</title>
+  <meta name="description" content="Interactive browser workbench for argborrow, kredo-gate, decidestack, shoshin-gate, and lexblame (Apache-2.0). RAM-only, connect-src 'none'.">
+  <meta name="author" content="Serhii Kupriienko">
+  <meta name="theme-color" content="#F6F4EF">
+
+  <link rel="canonical" href="https://skupriienko.github.io/lab/logos-kredo/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/logos-kredo/index.md" title="Markdown for AI Agents">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/logos-kredo/">
+  <meta property="og:title" content="Logos &amp; Kredo — Argument Borrow-Checker &amp; Constitutional Veto">
+  <meta property="og:description" content="Borrow-check argument DAGs, verify Popperian falsifiers, and test constitutional vetoes locally in your browser.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Logos &amp; Kredo — AI Lab Workbench">
+  <meta name="twitter:description" content="argborrow + kredo-gate + decidestack + shoshin-gate + lexblame. RAM-only.">
+  <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Logos & Kredo Suite",
+        "version": "1.0.2",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "url": "https://skupriienko.github.io/lab/logos-kredo/",
+        "codeRepository": "https://github.com/skupriienko/argborrow",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "isAccessibleForFree": true,
+        "author": { "@type": "Person", "name": "Serhii Kupriienko", "url": "https://skupriienko.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "skupriienko.github.io", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "logos-kredo", "item": "https://skupriienko.github.io/lab/logos-kredo/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-lab-page="logos-kredo">
+  <a class="skip-link" href="#lab-main">Skip to workbench</a>
+
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Breadcrumb and controls">
+      <a class="brand-mark" href="/">skupriienko.github.io</a>
+      <ul class="nav-links">
+        <li><a href="/lab/">AI Lab</a></li>
+        <li><a href="/lab/logos-kredo/" aria-current="page">logos-kredo</a></li>
+        <li><a href="/lab/diamonds-workbench/">Diamonds</a></li>
+        <li><a href="/lab/logos-kredo/index.md">index.md</a></li>
+      </ul>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button type="button" id="cmdk-trigger" class="icon-btn" aria-label="Quick jump command palette">Apps <span class="kbd-hint">Ctrl+K</span></button>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-pressed="false" aria-label="Toggle light or dark theme">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="lab-main" class="page-shell">
+    <div class="wrap">
+      <section class="hero-section">
+        <p class="hero-kicker">skupriienko.github.io / AI Lab / logos-kredo · Apache-2.0 · 5 Epistemic &amp; Governance Engines</p>
+        <h1 class="hero-title">Logos &amp; Kredo — Borrow-Checker for Arguments &amp; Decisions</h1>
+        <p class="hero-subtitle">Catch double-moved evidence, unbounded quantifiers, constitutional hard-veto violations, and unfalsified hypotheses across <code>argborrow</code>, <code>kredo-gate</code>, <code>decidestack</code>, <code>shoshin-gate</code>, and <code>lexblame</code>.</p>
+      </section>
+
+      <section class="lab-panel" aria-label="Interactive Logos & Kredo workbench">
+        <form id="logos-form" toolname="run_logos_kredo" tooldescription="Borrow-check argument DAGs, verify Popperian falsifiers, and test constitutional Kredo vetoes." autocomplete="off">
+          <div class="preset-row">
+            <span class="mono-label">Presets:</span>
+            <button type="button" class="preset-btn is-active" data-preset="borrow_check" aria-pressed="true">Arg Borrow-Check</button>
+            <button type="button" class="preset-btn" data-preset="kredo_veto" aria-pressed="false">Kredo Hard Veto</button>
+            <button type="button" class="preset-btn" data-preset="popper_ledger" aria-pressed="false">Popper Falsifier</button>
+            <button type="button" class="preset-btn" data-preset="shoshin_pr" aria-pressed="false">Shoshin PR Gate</button>
+            <button type="button" class="preset-btn" data-preset="lex_blame" aria-pressed="false">LexBlame Statute</button>
+          </div>
+
+          <div class="lab-grid">
+            <div class="lab-col">
+              <label class="sr-only" for="logos-input">Argument or policy text</label>
+              <textarea id="logos-input" name="input" class="lab-textarea" maxlength="25000" spellcheck="false" placeholder="Paste claims, rules, hypotheses, or statutory diffs..."></textarea>
+              <div class="lab-toolbar">
+                <button type="button" id="logos-run-btn" class="btn-primary">Check Soundness</button>
+                <button type="button" class="btn-mini" data-copy="pip install &quot;git+https://github.com/skupriienko/argborrow.git&quot;">Copy argborrow pip</button>
+                <button type="button" class="btn-mini" data-copy="pip install &quot;git+https://github.com/skupriienko/kredo-gate.git&quot;">Copy kredo-gate pip</button>
+              </div>
+            </div>
+
+            <div class="lab-col">
+              <div id="logos-banner" class="status-banner" role="status" aria-live="polite">LOGOS · READY</div>
+              <div class="lab-metrics-row">
+                <div class="mini-kpi"><span id="logos-kpi-sound" class="kpi-val">—</span><span class="kpi-lbl">Borrow Status</span></div>
+                <div class="mini-kpi"><span id="logos-kpi-veto" class="kpi-val">—</span><span class="kpi-lbl">Kredo Veto</span></div>
+                <div class="mini-kpi"><span id="logos-kpi-fals" class="kpi-val">—</span><span class="kpi-lbl">Falsifiability</span></div>
+              </div>
+              <div class="output-block">
+                <h2 class="output-heading">Diagnostic Report (JSON)</h2>
+                <pre id="logos-report" class="code-out"></pre>
+              </div>
+              <div id="logos-receipt" aria-label="Deterministic SHA-256 execution receipt"></div>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <section class="section-block" aria-label="CLI, MCP, and invariants">
+        <h2 class="section-title">CLI, MCP &amp; Invariants</h2>
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-tag">INSTALL</span>
+            <h3>Apache-2.0 Suite</h3>
+            <pre class="code-out">pip install "git+https://github.com/skupriienko/argborrow.git"
+pip install "git+https://github.com/skupriienko/kredo-gate.git"
+pip install "git+https://github.com/skupriienko/decidestack.git"
+pip install "git+https://github.com/skupriienko/shoshin-gate.git"
+pip install "git+https://github.com/skupriienko/lexblame.git"</pre>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-tag">MCP JSON-RPC 2.0</span>
+            <h3>Stdio Entrypoints</h3>
+            <pre class="code-out">{
+  "jsonrpc": "2.0",
+  "mcpServers": {
+    "argborrow": { "command": "uvx", "args": ["--from", "git+https://github.com/skupriienko/argborrow.git", "argborrow-mcp"] },
+    "kredo-gate": { "command": "uvx", "args": ["--from", "git+https://github.com/skupriienko/kredo-gate.git", "kredo-gate-mcp"] }
+  }
+}</pre>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-tag">INVARIANTS</span>
+            <h3>Epistemic Rules</h3>
+            <ul class="compact-list">
+              <li><code>E0382_EVIDENCE_ALREADY_MOVED</code> on double-use</li>
+              <li><code>E0511_UNBOUNDED_QUANTIFIER</code> on unhedged universals</li>
+              <li><code>KREDO_CONSTITUTIONAL_VETO</code> on hard-rule breaches</li>
+              <li>Popper falsifier presence check</li>
+            </ul>
+          </article>
+        </div>
+        <div class="lab-toolbar">
+          <a class="btn-mini" href="/lab/toc-flake-semver/">← TOC / Flake / SemVer</a>
+          <a class="btn-mini" href="/lab/cogtop-crucible/">Cogtop / Crucible →</a>
+          <a class="btn-mini" href="/lab/diamonds-workbench/#diamond=argborrow">Open in Diamonds →</a>
+          <a class="btn-mini" href="/lab/logos-kredo/index.md">Markdown twin (index.md)</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <strong>logos-kredo</strong>
+        <p class="security-posture-line">Apache-2.0 · argborrow · kredo-gate · decidestack · shoshin-gate · lexblame · RAM-Only</p>
+      </div>
+      <div class="footer-links">
+        <a href="/lab/">AI Lab Hub</a>
+        <a href="/lab/logos-kredo/index.md">index.md</a>
+        <a href="https://github.com/skupriienko/argborrow" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-c.js?v=301d75a563" integrity="sha384-pcm/hcVxUsM4TBTiVZ8FIzb+sHhujnt1f0lAUcIAgyqvqWVOSzOllMaV9y7AkDwO"></script>
+</body>
+</html>

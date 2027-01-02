@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <title>Safety, Spec &amp; Harness Gates (8 Packages) | AI Lab</title>
+  <meta name="description" content="Interactive 8-package AI engineering gate suite: code-graph, skill-scanner, hook-guard, statefuzz, agent-sdlc, ste-writer, metaharness, and skill-breed.">
+  <meta name="author" content="Serhii Kupriienko">
+  <meta name="theme-color" content="#F6F4EF">
+
+  <link rel="canonical" href="https://skupriienko.github.io/lab/safety-spec-harness/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/safety-spec-harness/index.md" title="Markdown Twin">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/safety-spec-harness/">
+  <meta property="og:title" content="Safety, Spec &amp; Harness Gates (8 Packages) — AI Lab">
+  <meta property="og:description" content="Run AST blast-radius checks, prompt-injection scans, 8k hook clamping, 7-law FSM fuzzing, ASD-STE100 linting, and skill breeding offline.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Safety, Spec &amp; Harness Gates — 8 Zero-Dependency Packages">
+  <meta name="twitter:description" content="MIT / Apache-2.0 · Python + Pure Safe Rust · Deterministic offline workbench.">
+  <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Safety, Spec & Harness Gates",
+        "applicationCategory": "SecurityApplication",
+        "operatingSystem": "Linux, macOS, Windows",
+        "softwareVersion": "1.1.3",
+        "license": "https://opensource.org/licenses/MIT",
+        "url": "https://skupriienko.github.io/lab/safety-spec-harness/",
+        "codeRepository": "https://github.com/skupriienko/skill-scanner",
+        "programmingLanguage": ["Python", "Rust"],
+        "description": "8-package safety, specification, and harness suite: code-graph, skill-scanner, hook-guard, statefuzz, agent-sdlc, ste-writer, metaharness, and skill-breed."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "skupriienko.github.io", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "safety-spec-harness", "item": "https://skupriienko.github.io/lab/safety-spec-harness/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-a.js?v=beb6bbd689" integrity="sha384-Z61ZZFEvdBkx+PZfXDzmICD982IM28UBecRlaBt4Ir6AcQfwjl2h3ItXNkTQq7Vh"></script>
+</head>
+<body data-lab-page="safety-spec-harness">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-pill wrap" aria-label="Primary navigation">
+      <a class="brand-mark" href="/">
+        <img src="/assets/favicon.svg" alt="SK mark" width="24" height="24">
+        <span>skupriienko.github.io / AI Lab / safety-spec-harness</span>
+      </a>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button type="button" id="cmdk-trigger" class="icon-btn mono-btn"><span>Jump</span><kbd class="kbd-hint" aria-hidden="true">Ctrl+K</kbd></button>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme" aria-pressed="false">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-shell wrap">
+    <section class="section-block">
+      <div class="section-head">
+        <p class="hero-kicker">8-PACKAGE SUITE · MIT &amp; APACHE-2.0 · PYTHON + PURE SAFE RUST · CLI GATES</p>
+        <h1 class="hero-title">Safety, Spec &amp; Harness Gates (8 Packages)</h1>
+        <p class="hero-subtitle">Run static AST blast-radius analysis, skill prompt-injection scanning, 8,000-character hook clamping, 7-law FSM invariant fuzzing, 6-phase SDLC verification, ASD-STE100 linting, L2 meta-harness audits, and 4-allele skill synthesis directly in RAM.</p>
+      </div>
+
+      <div class="lab-shell">
+        <div class="lab-main">
+          <div class="lab-panel">
+            <form toolname="run_safety_spec_harness" tooldescription="Run any of the 8 safety, spec, and harness gates (code-graph, skill-scanner, hook-guard, statefuzz, agent-sdlc, ste-writer, metaharness, skill-breed)." class="lab-grid">
+              <div class="lab-col">
+                <div class="preset-row" role="group" aria-label="Gate engines">
+                  <span class="mono-label">Gate:</span>
+                  <button type="button" class="preset-btn is-active" data-preset="code_graph" aria-pressed="true">code-graph</button>
+                  <button type="button" class="preset-btn" data-preset="skill_scanner" aria-pressed="false">skill-scanner</button>
+                  <button type="button" class="preset-btn" data-preset="hook_guard" aria-pressed="false">hook-guard</button>
+                  <button type="button" class="preset-btn" data-preset="fuzz_fsm" aria-pressed="false">statefuzz</button>
+                  <button type="button" class="preset-btn" data-preset="ai_sdlc" aria-pressed="false">agent-sdlc</button>
+                  <button type="button" class="preset-btn" data-preset="ste_writer" aria-pressed="false">ste-writer</button>
+                  <button type="button" class="preset-btn" data-preset="l2_meta" aria-pressed="false">metaharness</button>
+                  <button type="button" class="preset-btn" data-preset="skill_breed" aria-pressed="false">skill-breed</button>
+                </div>
+
+                <label class="mono-label" for="ast-input">Gate Input Artifact:</label>
+                <textarea id="ast-input" name="input" class="lab-textarea" rows="12" maxlength="25000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
+
+                <div class="lab-toolbar">
+                  <button type="button" id="ast-run-btn" class="btn-mini btn-accent-outline">Run Gate</button>
+                  <button type="button" id="ast-copy-pkg" class="btn-mini">Copy code-graph pip install</button>
+                  <a id="ast-repo-link" class="btn-mini" href="https://github.com/skupriienko/code-graph" target="_blank" rel="noopener noreferrer">Open code-graph (v1.1.2 · MIT) ↗</a>
+                </div>
+              </div>
+
+              <div class="lab-col">
+                <div class="status-banner" id="ast-verdict">CODE-GRAPH READY</div>
+
+                <div class="lab-metrics-row">
+                  <div class="mini-kpi">
+                    <span class="kpi-val" id="ast-kpi-engine">code-graph</span>
+                    <span class="kpi-lbl">Active Gate</span>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="kpi-val" id="ast-kpi-score">0 callers</span>
+                    <span class="kpi-lbl">Gate Metric</span>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="kpi-val" id="ast-kpi-status">TRACED</span>
+                    <span class="kpi-lbl">Status</span>
+                  </div>
+                </div>
+
+                <div class="output-block">
+                  <h2 class="output-heading">Deterministic Gate Report</h2>
+                  <pre class="code-out" id="ast-output"></pre>
+                </div>
+
+                <div class="output-block">
+                  <h2 class="output-heading">Deterministic SHA-256 Execution Receipt</h2>
+                  <div id="ast-receipt"></div>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-head">
+        <h2 class="section-title">CLI-Only Suite Inventory &amp; Invariants</h2>
+        <p class="section-lead">All 8 packages in this suite are standalone CLI/library gates (no MCP server script required).</p>
+      </div>
+
+      <div class="lab-grid">
+        <div class="bento-card">
+          <h3>Quick Install Examples</h3>
+          <pre class="code-out">pip install "git+https://github.com/skupriienko/code-graph.git"
+pip install "git+https://github.com/skupriienko/skill-scanner.git"
+pip install "git+https://github.com/skupriienko/hook-guard.git"
+pip install "git+https://github.com/skupriienko/statefuzz.git"</pre>
+          <div class="card-actions">
+            <button type="button" class="btn-mini" data-copy='pip install "git+https://github.com/skupriienko/skill-scanner.git"'>Copy skill-scanner</button>
+            <a class="btn-mini" href="/lab/safety-spec-harness/index.md">Markdown Twin (.md)</a>
+          </div>
+        </div>
+
+        <div class="bento-card">
+          <h3>Verified Suite Inventory</h3>
+          <ul class="compact-list">
+            <li><strong><code>code-graph</code></strong> (v1.1.2 · MIT · Rust): AST call-graph &amp; transitive blast radius.</li>
+            <li><strong><code>skill-scanner</code></strong> (v1.1.3 · MIT · Rust): Static prompt-injection &amp; CWE-78 guard.</li>
+            <li><strong><code>hook-guard</code></strong> (v1.1.3 · MIT · Rust): Streaming 8,000-char ceiling &amp; head/tail preservation.</li>
+            <li><strong><code>statefuzz</code></strong> (v1.1.2 · MIT · Rust): 7-law FSM invariant fuzzer.</li>
+            <li><strong><code>agent-sdlc</code></strong> (v1.1.3 · MIT · Python): 6-phase artifact loop gate.</li>
+            <li><strong><code>ste-writer</code></strong> (v1.1.3 · MIT · Rust): ASD-STE100 Issue 9 &amp; anti-fluff linter.</li>
+            <li><strong><code>metaharness</code></strong> (v1.1.2 · MIT · Rust): L2 token-budget &amp; drift auditor.</li>
+            <li><strong><code>skill-breed</code></strong> (v1.0.3 · Apache-2.0 · Rust): 4-allele hybrid skill synthesizer.</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn-mini" href="/lab/mcp-spendguard/">Sibling: mcp-spendguard</a>
+            <a class="btn-mini" href="/lab/orchestration-memory/">Sibling: Orchestration &amp; Memory</a>
+            <a class="btn-mini" href="/lab/">All Lab Engines</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+      <div class="footer-brand">
+        <strong>Serhii Kupriienko — AI Lab</strong>
+        <p class="security-posture-line">CSP connect-src 'none' · RAM-Only · Zero Telemetry · Zero Unsafe DOM Sinks</p>
+      </div>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/lab/">AI Lab Hub</a>
+        <a href="/lab/safety-spec-harness/index.md">index.md</a>
+        <a href="https://github.com/skupriienko/skill-scanner" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

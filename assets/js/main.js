@@ -1,6 +1,7 @@
 /**
  * Main entry point: coordinates theme, i18n, audience lenses, directory filtering,
- * interactive AI lab, idle-deferred GitHub telemetry, WebMCP, and command palette.
+ * 23-workbench AI Lab Bento + inline Quick Preview, same-origin pulse telemetry,
+ * WebMCP, and command palette.
  */
 
 import { CURATED_REPOS } from "./catalog.js";
@@ -12,6 +13,8 @@ import { registerWebMcpTools } from "./webmcp.js";
 import { copyToClipboard, el } from "./security.js";
 
 const THEME_STORAGE_KEY = "skupriienko_theme";
+const SEARCH_CAP = 36;
+const DEFAULT_CAP = 24;
 
 const state = {
   lang: "en",
@@ -22,9 +25,11 @@ const state = {
   sort: "featured",
   query: "",
   showAll: false,
+  showAllMatches: false,
   repos: [...CURATED_REPOS],
   totalStars: 151,
-  publicCount: 155,
+  publicCount: 161,
+  daysRemaining: 180,
 };
 
 function readStoredTheme() {
@@ -49,7 +54,7 @@ function applyTheme(theme) {
 function sortRepos(list) {
   const copy = [...list];
   if (state.sort === "stars") {
-    copy.sort((a, b) => (b.stars || 0) - (a.stars || 0) || a.featuredRank - b.featuredRank);
+    copy.sort((a, b) => (b.stars || 0) - (a.stars || 0) || (a.featuredRank || 99) - (b.featuredRank || 99));
   } else if (state.sort === "updated") {
     copy.sort((a, b) => String(b.updatedAt).localeCompare(String(a.updatedAt)));
   } else {
@@ -59,12 +64,15 @@ function sortRepos(list) {
 }
 
 function buildMcpJson(repo) {
+  const args = Array.isArray(repo.mcpArgs) && repo.mcpArgs.length ? repo.mcpArgs : null;
+  if (!args) return null;
   return JSON.stringify(
     {
+      jsonrpc: "2.0",
       mcpServers: {
         [repo.name]: {
           command: "uvx",
-          args: ["--from", `git+https://github.com/skupriienko/${repo.name}.git`, `${repo.name}-mcp`],
+          args: ["--from", `git+https://github.com/skupriienko/${repo.name}.git`, ...args],
         },
       },
     },
@@ -87,19 +95,30 @@ function buildRepoCard(repo) {
 
   const actions = [pipBtn];
 
-  if (repo.hasMcp) {
+  if (repo.hasMcp && Array.isArray(repo.mcpArgs) && repo.mcpArgs.length > 0) {
     const mcpBtn = el("button", {
       type: "button",
       className: "btn-mini",
       textContent: isUk ? "MCP JSON" : "Copy MCP JSON",
     });
     mcpBtn.addEventListener("click", () => {
-      copyToClipboard(buildMcpJson(repo), `${repo.name} MCP JSON copied`);
+      const payload = buildMcpJson(repo);
+      if (payload) {
+        copyToClipboard(payload, `${repo.name} MCP JSON copied`);
+      }
     });
     actions.push(mcpBtn);
   }
 
-  if (repo.liveUrl) {
+  if (repo.subpageUrl) {
+    actions.push(
+      el("a", {
+        className: "btn-mini btn-accent-outline",
+        href: repo.subpageUrl,
+        textContent: isUk ? "Відкрити стенд ↗" : "Open Workbench ↗",
+      }),
+    );
+  } else if (repo.liveUrl) {
     actions.push(
       el("a", {
         className: "btn-mini btn-accent-outline",
@@ -109,13 +128,11 @@ function buildRepoCard(repo) {
           : repo.liveLabel || "Live App ↗",
       }),
     );
-  }
-
-  if (openRepoInLab(repo.name, true)) {
+  } else if (openRepoInLab(repo.name, true)) {
     const labBtn = el("button", {
       type: "button",
       className: "btn-mini btn-accent-outline",
-      textContent: isUk ? "В Lab ↑" : "Try in Lab ↑",
+      textContent: isUk ? "В Lab ↑" : "Preview in Lab ↑",
     });
     labBtn.addEventListener("click", () => openRepoInLab(repo.name, false));
     actions.push(labBtn);
@@ -146,6 +163,13 @@ function buildRepoCard(repo) {
   ]);
 }
 
+function getRepoHaystack(repo) {
+  if (typeof repo._haystack === "string" && repo._haystack.length > 0) {
+    return repo._haystack;
+  }
+  return `${repo.name} ${repo.cluster || ""} ${repo.summary} ${repo.summaryUk || ""} ${repo.stack.join(" ")}`.toLowerCase();
+}
+
 function renderDirectory() {
   const grid = document.getElementById("repo-grid");
   const statusEl = document.getElementById("repo-count-status");
@@ -159,36 +183,46 @@ function renderDirectory() {
       state.track === "all" ||
       (state.track === "safe-rust" ? Boolean(repo.hasRust) : repo.track === state.track);
     const matchLens = state.lens === "all" || (repo.lenses && repo.lenses.includes(state.lens));
-    const haystack = `${repo.name} ${repo.cluster || ""} ${repo.summary} ${repo.summaryUk || ""} ${repo.stack.join(" ")}`.toLowerCase();
-    const matchQuery = !q || haystack.includes(q);
+    const matchQuery = !q || getRepoHaystack(repo).includes(q);
     return matchCluster && matchTrack && matchLens && matchQuery;
   });
 
   const hasActiveFilter =
     state.cluster !== "all" || state.track !== "all" || state.lens !== "all" || Boolean(q);
-  const expanded = hasActiveFilter || state.showAll;
-  const visible = expanded ? filtered : filtered.slice(0, 24);
+  const cap = hasActiveFilter ? SEARCH_CAP : DEFAULT_CAP;
+  const expanded = hasActiveFilter ? state.showAllMatches : state.showAll;
+  const visible = expanded ? filtered : filtered.slice(0, cap);
   const nodes = visible.map(buildRepoCard);
 
   if (statusEl) {
     statusEl.textContent =
       state.lang === "uk"
-        ? `Показано ${visible.length} з ${filtered.length} репозиторіїв (усього ${state.repos.length})`
-        : `Showing ${visible.length} of ${filtered.length} repositories (${state.repos.length} total)`;
+        ? `Показано ${visible.length} з ${filtered.length} інструментів (${state.publicCount} публічних репо)`
+        : `Showing ${visible.length} of ${filtered.length} tools (${state.publicCount} public repos)`;
   }
 
   if (toggleBtn) {
-    if (hasActiveFilter || filtered.length <= 24) {
+    if (filtered.length <= cap) {
       toggleBtn.hidden = true;
     } else {
       toggleBtn.hidden = false;
-      toggleBtn.textContent = state.showAll
-        ? state.lang === "uk"
-          ? "Згорнути до Топ-24"
-          : "Show Top 24 Featured"
-        : state.lang === "uk"
-          ? `Показати всі ${filtered.length} репозиторіїв`
-          : `Show All ${filtered.length} Repositories`;
+      if (hasActiveFilter) {
+        toggleBtn.textContent = state.showAllMatches
+          ? state.lang === "uk"
+            ? `Згорнути до ${cap} збігів`
+            : `Show first ${cap} matches`
+          : state.lang === "uk"
+            ? `Показати всі ${filtered.length} збігів`
+            : `Show all ${filtered.length} matches`;
+      } else {
+        toggleBtn.textContent = state.showAll
+          ? state.lang === "uk"
+            ? "Згорнути до Топ-24"
+            : "Show Top 24 Featured"
+          : state.lang === "uk"
+            ? `Показати всі ${filtered.length} інструментів`
+            : `Show All ${filtered.length} Tools`;
+      }
     }
   }
 
@@ -228,7 +262,7 @@ function bindGlobalInteractions() {
   langBtn?.addEventListener("click", () => {
     state.lang = state.lang === "en" ? "uk" : "en";
     applyLanguage(state.lang);
-    applyStarTelemetry(state.totalStars, state.publicCount, state.lang);
+    applyStarTelemetry(state.totalStars, state.publicCount, state.lang, state.daysRemaining);
     renderDirectory();
   });
 
@@ -237,6 +271,7 @@ function bindGlobalInteractions() {
       for (const b of document.querySelectorAll(".lens-btn")) b.classList.remove("is-active");
       btn.classList.add("is-active");
       state.lens = btn.getAttribute("data-lens") || "all";
+      state.showAllMatches = false;
       applyBentoLens();
       renderDirectory();
     });
@@ -247,6 +282,7 @@ function bindGlobalInteractions() {
       for (const b of document.querySelectorAll(".cluster-btn")) b.classList.remove("is-active");
       btn.classList.add("is-active");
       state.cluster = btn.getAttribute("data-cluster") || "all";
+      state.showAllMatches = false;
       renderDirectory();
     });
   }
@@ -256,13 +292,21 @@ function bindGlobalInteractions() {
       for (const b of document.querySelectorAll(".track-btn")) b.classList.remove("is-active");
       btn.classList.add("is-active");
       state.track = btn.getAttribute("data-track") || "all";
+      state.showAllMatches = false;
       renderDirectory();
     });
   }
 
   const toggleAllBtn = document.getElementById("toggle-all-repos");
   toggleAllBtn?.addEventListener("click", () => {
-    state.showAll = !state.showAll;
+    const q = state.query.trim();
+    const hasActiveFilter =
+      state.cluster !== "all" || state.track !== "all" || state.lens !== "all" || Boolean(q);
+    if (hasActiveFilter) {
+      state.showAllMatches = !state.showAllMatches;
+    } else {
+      state.showAll = !state.showAll;
+    }
     renderDirectory();
   });
 
@@ -270,6 +314,7 @@ function bindGlobalInteractions() {
     jump.addEventListener("click", () => {
       const targetTrack = jump.getAttribute("data-track-jump") || "all";
       state.track = targetTrack;
+      state.showAllMatches = false;
       for (const b of document.querySelectorAll(".track-btn")) {
         b.classList.toggle("is-active", b.getAttribute("data-track") === targetTrack);
       }
@@ -277,10 +322,29 @@ function bindGlobalInteractions() {
     });
   }
 
+  const searchForm = document.querySelector('form[toolname="search_skupriienko_repositories"]');
+  searchForm?.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const input = document.getElementById("repo-search");
+    if (input) {
+      state.query = input.value;
+      state.showAllMatches = false;
+      renderDirectory();
+    }
+  });
+
   const searchInput = document.getElementById("repo-search");
+  let searchTimer = null;
   searchInput?.addEventListener("input", () => {
-    state.query = searchInput.value;
-    renderDirectory();
+    if (searchTimer !== null) {
+      window.clearTimeout(searchTimer);
+    }
+    searchTimer = window.setTimeout(() => {
+      state.query = searchInput.value;
+      state.showAllMatches = false;
+      renderDirectory();
+      searchTimer = null;
+    }, 80);
   });
 
   const sortSelect = document.getElementById("repo-sort");
@@ -303,7 +367,6 @@ function bindGlobalInteractions() {
     });
   }
 
-  // Close mobile menu when a link is clicked
   const mobileNav = document.getElementById("mobile-nav-details");
   if (mobileNav) {
     for (const link of mobileNav.querySelectorAll("a")) {
@@ -320,8 +383,11 @@ function scheduleIdlePulse() {
     state.repos = pulse.repos;
     state.totalStars = pulse.totalStars;
     state.publicCount = pulse.publicCount;
-    applyStarTelemetry(state.totalStars, state.publicCount, state.lang);
-    renderDirectory();
+    state.daysRemaining = pulse.daysRemaining;
+    if (pulse.changed) {
+      applyStarTelemetry(state.totalStars, state.publicCount, state.lang, state.daysRemaining);
+      renderDirectory();
+    }
   };
   if (typeof window.requestIdleCallback === "function") {
     window.requestIdleCallback(() => {
@@ -340,7 +406,7 @@ function bootstrap() {
   initPlayground();
   renderDirectory();
   initCommandPalette(() => state.repos);
-  applyStarTelemetry(state.totalStars, state.publicCount, state.lang);
+  applyStarTelemetry(state.totalStars, state.publicCount, state.lang, state.daysRemaining);
   scheduleIdlePulse();
 }
 

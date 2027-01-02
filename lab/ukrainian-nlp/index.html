@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F6F4EF">
+  <title>Ukrainian NLP Lab (ukrainian-stopwords &amp; ukrainian-sentiment) — AI Lab</title>
+  <meta name="description" content="Zero-dependency Ukrainian stopwords cleaner (~2,000 entries, 66 stars) and lexicon sentiment analyzer (15 stars) running offline in RAM with SHA-256 execution receipts.">
+  <meta name="author" content="Serhii Kupriienko">
+  <link rel="canonical" href="https://skupriienko.github.io/lab/ukrainian-nlp/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/ukrainian-nlp/index.md" title="Markdown twin">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/ukrainian-nlp/">
+  <meta property="og:title" content="Ukrainian NLP Lab — Stopwords &amp; Sentiment (MIT)">
+  <meta property="og:description" content="Test ukrainian-stopwords v2.0.1 and ukrainian-sentiment v2.0.1 offline in your browser with negation handling and deterministic SHA-256 receipts.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ukrainian NLP Lab — Stopwords &amp; Sentiment">
+  <meta name="twitter:description" content="Zero-dependency MIT Ukrainian NLP packages running strictly offline in browser RAM.">
+  <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-b.js?v=52524a5ce3" integrity="sha384-tGrcwGIx7wuzhbzM0XXwipUN4AFxYaONbwVhydVYAp2qbds1GfBLVS2c3R06YXb/"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Ukrainian NLP Suite (ukrainian-stopwords & ukrainian-sentiment)",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web, Linux, macOS, Windows",
+        "url": "https://skupriienko.github.io/lab/ukrainian-nlp/",
+        "codeRepository": "https://github.com/skupriienko/ukrainian-stopwords",
+        "softwareVersion": "2.0.1",
+        "license": "https://opensource.org/licenses/MIT",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Person", "name": "Serhii Kupriienko", "url": "https://skupriienko.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "skupriienko.github.io", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "ukrainian-nlp", "item": "https://skupriienko.github.io/lab/ukrainian-nlp/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-lab-page="ukrainian-nlp">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-pill wrap" aria-label="Breadcrumb and controls">
+      <div class="brand-mark">
+        <a href="/">skupriienko.github.io</a>
+        <span aria-hidden="true">/</span>
+        <a href="/lab/">AI Lab</a>
+        <span aria-hidden="true">/</span>
+        <strong class="brand-name">ukrainian-nlp</strong>
+      </div>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button type="button" id="cmdk-trigger" class="icon-btn mono-btn">Jump <kbd class="kbd-hint" aria-hidden="true">Ctrl+K</kbd></button>
+        <button type="button" id="theme-toggle" class="icon-btn mono-btn" aria-pressed="false" aria-label="Toggle light or dark theme">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-shell wrap">
+    <section class="section-block">
+      <p class="hero-kicker">MIT · v2.0.1 · 0 RUNTIME DEPS · 81 COMBINED STARS (66★ + 15★) · PURE PYTHON</p>
+      <h1 class="section-title">Ukrainian NLP — Stopwords &amp; Sentiment Lexicon Lab</h1>
+      <p class="section-lead">
+        Clean Ukrainian prose with the curated <code>ukrainian-stopwords</code> dictionary (~2,000 categorized entries) and score lexicon polarity with negation inversion (<code>не</code> / <code>без</code>) using <code>ukrainian-sentiment</code>. Strictly offline in browser RAM.
+      </p>
+    </section>
+
+    <section class="section-block" aria-label="Interactive workbench">
+      <form class="lab-shell" toolname="run_ukrainian_nlp" tooldescription="Clean Ukrainian stopwords and score lexicon sentiment polarity with negation handling.">
+        <div class="lab-main">
+          <div class="lab-panel is-active">
+            <div class="lab-grid">
+              <div class="lab-col">
+                <div class="preset-row" role="group" aria-label="Sample presets">
+                  <span class="mono-label">Preset:</span>
+                  <button type="button" class="preset-btn is-active" data-preset="uk_pipeline" aria-pressed="true">1. Full Pipeline</button>
+                  <button type="button" class="preset-btn" data-preset="uk_stopwords" aria-pressed="false">2. Stopwords (66★)</button>
+                  <button type="button" class="preset-btn" data-preset="uk_sentiment" aria-pressed="false">3. Sentiment (15★)</button>
+                  <button type="button" class="preset-btn" data-preset="uk_incident" aria-pressed="false">4. Incident Log</button>
+                </div>
+                <div class="preset-row">
+                  <label class="mono-label" for="uknlp-mode">Pipeline Mode:</label>
+                  <select id="uknlp-mode" name="mode" class="sort-select">
+                    <option value="pipeline" selected>pipeline (clean + score)</option>
+                    <option value="stopwords">stopwords only</option>
+                    <option value="sentiment">sentiment only</option>
+                  </select>
+                  <label class="mono-label" for="uknlp-negation">
+                    <input type="checkbox" id="uknlp-negation" name="negation" checked> Negation flip (не/без)
+                  </label>
+                </div>
+                <label class="sr-only" for="uknlp-input">Ukrainian text input</label>
+                <textarea id="uknlp-input" name="text" class="lab-textarea" rows="10" maxlength="25000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
+                <div class="lab-toolbar">
+                  <button type="button" id="uknlp-run-btn" class="btn-mini btn-accent-outline">Run Ukrainian NLP</button>
+                  <button type="button" class="btn-mini" data-copy="pip install ukrainian-stopwords">Copy stopwords pip</button>
+                  <button type="button" class="btn-mini" data-copy="pip install ukrainian-sentiment">Copy sentiment pip</button>
+                </div>
+              </div>
+              <div class="lab-col lab-output">
+                <div class="status-banner" id="uknlp-verdict">UKRAINIAN NLP · READY</div>
+                <div class="lab-metrics-row">
+                  <div class="mini-kpi">
+                    <span class="kpi-val mono-stat" id="uknlp-kpi-noise">0%</span>
+                    <span class="kpi-lbl">Stopwords Stripped</span>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="kpi-val mono-stat" id="uknlp-kpi-polarity">0.00</span>
+                    <span class="kpi-lbl">Polarity Score</span>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="kpi-val mono-stat" id="uknlp-kpi-label">NEUTRAL</span>
+                    <span class="kpi-lbl">Sentiment Class</span>
+                  </div>
+                </div>
+                <div class="output-block">
+                  <h2 class="output-heading">Cleaned Tokens &amp; Polarity Breakdown</h2>
+                  <pre class="code-out" id="uknlp-output"></pre>
+                </div>
+                <div class="output-block">
+                  <h2 class="output-heading">Deterministic SHA-256 Execution Receipt</h2>
+                  <div id="uknlp-receipt"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="section-block" aria-label="Package installation and invariants">
+      <div class="output-block">
+        <h2 class="output-heading">PyPI Installation &amp; CLI / Python Usage</h2>
+        <pre class="code-out">pip install ukrainian-stopwords
+pip install ukrainian-sentiment
+
+# Note: Pure Python libraries (no MCP server or Rust cdylib required)
+python -c "from ukrainian_stopwords import is_stopword; print(is_stopword('та'))"</pre>
+        <div class="lab-toolbar">
+          <button type="button" class="btn-mini" data-copy="pip install ukrainian-stopwords ukrainian-sentiment">Copy Combined Install</button>
+          <a class="btn-mini" href="https://github.com/skupriienko/ukrainian-stopwords" target="_blank" rel="noopener noreferrer">ukrainian-stopwords ↗</a>
+          <a class="btn-mini" href="https://github.com/skupriienko/ukrainian-sentiment" target="_blank" rel="noopener noreferrer">ukrainian-sentiment ↗</a>
+        </div>
+      </div>
+
+      <div class="output-block">
+        <h2 class="output-heading">Verified Invariants &amp; Package Matrix</h2>
+        <table>
+          <thead>
+            <tr><th>Package</th><th>Version</th><th>License</th><th>Stars / Forks</th><th>Runtime Deps</th><th>Rust / MCP</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>ukrainian-stopwords</td><td>v2.0.1</td><td>MIT</td><td>66★ / 17</td><td>0</td><td>No / No (PyPI library)</td></tr>
+            <tr><td>ukrainian-sentiment</td><td>v2.0.1</td><td>MIT</td><td>15★ / 5</td><td>0</td><td>No / No (PyPI library)</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="output-block">
+        <h2 class="output-heading">Sibling Workbenches &amp; Machine-Readable Twin</h2>
+        <div class="lab-toolbar">
+          <a class="btn-mini btn-accent-outline" href="/pravopys/">Онлайн Правопис-2026 ↗</a>
+          <a class="btn-mini" href="/lab/pause-effect/">pause-effect</a>
+          <a class="btn-mini" href="/lab/eloquence-engine/">eloquence-engine</a>
+          <a class="btn-mini" href="/lab/">All AI Lab Workbenches</a>
+          <a class="btn-mini" href="/lab/ukrainian-nlp/index.md">Markdown Twin (index.md)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

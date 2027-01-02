@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F6F4EF">
+  <title>rostra — Adversarial Debate &amp; Code Review Tribunal — AI Lab</title>
+  <meta name="description" content="164-rule multi-agent adversarial debate, L1-L5 rationale cross-examination, and code-review tribunal (v1.2.2, Apache-2.0, Safe Rust, rostra-mcp).">
+  <meta name="author" content="Serhii Kupriienko">
+  <link rel="canonical" href="https://skupriienko.github.io/lab/rostra/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/rostra/index.md" title="Markdown twin">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/rostra/">
+  <meta property="og:title" content="rostra v1.2.2 — Adversarial Debate &amp; Review Tribunal">
+  <meta property="og:description" content="Dung grounded semantics, fallacy strikes, Mill Minority Dissent Shield, and STE-100 + Pause-Effect wire compression offline in RAM.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="rostra v1.2.2 — Adversarial Debate Tribunal">
+  <meta name="twitter:description" content="Apache-2.0 Python + Safe Rust 164-rule adversarial debate engine with Stdio MCP server.">
+  <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-b.js?v=52524a5ce3" integrity="sha384-tGrcwGIx7wuzhbzM0XXwipUN4AFxYaONbwVhydVYAp2qbds1GfBLVS2c3R06YXb/"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "rostra",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web, Linux, macOS, Windows",
+        "url": "https://skupriienko.github.io/lab/rostra/",
+        "codeRepository": "https://github.com/skupriienko/rostra",
+        "softwareVersion": "1.2.2",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Person", "name": "Serhii Kupriienko", "url": "https://skupriienko.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "skupriienko.github.io", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "rostra", "item": "https://skupriienko.github.io/lab/rostra/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-lab-page="rostra">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-pill wrap" aria-label="Breadcrumb and controls">
+      <div class="brand-mark">
+        <a href="/">skupriienko.github.io</a>
+        <span aria-hidden="true">/</span>
+        <a href="/lab/">AI Lab</a>
+        <span aria-hidden="true">/</span>
+        <strong class="brand-name">rostra</strong>
+      </div>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button type="button" id="cmdk-trigger" class="icon-btn mono-btn">Jump <kbd class="kbd-hint" aria-hidden="true">Ctrl+K</kbd></button>
+        <button type="button" id="theme-toggle" class="icon-btn mono-btn" aria-pressed="false" aria-label="Toggle light or dark theme">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-shell wrap">
+    <section class="section-block">
+      <p class="hero-kicker">APACHE-2.0 · v1.2.2 · PYTHON + SAFE RUST · STDIO MCP (rostra-mcp) · 164 RULES</p>
+      <h1 class="section-title">rostra — Adversarial Debate &amp; Code Review Tribunal</h1>
+      <p class="section-lead">
+        Powered by Dung grounded argumentation, Pozner-Dodd closed interrogation, Mill Minority Dissent Shield, and STE-100 + Pause-Effect wire compression.
+      </p>
+    </section>
+
+    <section class="section-block" aria-label="Interactive workbench">
+      <form class="lab-shell" toolname="run_rostra" tooldescription="Run multi-agent Dung argumentation debate, fallacy strike, and STE-100 + Pause-Effect wire compression.">
+        <div class="lab-main">
+          <div class="lab-panel is-active">
+            <div class="lab-grid">
+              <div class="lab-col">
+                <div class="preset-row" role="group" aria-label="Debate presets">
+                  <span class="mono-label">Preset:</span>
+                  <button type="button" class="preset-btn is-active" data-preset="rationale_l1_l5" aria-pressed="true">1. Rationale L1–L5</button>
+                  <button type="button" class="preset-btn" data-preset="code_tribunal" aria-pressed="false">2. Code Tribunal</button>
+                  <button type="button" class="preset-btn" data-preset="axioms_crucible" aria-pressed="false">3. Axioms Crucible</button>
+                </div>
+                <div class="preset-row">
+                  <label class="mono-label" for="rostra-topic">Motion:</label>
+                  <input type="text" id="rostra-topic" name="topic" class="sort-select" maxlength="200" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true">
+                  <label class="mono-label" for="rostra-mode">Tradition:</label>
+                  <select id="rostra-mode" name="mode" class="sort-select">
+                    <option value="RATIONALE_L1_L5" selected>RATIONALE_L1_L5</option>
+                    <option value="CODE_REVIEW_TRIBUNAL">CODE_REVIEW_TRIBUNAL</option>
+                    <option value="COMMUNICATION_SCIENCE_AXIOMS">COMMUNICATION_SCIENCE_AXIOMS</option>
+                  </select>
+                </div>
+                <label class="sr-only" for="rostra-input">Debate arguments or PR findings</label>
+                <textarea id="rostra-input" name="input" class="lab-textarea" rows="9" maxlength="25000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
+                <div class="lab-toolbar">
+                  <button type="button" id="rostra-run-btn" class="btn-mini btn-accent-outline">Run Rostra Tribunal</button>
+                  <button type="button" class="btn-mini" data-copy='pip install "git+https://github.com/skupriienko/rostra.git"'>Copy pip install</button>
+                  <a class="btn-mini" href="https://github.com/skupriienko/rostra" target="_blank" rel="noopener noreferrer">Source Repo ↗</a>
+                </div>
+              </div>
+              <div class="lab-col lab-output">
+                <div class="status-banner" id="rostra-banner">ROSTRA v1.2.2 · READY</div>
+                <div class="lab-metrics-row">
+                  <div class="mini-kpi">
+                    <span class="kpi-val mono-stat" id="rostra-winner">Option B</span>
+                    <span class="kpi-lbl">Dung Winner</span>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="kpi-val mono-stat" id="rostra-wire">-74%</span>
+                    <span class="kpi-lbl">Wire Compression</span>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="kpi-val mono-stat" id="rostra-struck">1 struck</span>
+                    <span class="kpi-lbl">Fallacies / FP</span>
+                  </div>
+                </div>
+                <div class="pipeline-steps" id="rostra-stages"></div>
+                <div class="output-block">
+                  <h2 class="output-heading">Tribunal Verdict &amp; Wire Trace</h2>
+                  <pre class="code-out" id="rostra-report"></pre>
+                </div>
+                <div class="output-block">
+                  <h2 class="output-heading">Deterministic SHA-256 Execution Receipt</h2>
+                  <div id="rostra-receipt"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="section-block" aria-label="Installation and MCP configuration">
+      <div class="output-block">
+        <h2 class="output-heading">Install &amp; Stdio MCP Configuration (JSON-RPC 2.0)</h2>
+        <pre class="code-out">pip install "git+https://github.com/skupriienko/rostra.git"
+uvx --from "git+https://github.com/skupriienko/rostra.git" rostra-mcp
+
+{
+  "jsonrpc": "2.0",
+  "mcpServers": {
+    "rostra": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/skupriienko/rostra.git", "rostra-mcp"]
+    }
+  }
+}</pre>
+        <div class="lab-toolbar">
+          <button type="button" class="btn-mini" data-copy='uvx --from "git+https://github.com/skupriienko/rostra.git" rostra-mcp'>Copy uvx MCP</button>
+        </div>
+      </div>
+
+      <div class="output-block">
+        <h2 class="output-heading">Verified Invariants</h2>
+        <table>
+          <thead>
+            <tr><th>Property</th><th>Verified Value</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Version / License</td><td>v1.2.2 · Apache-2.0</td></tr>
+            <tr><td>Rule Corpus</td><td>164 English adversarial debate &amp; review rules</td></tr>
+            <tr><td>Stdio MCP Entrypoint</td><td><code>rostra-mcp</code></td></tr>
+            <tr><td>Minority Dissent</td><td>Preserved via Mill Minority Dissent Shield</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="output-block">
+        <h2 class="output-heading">Sibling Workbenches &amp; Machine-Readable Twin</h2>
+        <div class="lab-toolbar">
+          <a class="btn-mini" href="/lab/rationale-engine/">rationale-engine</a>
+          <a class="btn-mini" href="/lab/roster-engine/">roster-engine</a>
+          <a class="btn-mini" href="/lab/siglum/">siglum</a>
+          <a class="btn-mini" href="/lab/">All AI Lab Workbenches</a>
+          <a class="btn-mini" href="/lab/rostra/index.md">Markdown Twin (index.md)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

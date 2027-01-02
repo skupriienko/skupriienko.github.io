@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <title>git-cortex v1.1.0 — Cognitive Memory &amp; Focus Router | AI Lab</title>
+  <meta name="description" content="Interactive 3-mode simulator for git-cortex v1.1.0: SQLite FTS5 BM25 + 2-hop PPR recall scorer, ZPD retention curve R = e^(-t/S), and Cowan 4±1 Operad Tunnel focus router.">
+  <meta name="author" content="Serhii Kupriienko">
+  <meta name="theme-color" content="#F6F4EF">
+  <link rel="canonical" href="https://skupriienko.github.io/lab/git-cortex/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/git-cortex/index.md" title="Markdown for AI Agents">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/git-cortex/">
+  <meta property="og:title" content="git-cortex v1.1.0 — Cognitive Memory &amp; Focus Router">
+  <meta property="og:description" content="Reftable + ?mode=ro SQLite FTS5/2-hop PPR recall, retention curve calculator, and Cowan 4±1 focus router.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="git-cortex v1.1.0 — Cognitive Memory &amp; Focus Router">
+  <meta name="twitter:description" content="Zero-dependency Git reftable cognitive memory engine with Pure Safe Rust microkernel and 19-tool MCP.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "git-cortex",
+        "softwareVersion": "1.1.0",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web, Linux, macOS, Windows",
+        "license": "https://opensource.org/licenses/MIT",
+        "url": "https://skupriienko.github.io/lab/git-cortex/",
+        "author": { "@type": "Person", "name": "Serhii Kupriienko", "url": "https://skupriienko.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "git-cortex", "item": "https://skupriienko.github.io/lab/git-cortex/" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-d.js?v=a995aba71c" integrity="sha384-oKUCd6mocOPVLdx/YWtATKJ5uV4CrG28o5G0qaqBf6ApPylAlIvf9SzcpGNwpLDa"></script>
+</head>
+<body data-lab-page="git-cortex">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-pill">
+      <nav aria-label="Breadcrumb" class="nav-links">
+        <a href="/">skupriienko.github.io</a>
+        <span aria-hidden="true">/</span>
+        <a href="/lab/">AI Lab</a>
+        <span aria-hidden="true">/</span>
+        <a href="/lab/git-cortex/" aria-current="page">git-cortex</a>
+      </nav>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button id="cmdk-trigger" type="button" class="icon-btn" aria-label="Quick jump (Ctrl+K)">Ctrl+K</button>
+        <button id="theme-toggle" type="button" class="icon-btn" aria-label="Toggle theme" aria-pressed="false">Theme</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container section-block">
+    <section class="section-head">
+      <h1 class="section-title">git-cortex v1.1.0 — Cognitive Memory &amp; Focus Router</h1>
+      <p class="section-lead">Interactive 3-mode simulator: (1) Reftable + <code>?mode=ro</code> SQLite FTS5 BM25 &amp; 2-Hop PPR recall scorer, (2) ZPD spaced-repetition retention curve (<code>R = e^(-t/S)</code>), and (3) Cowan <code>4±1</code> Operad Tunnel focus router.</p>
+    </section>
+
+    <form toolname="run_git_cortex" tooldescription="Run git-cortex v1.1.0 simulators: FTS5 BM25 + 2-hop PPR recall, retention curve, or Cowan 4±1 focus router." class="lab-grid">
+      <div class="lab-col">
+        <div class="preset-row" role="group" aria-label="git-cortex modes">
+          <button type="button" class="preset-btn is-active" data-gc-preset="recall" data-preset="recall" aria-pressed="true">BM25 + 2-Hop PPR</button>
+          <button type="button" class="preset-btn" data-gc-preset="retention" data-preset="retention" aria-pressed="false">Retention R=e^(-t/S)</button>
+          <button type="button" class="preset-btn" data-gc-preset="cowan" data-preset="cowan" aria-pressed="false">Cowan 4±1 Router</button>
+        </div>
+
+        <label class="mono-label" for="gc-input">Corpus / Parameters (max 25,000 chars)</label>
+        <textarea id="gc-input" name="input" class="lab-textarea" maxlength="25000" spellcheck="false"></textarea>
+
+        <div class="lab-toolbar">
+          <button id="gc-run-btn" type="button" class="btn-mini btn-accent-outline">Run Simulator</button>
+        </div>
+      </div>
+
+      <div class="lab-col">
+        <div class="lab-metrics-row">
+          <div class="mini-kpi"><span id="gc-kpi-primary" class="kpi-val">—</span><span class="kpi-lbl">Primary Result</span></div>
+          <div class="mini-kpi"><span id="gc-kpi-secondary" class="kpi-val">—</span><span class="kpi-lbl">Secondary Metric</span></div>
+          <div class="mini-kpi"><span id="gc-kpi-gate" class="kpi-val">—</span><span class="kpi-lbl">Status</span></div>
+        </div>
+
+        <div class="output-block">
+          <h2 class="output-heading">Ranked Breakdown</h2>
+          <div id="gc-stages" class="lab-col"></div>
+        </div>
+
+        <div class="output-block">
+          <h2 class="output-heading">JSON Output</h2>
+          <pre id="gc-report" class="mono-stat"></pre>
+        </div>
+
+        <div class="output-block">
+          <h2 class="output-heading">SHA-256 Execution Receipt</h2>
+          <div id="gc-receipt"></div>
+        </div>
+      </div>
+    </form>
+
+    <section class="section-block">
+      <div class="output-block">
+        <h2 class="output-heading">CLI / Verified MCP Config (<code>git-cortex mcp</code>)</h2>
+        <p class="lab-note">Version: <code>v1.1.0</code> · License: <code>MIT</code> · Pure Safe Rust (<code>#![forbid(unsafe_code)]</code>) · 19-tool Stdio MCP via <code>git-cortex mcp</code>.</p>
+        <div class="lab-toolbar">
+          <button type="button" class="btn-mini" data-copy='pip install "git+https://github.com/skupriienko/git-cortex.git"'>Copy pip install</button>
+          <a class="btn-mini" href="https://github.com/skupriienko/git-cortex" rel="noopener">GitHub Repo ↗</a>
+          <a class="btn-mini" href="/lab/git-cortex/index.md">Markdown Twin</a>
+          <a class="btn-mini" href="/lab/">← All 24 Apps</a>
+        </div>
+        <pre id="gc-mcp-config" class="mono-stat"></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>git-cortex v1.1.0 · AI Lab #20</strong>
+        <p class="security-posture-line">CSP: default-src 'none'; connect-src 'none'; trusted-types 'none'</p>
+      </div>
+      <div class="footer-links">
+        <a href="/lab/">AI Lab</a>
+        <a href="/lab/pulse-spine/">pulse-spine</a>
+        <a href="/lab/git-cortex/index.md">index.md</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

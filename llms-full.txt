@@ -2,7 +2,7 @@
 
 > Canonical Machine-Readable Index for AI Agents, Coding Assistants, and Search Crawlers.
 > Author: Serhii Kupriienko (@skupriienko) | Contact: 61395455+skupriienko@users.noreply.github.com
-> Hub: https://skupriienko.github.io/ | WebMCP: https://skupriienko.github.io/.well-known/mcp.json
+> Hub: https://skupriienko.github.io/ | WebMCP: https://skupriienko.github.io/.well-known/mcp/server-card.json
 
 ## Summary
 - Total Public Repositories: 148 (Core Protocols: 42 · OSS Diamonds: 34 · Open-Core Gateways: 60)

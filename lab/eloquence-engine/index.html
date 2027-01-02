@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F6F4EF">
+  <title>eloquence-engine — Rhetoric, Cadence &amp; Anti-Slop Auditor — AI Lab</title>
+  <meta name="description" content="Universal Python + Rust C-ABI human-presentation, classical rhetoric, cadence, euphony, and anti-slop engine (v2.5.2, Apache-2.0) with context-gated ASD-STE100 Issue 9.">
+  <meta name="author" content="Serhii Kupriienko">
+  <link rel="canonical" href="https://skupriienko.github.io/lab/eloquence-engine/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/eloquence-engine/index.md" title="Markdown twin">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/eloquence-engine/">
+  <meta property="og:title" content="eloquence-engine v2.5.2 — Rhetoric &amp; Anti-Slop Auditor">
+  <meta property="og:description" content="Audit prose for AI-slop, bureaucratic jargon, cadence burstiness (sigma), and context-gated ASD-STE100 Issue 9 offline in your browser.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="eloquence-engine v2.5.2 — Rhetoric &amp; Anti-Slop">
+  <meta name="twitter:description" content="Apache-2.0 Python + Rust C-ABI prose auditor with Stdio MCP server.">
+  <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-b.js?v=52524a5ce3" integrity="sha384-tGrcwGIx7wuzhbzM0XXwipUN4AFxYaONbwVhydVYAp2qbds1GfBLVS2c3R06YXb/"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "eloquence-engine",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web, Linux, macOS, Windows",
+        "url": "https://skupriienko.github.io/lab/eloquence-engine/",
+        "codeRepository": "https://github.com/skupriienko/eloquence-engine",
+        "softwareVersion": "2.5.2",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Person", "name": "Serhii Kupriienko", "url": "https://skupriienko.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "skupriienko.github.io", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "eloquence-engine", "item": "https://skupriienko.github.io/lab/eloquence-engine/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-lab-page="eloquence-engine">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-pill wrap" aria-label="Breadcrumb and controls">
+      <div class="brand-mark">
+        <a href="/">skupriienko.github.io</a>
+        <span aria-hidden="true">/</span>
+        <a href="/lab/">AI Lab</a>
+        <span aria-hidden="true">/</span>
+        <strong class="brand-name">eloquence-engine</strong>
+      </div>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button type="button" id="cmdk-trigger" class="icon-btn mono-btn">Jump <kbd class="kbd-hint" aria-hidden="true">Ctrl+K</kbd></button>
+        <button type="button" id="theme-toggle" class="icon-btn mono-btn" aria-pressed="false" aria-label="Toggle light or dark theme">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="page-shell wrap">
+    <section class="section-block">
+      <p class="hero-kicker">APACHE-2.0 · v2.5.2 · PYTHON + RUST CDYLIB · STDIO MCP · 0 RUNTIME DEPS</p>
+      <h1 class="section-title">eloquence-engine — Classical Rhetoric, Cadence &amp; Anti-Slop Auditor</h1>
+      <p class="section-lead">
+        Deterministic zero-dependency prose auditor with context-gated ASD-STE100 Issue 9, a 7-Law Rhetorical FSM, multilingual UTF-8 / CJK cadence measurement (&sigma;), and instant AI-slop stripping.
+      </p>
+    </section>
+
+    <section class="section-block" aria-label="Interactive workbench">
+      <form class="lab-shell" toolname="run_eloquence_engine" tooldescription="Audit prose for AI-slop, bureaucratic jargon, cadence burstiness, and context-gated ASD-STE100 Issue 9.">
+        <div class="lab-main">
+          <div class="lab-panel is-active">
+            <div class="lab-grid">
+              <div class="lab-col">
+                <div class="preset-row" role="group" aria-label="Sample presets">
+                  <span class="mono-label">Preset:</span>
+                  <button type="button" class="preset-btn is-active" data-preset="exec" aria-pressed="true">1. Exec Slop</button>
+                  <button type="button" class="preset-btn" data-preset="rfc" aria-pressed="false">2. Crisp RFC</button>
+                  <button type="button" class="preset-btn" data-preset="multi" aria-pressed="false">3. Multilingual</button>
+                  <button type="button" class="preset-btn" data-preset="ste100" aria-pressed="false">4. STE100 Runbook</button>
+                </div>
+                <div class="preset-row">
+                  <label class="mono-label" for="eloq-surface">Target Surface:</label>
+                  <select id="eloq-surface" name="surface" class="sort-select">
+                    <option value="executive_brief">executive_brief</option>
+                    <option value="rfc_adr_memo">rfc_adr_memo (STE100)</option>
+                    <option value="docs_runbook">docs_runbook (STE100)</option>
+                    <option value="github_readme">github_readme</option>
+                    <option value="ai_chat_response">ai_chat_response</option>
+                    <option value="article">article</option>
+                    <option value="speech">speech</option>
+                  </select>
+                </div>
+                <label class="sr-only" for="eloq-input">Prose input for Eloquence Engine</label>
+                <textarea id="eloq-input" name="text" class="lab-textarea" rows="10" maxlength="25000" autocomplete="off" spellcheck="false" data-gramm="false" data-1p-ignore="true" data-lpignore="true"></textarea>
+                <div class="lab-toolbar">
+                  <button type="button" id="eloq-run-btn" class="btn-mini btn-accent-outline">Run Audit</button>
+                  <button type="button" class="btn-mini" data-copy='pip install "git+https://github.com/skupriienko/eloquence-engine.git"'>Copy pip install</button>
+                  <a class="btn-mini" href="https://github.com/skupriienko/eloquence-engine" target="_blank" rel="noopener noreferrer">Source Repo ↗</a>
+                </div>
+              </div>
+              <div class="lab-col lab-output">
+                <div class="status-banner" id="eloq-verdict">ELOQUENCE ENGINE v2.5.2 · READY</div>
+                <div class="lab-metrics-row">
+                  <div class="mini-kpi">
+                    <span class="kpi-val mono-stat" id="eloq-score">0.0/100</span>
+                    <span class="kpi-lbl">Eloquence Score</span>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="kpi-val mono-stat" id="eloq-sigma">0.00</span>
+                    <span class="kpi-lbl">Cadence (&sigma;)</span>
+                  </div>
+                  <div class="mini-kpi">
+                    <span class="kpi-val mono-stat" id="eloq-slop">0</span>
+                    <span class="kpi-lbl">Slop &amp; Jargon</span>
+                  </div>
+                </div>
+                <div class="output-block">
+                  <h2 class="output-heading">Audited &amp; Stripped Output</h2>
+                  <pre class="code-out" id="eloq-polished"></pre>
+                </div>
+                <div class="output-block">
+                  <h2 class="output-heading">Deterministic SHA-256 Execution Receipt</h2>
+                  <div id="eloq-receipt"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="section-block" aria-label="Installation and MCP configuration">
+      <div class="output-block">
+        <h2 class="output-heading">Install &amp; Stdio MCP Configuration (JSON-RPC 2.0)</h2>
+        <pre class="code-out">pip install "git+https://github.com/skupriienko/eloquence-engine.git"
+uvx --from "git+https://github.com/skupriienko/eloquence-engine.git" eloquence-engine mcp
+
+{
+  "jsonrpc": "2.0",
+  "mcpServers": {
+    "eloquence-engine": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/skupriienko/eloquence-engine.git", "eloquence-engine", "mcp"]
+    }
+  }
+}</pre>
+        <div class="lab-toolbar">
+          <button type="button" class="btn-mini" data-copy='uvx --from "git+https://github.com/skupriienko/eloquence-engine.git" eloquence-engine mcp'>Copy uvx MCP</button>
+        </div>
+      </div>
+
+      <div class="output-block">
+        <h2 class="output-heading">Verified Invariants</h2>
+        <table>
+          <thead>
+            <tr><th>Property</th><th>Verified Value</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Version / License</td><td>v2.5.2 · Apache-2.0</td></tr>
+            <tr><td>Runtime Dependencies</td><td>0 (Python 3.10+ stdlib + optional Rust cdylib)</td></tr>
+            <tr><td>Stdio MCP Entrypoint</td><td><code>eloquence-engine mcp</code></td></tr>
+            <tr><td>STE-100 Gating</td><td>Active only on English technical surfaces (<code>rfc_adr_memo</code>, <code>docs_runbook</code>); suppressed on non-EN/CJK</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="output-block">
+        <h2 class="output-heading">Sibling Workbenches &amp; Machine-Readable Twin</h2>
+        <div class="lab-toolbar">
+          <a class="btn-mini" href="/lab/pause-effect/">pause-effect</a>
+          <a class="btn-mini" href="/lab/rationale-engine/">rationale-engine</a>
+          <a class="btn-mini" href="/lab/ukrainian-nlp/">ukrainian-nlp</a>
+          <a class="btn-mini" href="/lab/">All AI Lab Workbenches</a>
+          <a class="btn-mini" href="/lab/eloquence-engine/index.md">Markdown Twin (index.md)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

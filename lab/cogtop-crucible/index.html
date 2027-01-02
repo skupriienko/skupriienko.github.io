@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <title>Cogtop &amp; Crucible — Cognitive Load, HabitOps &amp; IFR Synthesis | AI Lab</title>
+  <meta name="description" content="Interactive browser workbench for cogtop (MIT), habitops-diff (MIT), tradeoff-crucible (Apache-2.0), and myelingc (MIT). RAM-only, connect-src 'none'.">
+  <meta name="author" content="Serhii Kupriienko">
+  <meta name="theme-color" content="#F6F4EF">
+
+  <link rel="canonical" href="https://skupriienko.github.io/lab/cogtop-crucible/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/cogtop-crucible/index.md" title="Markdown for AI Agents">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/cogtop-crucible/">
+  <meta property="og:title" content="Cogtop &amp; Crucible — Cognitive Load, HabitOps &amp; IFR Synthesis">
+  <meta property="og:description" content="Score Miller WIP limits, HabitOps diffs, PKM garbage collection, and 39x39 contradiction matrices locally in RAM.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cogtop &amp; Crucible — AI Lab Workbench">
+  <meta name="twitter:description" content="cogtop + habitops-diff + tradeoff-crucible + myelingc. RAM-only.">
+  <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Cogtop & Crucible Suite",
+        "version": "1.0.2",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "url": "https://skupriienko.github.io/lab/cogtop-crucible/",
+        "codeRepository": "https://github.com/skupriienko/cogtop",
+        "license": "https://opensource.org/licenses/MIT",
+        "isAccessibleForFree": true,
+        "author": { "@type": "Person", "name": "Serhii Kupriienko", "url": "https://skupriienko.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "skupriienko.github.io", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "cogtop-crucible", "item": "https://skupriienko.github.io/lab/cogtop-crucible/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-lab-page="cogtop-crucible">
+  <a class="skip-link" href="#lab-main">Skip to workbench</a>
+
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Breadcrumb and controls">
+      <a class="brand-mark" href="/">skupriienko.github.io</a>
+      <ul class="nav-links">
+        <li><a href="/lab/">AI Lab</a></li>
+        <li><a href="/lab/cogtop-crucible/" aria-current="page">cogtop-crucible</a></li>
+        <li><a href="/lab/diamonds-workbench/">Diamonds</a></li>
+        <li><a href="/lab/cogtop-crucible/index.md">index.md</a></li>
+      </ul>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button type="button" id="cmdk-trigger" class="icon-btn" aria-label="Quick jump command palette">Apps <span class="kbd-hint">Ctrl+K</span></button>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-pressed="false" aria-label="Toggle light or dark theme">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="lab-main" class="page-shell">
+    <div class="wrap">
+      <section class="hero-section">
+        <p class="hero-kicker">skupriienko.github.io / AI Lab / cogtop-crucible · MIT / Apache-2.0 · 4 Cognitive &amp; Synthesis Engines</p>
+        <h1 class="hero-title">Cogtop &amp; Crucible — Cognitive Load, HabitOps &amp; IFR Synthesis</h1>
+        <p class="hero-subtitle">Protect working memory (Miller WIP ≤ 4), diff HabitOps rules, garbage-collect stale PKM graphs, and resolve 39×39 contradictions via <code>cogtop</code>, <code>habitops-diff</code>, <code>tradeoff-crucible</code>, and <code>myelingc</code>.</p>
+      </section>
+
+      <section class="lab-panel" aria-label="Interactive Cogtop & Crucible workbench">
+        <form id="cogtop-form" toolname="run_cogtop_crucible" tooldescription="Score Miller WIP cognitive load, HabitOps diffs, PKM garbage collection, and 39x39 contradiction matrices." autocomplete="off">
+          <div class="preset-row">
+            <span class="mono-label">Presets:</span>
+            <button type="button" class="preset-btn is-active" data-preset="cogtop_load" aria-pressed="true">Cogtop Load</button>
+            <button type="button" class="preset-btn" data-preset="habitops_diff" aria-pressed="false">HabitOps Diff</button>
+            <button type="button" class="preset-btn" data-preset="tradeoff_crucible" aria-pressed="false">39×39 Crucible</button>
+            <button type="button" class="preset-btn" data-preset="myelin_gc" aria-pressed="false">Myelin GC</button>
+          </div>
+
+          <div class="lab-grid">
+            <div class="lab-col">
+              <label class="sr-only" for="cogtop-input">Cognitive telemetry or contradiction input</label>
+              <textarea id="cogtop-input" name="input" class="lab-textarea" maxlength="25000" spellcheck="false" placeholder="Enter active WIP branches, switches/hr, habit diff, or contradiction parameters..."></textarea>
+              <div class="lab-toolbar">
+                <button type="button" id="cogtop-run-btn" class="btn-primary">Analyze Load</button>
+                <button type="button" class="btn-mini" data-copy="pip install &quot;git+https://github.com/skupriienko/cogtop.git&quot;">Copy cogtop pip</button>
+                <button type="button" class="btn-mini" data-copy="pip install &quot;git+https://github.com/skupriienko/tradeoff-crucible.git&quot;">Copy crucible pip</button>
+              </div>
+            </div>
+
+            <div class="lab-col">
+              <div id="cogtop-banner" class="status-banner" role="status" aria-live="polite">COGTOP · READY</div>
+              <div class="lab-metrics-row">
+                <div class="mini-kpi"><span id="cogtop-kpi-load" class="kpi-val">—</span><span class="kpi-lbl">Cognitive Load</span></div>
+                <div class="mini-kpi"><span id="cogtop-kpi-wip" class="kpi-val">—</span><span class="kpi-lbl">Miller WIP Gate</span></div>
+                <div class="mini-kpi"><span id="cogtop-kpi-crucible" class="kpi-val">—</span><span class="kpi-lbl">Crucible Status</span></div>
+              </div>
+              <div class="output-block">
+                <h2 class="output-heading">Synthesis &amp; Load Report (JSON)</h2>
+                <pre id="cogtop-report" class="code-out"></pre>
+              </div>
+              <div id="cogtop-receipt" aria-label="Deterministic SHA-256 execution receipt"></div>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <section class="section-block" aria-label="CLI, MCP, and invariants">
+        <h2 class="section-title">CLI, MCP &amp; Invariants</h2>
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-tag">INSTALL</span>
+            <h3>Verified Licenses</h3>
+            <pre class="code-out">pip install "git+https://github.com/skupriienko/cogtop.git"            # MIT
+pip install "git+https://github.com/skupriienko/habitops-diff.git"     # MIT
+pip install "git+https://github.com/skupriienko/tradeoff-crucible.git" # Apache-2.0
+pip install "git+https://github.com/skupriienko/myelingc.git"          # MIT</pre>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-tag">MCP JSON-RPC 2.0</span>
+            <h3>Stdio Entrypoints</h3>
+            <pre class="code-out">{
+  "jsonrpc": "2.0",
+  "mcpServers": {
+    "cogtop": { "command": "uvx", "args": ["--from", "git+https://github.com/skupriienko/cogtop.git", "cogtop-mcp"] },
+    "tradeoff-crucible": { "command": "uvx", "args": ["--from", "git+https://github.com/skupriienko/tradeoff-crucible.git", "tradeoff-crucible-mcp"] }
+  }
+}</pre>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-tag">INVARIANTS</span>
+            <h3>Cognitive Bounds</h3>
+            <ul class="compact-list">
+              <li>Miller working-memory limit: WIP ≤ 4</li>
+              <li>Circuit breaker trips above 4 active branches</li>
+              <li>39×39 inventive principle synthesis mapping</li>
+              <li>Deterministic SHA-256 execution receipt</li>
+            </ul>
+          </article>
+        </div>
+        <div class="lab-toolbar">
+          <a class="btn-mini" href="/lab/logos-kredo/">← Logos / Kredo</a>
+          <a class="btn-mini" href="/lab/systems-physics/">Systems Physics →</a>
+          <a class="btn-mini" href="/lab/diamonds-workbench/#diamond=cogtop">Open in Diamonds →</a>
+          <a class="btn-mini" href="/lab/cogtop-crucible/index.md">Markdown twin (index.md)</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <strong>cogtop-crucible</strong>
+        <p class="security-posture-line">MIT / Apache-2.0 · cogtop · habitops-diff · tradeoff-crucible · myelingc · RAM-Only</p>
+      </div>
+      <div class="footer-links">
+        <a href="/lab/">AI Lab Hub</a>
+        <a href="/lab/cogtop-crucible/index.md">index.md</a>
+        <a href="https://github.com/skupriienko/cogtop" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-c.js?v=301d75a563" integrity="sha384-pcm/hcVxUsM4TBTiVZ8FIzb+sHhujnt1f0lAUcIAgyqvqWVOSzOllMaV9y7AkDwO"></script>
+</body>
+</html>

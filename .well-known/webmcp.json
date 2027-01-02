@@ -1,33 +1,29 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schema/2025-07-09/server-card.json",
   "name": "skupriienko-ai-lab-webmcp",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "url": "https://skupriienko.github.io/.well-known/webmcp.json",
   "transport": "webmcp",
   "tools": [
     {
-      "name": "search_repositories",
-      "description": "Filter Serhii Kupriienko's 153 public GitHub repositories by keyword, cluster, or track."
+      "name": "search_skupriienko_repositories",
+      "description": "Filter Serhii Kupriienko's 159 cataloged tools (161 public GitHub repositories) by keyword, cluster, or track."
     },
     {
       "name": "get_engineer_profile",
-      "description": "Retrieve Serhii Kupriienko's quantified metrics, 6-cluster tech stack, and LinkedIn link."
+      "description": "Retrieve Serhii Kupriienko's quantified metrics, 6-cluster tech stack, public org (toqkor), and LinkedIn link."
+    },
+    {
+      "name": "list_ai_lab_workbenches",
+      "description": "List all 24 standalone zero-install offline browser workbenches (23 AI Lab engines + Pravopys-2026)."
     },
     {
       "name": "run_pause_effect",
-      "description": "Run pause-boundary sparse topic extraction and 8k skeletonization on input text."
+      "description": "Run pause-boundary sparse topic extraction preview on input text."
     },
     {
       "name": "verify_qloom_waves",
       "description": "Validate Bernstein R/W disjointness across parallel agent nodes."
-    },
-    {
-      "name": "run_diamond_workbench",
-      "description": "Inspect and deterministically evaluate any of the 66 Applied Research modules, agent-ready, context-cascade, or semver-gate."
-    },
-    {
-      "name": "check_ukrainian_pravopys",
-      "description": "Check Ukrainian prose deterministically against Ukrainian Orthography 2026 (SDM-2026, §§ 1–168) via pravopys v1.1.0 (https://skupriienko.github.io/pravopys/)."
     }
   ]
 }

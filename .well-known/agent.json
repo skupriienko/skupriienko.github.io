@@ -1,9 +1,12 @@
 {
   "$schema": "https://a2a-protocol.org/latest/schemas/agent-card.json",
   "name": "skupriienko-engineering-agent",
-  "description": "Discovery and verification agent for Serhii Kupriienko (@skupriienko) — zero-dependency AI protocols (pause-effect, QLOOM/2.0, QUIPU/2.0), sub-millisecond MCP security (mcp-spendguard), and 23+ Python/Rust open-source repositories.",
-  "version": "1.0.1",
+  "url": "https://skupriienko.github.io/",
+  "description": "Discovery and verification agent for Serhii Kupriienko (@skupriienko) — 161 public repositories (159 cataloged zero-dependency Python, Pure Safe Rust, and Stdio MCP tools), 151 stars, and 24 standalone offline browser workbenches.",
+  "version": "1.1.0",
   "protocolVersion": "1.0",
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["text/markdown", "application/json"],
   "provider": {
     "name": "Serhii Kupriienko (@skupriienko)",
     "url": "https://skupriienko.github.io/"
@@ -30,8 +33,14 @@
     {
       "id": "repo-and-protocol-discovery",
       "name": "OSS Repository & AI Protocol Discovery",
-      "description": "Search 23+ open-source Python and Rust tools, benchmarks, and install commands.",
+      "description": "Search 161 public repositories (159 cataloged Python and Pure Safe Rust tools), benchmarks, and install commands.",
       "tags": ["python", "rust", "mcp", "ai-protocols", "open-source"]
+    },
+    {
+      "id": "ai-lab-workbenches",
+      "name": "24 Standalone Offline Browser Workbenches",
+      "description": "Launch 23 AI Lab engines plus Ukrainian Orthography-2026 (/pravopys/) under strict connect-src 'none' CSP.",
+      "tags": ["webmcp", "offline", "csp", "workbenches", "ukrainian-nlp"]
     },
     {
       "id": "engineering-profile-verification",

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; worker-src 'none'; upgrade-insecure-requests; require-trusted-types-for 'script'; trusted-types 'none';">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="color-scheme" content="light dark">
+  <title>taxis — 28-Role Subagent Atlas &amp; Bernstein Wave Compiler | AI Lab</title>
+  <meta name="description" content="Interactive browser workbench for taxis v1.0.4: 28 orthogonal subagent roles, Rezaei BWM + Zwicky morphological diversity, and W_i ∩ W_j = ∅ wave compilation. RAM-only, connect-src 'none'.">
+  <meta name="author" content="Serhii Kupriienko">
+  <meta name="theme-color" content="#F6F4EF">
+
+  <link rel="canonical" href="https://skupriienko.github.io/lab/taxis/">
+  <link rel="alternate" type="text/markdown" href="https://skupriienko.github.io/lab/taxis/index.md" title="Markdown for AI Agents">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=aef0c4a7f8" integrity="sha384-tVkxQnqZAp+bUJEovAArIvKpZ9FeseUWY3mYTgTy1OJ7bDhYsqFAcF8HPaQvwhq8">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://skupriienko.github.io/lab/taxis/">
+  <meta property="og:title" content="taxis — 28-Role Subagent Atlas &amp; Bernstein Wave Compiler">
+  <meta property="og:description" content="Compile race-free multi-agent orchestration maps and verify cognitive phase non-overlap locally in your browser.">
+  <meta property="og:image" content="https://skupriienko.github.io/assets/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="taxis — AI Lab Workbench">
+  <meta name="twitter:description" content="28-role subagent atlas, BWM+Zwicky diversity, and Bernstein wave compiler. RAM-only.">
+  <meta name="twitter:image" content="https://skupriienko.github.io/assets/og-banner.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "taxis",
+        "version": "1.0.4",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any",
+        "url": "https://skupriienko.github.io/lab/taxis/",
+        "codeRepository": "https://github.com/skupriienko/taxis",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
+        "isAccessibleForFree": true,
+        "author": { "@type": "Person", "name": "Serhii Kupriienko", "url": "https://skupriienko.github.io/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "skupriienko.github.io", "item": "https://skupriienko.github.io/" },
+          { "@type": "ListItem", "position": 2, "name": "AI Lab", "item": "https://skupriienko.github.io/lab/" },
+          { "@type": "ListItem", "position": 3, "name": "taxis", "item": "https://skupriienko.github.io/lab/taxis/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-lab-page="taxis">
+  <a class="skip-link" href="#lab-main">Skip to workbench</a>
+
+  <header class="site-header">
+    <nav class="nav-pill" aria-label="Breadcrumb and controls">
+      <a class="brand-mark" href="/">skupriienko.github.io</a>
+      <ul class="nav-links">
+        <li><a href="/lab/">AI Lab</a></li>
+        <li><a href="/lab/taxis/" aria-current="page">taxis</a></li>
+        <li><a href="/lab/diamonds-workbench/">Diamonds</a></li>
+        <li><a href="/lab/taxis/index.md">index.md</a></li>
+      </ul>
+      <div class="nav-actions">
+        <span class="pill pill-emerald">connect-src 'none' · RAM-Only</span>
+        <button type="button" id="cmdk-trigger" class="icon-btn" aria-label="Quick jump command palette">Apps <span class="kbd-hint">Ctrl+K</span></button>
+        <button type="button" id="theme-toggle" class="icon-btn" aria-pressed="false" aria-label="Toggle light or dark theme">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="lab-main" class="page-shell">
+    <div class="wrap">
+      <section class="hero-section">
+        <p class="hero-kicker">skupriienko.github.io / AI Lab / taxis · v1.0.4 · Apache-2.0 · Pure Safe Rust + Python</p>
+        <h1 class="hero-title">taxis — 28-Role Subagent Atlas &amp; Orchestration Map Compiler</h1>
+        <p class="hero-subtitle">Compile dependency waves across 28 orthogonal subagent roles, verify cognitive phase non-overlap (Discovery ≠ Plan ≠ Execute ≠ Verify), and enforce Bernstein disjoint write paths (W<sub>i</sub> ∩ W<sub>j</sub> = ∅) locally in RAM.</p>
+      </section>
+
+      <section class="lab-panel" aria-label="Interactive taxis workbench">
+        <form id="taxis-form" toolname="run_taxis" tooldescription="Compile a 28-role subagent orchestration map and verify Bernstein disjoint write sets." autocomplete="off">
+          <div class="preset-row">
+            <span class="mono-label">Presets:</span>
+            <button type="button" class="preset-btn is-active" data-preset="multi_repo_release" aria-pressed="true">Multi-Repo Release</button>
+            <button type="button" class="preset-btn" data-preset="redteam_security_audit" aria-pressed="false">Red-Team Audit</button>
+            <button type="button" class="preset-btn" data-preset="synthesis_sprint" aria-pressed="false">Synthesis Sprint</button>
+            <button type="button" class="preset-btn" data-preset="collision_demo" aria-pressed="false">WAW Collision</button>
+          </div>
+
+          <div class="lab-grid">
+            <div class="lab-col">
+              <div class="lab-input-row">
+                <label class="sr-only" for="taxis-goal">Orchestration goal</label>
+                <input id="taxis-goal" name="goal" class="search-input" type="text" maxlength="160" placeholder="Mission goal...">
+                <label class="sr-only" for="taxis-role-select">Inspect role</label>
+                <select id="taxis-role-select" name="role" class="sort-select lab-select"></select>
+              </div>
+              <label class="sr-only" for="taxis-input">Orchestration steps</label>
+              <textarea id="taxis-input" name="steps" class="lab-textarea" maxlength="25000" spellcheck="false" placeholder="step_id | phase | target | write_paths | deps | task"></textarea>
+              <div class="lab-toolbar">
+                <button type="button" id="taxis-run-btn" class="btn-primary">Compile Map</button>
+                <button type="button" class="btn-mini" data-copy="pip install &quot;git+https://github.com/skupriienko/taxis.git&quot;">Copy pip install</button>
+                <a class="btn-mini" href="https://github.com/skupriienko/taxis" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+            </div>
+
+            <div class="lab-col">
+              <div id="taxis-banner" class="status-banner" role="status" aria-live="polite">TAXIS v1.0.4 · READY</div>
+              <div class="lab-metrics-row">
+                <div class="mini-kpi"><span id="taxis-waves" class="kpi-val">—</span><span class="kpi-lbl">Compiled Waves</span></div>
+                <div class="mini-kpi"><span id="taxis-diversity" class="kpi-val">—</span><span class="kpi-lbl">Zwicky Min Dist</span></div>
+                <div class="mini-kpi"><span id="taxis-disjoint" class="kpi-val">—</span><span class="kpi-lbl">W<sub>i</sub> ∩ W<sub>j</sub> = ∅</span></div>
+              </div>
+              <div id="taxis-stages" class="pipeline-steps" aria-live="polite"></div>
+              <div class="output-block">
+                <h2 class="output-heading">Compiled Orchestration Map (JSON)</h2>
+                <pre id="taxis-report" class="code-out"></pre>
+              </div>
+              <div id="taxis-receipt" aria-label="Deterministic SHA-256 execution receipt"></div>
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <section class="section-block" aria-label="Installation, MCP, and invariants">
+        <h2 class="section-title">CLI, MCP &amp; Grounded Invariants</h2>
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-tag">INSTALL</span>
+            <h3>Python + Pure Safe Rust</h3>
+            <pre class="code-out">pip install "git+https://github.com/skupriienko/taxis.git"
+uvx --from "git+https://github.com/skupriienko/taxis.git" taxis-mcp</pre>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-tag">MCP JSON-RPC 2.0</span>
+            <h3>Stdio Server Config</h3>
+            <pre class="code-out">{
+  "jsonrpc": "2.0",
+  "mcpServers": {
+    "taxis": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/skupriienko/taxis.git", "taxis-mcp"]
+    }
+  }
+}</pre>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-tag">INVARIANTS</span>
+            <h3>Guaranteed Checks</h3>
+            <ul class="compact-list">
+              <li>28 orthogonal canonical subagent roles</li>
+              <li>Cognitive phase separation (Discovery ≠ Execute ≠ Verify)</li>
+              <li>Write-after-write overlap detection per wave</li>
+              <li>Deterministic SHA-256 execution receipt</li>
+            </ul>
+          </article>
+        </div>
+        <div class="lab-toolbar">
+          <a class="btn-mini" href="/lab/diamonds-workbench/">Diamonds Workbench →</a>
+          <a class="btn-mini" href="/lab/toc-flake-semver/">TOC / Flake / SemVer →</a>
+          <a class="btn-mini" href="/lab/logos-kredo/">Logos / Kredo →</a>
+          <a class="btn-mini" href="/lab/taxis/index.md">Markdown twin (index.md)</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <strong>skupriienko/taxis</strong>
+        <p class="security-posture-line">Apache-2.0 · v1.0.4 · Strict CSP (connect-src 'none', trusted-types 'none')</p>
+      </div>
+      <div class="footer-links">
+        <a href="/lab/">AI Lab Hub</a>
+        <a href="/lab/taxis/index.md">index.md</a>
+        <a href="https://github.com/skupriienko/taxis" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script defer src="/assets/js/lab-shared.js?v=1e8163f20e" integrity="sha384-YyMZbApKBK/9HqQvoCZGHICnjmULqDXp5RyMrKhhijBQxq++nKxY7hy3NAb/Xxh+"></script>
+  <script defer src="/assets/js/lab-pod-c.js?v=301d75a563" integrity="sha384-pcm/hcVxUsM4TBTiVZ8FIzb+sHhujnt1f0lAUcIAgyqvqWVOSzOllMaV9y7AkDwO"></script>
+</body>
+</html>
